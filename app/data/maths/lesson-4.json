@@ -1,0 +1,161 @@
+{
+  "subject": "maths",
+  "lesson": 4,
+  "title": "Linear Inequations",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The solution set of the inequation 2x + 4 ≤ 14, x ∈ W is —",
+          "options": [
+            "{1, 2, 3, 4, 5}",
+            "{0, 1, 2, 3, 4, 5}",
+            "{1, 2, 3, 4}",
+            "{0, 1, 2, 3, 4}"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "2x ≤ 14 − 4 = 10, so x ≤ 5.\nFor x ∈ W (0, 1, 2, …): {0, 1, 2, 3, 4, 5}."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "If x ∈ N, the solution set of 3x − 2 < 7 is —",
+          "options": [
+            "{1, 2}",
+            "{1, 2, 3}",
+            "{0, 1, 2}",
+            "{1, 2, 3, 4}"
+          ],
+          "answer": "A",
+          "work": "3x < 9, so x < 3.\nNatural numbers less than 3: {1, 2}."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "If −3x ≥ 12, then —",
+          "options": [
+            "x ≥ −4",
+            "x ≤ −4",
+            "x ≥ 4",
+            "x ≤ 4"
+          ],
+          "answer": "B",
+          "work": "Dividing by −3 reverses the sign: x ≤ −4."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The solution set of −2 < x ≤ 3, x ∈ Z is —",
+          "options": [
+            "{−1, 0, 1, 2, 3}",
+            "{−2, −1, 0, 1, 2, 3}",
+            "{−1, 0, 1, 2}",
+            "{0, 1, 2, 3}"
+          ],
+          "answer": "A",
+          "work": "Integers greater than −2 and up to 3: −1, 0, 1, 2, 3."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "On a number line, the solution of x < 2 (x ∈ R) is shown by —",
+          "options": [
+            "a hollow circle at 2 and a line to the left",
+            "a filled circle at 2 and a line to the left",
+            "a hollow circle at 2 and a line to the right",
+            "a filled circle at 2 and a line to the right"
+          ],
+          "answer": "A",
+          "work": "x < 2 does not include 2 (hollow circle) and contains all numbers to the left of 2."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "6 × 3 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Solve the inequation −5(x − 9) ≥ 17 − 9x > x + 2, x ∈ R. Write down the solution set and represent it on the real number line.",
+          "answer": "Part 1: −5(x − 9) ≥ 17 − 9x gives −5x + 45 ≥ 17 − 9x, so 4x ≥ −28 and x ≥ −7.\nPart 2: 17 − 9x > x + 2 gives 15 > 10x, so x < 1.5.\nSolution set = {x : −7 ≤ x < 1.5, x ∈ R}.\nNumber line: filled circle at −7, hollow circle at 1.5, thick line between them.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Solve −2 + 10x ≤ 13x + 10 < 24 + 10x, x ∈ Z. Write the solution set and represent it on a number line.",
+          "answer": "Part 1: −2 + 10x ≤ 13x + 10 gives −12 ≤ 3x, so x ≥ −4.\nPart 2: 13x + 10 < 24 + 10x gives 3x < 14, so x < 4⅔.\nx is an integer, so the solution set = {−4, −3, −2, −1, 0, 1, 2, 3, 4}.\nNumber line: dots at each of these integers.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Solve the inequation 3(x − 2) < 2x + 1 ≤ 5x − 8, x ∈ R, and represent the solution on the number line.",
+          "answer": "3(x − 2) < 2x + 1 gives 3x − 6 < 2x + 1, so x < 7.\n2x + 1 ≤ 5x − 8 gives 9 ≤ 3x, so x ≥ 3.\nSolution set = {x : 3 ≤ x < 7, x ∈ R}.\nNumber line: filled circle at 3, hollow circle at 7, line between."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Find the range of values of x which satisfy −3 ≤ (x/2) − 1 < 4, x ∈ R. Graph the solution on the number line.",
+          "answer": "Add 1 to every part: −2 ≤ x/2 < 5.\nMultiply by 2: −4 ≤ x < 10.\nSolution set = {x : −4 ≤ x < 10, x ∈ R}. Filled circle at −4, hollow circle at 10."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "State the rules that differ when solving a linear inequation from solving an equation. Hence solve −3x + 2 > 11, x ∈ R, and show the solution on the number line.",
+          "answer": "Adding or subtracting the same number keeps the sign; multiplying or dividing both sides by a negative number reverses the inequality sign.\n−3x + 2 > 11 ⇒ −3x > 9 ⇒ x < −3 (sign reversed on dividing by −3).\nSolution set {x : x ∈ R, x < −3}: an open circle at −3 with the line drawn to the left."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Find the greatest integer x for which 5x − 3 ≤ 22 and the smallest natural number for which 2x + 7 > 20.",
+          "answer": "5x ≤ 25 ⇒ x ≤ 5: the greatest integer is 5. 2x > 13 ⇒ x > 6.5: the smallest natural number is 7."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Solve 4x − 19 < 3x/5 − 2 ≤ −3/5 + 2x, x ∈ R. Write the solution set and represent it on the number line.",
+          "answer": "Multiply all parts by 5: 20x − 95 < 3x − 10 ≤ −3 + 10x.\nPart 1: 20x − 95 < 3x − 10 gives 17x < 85, so x < 5.\nPart 2: 3x − 10 ≤ −3 + 10x gives −7 ≤ 7x, so x ≥ −1.\nSolution set = {x : −1 ≤ x < 5, x ∈ R}. Filled circle at −1, hollow circle at 5."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "List the elements of the solution set of the inequation −3 < x − 2 ≤ 9 − 2x, x ∈ N.",
+          "answer": "Part 1: −3 < x − 2 gives x > −1.\nPart 2: x − 2 ≤ 9 − 2x gives 3x ≤ 11, so x ≤ 3⅔.\n−1 < x ≤ 3⅔ with x ∈ N gives x = 1, 2, 3.\nSolution set = {1, 2, 3}."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "If x ∈ W, find the solution set of 2x − 3 < 7 and x + 5 ≥ 3, and show it on the number line.",
+          "answer": "2x − 3 < 7 gives x < 5.\nx + 5 ≥ 3 gives x ≥ −2.\nBoth hold for −2 ≤ x < 5, and x ∈ W gives {0, 1, 2, 3, 4}.\nNumber line: filled dots at 0, 1, 2, 3, 4."
+        }
+      ]
+    }
+  ]
+}

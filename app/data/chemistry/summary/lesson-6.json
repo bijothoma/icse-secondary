@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: Electrolysis — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Terms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An electrolyte conducts electricity in the molten state or in solution through the movement of ions and is chemically decomposed (acids, alkalis, salts). Strong electrolytes (dilute HCl, H₂SO₄, NaOH, NaCl) are almost completely ionised and contain mainly ions; weak electrolytes (acetic acid, ammonium hydroxide, water) are partly ionised. Non-electrolytes (sugar, kerosene, alcohol, distilled water) contain only molecules. Metallic conductors conduct through free electrons without decomposition. Ionisation: a covalent compound forms ions in solution (HCl → H⁺ + Cl⁻); electrolytic dissociation: an ionic compound splits into ions in solution or when molten (PbBr₂ → Pb²⁺ + 2Br⁻)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Electrodes and discharge"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Anode (positive): anions are discharged by losing electrons: oxidation (2Cl⁻ → Cl₂ + 2e⁻). Cathode (negative): cations gain electrons: reduction (Cu²⁺ + 2e⁻ → Cu). The ion lower in the electrochemical series is discharged first: cations Ag⁺ > Cu²⁺ > H⁺ > Pb²⁺ > Na⁺; anions OH⁻ > NO₃⁻ > SO₄²⁻ (Cl⁻ is discharged in a concentrated solution). Inert electrodes: platinum, graphite; active: copper, nickel, silver."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Examples"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Molten PbBr₂ (graphite electrodes): cathode: grey/silvery lead; anode: reddish-brown bromine vapour.\n• CuSO₄ solution with platinum/graphite electrodes: copper deposited at cathode, O₂ at anode, solution turns colourless (H₂SO₄ forms). With copper electrodes: cathode gains copper, anode dissolves, the blue colour does not fade (Cu → Cu²⁺ + 2e⁻).\n• Acidified water: H₂ at cathode, O₂ at anode in the ratio 2 : 1 by volume.\n• Electroplating: the article is the cathode, the plating metal the anode, and the electrolyte contains ions of the plating metal (for silver: sodium argentocyanide). The anode reaction is Ag → Ag⁺ + e⁻.\n• Electro-refining of copper: pure copper cathode, impure copper anode, CuSO₄ + dilute H₂SO₄ electrolyte.\n• Aluminium: Hall–Héroult process, electrolysis of alumina in molten cryolite with CaF₂ using graphite electrodes: cathode Al³⁺ + 3e⁻ → Al; anode 2O²⁻ → O₂ + 4e⁻ and C + O₂ → CO₂ (the anode burns away)."
+        ]
+      ]
+    }
+  ]
+}

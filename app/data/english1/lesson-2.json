@@ -1,0 +1,194 @@
+{
+  "subject": "english1",
+  "lesson": 2,
+  "title": "Letter Writing",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "'Yours faithfully' is used when —",
+          "options": [
+            "the receiver's name is not known",
+            "writing to a friend",
+            "writing to your mother",
+            "the receiver is a relative"
+          ],
+          "answer": "A",
+          "work": "Formal letters to 'Sir/Madam' close with 'Yours faithfully'."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A subject line is required in —",
+          "options": [
+            "a letter to a friend",
+            "a formal letter",
+            "a postcard to a cousin",
+            "none of these"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "work": "The subject line belongs to formal letters."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The salutation in a letter to the Principal is —",
+          "options": [
+            "Dear Principal",
+            "Respected Sir/Madam",
+            "Hello",
+            "Dear Friend"
+          ],
+          "answer": "B",
+          "work": "A respectful salutation suits a formal letter."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which is an informal closing?",
+          "options": [
+            "Yours faithfully",
+            "Yours truly",
+            "Your loving friend",
+            "Respectfully yours"
+          ],
+          "answer": "C",
+          "work": "A personal closing is informal."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Write the subject line for a letter to the editor complaining about noise pollution in your locality.",
+          "answer": "Subject: Increasing noise pollution in our locality"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "State two differences between a formal and an informal letter.",
+          "answer": "Formal: has a subject line, formal tone, 'Yours faithfully/sincerely'. Informal: no subject line, friendly language, 'Yours lovingly' etc."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What should the three paragraphs of a complaint letter contain?",
+          "answer": "1. Purpose of writing. 2. Details of the problem and its effects. 3. Request for action and thanks."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State the word limit and three tips for writing a letter in the ICSE paper.",
+          "answer": "About 200-250 words. Use the points given; stay within the word limit; do not invent names of real persons; keep a clear beginning and ending."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "10 × 4 = 40",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "You are Anil/Anita of 12, Lake Road, Pune. Write a letter to the Municipal Commissioner about the garbage that is not being cleared in your area.",
+          "answer": "12, Lake Road, Pune\n10 March 20XX\n\nThe Municipal Commissioner\nPune Municipal Corporation, Pune\n\nSubject: Garbage not cleared in Lake Road\n\nDear Sir,\nI am writing to draw your attention to the heap of garbage that has not been cleared for ten days. Residents suffer from bad smell, flies and stray animals, and there is a risk of disease.\nWe have already informed the ward office twice but without result. I request you to arrange daily collection and clean the area at the earliest.\nThanking you,\nYours faithfully,\nAnil Kumar"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write a letter to a friend inviting him to spend the summer holidays with you.",
+          "answer": "Informal: address and date; 'Dear Rohan'; ask about health and exams; invite him with plans (trekking, cricket, grandmother's cooking); ask to confirm dates; 'Yours lovingly, Karan'."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Write a letter to a classmate inviting him/her to join a study group for the coming examinations. Give details of how you plan to revise and why it would be helpful.",
+          "answer": "Informal letter: address and date; 'Dear Rohan'; invite him to join; plan (timings, subjects, topic sharing, mock tests); benefits (clearing doubts, discipline, less stress); ask for his reply; 'Yours affectionately'.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "The drainage system in your locality needs repair. Write a letter to the Municipal Commissioner stating the problems it causes and suggesting solutions.",
+          "answer": "Formal letter: subject line; problems (overflowing drains, mosquitoes, disease, bad smell); solutions (immediate repair, regular cleaning, covering drains, penalties for dumping); request for action; 'Yours faithfully'.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Your grandmother has taught you a special skill. Write a letter thanking her and explain how you will use the skill and why it is important.",
+          "answer": "Informal letter: thank her warmly, describe the skill (e.g. knitting, cooking), how you will use it and why it matters; send love.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "There is no bus stop in your locality. Write a letter to the Municipal Commissioner complaining and offering solutions.",
+          "answer": "Formal letter: difficulties for students and elderly, danger on the road; suggest a stop with a shelter near the crossing, route change; request urgent action.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Your friend was absent when an unfortunate incident took place for which you were blamed. Write a letter giving details of the incident, your role and how the matter was resolved.",
+          "answer": "Informal letter: describe the incident in order, your role, the inquiry and the resolution; end with your relief and an invitation to meet.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Write a letter to the manager of a shopping mall requesting permission to stage a play on saving electricity in front of the mall. Give details of requirements and benefits.",
+          "answer": "Formal letter: purpose, date and time, space needed, number of students, equipment; benefits to shoppers (awareness, savings); thanks.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.9",
+          "type": "open",
+          "q": "You have shifted to a new house. Write a letter to your grandmother telling her what you miss about the old house, what you like about the new one and your plans to make it comfortable.",
+          "answer": "Informal letter: nostalgia for the old house, details of the new, plans (arranging your room, plants); love and wishes.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.10",
+          "type": "open",
+          "q": "A film version of a prescribed book is available. Write a letter to the manager of a film theatre near your school requesting that the film be shown and explain its benefits.",
+          "answer": "Formal letter: name of the film/book, request for a special show for students, date, ticket concession; benefits: visual understanding, interest in literature.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

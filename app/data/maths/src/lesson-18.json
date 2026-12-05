@@ -1,0 +1,191 @@
+{
+  "lesson": 18,
+  "title": "Mensuration (Cylinder, Cone, Sphere)",
+  "module": 7,
+  "summary": [
+    "## Formulae",
+    "Cylinder (r, h): CSA = 2πrh; TSA = 2πr(h + r); V = πr²h.\nCone (r, h, slant height l = √(r² + h²)): CSA = πrl; TSA = πr(l + r); V = ⅓πr²h.\nSphere (r): surface area = 4πr²; V = (4/3)πr³.\nHemisphere (r): CSA = 2πr²; TSA = 3πr²; V = (2/3)πr³.\nHollow sphere or hollow cylinder: volume of material = outer volume − inner volume.",
+    "## Combined solids",
+    "For a solid made of several parts, add the volumes. For the surface area, add only the surfaces that are visible (curved surfaces plus any exposed flat faces); hidden faces where parts join are left out. Use π = 22/7 unless told otherwise.",
+    "## Melting and recasting",
+    "When a solid is melted and recast into another shape, the volume does not change. Number of small solids = volume of the big solid ÷ volume of one small solid. Water displaced by a solid completely immersed = volume of the solid = (base area of vessel) × (rise in level).",
+    "## Exam tips",
+    "Write the formula first, convert all dimensions to the same unit, and round only at the end. Keep π as a symbol while simplifying; it often cancels."
+  ],
+  "mcq": [
+    [
+      "The total surface area of a solid sphere (S₁) of radius R and a solid hemisphere (S₂) of radius r are equal. The ratio R : r is —",
+      [
+        "1 : 1",
+        "2 : 1",
+        "√3 : 2",
+        "2 : √3"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "TSA of sphere = 4πR²; TSA of solid hemisphere = 3πr².\n4πR² = 3πr², so R²/r² = 3/4 and R/r = √3/2, i.e. R : r = √3 : 2."
+      }
+    ],
+    [
+      "If the volumes of two spheres are in the ratio 27 : 64, the ratio of their radii is —",
+      [
+        "3 : 4",
+        "4 : 3",
+        "9 : 16",
+        "16 : 9"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Volume ∝ r³, so r₁³/r₂³ = 27/64 and r₁/r₂ = 3/4."
+      }
+    ],
+    [
+      "A rectangular sheet of paper 11 cm × 7 cm is first rolled about the side 11 cm and then about the side 7 cm to form a cylinder. The ratio of their curved surface areas is —",
+      [
+        "1 : 1",
+        "7 : 11",
+        "11 : 7",
+        "49 : 121"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "In both cases the CSA is the area of the sheet = 11 × 7 = 77 cm², so the ratio is 1 : 1."
+      }
+    ],
+    [
+      "The volume of a cylinder of height 3 cm is 48π cm³. Its radius is —",
+      [
+        "48 cm",
+        "16 cm",
+        "4 cm",
+        "24 cm"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "πr²h = 48π gives r² × 3 = 48, so r² = 16 and r = 4 cm."
+      }
+    ],
+    [
+      "The volume of a sphere of radius 3 cm is —",
+      [
+        "36π cm³",
+        "12π cm³",
+        "27π cm³",
+        "108π cm³"
+      ],
+      "A",
+      null,
+      {
+        "work": "V = (4/3)π(3)³ = (4/3)π × 27 = 36π cm³."
+      }
+    ],
+    [
+      "The curved surface area of a cone of radius 7 cm and slant height 10 cm is (π = 22/7) —",
+      [
+        "220 cm²",
+        "154 cm²",
+        "440 cm²",
+        "70 cm²"
+      ],
+      "A",
+      null,
+      {
+        "work": "CSA = πrl = (22/7) × 7 × 10 = 220 cm²."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "A solid metallic cylinder of diameter 7 cm and height 10 cm is cut into two identical halves along its height. Find the total surface area of both the halves. (π = 22/7)",
+      "r = 3.5 cm, h = 10 cm.\nTSA of the whole cylinder = 2πr(h + r) = 2 × (22/7) × 3.5 × 13.5 = 22 × 13.5 = 297 cm².\nThe cut along the height through the axis gives each half one new rectangular face of 7 × 10 = 70 cm², so the two halves have 2 × 70 = 140 cm² of new surface.\nTotal surface area of the two halves = 297 + 140 = 437 cm².",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A solid wooden capsule consists of a cylindrical block of length 14 cm and two hemispheres, each of radius 3.5 cm. Find the sum of the total surface areas of the three separate parts. (π = 22/7)",
+      "Cylinder: TSA = 2πr(h + r) = 2 × (22/7) × 3.5 × 17.5 = 22 × 17.5 = 385 cm².\nEach solid hemisphere: TSA = 3πr² = 3 × (22/7) × 12.25 = 115.5 cm²; two of them = 231 cm².\nSum = 385 + 231 = 616 cm².",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "A solid sphere of radius 6 cm is melted and made into a solid cylinder of height 32 cm. Find (i) the radius of the cylinder, (ii) the curved surface area of the cylinder. (Take π = 3.1)",
+      "Volume of sphere = (4/3)π(6)³ = 288π.\n(i) πr² × 32 = 288π, so r² = 9 and r = 3 cm.\n(ii) CSA = 2πrh = 2 × 3.1 × 3 × 32 = 595.2 cm².",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "The circumference of the base of a cylindrical vessel is 132 cm and its height is 25 cm. Find (i) the radius of the cylinder, (ii) the volume of the cylinder. (π = 22/7)",
+      "(i) 2πr = 132, so r = 132 × 7/(2 × 22) = 21 cm.\n(ii) V = πr²h = (22/7) × 21 × 21 × 25 = 22 × 3 × 21 × 25 = 34,650 cm³.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "A certain number of metallic cones, each of radius 2 cm and height 3 cm, are melted and recast into a solid sphere of radius 6 cm. Find the number of cones.",
+      "Volume of one cone = ⅓π(2)²(3) = 4π cm³.\nVolume of the sphere = (4/3)π(6)³ = 288π cm³.\nNumber of cones = 288π ÷ 4π = 72.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "A hollow cylinder has external radius 8 cm, internal radius 6 cm and height 14 cm. Find the volume of the material (π = 22/7).",
+      "Volume of material = outer volume − inner volume = π(R² − r²)h = (22/7) × (64 − 36) × 14 = 22 × 28 × 2 = 1232 cm³.",
+      null
+    ],
+    [
+      "A solid metal sphere of radius 3 cm is melted and recast into small cones of radius 1 cm and height 3 cm. How many cones are formed?",
+      "Volume of sphere = (4/3)π × 27 = 36π cm³. Volume of one cone = (1/3)π × 1² × 3 = π cm³.\nNumber of cones = 36π/π = 36.",
+      null
+    ],
+    [
+      "A toy is a cylinder of radius 7 cm and height 10 cm surmounted by a hemisphere of the same radius. Find its total surface area (π = 22/7).",
+      "Exposed surfaces: curved surface of the cylinder 2πrh = 140π, the base 49π and the curved hemisphere 2πr² = 98π (the joint is hidden).\nTotal = 287π = 287 × 22/7 = 902 cm².",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Oil is stored in a spherical vessel occupying 3/4 of its full capacity. The radius of the vessel is 28 cm. This oil is then poured into a cylindrical vessel of radius 21 cm. Find the height of the oil in the cylindrical vessel, correct to the nearest cm.",
+      "Volume of oil = ¾ × (4/3)π(28)³ = π × 28³ = 21,952π cm³.\nCylinder: π(21)² h = 21,952π, so h = 21,952/441 = 49.78 cm.\nHeight of oil ≈ 50 cm.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A solid is in the shape of a hemisphere of radius 7 cm surmounted by a cone of height 4 cm. The solid is immersed completely in a cylindrical container filled with water to a certain height. If the radius of the cylinder is 14 cm, find the rise in the water level.",
+      "Volume of solid = hemisphere + cone = (2/3)π(7)³ + ⅓π(7)²(4) = π(686/3 + 196/3) = 294π cm³.\nRise h: π(14)² h = 294π, so h = 294/196 = 1.5 cm.\nThe water level rises by 1.5 cm.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "A hemispherical and a conical hole is scooped out of a solid wooden cylinder of height 7 cm and radius 3 cm. The radius of the hemisphere and the cone is 3 cm and the height of the cone is 3 cm. Find the volume of the remaining solid, correct to the nearest whole number. (π = 22/7)",
+      "Volume of cylinder = π(3)²(7) = 63π.\nVolume of hemisphere = (2/3)π(3)³ = 18π.\nVolume of cone = ⅓π(3)²(3) = 9π.\nRemaining volume = 63π − 18π − 9π = 36π = 36 × 22/7 = 113.14 ≈ 113 cm³.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A solid consists of a right circular cylinder with a hemisphere at one end and a cone at the other. Their common radius is 7 cm and the height of the cylinder and cone are each 4 cm. Find the volume of the solid. (π = 22/7)",
+      "Cylinder: π(7)²(4) = 196π.\nHemisphere: (2/3)π(7)³ = 686π/3.\nCone: ⅓π(7)²(4) = 196π/3.\nTotal = 196π + 882π/3 = 196π + 294π = 490π.\nV = 490 × 22/7 = 1,540 cm³.",
+      [
+        "ICSE 2018"
+      ]
+    ]
+  ]
+}

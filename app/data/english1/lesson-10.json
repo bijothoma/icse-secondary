@@ -1,0 +1,246 @@
+{
+  "subject": "english1",
+  "lesson": 10,
+  "title": "Transformation and Synthesis of Sentences",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "11 × 1 = 11",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "'No sooner had I left than it rained' - the meaning is —",
+          "options": [
+            "it rained before I left",
+            "it rained as soon as I left",
+            "it did not rain",
+            "I left after the rain"
+          ],
+          "answer": "B",
+          "work": "No sooner...than = immediately after."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "'Unless you work hard, you will fail' means —",
+          "options": [
+            "If you work hard, you will fail",
+            "If you do not work hard, you will fail",
+            "You will work and fail",
+            "You must fail"
+          ],
+          "answer": "B",
+          "work": "unless = if...not"
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "'He is too weak to walk' means —",
+          "options": [
+            "He is so weak that he cannot walk",
+            "He is weak and walks",
+            "He walks because he is weak",
+            "He is strong enough to walk"
+          ],
+          "answer": "A",
+          "work": "too...to expresses a negative result."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Join with 'although': He was ill. He came to school.",
+          "options": [
+            "Although he was ill, he came to school.",
+            "He was ill although came school.",
+            "Although he ill, he came.",
+            "He came to school because ill."
+          ],
+          "answer": "A",
+          "work": "'Although' links contrasting clauses."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Rewrite: Rashmi was too late to hear the first speech. (Use: so ... that)",
+          "options": [
+            "Rashmi was so late for the first speech.",
+            "Rashmi was so late that she could hear the first speech.",
+            "Rashmi is so late that she cannot hear the first speech.",
+            "Rashmi was so late that she could not hear the first speech."
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "too ... to expresses a negative result."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Unless she practises every day, she will not be able to meet her goal. (Begin with: If ...)",
+          "options": [
+            "If she practises every day, she will be able to meet her goal.",
+            "If she practises every day, she will not be able to meet her goal.",
+            "If she does not practise every day, her goal will be met.",
+            "If she practises every day, her goal will not be met."
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "unless = if not."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Rewrite: This is the most beautiful painting in the exhibition. (Begin: No other ...)",
+          "options": [
+            "No other painting is as beautiful as this exhibition.",
+            "No other painting in this exhibition is beautiful.",
+            "No other painting is beautiful as this painting in the exhibition.",
+            "No other painting in the exhibition is as beautiful as this one."
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Superlative to positive degree."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Join: The apples are so cheap that they cannot be good. (Use: 'too')",
+          "options": [
+            "The apples are too cheap and good.",
+            "The apples are too cheap as well as good.",
+            "The apples are too good to be cheap.",
+            "The apples are too cheap to be good."
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "so ... that ... cannot = too ... to."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Join the sentences without 'and, but, so': The disciple was wise. The teacher did not trust him.",
+          "options": [
+            "Although the disciple was wise yet the teacher trusted him.",
+            "Although the disciple was not wise the teacher trusted him.",
+            "Although the disciple is wise, the teacher trusted him.",
+            "Although the disciple was wise, the teacher did not trust him."
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Although expresses contrast without changing the meaning."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "Join: He has failed many times. Still, he hopes to succeed.",
+          "options": [
+            "He succeeds after he failed many times.",
+            "Despite of failing, he hopes to succeed.",
+            "In spite of many failures, he hopes to succeed.",
+            "He failed many times even though he hopes to succeed."
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "In spite of + noun."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "Join: Ravi is not a technician. Ravi is not a musician.",
+          "options": [
+            "Ravi is both a technician also a musician.",
+            "Ravi is neither a technician nor a musician.",
+            "Besides not being a technician, Ravi is a musician.",
+            "Ravi is not a musician but a technician."
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "neither ... nor."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "6 × 2 = 12",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Rewrite using 'too...to': She is so shy that she cannot speak in public.",
+          "answer": "She is too shy to speak in public."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Rewrite with 'despite': Although it was raining, we went out.",
+          "answer": "Despite the rain, we went out."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Change the degree: Mount Everest is the highest peak in the world.",
+          "answer": "No other peak in the world is as high as Mount Everest. / Mount Everest is higher than any other peak in the world."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Express in three ways: Gold is more precious than silver.",
+          "answer": "Silver is less precious than gold. / Silver is not as precious as gold. / Gold is the most precious of the two metals."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Add question tags: (a) You can swim. (b) They have not come. (c) Let's go. (d) Open the door.",
+          "answer": "(a) can't you? (b) have they? (c) shall we? (d) will you?"
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Combine using 'not only ... but also' and with a participle: (a) He is a poet. He is a painter. (b) She finished her work. She went home.",
+          "answer": "(a) He is not only a poet but also a painter. (b) Having finished her work, she went home."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Combine into one sentence: (a) She opened the door. She saw a stranger. (b) He worked hard. He passed. (c) The boy is tall. He cannot reach the shelf.",
+          "answer": "(a) Opening the door, she saw a stranger. (b) He worked hard and passed. (c) The boy is not tall enough to reach the shelf."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Rewrite as directed: (a) As soon as she saw the snake, she screamed (No sooner...). (b) He is rich but unhappy (Although...).",
+          "answer": "(a) No sooner had she seen the snake than she screamed. (b) Although he is rich, he is unhappy."
+        }
+      ]
+    }
+  ]
+}

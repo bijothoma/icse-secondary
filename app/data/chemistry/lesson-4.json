@@ -1,0 +1,222 @@
+{
+  "subject": "chemistry",
+  "lesson": 4,
+  "title": "Analytical Chemistry",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A chloride which forms a precipitate that is soluble in excess of ammonium hydroxide is —",
+          "options": [
+            "calcium chloride",
+            "ferrous chloride",
+            "ferric chloride",
+            "copper chloride"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "Copper(II) hydroxide dissolves in excess NH₄OH to give a deep blue solution. Fe(OH)₂ and Fe(OH)₃ are insoluble and Ca(OH)₂ does not form with NH₄OH."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The salt solution which does not react with ammonium hydroxide is —",
+          "options": [
+            "calcium nitrate",
+            "zinc nitrate",
+            "lead nitrate",
+            "copper nitrate"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "Zn, Pb and Cu form hydroxide precipitates with NH₄OH. Ca(OH)₂ is fairly soluble, so calcium nitrate gives no precipitate."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The metallic hydroxide which forms a deep inky blue solution with excess ammonium hydroxide solution is —",
+          "options": [
+            "Fe(OH)₂",
+            "Cu(OH)₂",
+            "Ca(OH)₂",
+            "Fe(OH)₃"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Cu(OH)₂ dissolves in excess NH₄OH forming the deep blue tetrammine copper(II) complex."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Rotten egg smell is due to the liberation of —",
+          "options": [
+            "HCl gas",
+            "H₂S gas",
+            "Cl₂ gas",
+            "SO₂ gas"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Hydrogen sulphide has the smell of rotten eggs."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Which solution, on adding silver nitrate solution, gives a white precipitate soluble in ammonium hydroxide?",
+          "options": [
+            "sodium chloride",
+            "sodium nitrate",
+            "sodium sulphate",
+            "sodium bromide"
+          ],
+          "answer": "A",
+          "work": "AgCl is white and dissolves in NH₄OH (forming a complex). Nitrate and sulphate give no precipitate; AgBr is pale yellow."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "10 × 2 = 20",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Alex was given a solution of an unknown salt Y. He added silver nitrate solution and got a white precipitate soluble in ammonium hydroxide. He added a few drops of sodium hydroxide solution to the remaining solution and got a pale blue precipitate. Identify (a) the anion, (b) the cation in salt Y.",
+          "answer": "(a) Chloride ion (Cl⁻): AgCl is white and soluble in NH₄OH.\n(b) Copper(II) ion (Cu²⁺): pale blue Cu(OH)₂ with NaOH.\nSalt Y is copper(II) chloride.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Complete: (a) A ___ solution forms a coloured precipitate with ammonium hydroxide which is soluble in excess of it. [ferrous chloride / copper nitrate]",
+          "answer": "Copper nitrate: Cu(OH)₂ is pale blue and dissolves in excess NH₄OH to give a deep blue solution. Ferrous chloride gives a dirty green precipitate that does not dissolve.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Give one significant observation when (a) a solution of barium chloride is added to zinc sulphate solution, (b) lead nitrate is heated in a test tube, (c) chlorine gas is passed over moist starch iodide paper.",
+          "answer": "(a) A white precipitate of barium sulphate forms.\n(b) Reddish-brown fumes of nitrogen dioxide are given off and a yellow residue of lead monoxide is left.\n(c) The paper turns blue-black (chlorine liberates iodine).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Rohit took two salt solutions C (silver nitrate) and D (lead nitrate) and added dilute HCl to each. State (a) one common observation, (b) the observation on adding excess ammonium hydroxide to the products in C and D.",
+          "answer": "(a) A white precipitate (AgCl in C, PbCl₂ in D) forms in both.\n(b) The precipitate in C (AgCl) dissolves in excess NH₄OH; the precipitate in D (PbCl₂) does not dissolve.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Identify only the anion present: (a) the compound on heating gives a colourless, odourless gas which turns lime water milky and has no effect on acidified potassium dichromate solution; (b) the solution when treated with concentrated sulphuric acid and freshly prepared ferrous sulphate solution gives a brown ring.",
+          "answer": "(a) Carbonate (CO₃²⁻): CO₂ turns lime water milky; SO₂ would turn acidified dichromate green.\n(b) Nitrate (NO₃⁻): the brown ring test.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Identify the cation: (a) ammonium hydroxide added to solution B gives a white precipitate which does not dissolve in excess; (b) sodium hydroxide added to solution C gives a white precipitate insoluble in excess.",
+          "answer": "(a) Lead(II) ion, Pb²⁺ (Pb(OH)₂ is insoluble in excess NH₄OH; Zn²⁺ would dissolve).\n(b) Calcium ion, Ca²⁺ (Ca(OH)₂ does not dissolve in excess NaOH).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "State the anion present in each case: (a) a crystalline solid warmed with concentrated H₂SO₄ and copper turnings gives a reddish-brown gas; (b) dilute H₂SO₄ is added to salt R and heated; a colourless gas turns moist lead acetate paper silvery black; (c) barium nitrate solution added to solution Q gives a white precipitate insoluble in HCl.",
+          "answer": "(a) Nitrate (NO₃⁻): NO₂ is evolved.\n(b) Sulphide (S²⁻): H₂S blackens lead acetate paper.\n(c) Sulphate (SO₄²⁻): BaSO₄ is insoluble in acids.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Give a chemical test to distinguish between (i) lead nitrate solution and zinc nitrate solution, (ii) sodium chloride solution and sodium nitrate solution.",
+          "answer": "(i) Add NH₄OH drop by drop and then in excess: both give a white precipitate, but the Zn(OH)₂ precipitate dissolves in excess while the lead hydroxide precipitate does not.\n(ii) Add silver nitrate solution: sodium chloride gives a white precipitate of AgCl (soluble in NH₄OH); sodium nitrate gives none.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "How will you distinguish between (i) ammonium hydroxide and sodium hydroxide using copper sulphate solution, (ii) dilute hydrochloric acid and dilute sulphuric acid using lead nitrate solution?",
+          "answer": "(i) Add CuSO₄ solution: both give a pale blue precipitate. In excess, the precipitate dissolves in NH₄OH (deep blue solution) but not in NaOH.\n(ii) Add lead nitrate: dilute HCl gives a white precipitate of PbCl₂ that dissolves on heating; dilute H₂SO₄ gives a white precipitate of PbSO₄ that does not dissolve on heating.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Give the flame colours of K⁺, Na⁺, Ca²⁺ and Cu²⁺. How are ammonia and chlorine gases identified?",
+          "answer": "K⁺ lilac, Na⁺ yellow, Ca²⁺ brick red, Cu²⁺ bluish-green.\nAmmonia turns moist red litmus blue and gives dense white fumes with HCl; chlorine bleaches moist litmus."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Identify the salts P and Q: (i) On performing the flame test, P produces a lilac flame and its solution gives a white precipitate with silver nitrate solution, soluble in ammonium hydroxide solution. (ii) When dilute HCl is added to a salt Q, a brisk effervescence is produced and the gas turns lime water milky. When NH₄OH solution is added to the above mixture (after adding dilute HCl), it produces a white precipitate which is soluble in excess NH₄OH.",
+          "answer": "(i) Lilac flame: K⁺. White precipitate with AgNO₃ soluble in NH₄OH: Cl⁻. P is potassium chloride, KCl.\n(ii) Effervescence with CO₂: carbonate. A white precipitate with NH₄OH that dissolves in excess: Zn²⁺. Q is zinc carbonate, ZnCO₃.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "State your observations when (1) dilute hydrochloric acid is added to lead nitrate solution and the mixture is heated, (2) barium chloride solution is mixed with sodium sulphate solution, (3) dilute hydrochloric acid is added to sodium thiosulphate, (4) lead nitrate solution is treated with sodium hydroxide solution drop by drop till it is in excess.",
+          "answer": "(1) A white precipitate of lead chloride forms, which dissolves on heating.\n(2) A white precipitate of barium sulphate (insoluble).\n(3) A colourless gas with the smell of burning sulphur (SO₂) is released and a yellow solid (sulphur) settles.\n(4) A chalky white precipitate of lead hydroxide forms and dissolves in excess NaOH, giving a clear solution.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A solution of a salt gives (a) a pale blue precipitate with NaOH solution, which does not dissolve in excess; (b) a white precipitate with BaCl₂ solution, insoluble in dilute HCl. Name the salt and write the ionic equation for (b).",
+          "answer": "(a) The cation is Cu²⁺ (insoluble Cu(OH)₂).\n(b) The anion is sulphate (SO₄²⁻).\nThe salt is copper(II) sulphate.\nBa²⁺ + SO₄²⁻ → BaSO₄↓."
+        }
+      ]
+    }
+  ]
+}

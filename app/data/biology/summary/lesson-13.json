@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 13,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 13: Human Evolution — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Evolution"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Evolution is the gradual change of living organisms over many generations, giving rise to new species. Lamarck's theory (inheritance of acquired characters) was disproved; Darwin's theory of natural selection says that individuals with favourable variations survive and reproduce (survival of the fittest) and pass those variations to offspring. Speciation is the evolutionary process by which new species arise from existing ones."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Evidence"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Fossils (study: palaeontology), homologous organs (the forelimbs of human, whale, bat and horse: the same structure with different functions; evidence of common ancestry), analogous organs (wings of a bird and an insect), vestigial organs (reduced, functionless structures: appendix, wisdom teeth/third molars in the human mouth, ear muscles) and connecting links (Archaeopteryx). Industrial melanism: in England the peppered moth Biston betularia was light-coloured before the Industrial Revolution; as soot darkened the tree trunks, the dark (melanic) forms escaped predation by birds and increased in number, a classic example of natural selection."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Human evolution"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ancestors in the order of appearance: Dryopithecus → Ramapithecus → Australopithecus (about 4 million years ago; walked upright, thick body hair, small brain) → Homo habilis → Homo erectus (used fire and tools) → Neanderthal man (Homo neanderthalensis) → Cro-Magnon man → modern man (Homo sapiens, large brain, little body hair). Trends: increase in brain size, upright posture, reduction in body hair and jaw size, development of speech and culture."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: Calorimetry — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Heat capacity and specific heat capacity"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Heat Q absorbed by a body: Q = m c Δt. Heat capacity (thermal capacity) C = Q/Δt = m c, unit J K⁻¹. Specific heat capacity c = Q/(m Δt), unit J kg⁻¹ K⁻¹ (or J g⁻¹ °C⁻¹); it is a property of the material and depends on the state (water 4200, ice 2100, steam about 2000 J kg⁻¹ K⁻¹). Two bodies of equal heat capacity: the one with more mass has the lower specific heat capacity. Water has a high specific heat capacity, so it is used as a coolant and for hot-water bottles."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Change of state"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "During melting or boiling the temperature stays constant; the heat absorbed is latent heat. Specific latent heat of fusion L = Q/m (ice: 336 J/g = 3.36 × 10⁵ J/kg); of vaporisation (water: 2260 J/g). Q = m L. The temperature–time graph of heating ice at a constant rate has two flat parts: melting at 0°C and boiling at 100°C. During freezing the substance liberates heat at constant temperature. The average kinetic energy of the molecules does not change during a change of state; only the potential energy changes."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Principle of calorimetry"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If no heat is lost to the surroundings, heat lost by the hot body = heat gained by the cold body (principle of the method of mixtures, based on the law of conservation of energy). A calorimeter is a thin copper vessel (good conductor, low specific heat capacity, so it quickly takes the temperature of its contents) with a lid (reduces loss of heat by convection and evaporation) kept in an insulating jacket."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Convert °C to kelvin by adding 273 (ΔT is the same in both). Always include the calorimeter in the heat balance if its mass is given. Unit check: c in J g⁻¹ °C⁻¹ goes with m in g."
+        ]
+      ]
+    }
+  ]
+}

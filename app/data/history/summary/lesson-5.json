@@ -1,0 +1,69 @@
+{
+  "subject": "history",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: The Supreme Court — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Composition and appointment"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The Supreme Court is at the apex of the single, integrated judiciary. It consists of the Chief Justice of India and 33 other judges. The President appoints the judges on the recommendation of the collegium headed by the Chief Justice. Qualifications: a citizen of India; has been a judge of a High Court for at least five years, or an advocate of a High Court for at least ten years, or in the opinion of the President a distinguished jurist. Retirement at the age of 65."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Independence of the judiciary"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Security of tenure (removal only by impeachment by Parliament by a two-thirds majority for proven misbehaviour or incapacity); salaries and allowances charged on the Consolidated Fund of India and not reducible during tenure; fixed qualifications and appointment by the President; separation from the Executive (Directive Principles); a retired judge cannot practise before any court in India; the Court has power to punish for contempt."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Jurisdiction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Original: disputes between the Centre and states or between states, and enforcement of Fundamental Rights through writs (habeas corpus, mandamus, prohibition, certiorari and quo warranto). Appellate: appeals in constitutional, civil and criminal cases from High Courts. Advisory: opinion to the President on a question of law or fact of public importance (Article 143). Revisory: it can review its own judgement to correct an error. Judicial review: it can declare a law of Parliament or an order of the Executive ultra vires (unconstitutional). Court of Record: its judgements are kept as records and are precedents; it can punish for its contempt. Guardian of the Constitution and of Fundamental Rights."
+        ]
+      ]
+    }
+  ]
+}

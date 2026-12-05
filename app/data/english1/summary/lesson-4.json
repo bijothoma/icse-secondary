@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Comprehension — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The unseen passage"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A passage of about 400-500 words is followed by questions of 1-3 marks and sometimes a summary. Read the passage twice, then the questions, and then go back to the lines concerned."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Question types"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Factual questions (answer in one sentence from the text), inference questions (say what the writer implies), vocabulary (meaning of a word in context), reference (what does 'it' refer to), tone/title, and sentence-completion. Use your own words wherever possible; do not copy long portions of the passage."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Summary"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A summary has only the main points, in your own words, in about the given number of words. Use connectors; avoid examples, quotations and repetition."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Types of comprehension questions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Vocabulary in context: pick the meaning that fits the sentence. Reference: say which noun a pronoun ('it', 'they') stands for. Inference: say what is suggested but not stated. Title: choose a short heading that gives the main idea. Short answers: a complete sentence in your own words, with as many points as the marks. Summary: main points only, within the word limit."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "subject": "physics",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Physics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A body is acted upon by two equal and opposite forces that are NOT along the same straight line. The body will —",
+          "options": [
+            "remain stationary",
+            "have only rotational motion",
+            "have only rectilinear motion",
+            "have both rectilinear and rotational motion"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Two equal, opposite, parallel forces not along the same line form a couple. The resultant force is zero (no translation) but the moment is not zero, so the body only rotates.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A fast-moving cyclist stops pedalling on reaching a hilly track and continues to move with the acquired energy. Assuming no loss of energy —",
+          "options": [
+            "his kinetic energy remains constant at all times",
+            "his potential energy remains constant at all times",
+            "his total mechanical energy continuously increases",
+            "his total mechanical energy remains constant"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "With no loss of energy, K.E. changes into P.E. as he climbs, but their sum (the total mechanical energy) stays constant.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "For a real image formed by a convex lens, the ratio I : O = 2 : 5. The object is —",
+          "options": [
+            "between O and F",
+            "beyond 2F",
+            "at F",
+            "between F and 2F"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "I/O = 2/5 < 1 means the image is diminished. A real diminished image is formed only when the object is beyond 2F.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Assertion (A): Tiny air molecules scatter blue light more than red light. Reason (R): The refractive index of a medium is greater for blue light than for red light.",
+          "options": [
+            "(A) is true but (R) is false",
+            "(A) is false but (R) is true",
+            "Both are true and (R) is the correct explanation of (A)",
+            "Both are true but (R) is not the correct explanation of (A)"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "(A) is true: blue has a shorter wavelength and scatters more. (R) is also true, but scattering depends on the wavelength relative to the size of the particles, not on the refractive index, so (R) does not explain (A).",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Assertion (A): As the level of water in a tall measuring cylinder under a running tap rises, the pitch of the sound gradually increases. Reason (R): The frequency of sound is inversely proportional to the length of the air column.",
+          "options": [
+            "both true and R is the correct explanation of A",
+            "both true and R is not the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "As the water rises, the air column becomes shorter, and f ∝ 1/L, so the frequency (pitch) rises. R correctly explains A.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "In a closed circuit containing a bulb and a cell, the e.m.f. (ε) and the terminal voltage (V) are related as (I is the current and r the internal resistance) —",
+          "options": [
+            "V = ε + Ir",
+            "V = ε − Ir",
+            "V = Ir − ε",
+            "V = ε × Ir"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The cell loses Ir across its own internal resistance, so the terminal voltage V = ε − Ir.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Which wire is connected to the top terminal of a three-pin socket?",
+          "options": [
+            "live wire",
+            "neutral wire",
+            "earth wire",
+            "any of them"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "The top (thicker) terminal of a three-pin socket is the earth terminal, connected to the metal body of the appliance.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "If the strength of the current flowing through a wire is increased, the strength of the magnetic field produced by it —",
+          "options": [
+            "decreases",
+            "increases",
+            "remains the same",
+            "first increases then decreases"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The magnetic field produced by a current is directly proportional to the current.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Three substances A, B and C of the same mass are present at their respective melting points. On heating, they melt completely in 5, 7 and 3 minutes respectively. Assuming heat is absorbed at the same rate, which substance has the highest specific latent heat?",
+          "options": [
+            "substance A",
+            "substance B",
+            "substance C",
+            "all have the same specific latent heat"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Heat absorbed = rate × time = m L. For the same mass and rate, L ∝ time taken. B takes the longest (7 min), so it has the highest latent heat.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "An atom of lithium contains 3 electrons, 3 protons and 4 neutrons. Its mass number is —",
+          "options": [
+            "3",
+            "4",
+            "7",
+            "10"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Mass number = protons + neutrons = 3 + 4 = 7.",
+          "note": "Chapter 12."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "When a triangular lamina is suspended freely from one vertex, what is (a) the position of its centre of gravity, (b) the moment of force produced by its own weight in its rest position?",
+          "answer": "(a) The C.G. is at the centroid, where the medians meet, vertically below the point of suspension.\n(b) In the rest position the weight acts through the point of suspension (the C.G. is directly below it), so the perpendicular distance is zero and the moment is zero.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A block and tackle pulley system of velocity ratio 3 lifts a load of 150 N when an effort of 60 N is applied. Find (i) its mechanical advantage, (ii) whether it is an ideal machine.",
+          "answer": "(i) M.A. = load ÷ effort = 150/60 = 2.5.\n(ii) V.R. = 3 and M.A. = 2.5 < V.R., so the efficiency is 2.5/3 × 100 = 83.3% < 100%. It is not an ideal machine (some work is lost against friction and the weight of the pulleys).",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A coin kept inside water [μ = 4/3] when viewed from air in a vertical direction appears to be raised by 3.0 mm. Find the depth of the coin in water.",
+          "answer": "Let the real depth be d. Apparent depth = d/μ = 3d/4.\nRaise = d − 3d/4 = d/4 = 3.0 mm, so d = 12 mm.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "A convex lens of focal length 10 cm is placed at a distance of 60 cm from a screen. How far from the lens should an object be placed to obtain a real image on the screen?",
+          "answer": "v = +60 cm, f = +10 cm.\n1/u = 1/v − 1/f = 1/60 − 1/10 = −5/60 = −1/12.\nu = −12 cm: the object must be 12 cm from the lens.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "(i) Why is the ratio of the velocities of light of wavelengths 4000 Å and 8000 Å in vacuum 1 : 1? (ii) Which of the two wavelengths has the higher frequency?",
+          "answer": "(i) In vacuum all electromagnetic waves travel with the same speed, 3 × 10⁸ m/s, whatever their wavelength.\n(ii) From v = fλ the frequency is inversely proportional to the wavelength, so 4000 Å has the higher frequency.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Lata stands between two cliffs, one 170 m away and the other 160 m away, and claps her hands. Determine the time taken by her to hear the first echo. (Speed of sound in air = 320 m/s)",
+          "answer": "The first echo comes from the nearer cliff (160 m).\nt = 2d/v = 2 × 160/320 = 1 s.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Calculate the quantity of heat produced in a 20 Ω resistor carrying a current of 2.5 A in 5 minutes.",
+          "answer": "H = I²Rt = (2.5)² × 20 × (5 × 60) = 6.25 × 20 × 300 = 37,500 J = 37.5 kJ.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "According to the new colour convention, which colour of wire is connected to (i) the metal body of the appliance, (ii) the switch of the appliance?",
+          "answer": "(i) Green with yellow stripes (earth wire).\n(ii) Brown (live wire): switches are placed on the live wire.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "In an a.c. generator, name the part which (a) intensifies the magnetic field, (b) maintains electrical contact between the rotating parts and the external circuit.",
+          "answer": "(a) The soft iron core on which the armature coil is wound (together with the strong field magnet).\n(b) The brushes pressing on the slip rings.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "(i) Does the specific heat capacity of a substance remain the same when its state changes from solid to liquid? (ii) Give an example.",
+          "answer": "(i) No, it is different in different states.\n(ii) For water the specific heat capacity is 4200 J kg⁻¹ K⁻¹ and for ice about 2100 J kg⁻¹ K⁻¹.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 11."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) A body of mass 10 kg is kept at a height of 5 m and is allowed to fall to the ground. (g = 10 m/s²; no friction.) (i) What is its total mechanical energy at a height of 2 m? (ii) What is its kinetic energy just before hitting the ground? [4]\n(b) Two bodies A and B have masses in the ratio 5 : 1 and their kinetic energies are in the ratio 125 : 9. Find the ratio of their velocities. [3]\n(c) A boy weighing 40 kgf climbs a stair of 30 steps, each 20 cm high, in 4 minutes and a girl weighing 30 kgf does the same in 3 minutes. Compare (i) the work done by them, (ii) the power developed by them. [3]",
+          "answer": "(a) At the start: U = mgh = 10 × 10 × 5 = 500 J and K = 0, so the total energy = 500 J.\n(i) With no friction the total mechanical energy stays constant: 500 J at 2 m as well (at 2 m: U = 200 J, K = 300 J).\n(ii) Just before hitting the ground all the energy is kinetic: K = 500 J.\n\n(b) K = ½mv², so K_A/K_B = (m_A v_A²)/(m_B v_B²).\n125/9 = 5 × (v_A/v_B)², so (v_A/v_B)² = 25/9.\nv_A : v_B = 5 : 3.\n\n(c) Height = 30 × 0.2 = 6 m.\n(i) Work by boy = 40 × 6 = 240 kgf m; by girl = 30 × 6 = 180 kgf m. Ratio = 240 : 180 = 4 : 3.\n(ii) Power of boy = 240/4 = 60 kgf m per minute; girl = 180/3 = 60. Ratio = 1 : 1.",
+          "note": "Chapter 2.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) A lens produces a virtual image between the object and the lens. (i) Name the lens. (ii) Draw a ray diagram to show the formation of this image. [4]\n(b) An object is placed in front of a concave lens at a distance of 45 cm. If its image is formed at a distance of 30 cm from the lens, calculate the focal length of the lens. [3]\n(c) The image of a candle flame placed 36 cm from a spherical lens is formed on a screen placed 72 cm from the lens. Calculate the focal length of the lens and its power. [3]",
+          "answer": "(a) (i) A concave lens (diverging).\n(ii) Draw the principal axis, the lens, and an object AB in front of the lens. Ray 1: from A parallel to the axis, refracted so that it appears to come from F on the object side. Ray 2: from A through the optical centre, going straight. The two refracted rays diverge; extend them backwards to meet at A′. The image A′B′ is virtual, erect, diminished and lies between the object and the lens.\n\n(b) u = −45 cm; the image is virtual on the same side, v = −30 cm.\n1/f = 1/v − 1/u = −1/30 + 1/45 = (−3 + 2)/90 = −1/90.\nf = −90 cm.\n\n(c) u = −36 cm, v = +72 cm.\n1/f = 1/v − 1/u = 1/72 + 1/36 = 3/72 = 1/24, so f = 24 cm (a convex lens).\nPower = 1/f = 1/0.24 = +4.17 D.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) (i) Name the waves used for echo depth sounding. (ii) Give one reason for their use. (iii) Why are these waves not audible to us? (iv) State two conditions for an echo to take place. [4]\n(b) A man playing a flute closes the holes near his mouth. Will the pitch of the note produced increase or decrease? Give a reason. [3]\n(c) A pendulum has a frequency of 4 vibrations per second. An observer starts the pendulum and fires a gun simultaneously. He hears the echo from the cliff after 6 vibrations of the pendulum. If the velocity of sound in air is 340 m/s, find the distance between the cliff and the observer. [3]",
+          "answer": "(a) (i) Ultrasonic waves.\n(ii) They have a very short wavelength and travel as a narrow, undeviated beam with little spreading, so they can be directed at the sea bed and reflected back.\n(iii) Their frequency is above 20,000 Hz, beyond the audible range of the human ear.\n(iv) The reflecting surface must be large and at least 17 m away (the echo must reach the ear at least 0.1 s after the original sound).\n\n(b) Closing the holes near the mouth makes the vibrating air column longer. Since the frequency of an air column is inversely proportional to its length, the frequency falls: the pitch decreases.\n\n(c) Time for 6 vibrations = 6/4 = 1.5 s (the echo time).\nDistance = v t/2 = 340 × 1.5/2 = 255 m.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) An electric bulb is rated 100 W–220 V. Find (i) its resistance, (ii) the current it draws, (iii) the energy consumed in kW h in 10 hours, and (iv) the cost at ₹5 per kW h. [4]\n(b) (i) A fuse is rated 8 A. Can it be used with an electrical appliance rated 5 kW, 200 V? Give a reason. (ii) Name two safety devices connected to the live wire of a household circuit. [3]\n(c) (i) Write one advantage of connecting electrical appliances in parallel. (ii) What characteristic should a fuse wire have? (iii) Which wire in a power circuit is connected to the metallic body of the appliance? [3]",
+          "answer": "(a) (i) R = V²/P = 220²/100 = 484 Ω.\n(ii) I = P/V = 100/220 = 0.4545 A ≈ 0.45 A.\n(iii) Energy = 0.1 kW × 10 h = 1 kW h.\n(iv) Cost = 1 × 5 = ₹5.\n\n(b) (i) I = P/V = 5000/200 = 25 A, which is much greater than 8 A. No: the fuse would blow.\n(ii) A fuse and a switch (an MCB can be used in place of the fuse).\n\n(c) (i) Each appliance gets the full mains voltage (220 V) and works independently of the others.\n(ii) It should have a low melting point and a high specific resistance.\n(iii) The earth wire.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) The temperature of 170 g of water at 50°C is lowered to 5°C by adding a certain amount of ice to it. Find the mass of ice added. (L = 336 J g⁻¹, c of water = 4.2 J g⁻¹ °C⁻¹) [4]\n(b) How much heat is required to convert 500 g of ice at 0°C to water at 0°C? (Latent heat of fusion of ice = 330 J g⁻¹) [3]\n(c) Thermal capacities of substances A and B are the same. If the mass of A is more than the mass of B, (a) which substance has the greater specific heat capacity? (b) Which will show the greater rise in temperature if the same heat is supplied to both? [3]",
+          "answer": "(a) Heat lost by water = 170 × 4.2 × 45 = 32,130 J.\nHeat gained by ice = m × 336 + m × 4.2 × 5 = 357 m.\n357 m = 32,130, so m = 90 g.\n\n(b) Q = m L = 500 × 330 = 1,65,000 J = 165 kJ.\n\n(c) (a) C = m c is the same, so the substance with the smaller mass has the greater specific heat capacity: B.\n(b) Δt = Q/C. Q and C are the same for both, so the rise in temperature is the same.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Name three radiations from radioactive substances and compare them in terms of charge, nature, ionising power and penetrating power. [4]\n(b) (i) Why is a nuclear fusion reaction called a thermonuclear reaction? (ii) Complete the reaction: ₂He³ + ₁H² → ₂He⁴ + ___ + energy. [3]\n(c) Is it possible for a hydrogen nucleus to emit an alpha particle? Give a reason. [3]",
+          "answer": "(a) α: helium nucleus, charge +2, highest ionising power, lowest penetrating power (stopped by paper).\nβ: electron, charge −1, moderate ionising power, moderate penetration (stopped by a few mm of aluminium).\nγ: electromagnetic wave, no charge, lowest ionising power, highest penetrating power (needs thick lead or concrete).\n\n(b) (i) Fusion needs a very high temperature (about 10⁷ K) so that the nuclei have enough kinetic energy to overcome their electrostatic repulsion.\n(ii) The missing particle is ₁H¹ (a proton): mass 3 + 2 = 4 + 1, charge 2 + 1 = 2 + 1.\n\n(c) No. An α-particle consists of 2 protons and 2 neutrons, but a hydrogen nucleus has only one proton (and at most 2 neutrons), so it cannot supply an α-particle.",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2019"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "subject": "biology",
+  "lesson": 13,
+  "title": "Human Evolution",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "3 × 1 = 3",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Industrial melanism was observed in —",
+          "options": [
+            "mice",
+            "peppered moth",
+            "house flies",
+            "crow"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The dark form of the peppered moth (Biston betularia) increased in sooty industrial areas because it was camouflaged on dark trees."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The forelimbs of a human, a whale and a bat are examples of —",
+          "options": [
+            "homologous organs",
+            "analogous organs",
+            "vestigial organs",
+            "connecting links"
+          ],
+          "answer": "A",
+          "work": "They have the same basic structure (common ancestry) but are adapted to different functions: homologous organs."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The theory of natural selection was proposed by —",
+          "options": [
+            "Charles Darwin",
+            "Lamarck",
+            "Mendel",
+            "Watson and Crick"
+          ],
+          "answer": "A",
+          "work": "Darwin (and Wallace) proposed natural selection; Lamarck proposed inheritance of acquired characters."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the evolutionary process by which new species arise from existing ones.",
+          "answer": "Speciation.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name an insect which is a classic example of natural selection due to industrial melanism.",
+          "answer": "The peppered moth (Biston betularia).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What are vestigial organs? Give one example of a vestigial structure in the human mouth.",
+          "answer": "Vestigial organs are organs which are reduced in size and have lost their function in an organism, although they were functional in its ancestors.\nExample in the mouth: the wisdom teeth (third molars).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Arrange in the correct order of evolution: Australopithecus, Cro-Magnon man, Homo erectus, Neanderthal man.",
+          "answer": "Australopithecus → Homo erectus → Neanderthal man → Cro-Magnon man.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Differentiate between Australopithecus and modern man on the basis of body hair.",
+          "answer": "Australopithecus had thick body hair all over the body; modern man (Homo sapiens) has very little body hair.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Arrange in order of appearance: Homo erectus, Dryopithecus, Australopithecus, Ramapithecus, Homo habilis. State two trends in human evolution.",
+          "answer": "Dryopithecus → Ramapithecus → Australopithecus → Homo habilis → Homo erectus.\nTrends: increase in brain size, upright posture, reduction in body hair and jaw size, development of speech and culture (any two)."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Define evolution. When did Australopithecus live?",
+          "answer": "Evolution is the gradual change of living organisms over many generations, giving rise to new species.\nAustralopithecus lived about 4 million years ago."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "What are fossils? Name the branch of science that studies them and give one example of a connecting link.",
+          "answer": "Fossils are preserved remains or impressions of organisms of the past. The study is palaeontology. Archaeopteryx is a connecting link between reptiles and birds."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "State Darwin's theory of natural selection. Explain with the example of the peppered moth.",
+          "answer": "Darwin's theory: all organisms produce more offspring than survive (struggle for existence); individuals show variations; those with favourable variations survive and reproduce (survival of the fittest) and pass on the variations, so the population gradually changes.\nPeppered moth: before industrialisation the light moths were camouflaged on lichen-covered trees and the dark ones were eaten by birds. When soot blackened the trees, the dark moths became camouflaged and survived, so their number increased; the light ones were eaten. This shows natural selection acting on a variation (colour)."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write the main differences between homologous and analogous organs with one example each.",
+          "answer": "Homologous organs: same structure and origin, different functions (forelimb of a man and the wing of a bat); they show common ancestry.\nAnalogous organs: different structure and origin, similar function (wings of a bird and of an insect); they show similar adaptation, not common ancestry."
+        }
+      ]
+    }
+  ]
+}

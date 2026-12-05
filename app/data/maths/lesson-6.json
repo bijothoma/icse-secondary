@@ -1,0 +1,182 @@
+{
+  "subject": "maths",
+  "lesson": 6,
+  "title": "Ratio and Proportion",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "If (x + 3), 1, (3x − 7) and −5 are in proportion, the value of x is —",
+          "options": [
+            "−1",
+            "1",
+            "−5",
+            "5"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In a proportion the product of the extremes equals the product of the means:\n(x + 3) × (−5) = 1 × (3x − 7).\n−5x − 15 = 3x − 7, so −8x = 8 and x = −1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The mean proportional between 4 and 9 is —",
+          "options": [
+            "36",
+            "6",
+            "13",
+            "6.5"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Mean proportional = √(4 × 9) = √36 = 6."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "If a : b = 3 : 4, then (a + b) : (a − b) is —",
+          "options": [
+            "7 : 1",
+            "7 : −1",
+            "−7 : 1",
+            "1 : 7"
+          ],
+          "answer": "B",
+          "work": "Take a = 3k, b = 4k: (3k + 4k) : (3k − 4k) = 7k : (−k) = 7 : −1."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The third proportional to 4 and 6 is —",
+          "options": [
+            "9",
+            "8",
+            "12",
+            "36"
+          ],
+          "answer": "A",
+          "work": "4 : 6 = 6 : c, so c = 36 ÷ 4 = 9."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "If a/b = c/d, then by componendo (a + b)/b equals —",
+          "options": [
+            "(c + d)/d",
+            "(c − d)/d",
+            "(c + d)/c",
+            "c/(c + d)"
+          ],
+          "answer": "A",
+          "work": "Add 1 to both sides of a/b = c/d: a/b + 1 = c/d + 1.\nSo (a + b)/b = (c + d)/d."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "8 × 3 = 24",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Given (a + b)³/(a − b)³ = 64/27, use the properties of proportion to find a : b.",
+          "answer": "Taking the cube root: (a + b)/(a − b) = 4/3.\nApply componendo and dividendo: [(a + b) + (a − b)] / [(a + b) − (a − b)] = (4 + 3)/(4 − 3).\n2a / 2b = 7/1, so a : b = 7 : 1.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What number must be added to each of the numbers 4, 6, 8, 11 in order to get four numbers in proportion?",
+          "answer": "Let x be added: (4 + x) : (6 + x) = (8 + x) : (11 + x).\n(4 + x)(11 + x) = (6 + x)(8 + x).\n44 + 15x + x² = 48 + 14x + x², so x = 4.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "The numbers K + 3, K + 2, 3K − 7 and 2K − 3 are in proportion. Find K.",
+          "answer": "(K + 3)(2K − 3) = (K + 2)(3K − 7).\n2K² + 3K − 9 = 3K² − K − 14, so K² − 4K − 5 = 0.\n(K − 5)(K + 1) = 0, so K = 5 or K = −1.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "If (3a + 2b) : (5a + 3b) = 18 : 29, find a : b.",
+          "answer": "29(3a + 2b) = 18(5a + 3b).\n87a + 58b = 90a + 54b, so 4b = 3a.\na : b = 4 : 3.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "If x = 4ab/(a + b), find (x + 2a)/(x − 2a) + (x + 2b)/(x − 2b) using properties of proportion.",
+          "answer": "x/2a = 2b/(a + b). Componendo–dividendo: (x + 2a)/(x − 2a) = (2b + a + b)/(2b − a − b) = (a + 3b)/(b − a).\nSimilarly x/2b = 2a/(a + b), so (x + 2b)/(x − 2b) = (2a + a + b)/(2a − a − b) = (3a + b)/(a − b).\nSum = (a + 3b)/(b − a) + (3a + b)/(a − b) = [−(a + 3b) + 3a + b]/(a − b) = (2a − 2b)/(a − b) = 2."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Using componendo and dividendo, solve (√(x + 5) + √(x − 16)) / (√(x + 5) − √(x − 16)) = 7/3.",
+          "answer": "By componendo and dividendo: √(x+5)/√(x−16) = (7 + 3)/(7 − 3) = 10/4 = 5/2.\nSquaring: (x + 5)/(x − 16) = 25/4 ⇒ 4x + 20 = 25x − 400 ⇒ 21x = 420 ⇒ x = 20.\nCheck: √25 = 5, √4 = 2; (5 + 2)/(5 − 2) = 7/3. ✓"
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "If a : b = c : d, prove that (3a + 5b) : (3a − 5b) = (3c + 5d) : (3c − 5d) (use the k method).",
+          "answer": "Let a/b = c/d = k, so a = bk, c = dk.\nLHS = (3bk + 5b)/(3bk − 5b) = (3k + 5)/(3k − 5).\nRHS = (3dk + 5d)/(3dk − 5d) = (3k + 5)/(3k − 5).\nLHS = RHS. Hence proved."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "If a : b = c : d, prove that (a + c) : (b + d) = (a − c) : (b − d) using alternendo. Also state invertendo.",
+          "answer": "From a/b = c/d, alternendo gives a/c = b/d. Hence (a + c)/c = (b + d)/d and (a − c)/c = (b − d)/d, so (a + c)/(a − c) = (b + d)/(b − d), i.e. (a + c) : (b + d) = (a − c) : (b − d). Invertendo: if a/b = c/d then b/a = d/c."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Using properties of proportion, solve for x: (√(x + 5) + √(x − 16)) / (√(x + 5) − √(x − 16)) = 7/3.",
+          "answer": "Componendo and dividendo: [2√(x + 5)] / [2√(x − 16)] = (7 + 3)/(7 − 3) = 10/4 = 5/2.\n√(x + 5)/√(x − 16) = 5/2. Squaring: (x + 5)/(x − 16) = 25/4.\n4x + 20 = 25x − 400, so 21x = 420 and x = 20."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "If a/b = c/d, prove that (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd).",
+          "answer": "Let a/b = c/d = k, so a = bk and c = dk.\nLHS = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1).\nRHS = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1).\nLHS = RHS. Hence proved."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Find the mean proportional between (x − y) and (x³ − x²y), and the third proportional to a² and ab.",
+          "answer": "Mean proportional = √[(x − y) × x²(x − y)] = x(x − y).\nThird proportional to a² and ab: a² : ab = ab : c, so c = (ab)²/a² = b²."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Climate of India — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Factors affecting the climate"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Latitude (the Tropic of Cancer divides India into tropical and sub-tropical), altitude, distance from the sea (maritime and continental climate), the Himalayas (a climatic divide: they stop the cold winds of Central Asia and trap the monsoon winds, causing rain on the southern slopes), relief and the monsoon winds."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The monsoon and the seasons"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Cold weather season (December to February), hot weather season (March to May), the south-west monsoon (June to September; Arabian Sea branch and Bay of Bengal branch; Mawsynram, the rainiest place), and the retreating monsoon (October-November, with clear skies, high temperature and humidity, 'October heat', and cyclones in the Bay of Bengal; Tamil Nadu gets rain from the north-east monsoon). Kerala gets the monsoon first and loses it last. Local winds: Kalbaisakhi (Norwesters), Loo, Mango showers. Western disturbances bring winter rain to north-west India (Punjab, Haryana), useful for wheat."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Climate data"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Annual range of temperature = highest monthly mean - lowest monthly mean. Total rainfall of the rainy season = sum of June to September. A large range and low rainfall point to a continental location away from the sea; a small range and heavy rainfall to a coastal location."
+        ]
+      ]
+    }
+  ]
+}

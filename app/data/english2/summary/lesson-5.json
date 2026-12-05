@@ -1,0 +1,87 @@
+{
+  "subject": "english2",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: The Power of Music (Sukumar Ray) — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Story"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A humorous nonsense poem, translated from Bengali. Bhisma Lochan Sharma loves to sing, but his voice is loud and painful. When he starts to sing in summer, the whole country suffers. People are terrified, animals panic, fish dive deep, trees fall and even buildings collapse. People beg him to stop but he does not listen. Finally a wise billy goat lowers his horns and charges, bellowing at the singer, and the song is silenced. The poem closes with the golden silence that follows."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Theme"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A satire: music is powerful, but bad music is a menace; good intentions do not excuse poor performance; courage solves a problem that complaints cannot; peace and quiet are precious."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Devices"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Hyperbole (buildings collapse), irony (the title promises music but the poem shows noise), personification, onomatopoeia, rhyming couplets with a bouncy rhythm, and a surprise hero, the goat."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The poet"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sukumar Ray (1887–1923) was a Bengali writer of nonsense verse and father of the film-maker Satyajit Ray; the poem is a translation of his Bengali verse."
+        ]
+      ]
+    }
+  ]
+}

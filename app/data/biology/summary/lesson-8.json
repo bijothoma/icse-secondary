@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 8,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 8: The Excretory System — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Excretion"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Excretion is the removal of metabolic wastes (urea, uric acid, CO₂, bile pigments, excess salts) from the body. Organs: kidneys (urea, salts, water), lungs (CO₂), skin (sweat), liver (bile pigments, urea formed from amino acids). Urea, the main nitrogenous waste, is formed in the liver from ammonia."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The urinary system"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A pair of bean-shaped kidneys in the abdomen, two ureters, the urinary bladder (stores urine) and the urethra (passes urine to the outside). Kidney: outer renal cortex (dotted appearance: Malpighian capsules and convoluted tubules), inner renal medulla (striped appearance: loops of Henle and collecting ducts), pyramids and the renal pelvis (urine collects here, then flows into the ureter). Renal artery brings blood with urea; renal vein carries purified blood. The nephron is the structural and functional unit: Bowman's capsule with the glomerulus (a knot of capillaries; afferent arteriole is wider than the efferent arteriole to maintain high filtration pressure), proximal convoluted tubule (reabsorption of glucose, amino acids, much water), loop of Henle, distal convoluted tubule (selective reabsorption, tubular secretion) and collecting duct."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Urine formation and its regulation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ultrafiltration in Bowman's capsule, selective reabsorption, tubular secretion and concentration. Normal urine: pale yellow due to urochrome; about 1–1.5 litres per day; contains water, urea, salts. ADH (vasopressin) from the posterior pituitary controls water reabsorption in the tubules; lack of ADH causes diabetes insipidus. Abnormal constituents: glucose (glycosuria, diabetes mellitus), albumin (albuminuria, kidney damage), blood (haematuria). Micturition is the act of passing urine. Dialysis (an artificial kidney) is used in kidney failure; kidney transplant is a permanent solution."
+        ]
+      ]
+    }
+  ]
+}

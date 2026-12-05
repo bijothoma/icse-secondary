@@ -1,0 +1,196 @@
+{
+  "lesson": 2,
+  "title": "Genetics",
+  "module": 1,
+  "summary": [
+    "## Basic terms",
+    "Heredity is the transmission of characters from parents to offspring; variation is the difference between individuals. Gene: a segment of DNA that controls a trait; alleles: alternative forms of a gene (T and t); genotype: the genetic make-up (TT, Tt, tt); phenotype: the visible trait; homozygous (TT or tt) and heterozygous (Tt); dominant allele is expressed in the heterozygote, recessive allele only when homozygous.",
+    "## Mendel's laws",
+    "Monohybrid cross (tall TT × dwarf tt): F₁ all tall (Tt); F₂ phenotypic ratio 3 tall : 1 dwarf, genotypic ratio 1 TT : 2 Tt : 1 tt. Law of dominance: when two contrasting alleles are present, only the dominant one is expressed in the F₁. Law of segregation (purity of gametes): the two alleles of a pair separate during gamete formation, so each gamete gets only one allele. Test cross: crossing an individual with the recessive parent to find its genotype.",
+    "## DNA and sex determination",
+    "DNA (Watson and Crick, 1953) is a double helix of two polynucleotide strands; each nucleotide has a phosphate, deoxyribose sugar and a nitrogenous base; the bases pair by hydrogen bonds: adenine–thymine (A–T) and guanine–cytosine (G–C). Sex determination: women are XX (all ova have X), men XY (sperms carry X or Y); the sex of the child depends on the sperm: X gives a girl, Y gives a boy (50 : 50).",
+    "## Genetic disorders and mutation",
+    "Sex-linked (X-linked recessive) disorders: haemophilia (blood does not clot) and colour blindness, more common in males; a carrier mother (XᶜX) × normal father (XY): 50% of sons are affected, none of the daughters (half are carriers). Albinism and sickle-cell anaemia are autosomal recessive. Typhoid, cholera, malaria are infections, not genetic. Mutation is a sudden, heritable change in the gene or chromosome. Acquired characters (Lamarck) are not inherited (cutting the tails of mice does not affect the tails of their offspring).",
+    "## Dihybrid cross; Down syndrome",
+    "Mendel's dihybrid cross (round yellow × wrinkled green peas) gives a 9 : 3 : 3 : 1 ratio in F₂ and illustrates the law of independent assortment. Chromosomal disorders: Down syndrome (an extra chromosome 21; 47 chromosomes) and Turner syndrome (XO). The genotype is the genetic make-up (TT, Tt, tt) and the phenotype the visible character (tall, dwarf)."
+  ],
+  "mcq": [
+    [
+      "Four friends P, Q, R and S gave examples of genetic disorders. P: colour blindness and malaria. Q: albinism and cholera. R: haemophilia and colour blindness. S: haemophilia and albinism. Who gave the correct examples?",
+      [
+        "P and Q",
+        "R and S",
+        "P and R",
+        "Q and S"
+      ],
+      "B",
+      [
+        "ICSE 2026",
+        "ICSE 2024"
+      ],
+      {
+        "work": "Haemophilia, colour blindness and albinism are genetic disorders; malaria and cholera are infectious diseases. Only R and S named two genetic disorders."
+      }
+    ],
+    [
+      "A family has a history of colour blindness. The mother is a carrier (XᶜX) and the father has normal vision (XY). The probability of their sons being colour blind is —",
+      [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Sons get the father's Y and one of the mother's X chromosomes: half receive Xᶜ and are colour blind: 50%."
+      }
+    ],
+    [
+      "A scientist cut the tails of all the mice and made them reproduce. The phenotype of the offspring will be —",
+      [
+        "all offspring will be tailless",
+        "a mix of tailed and tailless offspring",
+        "all offspring will have tails",
+        "the tails cannot be predicted"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Acquired characters (like a cut tail) are not inherited, since the genes are unchanged."
+      }
+    ],
+    [
+      "A zygote which has the Y chromosome inherited from the father will develop into a —",
+      [
+        "boy or girl depending on the mother's chromosome",
+        "girl",
+        "either a boy or a girl",
+        "boy"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "A Y-bearing sperm (XY zygote) always produces a boy."
+      }
+    ],
+    [
+      "The sex chromosome in a human ovum is —",
+      [
+        "X chromosome",
+        "Y chromosome",
+        "both X and Y",
+        "either X or Y"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "A woman is XX, so every ovum carries one X chromosome."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Mention the two pairs of nitrogenous bases that pair with each other by hydrogen bonds in a DNA strand.",
+      "Adenine pairs with thymine (A=T, two hydrogen bonds) and guanine pairs with cytosine (G≡C, three hydrogen bonds).",
+      [
+        "ICSE 2025",
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is the structure of DNA as proposed by Watson and Crick?",
+      "DNA is a double helix: two polynucleotide strands wound round each other like a twisted ladder, with a sugar–phosphate backbone and base pairs (A–T, G–C) held by hydrogen bonds forming the rungs.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "State Mendel's law of segregation.",
+      "The two alleles of a gene pair separate (segregate) during gamete formation, so each gamete receives only one allele of each pair, and the alleles come together again randomly at fertilisation.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "State Mendel's law of dominance. What does the 3 : 1 ratio in the F₂ generation represent?",
+      "When two contrasting alleles of a trait are present in an individual, only one (the dominant allele) expresses itself in the F₁, and the other (recessive) remains hidden.\nThe 3 : 1 ratio is the phenotypic ratio: 3 showing the dominant character to 1 showing the recessive character.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A pure-breeding red flower variety of pea (RR) is crossed with a pure-breeding white flower variety (rr). Draw a Punnett square to find the phenotypic and genotypic ratios in the F₂ generation.",
+      "F₁: all Rr (red). F₁ × F₁: Rr × Rr, gametes R, r and R, r.\nPunnett square: R/R → RR; R/r → Rr; r/R → Rr; r/r → rr.\nPhenotypic ratio: 3 red : 1 white. Genotypic ratio: 1 RR : 2 Rr : 1 rr.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Define mutation.",
+      "A mutation is a sudden, heritable change in the genetic material (a gene or chromosome) of an organism.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "The theory of inheritance of acquired characters was proposed by Watson and Crick. Correct the statement.",
+      "It was proposed by Lamarck (Watson and Crick described the structure of DNA).",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Name the number of chromosomes in a human nerve cell. Which bonds hold the complementary nitrogenous bases of DNA together?",
+      "46 chromosomes (23 pairs).\nHydrogen bonds.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "In each set pick the odd term and name the category: (i) thymine, cytosine, adenine, pepsin; (ii) typhoid, haemophilia, albinism, colour blindness.",
+      "(i) Odd term: pepsin; the others are nitrogenous bases of DNA.\n(ii) Odd term: typhoid (an infectious disease); the others are genetic disorders.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Define a gene. Why are haemophilia and colour blindness more common in males? What is the chance of affected sons from a carrier mother and a normal father?",
+      "A gene is a segment of DNA that controls a trait.\nThe genes are on the X chromosome; a male has one X, so a single recessive gene is expressed. Carrier mother × normal father: 50% of sons are affected, none of the daughters (half are carriers).",
+      null
+    ],
+    [
+      "Name two autosomal recessive disorders.",
+      "Albinism and sickle-cell anaemia.",
+      null
+    ],
+    [
+      "Define genotype and phenotype and state the ratio of the F₂ generation of a monohybrid cross.",
+      "The genotype is the genetic constitution of an organism (e.g. Tt); the phenotype is its observable character (tall). The F₂ phenotypic ratio is 3 : 1 and the genotypic ratio 1 : 2 : 1.",
+      null
+    ],
+    [
+      "What is the phenotypic ratio in a dihybrid cross and which law does it show? What is Down syndrome?",
+      "9 : 3 : 3 : 1; the law of independent assortment. Down syndrome is a disorder caused by an extra chromosome 21 (trisomy), so the person has 47 chromosomes.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A tall pea plant (TT) is crossed with a dwarf plant (tt). Show the cross up to the F₂ generation with a Punnett square, and give the phenotypic and genotypic ratios.",
+      "Parents: TT × tt; gametes T and t. F₁: all Tt (tall).\nF₁ × F₁: Tt × Tt, gametes T, t and T, t.\nF₂ (Punnett square): TT, Tt, Tt, tt.\nPhenotypic ratio: 3 tall : 1 dwarf. Genotypic ratio: 1 TT : 2 Tt : 1 tt."
+    ],
+    [
+      "Explain how the sex of a child is determined in humans. Why is the father, and not the mother, responsible for the sex of the child?",
+      "A woman has XX chromosomes, so all her ova carry X. A man has XY, so half of his sperms carry X and half carry Y.\nIf an X-bearing sperm fertilises the ovum the zygote is XX (girl); if a Y-bearing sperm fertilises it, the zygote is XY (boy). The probability of each is 50%.\nSince only the father produces two types of gametes, the sex is determined by the type of sperm."
+    ]
+  ]
+}

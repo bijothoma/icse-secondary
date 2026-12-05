@@ -1,0 +1,87 @@
+{
+  "subject": "history",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: The President and the Vice-President — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The President"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The head of the State. Eligibility: citizen, at least 35 years, qualified for election to the Lok Sabha, and not holding an office of profit. Election: indirect, by the Electoral College (elected members of both Houses of Parliament and of the state legislative assemblies including Delhi and Puducherry) by the system of proportional representation by single transferable vote, by secret ballot. Reasons for indirect election: direct election would be costly and time-consuming; the President is only a nominal head, and a directly elected President might claim real powers and clash with the Prime Minister. Term: 5 years; may be re-elected."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Impeachment"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The only way to remove the President is for violation of the Constitution. A resolution signed by one-fourth of the members of either House is moved after 14 days' notice; it must be passed by two-thirds of the total membership of that House; the other House investigates the charge, and if two-thirds of its total membership also pass it, the President is removed."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Powers"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Executive: appoints the Prime Minister, Council of Ministers, Governors, judges, Attorney-General and other high officers. Legislative: summons, prorogues and addresses Parliament; dissolves the Lok Sabha; nominates 12 members to the Rajya Sabha; assents to bills; issues ordinances (Article 123) when Parliament is not in session. Financial: bills for expenditure are introduced with his recommendation; presents the budget and controls the Contingency Fund. Judicial: grants pardon, reprieve and remission. Discretionary: appoints the Prime Minister when no party has a majority (hung Parliament), returns a bill once for reconsideration (suspensive veto). Emergency: National (Article 352), State (President's Rule, Article 356) and Financial (Article 360)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The Vice-President"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Eligibility: citizen, at least 35 years, qualified for the Rajya Sabha, not holding an office of profit. Elected by the members of both Houses (elected and nominated) by single transferable vote; term 5 years. Powers: ex-officio Chairman of the Rajya Sabha (presides, maintains order, casting vote only in a tie); acts as President for up to six months when the office is vacant."
+        ]
+      ]
+    }
+  ]
+}

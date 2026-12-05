@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: Metallurgy — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Occurrence and extraction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A mineral is a natural substance containing a metal; an ore is a mineral from which the metal can be extracted economically and conveniently. Gangue (matrix) is the impurity in the ore; flux combines with gangue to form slag. Steps: (1) concentration of the ore (hydraulic washing, magnetic separation for magnetic ores like haematite or chromite, froth flotation for sulphide ores which are wetted by oil, chemical leaching for bauxite); (2) conversion to oxide (roasting a sulphide ore in air: 2ZnS + 3O₂ → 2ZnO + 2SO₂; calcination of a carbonate/hydroxide ore in limited air); (3) reduction of the oxide (by carbon or CO for metals of medium reactivity such as Zn, Fe, Pb; electrolysis of the molten compound for highly reactive metals Na, Mg, Al); (4) refining (electro-refining for Cu)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Aluminium"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ores: bauxite Al₂O₃·2H₂O (main), cryolite Na₃AlF₆, corundum Al₂O₃. Purification of bauxite (Baeyer's process): heat with conc. NaOH: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O; dilute and seed to precipitate Al(OH)₃, then heat to get pure alumina. Electrolysis (Hall–Héroult process): alumina dissolved in molten cryolite + CaF₂ (lowers the melting point to about 950°C and increases conductivity), graphite anode and graphite-lined steel cathode; Al is collected at the cathode. Aluminium is amphoteric: Al₂O₃ and ZnO dissolve in alkalis (ZnO + 2NaOH → Na₂ZnO₂ + H₂O gives sodium zincate)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Alloys"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An alloy is a homogeneous mixture of a metal with another metal or non-metal. Brass: Cu + Zn (musical instruments, utensils); bronze: Cu + Sn (statues, coins, medals); duralumin: Al + Mg + Mn + Cu (aircraft); stainless steel: Fe + Ni + Cr + C (utensils, surgical instruments); fuse metal: Pb + Sn + Bi (fuse wire); solder: Pb + Sn (joining wires). Alloys are harder and more resistant to corrosion than the pure metals and have different melting points."
+        ]
+      ]
+    }
+  ]
+}

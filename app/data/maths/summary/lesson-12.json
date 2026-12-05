@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Section and Mid-point Formula — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Section formula"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If P divides the line segment joining A(x₁, y₁) and B(x₂, y₂) internally in the ratio m₁ : m₂ (AP : PB), then\nP = ( (m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂) )."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mid-point and centroid"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mid-point of AB: ( (x₁ + x₂)/2, (y₁ + y₂)/2 ).\nCentroid of the triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃): G = ( (x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3 ); it divides each median in the ratio 2 : 1.\nThe point equidistant from all vertices of a right triangle is the mid-point of the hypotenuse."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Ratio and collinearity"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• To find the ratio in which a line meets the axes: let the ratio be k : 1 and put the y-coordinate (for the x-axis) or x-coordinate (for the y-axis) of the dividing point equal to 0.\n• Three points are collinear if the slope of AB equals the slope of BC.\n• If the ratio is given as a fraction, convert it: 2/3 means 2 : 3."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Write the formula with the values substituted before simplifying. For the coordinates of points on the axes, use (a, 0) for the x-axis and (0, b) for the y-axis."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "subject": "physics",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: Sound — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Vibrations"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Free (natural) vibrations occur at the natural frequency with constant amplitude if there is no resistance; damped vibrations lose amplitude because energy is lost to friction or air; forced vibrations are caused by a periodic external force and take the frequency of that force; resonance happens when the frequency of the external force equals the natural frequency, so the amplitude becomes large (tuning of a radio, sonometer paper rider, air column in a tube)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Characteristics of sound"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Loudness depends on amplitude (intensity ∝ amplitude²) and is measured in decibels; pitch depends on frequency; quality (timbre) depends on the waveform and lets us recognise a person by voice or tell two instruments apart. Frequency does not depend on amplitude. The frequency of a stretched string rises if its length or radius decreases or its tension increases; in an air column, frequency ∝ 1/length (so the pitch rises as water fills a tube)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Echo and speed"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An echo is the reflection of sound heard distinctly after the original sound. Conditions: the reflector must be large and at least 17 m away (for v = 340 m/s, in air) so that the interval is at least 0.1 s. Distance: d = v t/2. SONAR and echo depth sounding use ultrasonic waves (frequency above 20,000 Hz, inaudible, short wavelength, travel in a narrow beam). Audible range: 20 Hz to 20 kHz."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Noise pollution"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Noise is an unpleasant sound caused by irregular vibrations. Excess noise from traffic, loudspeakers and machines damages hearing and health. It is reduced by silencers, sound-absorbing walls and trees."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Speed of sound"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sound needs a material medium. Its speed is greatest in solids, less in liquids and least in gases: about 330–340 m/s in air at 0°C–20°C, 1,500 m/s in water and 5,000 m/s in steel. It increases with temperature and humidity of the air and does not depend on loudness or pitch. Speed = distance ÷ time; an echo of time t from a surface at distance d gives v = 2d/t."
+        ]
+      ]
+    }
+  ]
+}

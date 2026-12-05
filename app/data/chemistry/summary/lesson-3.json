@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: Acids, Bases and Salts — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Acids, bases, pH"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An acid gives H⁺ (as H₃O⁺) in water; a base gives OH⁻; an alkali is a base soluble in water. Basicity of an acid is the number of replaceable H atoms: acetic acid 1 (monobasic), sulphuric 2 (dibasic), phosphoric 3 (tribasic). Strong acids and alkalis are completely ionised; weak ones (acetic acid, ammonium hydroxide) are only partly ionised and contain molecules as well as ions. pH scale: 0–14; below 7 acidic, 7 neutral, above 7 alkaline; the lower the pH the stronger the acid and the higher the pH the more alkaline. Indicators: litmus (red in acid, blue in alkali), methyl orange (red in acid, yellow in alkali), phenolphthalein (colourless in acid, pink in alkali), universal indicator."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Reactions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Acid + metal → salt + hydrogen (not with copper, silver); acid + base → salt + water (neutralisation); acid + carbonate or bicarbonate → salt + water + CO₂; acid + sulphite → salt + water + SO₂; acid + sulphide → H₂S. Amphoteric oxides and hydroxides (ZnO, Al₂O₃, Pb(OH)₂, Zn(OH)₂, Al(OH)₃) react with both acids and alkalis."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Salts"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Normal salt: all replaceable H replaced (NaCl, Na₂SO₄). Acid salt: partial replacement of the H of a polybasic acid (NaHSO₄, NaHCO₃) — only dibasic and tribasic acids form acid salts. Basic salt: partial replacement of the hydroxyl groups of a polyacidic base by an acid radical (Zn(OH)Cl). Methods of preparation: (1) direct combination (FeCl₃, Fe₂S₃); (2) displacement (Zn + H₂SO₄ → ZnSO₄ + H₂); (3) neutralisation of a soluble base (titration), or of an insoluble base/oxide/carbonate with an acid (CuO or CuCO₃ + H₂SO₄ → CuSO₄); (4) precipitation (double decomposition) of an insoluble salt: Pb(NO₃)₂ + Na₂SO₄ → PbSO₄↓ + 2NaNO₃. Lead sulphate and silver chloride are best made by precipitation; ammonium salts by neutralisation of NH₄OH."
+        ]
+      ]
+    }
+  ]
+}

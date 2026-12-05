@@ -1,0 +1,105 @@
+{
+  "subject": "maths",
+  "lesson": 22,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 22: Probability — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Basic ideas"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A random experiment has outcomes that cannot be predicted with certainty (tossing a coin, throwing a die, drawing a card). The sample space S is the set of all possible outcomes; an event E is a subset of S."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Probability"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "P(E) = (number of outcomes favourable to E) / (total number of equally likely outcomes) = n(E)/n(S).\n0 ≤ P(E) ≤ 1; P(sure event) = 1; P(impossible event) = 0; P(E) + P(not E) = 1.\nFor an experiment with frequencies (survey data), P(E) = frequency of E / total frequency."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Useful sample spaces"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• One die: {1, 2, 3, 4, 5, 6}; one coin: {H, T}; two coins: {HH, HT, TH, TT}.\n• A pack of cards: 52 cards, 4 suits of 13; 26 red and 26 black; 12 face cards.\n• Numbers 1–25: primes 2, 3, 5, 7, 11, 13, 17, 19, 23 (9 primes); perfect squares 1, 4, 9, 16, 25.\n• Letters of the alphabet: 26 letters, 5 vowels."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "List the favourable outcomes explicitly. Give the answer as a fraction in the simplest form. Count carefully; 1 is neither prime nor composite."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Complementary event and bags"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "P(not E) = 1 − P(E). Questions with a bag of coloured balls or marbles treat each ball as equally likely: P(a colour) = number of balls of that colour ÷ total balls; drawing without replacement changes the total."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "subject": "maths",
+  "lesson": 2,
+  "title": "Banking (Recurring Deposit)",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Mr. Anuj deposits ₹500 per month for 18 months in a recurring deposit account at a certain rate. If he earns ₹570 as interest at the time of maturity, his matured amount is —",
+          "options": [
+            "₹(500 × 18 + 570)",
+            "₹(500 × 19 + 570)",
+            "₹(500 × 18 × 19 + 570)",
+            "₹(500 × 9 × 19 + 570)"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Maturity value = total deposits + interest.\nTotal deposits = 500 × 18, so maturity value = 500 × 18 + 570."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A and B opened recurring deposit accounts at 9% simple interest. A deposited ₹1,500 for one year and B deposited ₹1,200 for 15 months. The amount invested by —",
+          "options": [
+            "A is ₹27 more than B",
+            "A is ₹300 more than B",
+            "A is ₹300 less than B",
+            "A and B are the same (₹18,000)"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A: 1,500 × 12 = ₹18,000.\nB: 1,200 × 15 = ₹18,000.\nBoth have invested the same amount, ₹18,000."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Naveen deposits ₹800 every month in a recurring deposit account for 6 months. If he receives ₹4,884 at maturity, the interest he earns is —",
+          "options": [
+            "₹84",
+            "₹24",
+            "₹284",
+            "₹4,800"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Total deposit = 800 × 6 = ₹4,800.\nInterest = maturity value − deposits = 4,884 − 4,800 = ₹84."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The monthly instalment of an RD account is ₹400 for 10 months at 12% per annum. The interest is —",
+          "options": [
+            "₹220",
+            "₹264",
+            "₹240",
+            "₹110"
+          ],
+          "answer": "A",
+          "work": "I = 400 × (10 × 11)/24 × 12/100 = 400 × 110/24 × 0.12 = ₹220."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The equivalent time in months for each rupee of an RD of n months is —",
+          "options": [
+            "n(n + 1)/2",
+            "n(n − 1)/2",
+            "n²",
+            "n/2"
+          ],
+          "answer": "A",
+          "work": "The instalments stay n, n − 1, …, 1 months. Sum = n(n + 1)/2 months for one rupee a month."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "A man deposits ₹250 per month for 2 years. The total deposited is —",
+          "options": [
+            "₹3,000",
+            "₹6,000",
+            "₹600",
+            "₹500"
+          ],
+          "answer": "B",
+          "work": "2 years = 24 months; deposits = 250 × 24 = ₹6,000."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "5 × 3 = 15",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mrs. Rao deposited ₹250 per month in a recurring deposit account for 3 years and received ₹10,110 at the time of maturity. Find the rate of interest.",
+          "answer": "n = 36 months; deposits = 250 × 36 = ₹9,000.\nInterest = 10,110 − 9,000 = ₹1,110.\nI = 250 × (36 × 37)/24 × r/100 = 250 × 55.5 × r/100 = 138.75 r.\n138.75 r = 1,110, so r = 8% per annum.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Rohit and Vinay both opened a recurring deposit account in a bank for 2 years at 8% simple interest. Vinay deposited ₹300 per month. On maturity Rohit's interest was ₹800 more than Vinay's. Find (a) the interest earned by Vinay, (b) the sum deposited by Rohit every month.",
+          "answer": "n = 24 months; n(n + 1)/24 = 24 × 25/24 = 25 months.\n(a) Vinay's interest = 300 × 25 × 8/100 = ₹600.\n(b) Rohit's interest = 600 + 800 = ₹1,400.\n1,400 = P × 25 × 8/100 = 2P, so P = ₹700 per month.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Sonia had a recurring deposit account in a bank and deposited ₹600 per month for 2½ years. If the rate of interest was 10% per annum, find the maturity value of this account.",
+          "answer": "n = 30 months.\nInterest = 600 × (30 × 31)/24 × 10/100 = 600 × 38.75 × 0.1 = ₹2,325.\nTotal deposits = 600 × 30 = ₹18,000.\nMaturity value = 18,000 + 2,325 = ₹20,325.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Rekha opened a recurring deposit account for 20 months. The rate of interest is 9% per annum and Rekha receives ₹441 as interest at maturity. Find the amount she deposited each month.",
+          "answer": "n = 20; n(n + 1)/24 = 20 × 21/24 = 17.5.\nI = P × 17.5 × 9/100 = 1.575 P.\n1.575 P = 441, so P = 441 ÷ 1.575 = ₹280.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Salman deposits ₹1,000 every month in a recurring deposit account for 2 years. If he receives ₹26,000 on maturity, find (a) the total interest Salman earns, (b) the rate of interest.",
+          "answer": "n = 24; total deposits = 1,000 × 24 = ₹24,000.\n(a) Interest = 26,000 − 24,000 = ₹2,000.\n(b) I = 1,000 × (24 × 25)/24 × r/100 = 250 r, so 250 r = 2,000 and r = 8% per annum.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Priyanka has a recurring deposit account of ₹1,000 per month at 10% per annum. If she gets ₹5,550 as interest at the time of maturity, find the total time for which the account was held.",
+          "answer": "I = 1,000 × n(n + 1)/24 × 10/100 = 5,550.\nn(n + 1)/24 × 100 = 5,550, so n(n + 1) = 5,550 × 24 ÷ 100 = 1,332.\nTwo consecutive numbers with product 1,332: 36 × 37 = 1,332, so n = 36 months.\nTime = 36 ÷ 12 = 3 years.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mohan has a recurring deposit account in a bank for 2 years at 6% per annum simple interest. If he gets ₹1,200 as interest at maturity, find (i) the monthly instalment, (ii) the maturity amount.",
+          "answer": "n = 24; n(n + 1)/24 = 25.\n(i) I = P × 25 × 6/100 = 1.5 P = 1,200, so P = ₹800.\n(ii) Total deposits = 800 × 24 = ₹19,200.\nMaturity amount = 19,200 + 1,200 = ₹20,400.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Asha deposits ₹600 per month in an RD for 15 months and Bina deposits ₹450 per month for 20 months, both at 8% per annum. Who earns more interest and by how much?",
+          "answer": "Asha: I = 600 × (15 × 16)/24 × 8/100 = 600 × 10 × 0.08 = ₹480.\nBina: I = 450 × (20 × 21)/24 × 8/100 = 450 × 17.5 × 0.08 = ₹630.\nBina earns ₹630 − ₹480 = ₹150 more."
+        }
+      ]
+    }
+  ]
+}

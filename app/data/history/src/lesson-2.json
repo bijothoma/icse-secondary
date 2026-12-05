@@ -1,0 +1,132 @@
+{
+  "lesson": 2,
+  "title": "Powers of Parliament and Control over the Executive",
+  "module": 1,
+  "summary": [
+    "## Powers of Parliament",
+    "Legislative: makes laws on the Union List and the Concurrent List; on the State List in special circumstances. Financial: passes the annual Budget, controls taxation and expenditure; money bills originate in the Lok Sabha. Judicial: impeaches the President, removes judges of the Supreme Court and High Courts and can punish for breach of its privileges. Electoral: elects the President and Vice-President; elects its own presiding officers. Constitutional: amends the Constitution under Article 368 (a two-thirds majority of members present and voting, and half the states for federal matters).",
+    "## Parliament can legislate on State List subjects when",
+    "(1) the Rajya Sabha passes a resolution by a two-thirds majority that it is necessary in the national interest; (2) a National Emergency is proclaimed; (3) two or more states request Parliament to do so; (4) to implement treaties or international agreements; (5) when President's Rule is imposed in a state.",
+    "## Control over the Executive",
+    "The Council of Ministers is collectively responsible to the Lok Sabha. Parliament controls the executive through: Question Hour and supplementary questions, Zero Hour, adjournment motions, calling attention notices, resolutions and debates, no-confidence motion, cut motions on the budget, committees such as the Public Accounts Committee, and approval of ordinances."
+  ],
+  "mcq": [
+    [
+      "An ordinance has to be approved by Parliament within —",
+      [
+        "two weeks",
+        "four weeks",
+        "six weeks of its reassembly",
+        "ten weeks"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "An ordinance lapses six weeks after Parliament reassembles unless approved."
+      }
+    ],
+    [
+      "The Council of Ministers is collectively responsible to the —",
+      [
+        "Lok Sabha",
+        "President",
+        "Rajya Sabha",
+        "Prime Minister"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "It remains in office only so long as it enjoys the confidence of the Lok Sabha."
+      }
+    ],
+    [
+      "Which of these is NOT a way in which Parliament controls the Executive?",
+      [
+        "Question Hour",
+        "Adjournment motion",
+        "No-confidence motion",
+        "Appointment of the Chief Justice"
+      ],
+      "D",
+      null,
+      {
+        "work": "The President appoints the Chief Justice; the other three are parliamentary controls."
+      }
+    ],
+    [
+      "Amendments to the Constitution are made under —",
+      [
+        "Article 356",
+        "Article 368",
+        "Article 143",
+        "Article 123"
+      ],
+      "B",
+      null,
+      {
+        "work": "Article 368 lays down the procedure for amending the Constitution."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Mention any two ways in which Parliament controls the Executive.",
+      "Through Question Hour and supplementary questions, adjournment and no-confidence motions, cut motions on the budget and debates (any two).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Name any two electoral powers of Parliament.",
+      "Its elected members take part in electing the President; both Houses elect the Vice-President; each House elects its presiding officers (Speaker, Deputy Speaker, Deputy Chairman).",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Mention any three powers which are common to both Houses of Parliament.",
+      "(1) Both pass ordinary bills. (2) Both take part in amending the Constitution. (3) Both take part in the election of the President (Rajya Sabha elected members) and Vice-President, and in the impeachment of the President and removal of judges (any three).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Mention any three circumstances in which Parliament can make laws on subjects in the State List.",
+      "(1) When the Rajya Sabha passes a resolution by a two-thirds majority that it is in the national interest. (2) During a National Emergency. (3) When two or more states request Parliament to legislate (also: to implement international treaties; during President's Rule).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mention any three legislative powers of the Union Parliament.",
+      "(1) It makes laws on the Union List and the Concurrent List. (2) It can make laws on State List subjects in certain circumstances. (3) It makes laws on residuary subjects not mentioned in any list, and amends the Constitution.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Explain the judicial powers of Parliament.",
+      "Parliament can impeach the President for violating the Constitution; it can remove the judges of the Supreme Court and High Courts by an address passed by both Houses (two-thirds majority) for proven misbehaviour or incapacity; and each House can punish a person for breach of its privileges or contempt.",
+      null
+    ],
+    [
+      "Explain the financial powers of Parliament.",
+      "Parliament passes the annual Budget and controls taxation and expenditure; money bills originate only in the Lok Sabha, and the Rajya Sabha can only recommend changes within 14 days; no tax can be levied or money spent without its approval; the Public Accounts Committee audits the spending.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "The Parliament controls the functioning of the Executive. Mention any four ways in which it exercises control.",
+      "(1) Question Hour: members ask ministers questions and supplementaries, making them accountable. (2) Adjournment and calling-attention motions draw attention to urgent matters. (3) A no-confidence motion can force the Council of Ministers to resign. (4) Budget: Parliament approves the demands for grants and can pass cut motions; committees (e.g. Public Accounts Committee) examine the spending. (5) Debates and resolutions on policy.",
+      [
+        "ICSE 2026",
+        "ICSE 2023"
+      ]
+    ]
+  ]
+}

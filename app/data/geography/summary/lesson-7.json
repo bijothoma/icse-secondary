@@ -1,0 +1,51 @@
+{
+  "subject": "geography",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: Water Resources of India — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Sources and irrigation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Surface water (rivers, lakes, tanks) and groundwater (wells and tubewells). India needs irrigation because the monsoon is uncertain, rain is seasonal and unevenly distributed, and dry crops need water in the dry season. Methods: wells (common in the Northern Plains with a high water table and alluvial soil), tubewells (Punjab, Haryana, UP; the water table is falling because of over-extraction), canals (Punjab, Haryana, UP; the perennial canals draw water from rivers through the year and inundation canals only in the flood season), tanks (Peninsular India: undulating land, hard rock, no perennial rivers; Tamil Nadu, Karnataka, Andhra Pradesh). Modern water-saving methods: drip irrigation (water drips to the roots; minimum evaporation; costly, so not practised on a large scale) and sprinkler irrigation (water sprayed like rain; suitable for uneven land, uniform distribution)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Conservation of water"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Rainwater harvesting collects and stores rainwater from roofs and surfaces, recharging groundwater; objectives: to meet the scarcity of water, recharge the water table, reduce flooding and reduce soil erosion. Other measures: watershed management, recycling water, check dams and avoiding waste."
+        ]
+      ]
+    }
+  ]
+}

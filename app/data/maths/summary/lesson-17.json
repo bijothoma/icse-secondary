@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 17,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 17: Tangents and Intersecting Chords — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tangent properties"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• A tangent to a circle is perpendicular to the radius at the point of contact.\n• The two tangents from an external point are equal in length, and they make equal angles with the line joining the point to the centre.\n• Alternate segment theorem: the angle between a tangent and a chord through the point of contact equals the angle in the alternate segment."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Lengths from a point"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Tangent–secant: if PT is a tangent and a secant from P cuts the circle at A and B, then PT² = PA × PB.\n• Two secants from P meeting the circle at A, B and C, D: PA × PB = PC × PD.\n• Intersecting chords: AP × PB = CP × PD."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Common touching circles"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Two circles touch externally if the distance between centres = sum of radii, and internally if it equals the difference. The common tangent of two touching circles at the point of contact is perpendicular to the line of centres."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mark the right angle between a radius and a tangent. Look for isosceles triangles formed by equal tangents or radii. Use the alternate segment theorem to link an angle at the point of contact to an angle on the circle."
+        ]
+      ]
+    }
+  ]
+}

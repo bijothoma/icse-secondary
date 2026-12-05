@@ -1,0 +1,318 @@
+{
+  "subject": "english2",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Literature in English (Paper 2) layout: Section A 16, Sections B, C and D 16 each + one more question",
+  "instructions": [
+    "Section A is compulsory. Attempt one question from each of Sections B, C and D, and one other question from any Section of your choice.",
+    "Each question in Sections B-D carries 16 marks: parts (i) to (iv) 3 marks each and part (v) 4 marks. Marks: Section A 16 + one question each from B, C and D (3 × 16) + one other question of your choice (16) = 80.",
+    "Section A covers all three sections (6 drama, 5 prose and 5 poetry questions, spread over every text) and the six questions in B-D cover all three Acts, four stories and the poems.",
+    "Short extracts of Shakespeare and the poems in the public domain are quoted; for other texts questions are asked on the story or poem."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answers.",
+      "marks": "16 × 1 = 16",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Antony turned the crowd by repeatedly saying —",
+          "options": [
+            "'Rome is great'",
+            "'Brutus is an honourable man'",
+            "'Caesar was a god'",
+            "'Burn their houses'"
+          ],
+          "answer": "B",
+          "work": "The repeated phrase becomes ironic.",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Cinna the poet is killed because —",
+          "options": [
+            "he is a conspirator",
+            "he shares a name with a conspirator",
+            "he insulted the crowd",
+            "he helped Antony"
+          ],
+          "answer": "B",
+          "work": "The mob mistakes him for Cinna the conspirator.",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Portia, Brutus's wife, died by —",
+          "options": [
+            "poison",
+            "stabbing herself",
+            "swallowing fire",
+            "drowning"
+          ],
+          "answer": "C",
+          "work": "She swallowed hot coals.",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Caesar's ghost says he will meet Brutus at —",
+          "options": [
+            "Rome",
+            "Sardis",
+            "Philippi",
+            "Capitol"
+          ],
+          "answer": "C",
+          "work": "'Thou shalt see me at Philippi.'",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "'This was the noblest Roman of them all' is spoken by —",
+          "options": [
+            "Octavius",
+            "Antony",
+            "Cassius",
+            "Strato"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Antony praises Brutus.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Cassius kills himself because he —",
+          "options": [
+            "thinks Titinius is captured",
+            "is wounded",
+            "loses his sword",
+            "hears of Portia's death"
+          ],
+          "answer": "A",
+          "work": "He misreads the distant scene.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The photographer kept the narrator waiting for —",
+          "options": [
+            "ten minutes",
+            "an hour",
+            "a day",
+            "a week"
+          ],
+          "answer": "B",
+          "work": "He made him wait an hour.",
+          "note": "With the Photographer (Stephen Leacock)."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Martin breaks his leg because —",
+          "options": [
+            "he falls from a bicycle",
+            "he runs down the stairs in panic",
+            "his father pushes him",
+            "the elevator crashes"
+          ],
+          "answer": "B",
+          "work": "He fled from the woman by the stairs and tripped.",
+          "note": "The Elevator (William Sleator)."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Nana is the girl's —",
+          "options": [
+            "mother",
+            "grandmother",
+            "teacher",
+            "sister"
+          ],
+          "answer": "B",
+          "work": "Nana means grandmother.",
+          "note": "The Girl Who Can (Ama Ata Aidoo)."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "The story is set in the year —",
+          "options": [
+            "1953",
+            "2003",
+            "2053",
+            "2153"
+          ],
+          "answer": "C",
+          "work": "The story is set in A.D. 2053.",
+          "note": "The Pedestrian (Ray Bradbury)."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "M. Hamel wrote on the board —",
+          "options": [
+            "'Vive la France!'",
+            "'God Save the King'",
+            "'Goodbye'",
+            "'Bonne chance'"
+          ],
+          "answer": "A",
+          "work": "He wrote it as his farewell.",
+          "note": "The Last Lesson (Alphonse Daudet)."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "The poet compares the spirit-world to —",
+          "options": [
+            "a river",
+            "an atmosphere around the world of sense",
+            "a ladder",
+            "a prison"
+          ],
+          "answer": "B",
+          "work": "The spirit world floats around this world 'like an atmosphere'.",
+          "note": "Haunted Houses (H.W. Longfellow)."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "De Lorge picked up the glove because —",
+          "options": [
+            "he loved the lions",
+            "the lady challenged him to prove his love",
+            "the king ordered",
+            "he lost a bet"
+          ],
+          "answer": "B",
+          "work": "The lady wished to test his love.",
+          "note": "The Glove and the Lions (Leigh Hunt)."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "When great trees fall, the rocks on distant hills —",
+          "options": [
+            "laugh",
+            "shudder",
+            "dance",
+            "crumble"
+          ],
+          "answer": "B",
+          "work": "The earth responds with fear.",
+          "note": "When Great Trees Fall (Maya Angelou)."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "The poet decided not to kill the speck because —",
+          "options": [
+            "he feared it",
+            "he saw that it showed signs of a mind",
+            "it ran away",
+            "he had no pen"
+          ],
+          "answer": "B",
+          "work": "It stopped and turned, as if with mind.",
+          "note": "A Considerable Speck (Robert Frost)."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "The poem is mainly —",
+          "options": [
+            "tragic",
+            "humorous and satirical",
+            "religious",
+            "a love poem"
+          ],
+          "answer": "B",
+          "work": "It is a nonsense poem full of exaggeration.",
+          "note": "The Power of Music (Sukumar Ray)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section B - Drama: Julius Caesar (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Question 2 - Julius Caesar, Act 3, Scene 2\nRead the extract and answer the questions that follow:\nBrutus: Not that I loved Caesar less, but that I loved Rome more. Had you rather Caesar were living, and die all slaves, than that Caesar were dead, to live all freemen?\n\n(i) Who is speaking and to whom? Where does the scene take place? [3]\n(ii) Explain the meaning of 'Not that I loved Caesar less, but that I loved Rome more.' [3]\n(iii) What reasons does Brutus give for Caesar's death earlier in the speech? [3]\n(iv) What does Brutus say before he leaves and what request does he make to the people? [3]\n(v) Compare the speeches of Brutus and Antony. Which was more effective? Why? [4]",
+          "answer": "(i) Brutus is speaking to the citizens of Rome in the Forum.\n(ii) Brutus claims he loved Caesar, but his love for Rome and its freedom was greater, so he took part in the killing.\n(iii) He says: as Caesar loved me I weep for him; as he was fortunate I rejoice; as he was valiant I honour him; but as he was ambitious I slew him.\n(iv) He says he has the same dagger for himself when his country needs his death, and asks the people to stay and hear Mark Antony's speech.\n(v) Brutus speaks in plain prose and appeals to reason and honour; Antony speaks in verse, uses irony ('Brutus is an honourable man'), Caesar's mantle, wounds and will to move emotions. Antony was more effective because the crowd was swayed by feeling and he had the last word.",
+          "note": "Julius Caesar, Act III"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Question 3 - Julius Caesar, Act 4, Scene 3\nRead the extract and answer the questions that follow:\nBrutus: There is a tide in the affairs of men,\nWhich, taken at the flood, leads on to fortune;\nOmitted, all the voyage of their life\nIs bound in shallows and in miseries.\n\n(i) Where is Brutus and to whom is he speaking? What decision has he made? [3]\n(ii) Explain the metaphor of the tide. [3]\n(iii) What does 'On such a full sea are we now afloat' mean? [3]\n(iv) How does Cassius respond? [3]\n(v) State two causes of the quarrel in this scene. How did it end? Did Brutus's decision prove wise? [4]",
+          "answer": "(i) In his tent near Sardis he speaks to Cassius. He has decided to march to Philippi and meet the enemy at once.\n(ii) Opportunity is like a tide: if used at its height it leads to success, but if missed life stays in 'shallows and miseries'.\n(iii) Their fortunes are at the peak: the army is strong, the people are on their side and the enemy is approaching; they must act now or lose their chance.\n(iv) He agrees reluctantly: 'Then, with your will, go on; we'll along ourselves, and meet them at Philippi.'\n(v) Brutus accused Cassius of an itching palm (taking bribes) and Cassius refused him gold; Cassius felt Brutus did not love him. They were reconciled when Brutus told of Portia's death. The decision proved unwise because they were defeated at Philippi.",
+          "note": "Julius Caesar, Act IV"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section C - Prose: Short Stories (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Question 4 - 'The Pedestrian' by Ray Bradbury\n(i) In which year is the story set? Why are the streets empty at night? [3]\n(ii) Describe the police car and the manner in which it questions Mead. [3]\n(iii) What does the author mean by the 'Psychiatric Center for Research on Regressive Tendencies'? [3]\n(iv) What is ironic in the way the story ends? [3]\n(v) What does the story warn us against? [4]",
+          "answer": "(i) In 2053. Everyone is indoors watching television.\n(ii) It is a lone robotic car with no human driver and a cold metallic voice; it asks him his name, profession and why he is walking, and treats his answers with suspicion.\n(iii) A place where those who do not conform, like Mead, are treated as mentally unsound and made to follow the rules of the society.\n(iv) Mead is called mad while the whole society is shut away, and his own house, the only lit one, looks warm and bright as he is taken.\n(v) Excessive dependence on technology, loss of human contact and nature, loss of individuality and the danger of a state that punishes difference.",
+          "note": "The Pedestrian"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Question 5 - 'With the Photographer' by Stephen Leacock\n(i) Why does the narrator go to the photographer? [3]\n(ii) How is the narrator treated when he reaches the studio? [3]\n(iii) What absurd instructions does the photographer give? [3]\n(iv) What does the photographer do with the photograph and what is the narrator's reaction? [3]\n(v) What is the theme of the story? How does Leacock create humour? [4]",
+          "answer": "(i) He wants a portrait that his family and friends can keep as a remembrance of him.\n(ii) The photographer is cold and keeps him waiting an hour, and then treats him as an object to be arranged.\n(iii) He says his face is 'quite wrong' and asks him to lower his ears, close his mouth, expand his lungs and turn his head in different directions.\n(iv) He retouches the eyebrows and mouth so heavily that it is not recognisable; the narrator calls it a 'worthless bauble' and leaves.\n(v) The theme is the need to accept oneself naturally and the folly of artificial perfection; humour arises from exaggeration, understatement and the photographer's absurd demands.",
+          "note": "With the Photographer"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Section D - Poetry (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Question 6 - 'When Great Trees Fall' by Maya Angelou\n(i) What happens in nature when great trees fall? [3]\n(ii) What do 'great trees' stand for in the poem? Give two reasons why the comparison is apt. [3]\n(iii) How does the poet describe the air after the death of great souls? [3]\n(iv) What do we remember and regret after the death of great souls? [3]\n(v) How does the mood change in the poem? What message does the last stanza give? [4]",
+          "answer": "(i) Rocks on distant hills shudder, lions hunker down and even elephants lumber after safety.\n(ii) Great souls, i.e. great and good people. Both are tall and strong, give shelter and support, and when they fall all around them are shaken.\n(iii) It becomes light, rare and sterile; we breathe, but only briefly.\n(iv) Kind words unsaid and promised walks never taken.\n(v) Fear and grief change to hope and healing. The last stanza says that the great ones existed, and we can be better because of them.",
+          "note": "When Great Trees Fall"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Question 7 - 'A Considerable Speck' by Robert Frost\n(i) Where was the speck and what did the poet first think it was? [3]\n(ii) What made the poet realise that it was a living creature? [3]\n(iii) What was the poet inclined to do at first and what did he decide? [3]\n(iv) Why does the poet call it 'considerable'? [3]\n(v) What does the poem reveal about the poet's attitude to life? [4]",
+          "answer": "(i) It was on a sheet of paper on which the poet had been writing; he thought it was a speck of dust.\n(ii) It moved: it ran, crept, hesitated and cowered as his pen came near.\n(iii) He was inclined to crush it, but he spared it.\n(iv) It had a mind and will of its own; the poet treats it as significant despite its size.\n(v) He respects every living creature, however small, and values intelligence and sensitivity wherever it is found.",
+          "note": "A Considerable Speck"
+        }
+      ]
+    }
+  ]
+}

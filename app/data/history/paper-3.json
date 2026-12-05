@@ -1,0 +1,461 @@
+{
+  "subject": "history",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE History and Civics (H.C.G. Paper 1) layout · Part I (30), Part II (50)",
+  "instructions": [
+    "Part I is compulsory: Question 1 has sixteen MCQs and Question 2 seven answers of 2 marks.",
+    "Part II: attempt two questions from Section A (Civics) and three from Section B (History); each is 10 marks, split (a) 3, (b) 3 and (c) 4.",
+    "Every paper covers all three Civics themes (Parliament, Executive, Judiciary) and the five History themes (1857, nationalism, the mass movements and independence, the world wars, the UN and NAM).",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Part I (compulsory): choose the correct answers.",
+      "marks": "16 × 1 = 16",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Identify the correct statements about the Lok Sabha: P – has no nominated members; Q – term can be extended during emergency; R – has two nominated members; S – can be dissolved by the Speaker.",
+          "options": [
+            "P and Q",
+            "R and S",
+            "Q and R",
+            "P and S"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Anglo-Indian seats were abolished, so there are no nominated members; its term is extended during an emergency; the President (not the Speaker) dissolves it.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Council of Ministers is collectively responsible to the —",
+          "options": [
+            "Lok Sabha",
+            "President",
+            "Rajya Sabha",
+            "Prime Minister"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "It remains in office only so long as it enjoys the confidence of the Lok Sabha.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The Cabinet Ministers are appointed by the President on the advice of —",
+          "options": [
+            "the Chief Justice",
+            "the Prime Minister",
+            "the Speaker",
+            "the Vice-President"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The President appoints ministers on the PM's advice.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The collection of State Revenue falls under the ______ jurisdiction of the High Court.",
+          "options": [
+            "Advisory",
+            "Revisory",
+            "Original",
+            "Appellate"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Revenue matters are original jurisdiction of the High Court.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Who presided over the second session of the Congress?",
+          "options": [
+            "W.C. Bonnerjee",
+            "Dadabhai Naoroji",
+            "G.K. Gokhale",
+            "Tilak"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ],
+          "work": "Dadabhai Naoroji presided at Calcutta in 1886.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Which action are the Early Nationalists NOT likely to adopt?",
+          "options": [
+            "Writing letters to newspapers",
+            "Holding placards peacefully",
+            "Forcibly preventing workers sent by the government",
+            "Planting saplings"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "They avoided force and agitation.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "People protested against the ____ because it had seven British members and no Indians.",
+          "options": [
+            "Cripps Mission",
+            "Simon Commission",
+            "Cabinet Mission",
+            "Rowlatt Committee"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The Simon Commission (1927) had no Indian member.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The slogan of the Quit India Movement was —",
+          "options": [
+            "Swaraj is my birthright",
+            "Do or Die",
+            "Delhi Chalo",
+            "Vande Mataram"
+          ],
+          "answer": "B",
+          "work": "Gandhi's call at Bombay on 8 August 1942.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The INA was founded by —",
+          "options": [
+            "Rash Behari Bose",
+            "Gandhi",
+            "Nehru",
+            "Jinnah"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Rash Behari Bose founded it in 1942; Subhash Bose took over in 1943.",
+          "note": "Chapter 14."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "The Indian Independence Act came into effect on —",
+          "options": [
+            "15 August 1947",
+            "26 January 1950",
+            "3 June 1947",
+            "26 January 1930"
+          ],
+          "answer": "A",
+          "work": "Two dominions were created on 15 August 1947.",
+          "note": "Chapter 15."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "The immediate cause of the First World War was —",
+          "options": [
+            "the arms race",
+            "the Sarajevo crisis (assassination of Franz Ferdinand)",
+            "the Treaty of Versailles",
+            "the Russian Revolution"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The assassination at Sarajevo on 28 June 1914 triggered the war.",
+          "note": "Chapter 16."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "The two dictators who rose to power after the First World War were —",
+          "options": [
+            "Hitler and Mussolini",
+            "Stalin and Franco",
+            "Tojo and Hitler",
+            "Lenin and Mussolini"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Mussolini (Italy, 1922) and Hitler (Germany, 1933).",
+          "note": "Chapter 17."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "Which two cities of Japan were bombed by America in 1945?",
+          "options": [
+            "Tokyo and Osaka",
+            "Hiroshima and Nagasaki",
+            "Kyoto and Nagoya",
+            "Kobe and Sendai"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The atomic bombs fell on 6 and 9 August 1945.",
+          "note": "Chapter 18."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "Which organ gives special power (veto) to its permanent members?",
+          "options": [
+            "The General Assembly",
+            "The International Court of Justice",
+            "The Security Council",
+            "The Trusteeship Council"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Five permanent members have veto power.",
+          "note": "Chapter 19."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "UNESCO's headquarters is at —",
+          "options": [
+            "Geneva",
+            "Paris",
+            "New York",
+            "Rome"
+          ],
+          "answer": "B",
+          "work": "UNESCO is at Paris; WHO is at Geneva.",
+          "note": "Chapter 20."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "The first NAM summit was held at —",
+          "options": [
+            "Cairo",
+            "Belgrade",
+            "Bandung",
+            "New Delhi"
+          ],
+          "answer": "B",
+          "work": "In 1961.",
+          "note": "Chapter 21."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Part I (compulsory): short answers (2 marks each).",
+      "marks": "7 × 2 = 14",
+      "type": "open",
+      "fixed": false,
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What was the Nehru Report? Mention any two programmes of the Civil Disobedience Movement.",
+          "answer": "A report of 1928 by a committee headed by Motilal Nehru proposing dominion status and a constitution for India; the British rejected it. Programmes: breaking the salt law, non-payment of taxes, boycott of foreign cloth and liquor, picketing.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention any two objectives of the Forward Bloc.",
+          "answer": "To unite all radical elements in India and win complete independence; to establish a socialist state and abolish the zamindari system.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 14."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Give two reasons for the acceptance of the Mountbatten Plan by the Congress.",
+          "answer": "To avoid further communal riots and civil war; to achieve freedom at once instead of waiting for an uncertain future.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 15."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Mention any two clauses of the Treaty of Versailles.",
+          "answer": "Germany had to pay a heavy war indemnity of £6,600 million, and its army was limited to 100,000 men; Alsace-Lorraine was returned to France (any two).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 16."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Mention any two common ideologies of Fascism and Nazism.",
+          "answer": "Extreme nationalism and the glorification of the state; opposition to democracy and communism; a one-party totalitarian dictatorship (any two).",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 17."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "When and where was the United Nations founded? Where is its headquarters?",
+          "answer": "On 24 October 1945, after the Second World War, at San Francisco; its headquarters is at New York.",
+          "note": "Chapter 19."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "UNESCO provides protection for great cultural institutions. Mention any two ways in which it works for preserving cultural heritage.",
+          "answer": "It declares and protects World Heritage Sites (monuments and natural sites), and helps countries conserve and restore cultural institutions and traditions; it promotes awareness of cultural heritage.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 20."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Part II, Section A (Civics): attempt any two questions (10 marks each).",
+      "marks": "2 × 10 = 20",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Explain: (a) Question Hour (b) Quorum (c) No Confidence Motion. [3]\n(b) Mention any three legislative powers of the Union Parliament. [3]\n(c) Describe the election, term and functions of the Speaker of the Lok Sabha. [4]",
+          "answer": "(a) (a) The first hour of a sitting for questions to ministers. (b) The minimum members (one-tenth) needed to hold a sitting. (c) A motion moved in the Lok Sabha, backed by 50 members, to show that it has no confidence in the Council of Ministers; if passed the ministry must resign.\n\n(b) (1) It makes laws on the Union List and the Concurrent List. (2) It can make laws on State List subjects in certain circumstances. (3) It makes laws on residuary subjects not mentioned in any list, and amends the Constitution.\n\n(c) The Speaker is elected by the members of the Lok Sabha from among themselves, usually after the general election, and holds office for the term of the House. Functions: presides over the sittings and maintains order; decides whether a bill is a money bill; has a casting vote in case of a tie; decides on disqualification of members under the anti-defection law; allows motions and questions; and adjourns the House for lack of quorum or discipline.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Mention any three powers of the Vice-President in his/her role as Chairman of the Rajya Sabha. [3]\n(b) Mention any three points of difference between the Council of Ministers and the Cabinet. [3]\n(c) Mention any four discretionary and emergency powers of the President. [4]",
+          "answer": "(a) (1) He presides over its sittings. (2) He maintains order and decides points of order. (3) He has a casting vote in a tie; he allows questions and motions and can adjourn the House or suspend members.\n\n(b) (1) The Council of Ministers includes all three ranks; the Cabinet has only Cabinet Ministers. (2) The Council is larger and rarely meets as a whole; the Cabinet is small and meets often. (3) The Cabinet decides policy; the Council implements it.\n\n(c) (1) He appoints the Prime Minister when no party gets a majority. (2) He can return a bill (other than a money bill) once for reconsideration. (3) He can proclaim a National Emergency on the written advice of the Cabinet. (4) He can impose President's Rule in a state on the Governor's report and a Financial Emergency under Article 360.",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Explain: (a) Advisory Jurisdiction (b) Judicial Review. [3]\n(b) What is meant by the Original Jurisdiction of the High Court? Mention any two cases which fall under it. [3]\n(c) Explain the original, appellate, advisory and revisory jurisdiction of the Supreme Court. [4]",
+          "answer": "(a) (a) The Supreme Court gives its opinion to the President on a question of law or fact of public importance referred to it (Article 143); the opinion is not binding. (b) The Court can examine the laws passed by Parliament and the orders of the Executive and declare them void if they violate the Constitution.\n\n(b) Cases heard directly by the High Court in the first instance. E.g. disputes relating to elections to Parliament and the state legislature, matrimonial cases, and enforcement of Fundamental Rights.\n\n(c) Original: disputes between the Centre and states, between states, and enforcement of Fundamental Rights through writs. Appellate: appeals from the High Courts in constitutional, civil and criminal cases. Advisory: the President may seek its opinion on a question of law or fact of public importance (Article 143). Revisory: it can review its own judgement to correct a mistake.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Part II, Section B (History): attempt any three questions (10 marks each).",
+      "marks": "3 × 10 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(a) State any three policies promised to Indians in Queen Victoria's Proclamation. [3]\n(b) State two methods of the Early Nationalists and two reasons why they were criticised. [3]\n(c) Mention any four economic causes of the Revolt. [4]",
+          "answer": "(a) (1) No further annexation of Indian states and the rights of the princes to be respected. (2) Religious toleration and no interference in the beliefs of Indians. (3) Equal opportunity in services, by merit and ability, without discrimination; amnesty to those not directly guilty of murder.\n\n(b) Methods: petitions and prayers; public meetings, delegations. They were criticised because their methods brought few results and the movement was confined to the educated middle class; their faith in British justice was misplaced.\n\n(c) (1) Heavy land revenue and rigid collection ruined peasants. (2) Ruin of handicrafts and cottage industries by cheap British goods. (3) Drain of wealth to England. (4) Zamindars and talukdars were deprived of their lands (Awadh), and the Permanent Settlement and Ryotwari system burdened the peasants.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(a) Who partitioned Bengal? Mention any two points to explain the perspective of the Nationalists regarding the actual motive. [3]\n(b) The British Government interfered in the social and religious matters of Indians. Mention any three socio-religious causes. [3]\n(c) Mention any four objectives and methods of the Assertive Nationalists. [4]",
+          "answer": "(a) Lord Curzon. The Nationalists felt that (1) the real motive was to divide the Hindus and Muslims and thus weaken the growing nationalism, (2) it was to break up the Bengali-speaking people and the centre of the nationalist movement.\n\n(b) (1) Abolition of sati, and the Widow Remarriage Act 1856. (2) Activities of Christian missionaries, who converted Indians. (3) The Religious Disabilities Act 1850 allowed converts to inherit ancestral property; taxation of temple and mosque lands; Western education.\n\n(c) Objective: Swaraj, or full self-government. Methods: (1) boycott of foreign goods and institutions, (2) Swadeshi, use of Indian goods, (3) national education through national colleges, (4) passive resistance and non-payment of taxes.",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(a) Mention any two causes of the Quit India Movement and any two of the Civil Disobedience Movement. [3]\n(b) Mention any three repressive provisions of the Rowlatt Act. [3]\n(c) Describe the course of the Quit India Movement. [4]",
+          "answer": "(a) Quit India: failure of the Cripps Mission; Japanese threat and wartime hardship. Civil Disobedience: the Simon Commission; the Lahore resolution for Poorna Swaraj and the rejection of Gandhi's eleven demands.\n\n(b) (1) Arrest of any person without a warrant. (2) Imprisonment without trial for up to two years. (3) Trial by special courts without a jury, with no appeal; restrictions on the press.\n\n(c) The resolution was passed at Bombay on 8 August 1942 and Gandhi gave the call 'Do or Die'. The next morning the leaders were arrested. People revolted: hartals, strikes, attacks on railway stations and post offices. Parallel governments were formed at Ballia, Tamluk and Satara. Aruna Asaf Ali and Jayaprakash Narayan led the underground movement. It was ruthlessly suppressed but made independence inevitable.",
+          "note": "Chapter 13.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(a) How did the Japanese invasion of Manchuria become a cause for the Second World War? [3]\n(b) Name the organization established in 1920 to maintain peace after the war. Mention any two of its objectives. [3]\n(c) Mention any four causes of the Second World War. [4]",
+          "answer": "(a) Japan invaded Manchuria in 1931 to secure resources for its industries. The League of Nations sent the Lytton Commission but failed to take any strong action. This showed the weakness of the League and encouraged other aggressors, such as Italy and Germany.\n\n(b) The League of Nations. Objectives: to prevent wars and maintain peace; to promote disarmament and international cooperation; to settle disputes by arbitration.\n\n(c) (1) The harsh Treaty of Versailles and the desire of Germany for revenge. (2) The rise of dictatorships in Germany, Italy and Japan with their policy of aggression. (3) The failure of the League of Nations. (4) The policy of appeasement of Britain and France; the arms race and the Axis alliance; the immediate cause was the German invasion of Poland.",
+          "note": "Chapter 18.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.5",
+          "type": "open",
+          "q": "(a) With reference to the Non-Aligned Movement, mention: (a) any two architects (b) any two objectives. [3]\n(b) What is the composition of the Security Council? What is the term of the non-permanent members? [3]\n(c) Explain the role of Jawaharlal Nehru in the Non-Aligned Movement. [4]",
+          "answer": "(a) (a) Jawaharlal Nehru and Josip Broz Tito (also Nasser, Sukarno, Nkrumah). (b) To protect the independence of the newly freed nations; to oppose imperialism, colonialism and racism; to promote world peace and cooperation.\n\n(b) Fifteen members: five permanent (USA, UK, France, Russia, China) and ten non-permanent. The non-permanent members are elected by the General Assembly for two years.\n\n(c) Nehru, as the first Prime Minister of India, advocated an independent foreign policy and kept India out of the military blocs. He was one of the founders with Tito, Nasser, Sukarno and Nkrumah and gave the idea of Panchsheel, which became the foundation of NAM. He urged peace, disarmament, anti-colonialism and development of the Third World.",
+          "note": "Chapter 21.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

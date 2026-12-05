@@ -1,0 +1,201 @@
+{
+  "subject": "physics",
+  "lesson": 1,
+  "title": "Force: Moments, Couples and Centre of Gravity",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "For a body to be in dynamic equilibrium, its —",
+          "options": [
+            "momentum should be zero",
+            "acceleration should be zero",
+            "kinetic energy should be zero",
+            "velocity should be zero"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Dynamic equilibrium means the body moves with constant velocity, so its acceleration is zero (the resultant force and moment are zero). Its velocity, momentum and K.E. need not be zero."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A body is acted upon by two equal and opposite forces that are NOT along the same straight line. The body will —",
+          "options": [
+            "remain stationary",
+            "have only rotational motion",
+            "have only rectilinear motion",
+            "have both rectilinear and rotational motion"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Two equal, opposite, parallel forces not along the same line form a couple. The resultant force is zero (no translation) but the moment is not zero, so the body only rotates."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which among the following is a vector quantity?",
+          "options": [
+            "work",
+            "power",
+            "energy",
+            "moment of couple"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Work, power and energy are scalars. The moment of a couple has a magnitude and a sense of rotation (direction), so it is a vector."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A door lock is opened by turning a lever (handle) of length 0.2 m. If the moment of force produced is 1 N m, the minimum force required is —",
+          "options": [
+            "5 N",
+            "10 N",
+            "20 N",
+            "0.2 N"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Moment = force × distance, so F = 1 ÷ 0.2 = 5 N."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "A clockwise moment produced by a force about a fulcrum is considered to be —",
+          "options": [
+            "positive",
+            "negative",
+            "zero",
+            "none of these"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "By convention, anticlockwise moments are positive and clockwise moments are negative."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The C.G. of a uniform triangular lamina is at —",
+          "options": [
+            "the point where the medians meet",
+            "the mid-point of the base",
+            "the vertex",
+            "the circumcentre always"
+          ],
+          "answer": "A",
+          "work": "The C.G. of a triangular lamina is its centroid, where the three medians meet (one-third of the median from the base)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "6 × 2 = 12",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Complete: (a) A car is moving in uniform circular motion. The direction of friction between the tyres and the path is [towards the centre / tangential to the path]. (b) In uniform circular motion the centrifugal force acts [towards the centre / away from the centre / along the tangential direction].",
+          "answer": "(a) Towards the centre: friction between the tyres and the road provides the centripetal force.\n(b) Away from the centre: the centrifugal force is the reaction to the centripetal force and acts radially outwards.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A stone of mass m is rotated in a circular path with uniform speed by tying a string. (i) Is the speed uniform or variable? (ii) Is the acceleration uniform? In which direction does it act? (iii) What kind of force acts on the hand and in what direction?",
+          "answer": "(i) The speed is uniform (constant), but the velocity is variable because its direction keeps changing.\n(ii) The acceleration has a constant magnitude v²/r, but its direction keeps changing, so it is not a uniform (constant) acceleration. It acts towards the centre along the radius.\n(iii) The hand feels the reaction to the centripetal force, the centrifugal pull, directed away from the centre along the string.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "The two forces 20 gf and 12 gf act on a half-metre rod pivoted at its centre, at perpendicular distances of 6 cm and 10 cm from the pivot on opposite sides. (i) Is the rod in equilibrium? (ii) If the direction of the 20 gf force is reversed, what is the magnitude of the resultant moment?",
+          "answer": "(i) Moment of 20 gf = 20 × 6 = 120 gf cm; moment of 12 gf = 12 × 10 = 120 gf cm, in opposite senses. The moments are equal and opposite, so the rod is in equilibrium.\n(ii) After reversing the 20 gf force, both moments act in the same sense: resultant moment = 120 + 120 = 240 gf cm.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "When a triangular lamina is suspended freely from one vertex, what is (a) the position of its centre of gravity, (b) the moment of force produced by its own weight in its rest position?",
+          "answer": "(a) The C.G. is at the centroid, where the medians meet, vertically below the point of suspension.\n(b) In the rest position the weight acts through the point of suspension (the C.G. is directly below it), so the perpendicular distance is zero and the moment is zero.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Give two examples of a couple in daily life and state the formula for its moment.",
+          "answer": "Turning a steering wheel with both hands, opening a tap, turning a key in a lock.\nMoment of a couple = one of the forces × perpendicular distance between them."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Distinguish stable, unstable and neutral equilibrium. On what does the centre of gravity of a body depend?",
+          "answer": "Stable: when disturbed the centre of gravity rises and the body returns (cone on its base). Unstable: the centre of gravity falls and the body topples (cone on its apex). Neutral: the centre of gravity stays at the same height (cone on its side).\nThe centre of gravity depends on the shape and the distribution of mass, not on where the body is placed."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Akash suspends a weight of 2 N at one end X of a uniform metre scale and a weight of 5 N at the other end Y. He balances the ruler horizontally on a knife edge placed at 70 cm from X. Draw a diagram and calculate the weight of the ruler.",
+          "answer": "The weight W of the uniform ruler acts at its centre, the 50 cm mark. The pivot is at 70 cm, so the 2 N weight is 70 cm to its left, W is 20 cm to its left, and the 5 N weight (at 100 cm) is 30 cm to its right.\nClockwise moment = anticlockwise moment: 5 × 30 = 2 × 70 + W × 20.\n150 = 140 + 20 W, so W = 0.5 N.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A metre scale of weight 50 gf can be balanced at the 40 cm mark without any weight suspended on it. (a) If this ruler is cut at its centre, which part (0 to 50 cm or 50 to 100 cm) will weigh more than 25 gf? (b) What minimum weight placed on this ruler can balance it when it is pivoted at its centre?",
+          "answer": "(a) The ruler balances at 40 cm, so its C.G. is at the 40 cm mark, which lies in the 0–50 cm half. That half therefore carries more of the weight: the 0 to 50 cm part weighs more than 25 gf.\n(b) Pivot at 50 cm. The ruler's weight (50 gf) acts at 40 cm, 10 cm to the left: moment = 50 × 10 = 500 gf cm anticlockwise.\nPlace W at the 100 cm end, 50 cm to the right: W × 50 = 500, so W = 10 gf.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A uniform half-metre rod is pivoted at its centre. A weight of 20 gf is hung at the 5 cm mark. Where must a weight of 25 gf be hung to keep the rod horizontal?",
+          "answer": "The pivot is at 25 cm. The 20 gf weight is 20 cm to its left: anticlockwise moment = 20 × 20 = 400 gf cm.\nLet the 25 gf weight be x cm to the right of the pivot: 25 x = 400, so x = 16 cm.\nIt must be hung at the 25 + 16 = 41 cm mark."
+        }
+      ]
+    }
+  ]
+}

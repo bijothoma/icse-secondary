@@ -1,0 +1,254 @@
+{
+  "lesson": 11,
+  "title": "Articles, Determiners and Conjunctions",
+  "module": 2,
+  "summary": [
+    "## Articles",
+    "'A' before a consonant sound (a university, a one-rupee note); 'an' before a vowel sound (an hour, an MLA). 'The' for a particular or unique thing (the sun, the Ganga, the Himalayas, the poor), superlatives (the best), and a thing already mentioned. No article with plural general nouns, languages, meals and most proper nouns.",
+    "## Determiners",
+    "some/any (some in positive sentences and offers, any in negatives and questions), much (uncountable), many (countable), few/a few (few = hardly any; a few = some), little/a little, each/every, either/neither, enough.",
+    "## Conjunctions",
+    "Coordinating: and, but, or, so, yet. Subordinating: because, although, since, if, unless, while, whereas, that. Correlatives: both...and, either...or, neither...nor, not only...but also, whether...or. Use 'though' with 'yet' never 'but' together; 'because' not with 'so'.",
+    "## Gap-filling",
+    "In the exam a short passage has blanks to be filled with one suitable word each; read the passage for meaning and check grammar (article, preposition, conjunction, auxiliary)."
+  ],
+  "mcq": [
+    [
+      "She is ___ honest girl.",
+      [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "B",
+      null,
+      {
+        "work": "Honest begins with a vowel sound."
+      }
+    ],
+    [
+      "___ Himalayas are in the north of India.",
+      [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "C",
+      null,
+      {
+        "work": "Mountain ranges take 'the'."
+      }
+    ],
+    [
+      "I have ___ money left; I cannot buy it.",
+      [
+        "few",
+        "a few",
+        "little",
+        "many"
+      ],
+      "C",
+      null,
+      {
+        "work": "'Little' = hardly any (uncountable)."
+      }
+    ],
+    [
+      "He tried hard, ___ he failed.",
+      [
+        "so",
+        "yet",
+        "because",
+        "or"
+      ],
+      "B",
+      null,
+      {
+        "work": "'Yet' expresses contrast."
+      }
+    ],
+    [
+      "Work hard ___ you will fail.",
+      [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "B",
+      null,
+      {
+        "work": "'Or' expresses the alternative result."
+      }
+    ],
+    [
+      "Add a question tag: Arun and Nikhil had climbed the mountain, ___",
+      [
+        "didn't they?",
+        "had they?",
+        "hadn't they?",
+        "did they?"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Positive statement with 'had' takes a negative tag: hadn't they?"
+      }
+    ],
+    [
+      "Add a question tag: She said she would not be available, ___",
+      [
+        "Didn't she say that she would not be available?",
+        "did she?",
+        "didn't she?",
+        "wouldn't she?"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The tag follows the main clause: she said - didn't she?"
+      }
+    ],
+    [
+      "I prefer aerobics to yoga. (Use: 'rather')",
+      [
+        "I would rather do aerobics to yoga.",
+        "I would rather do aerobics than yoga.",
+        "I would rather prefer aerobics than yoga.",
+        "I would rather do yoga than aerobics."
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "would rather + verb + than."
+      }
+    ],
+    [
+      "She is ___ European student.",
+      [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "A",
+      null,
+      {
+        "work": "'European' begins with a consonant sound /j/"
+      }
+    ],
+    [
+      "He waited for ___ hour.",
+      [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "B",
+      null,
+      {
+        "work": "'hour' begins with a vowel sound"
+      }
+    ],
+    [
+      "We shall start ___ the weather improves.",
+      [
+        "unless",
+        "if",
+        "though",
+        "while"
+      ],
+      "B",
+      null,
+      {
+        "work": "conditional"
+      }
+    ],
+    [
+      "___ Ganga is a holy river.",
+      [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "C",
+      null,
+      {
+        "work": "rivers take 'the'"
+      }
+    ],
+    [
+      "He is ___ honest man.",
+      [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "B",
+      null,
+      {
+        "work": "'honest' begins with a vowel sound"
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Insert a/an/the: ___ university is ___ institution of higher learning.",
+      "A; an",
+      null
+    ],
+    [
+      "Fill with a conjunction: He did not come ___ he was ill.",
+      "because/as",
+      null
+    ],
+    [
+      "Fill with a determiner: There are ___ books on the shelf but I have read all.",
+      "a few / some",
+      null
+    ],
+    [
+      "Fill in articles where needed: (a) ___ sun rises in the east. (b) She plays ___ cricket. (c) ___ poor need help. (d) Though he is rich, he is unhappy ('yet' is not needed).",
+      "(a) The (b) no article (c) The (d) Though he is rich, he is unhappy.",
+      null
+    ],
+    [
+      "Insert a suitable article or leave a blank: (a) ___ moon goes round ___ earth. (b) She has ___ MA degree. (c) ___ gold is a precious metal.",
+      "(a) The; the (b) an (c) no article",
+      null
+    ],
+    [
+      "Name the type of conjunction (coordinating, subordinating, correlative) in each: (a) and (b) because (c) either ... or.",
+      "(a) coordinating (b) subordinating (c) correlative",
+      null
+    ],
+    [
+      "Fill in the blanks with one word each: Rohan, ___ lives next door, is ___ excellent cricketer. He practises daily ___ he wants to play for India.",
+      "who; an; because / as",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Fill in the blanks with one word each: Mohan, ___ son of a farmer, wanted to become ___ engineer. ___ he was poor, he studied hard ___ won a scholarship.",
+      "the; an; Although/Though; and",
+      null
+    ],
+    [
+      "Join using correlatives: (a) He is clever. He is hardworking. (b) She will not sing. She will not dance.",
+      "(a) He is both clever and hardworking. (b) She will neither sing nor dance.",
+      null
+    ]
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "subject": "biology",
+  "lesson": 3,
+  "title": "Absorption by Roots",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Varun's mother added plenty of salt to the mango pickle. This is to — (A) enhance the colour; (B) inhibit the growth of microorganisms; (C) increase the nutritional value; (D) create a hypertonic solution.",
+          "options": [
+            "A and C",
+            "B and C",
+            "C and D",
+            "B and D"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Salt makes the surrounding medium hypertonic, so microbes lose water by exosmosis and cannot grow (B and D)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Osmosis takes place when there is —",
+          "options": [
+            "a freely permeable membrane",
+            "a cell wall",
+            "a selectively permeable membrane",
+            "an impermeable membrane"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Osmosis is the movement of water across a selectively (semi) permeable membrane."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Deplasmolysis occurs when a plasmolysed cell is placed in —",
+          "options": [
+            "concentrated salt solution",
+            "tap water",
+            "concentrated sugar solution",
+            "hypertonic salt solution"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Water enters the plasmolysed cell by endosmosis when it is placed in a hypotonic solution such as tap water."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A plant cell may burst when —",
+          "options": [
+            "turgor pressure equals wall pressure",
+            "turgor pressure exceeds wall pressure",
+            "wall pressure exceeds turgor pressure",
+            "none of these"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "A cell can burst if turgor pressure exceeds what the wall can resist (turgor pressure greater than wall pressure)."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Which process requires energy for the uptake of minerals by root hairs?",
+          "options": [
+            "active transport",
+            "osmosis",
+            "diffusion",
+            "imbibition"
+          ],
+          "answer": "A",
+          "work": "Ions are moved against the concentration gradient by active transport, which uses ATP."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the process by which root hairs absorb water from the soil. Name the unicellular outgrowths from the epidermis of roots that do this.",
+          "answer": "Osmosis.\nRoot hairs.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention two adaptations in roots for the absorption of water from the soil.",
+          "answer": "(1) Root hairs greatly increase the surface area for absorption.\n(2) The root hairs have thin walls and the cell sap is more concentrated (hypertonic) than the soil water, so water enters by osmosis.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What is active transport? Give its significance in plants.",
+          "answer": "Active transport is the movement of ions or molecules across a membrane from a region of lower to higher concentration (against the concentration gradient) using energy from respiration.\nIt allows the root hairs to absorb mineral ions from the dilute soil solution.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What is a semi-permeable membrane? Name the semi-permeable membrane present in a plant cell.",
+          "answer": "A membrane that allows the passage of water (solvent) and certain small solutes but not others.\nThe plasma membrane (cell membrane).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Excessive use of fertilisers in agricultural fields reduces the yield of crops. Justify the statement.",
+          "answer": "Excess fertiliser makes the soil solution more concentrated than the cell sap of the root hairs. Water then leaves the roots by exosmosis, the cells become plasmolysed and the plant wilts, so the crop yield falls.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "The cell sap of the root hair is hypotonic. Correct the statement.",
+          "answer": "The cell sap of a root hair is hypertonic to the soil water.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "A plant cell is placed in a strong sugar solution. (i) What is the state of the cell? (ii) How can it be brought back to its original condition, and what is the technical term for the recovery?",
+          "answer": "(i) It is plasmolysed (water has left the cell by exosmosis and the protoplasm has shrunk away from the wall).\n(ii) Place it in water or a dilute (hypotonic) solution; the recovery is called deplasmolysis.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Name the macronutrients NPK and state the role of each in the plant.",
+          "answer": "Nitrogen: growth of leaves, proteins and chlorophyll. Phosphorus: root growth and energy compounds. Potassium: opening of stomata, enzyme activity and disease resistance."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Trace the path of water from the soil to the xylem. Define imbibition and state how minerals are absorbed.",
+          "answer": "Soil water → root hair → cortex → endodermis → xylem (it passes through the cortical cells to the xylem).\nImbibition is the absorption of water by hydrophilic substances (seeds, wood, dry raisins) without a semi-permeable membrane.\nRoots take up minerals as ions (nitrate, phosphate, K⁺), mainly by active transport."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Differentiate between diffusion and osmosis, and between active and passive transport (two points each).",
+          "answer": "Diffusion: movement of molecules from higher to lower concentration, no membrane necessary, may be of any substance. Osmosis: movement of water through a selectively permeable membrane from lower to higher solute concentration.\nActive transport: against the concentration gradient, needs energy (ATP), carried out by carrier proteins. Passive transport (diffusion, osmosis): along the gradient, no energy needed."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe an experiment to demonstrate osmosis using a potato osmoscope.",
+          "answer": "Peel a potato and scoop a cavity in it; cut a flat base so it stands upright; put sugar solution in the cavity and mark the level with a pin; stand it in a trough of water.\nAfter some hours the level of the solution in the cavity rises, because water enters from the trough by osmosis through the semi-permeable layer of the potato cells (the solution is hypertonic to the water). A control with boiled potato shows no rise because the membrane is no longer living."
+        }
+      ]
+    }
+  ]
+}

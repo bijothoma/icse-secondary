@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: Arithmetic Progression — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Definitions and formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An arithmetic progression (A.P.) is a sequence in which each term is obtained by adding a fixed number d (the common difference) to the previous term: a, a + d, a + 2d, …\nnth term: Tₙ = a + (n − 1)d\nSum of n terms: Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term\nTₙ = Sₙ − Sₙ₋₁; d = T₂ − T₁"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Useful facts"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Three numbers a, b, c are in A.P. if 2b = a + c (b is the arithmetic mean).\n• For three terms in A.P. take a − d, a, a + d; for four terms take a − 3d, a − d, a + d, a + 3d.\n• To find which term equals a given number, put Tₙ equal to it and solve for n (n must be a positive integer).\n• If Tₙ is given as a formula, find a = T₁ and d = T₂ − T₁ from it."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Two conditions (e.g. 4th and 7th terms) give two linear equations in a and d: subtract to get d first. Check the answer with a second term."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Finding n"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "To find the number of terms use aₙ = a + (n − 1)d: substitute the last term and solve for n. For sums, S = n/2 [2a + (n − 1)d]; n must be a positive integer."
+        ]
+      ]
+    }
+  ]
+}

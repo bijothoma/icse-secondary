@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: Household Circuits — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mains and wiring"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Domestic supply in India is a.c. at 220–240 V, 50 Hz. Three wires: live (phase, red in the old code, brown in the new), neutral (black old, light blue new), earth (green old, green with yellow stripe new). Switches, fuses and MCBs are always put in the live wire so that the appliance is disconnected from the live wire when it is switched off. The metal body of the appliance is connected to the earth wire (the top, thicker terminal of a three-pin socket), which carries any leakage current to the ground and protects the user from shock."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Safety devices"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A fuse is a thin wire of high resistivity and low melting point; it melts and breaks the circuit when the current exceeds its rating. Rating of the fuse must be slightly above the normal current of the circuit: I = P/V. A miniature circuit breaker (MCB) trips when the current exceeds its limit and can be reset; it also acts as a switch. An earth wire gives protection against electric shock."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Why appliances are in parallel"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Each appliance gets the full mains voltage (220 V), works independently, and has its own switch; the failure of one does not affect the others. In a series connection the current would be the same through all and the voltage would be shared."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Power, energy, cost"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Current drawn by an appliance I = P/V. Energy in kW h = power (kW) × time (h). Cost = units × rate per unit (rate in ₹ per kW h). Dual-control (staircase) switches use two two-way switches so that one lamp is controlled from two places."
+        ]
+      ]
+    }
+  ]
+}

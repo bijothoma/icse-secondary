@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: Transport and Communication — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Importance"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Transport links producers with markets, moves raw materials and finished goods, promotes trade and national integration, and helps people to travel. A good network is the basis of economic development."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Roadways"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "India has one of the largest road networks. Advantages: door-to-door service, suited for short distances and hilly regions, cheap to build and maintain. The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata, to reduce travel time and boost trade. East-West Corridor connects Silchar in Assam to Porbandar in Gujarat."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Railways, waterways, airways"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Railways are ideal for bulky goods over long distances, are developed easily in the level Northern Plains, are managed by the Central Government (strategic importance) and give comfortable journeys. Inland waterways are the cheapest for bulky goods, but the rivers of Peninsular India are seasonal and have rapids and waterfalls, so they are less suitable than the northern perennial rivers. Airways are the fastest, and best for long distances and inaccessible areas such as the North-east; the number of airports is growing with demand. Ports (Mumbai, Chennai, Kolkata) handle the sea trade."
+        ]
+      ]
+    }
+  ]
+}

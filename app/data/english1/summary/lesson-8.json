@@ -1,0 +1,69 @@
+{
+  "subject": "english1",
+  "lesson": 8,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 8: Active and Passive Voice — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Rule"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In the active voice the subject does the action; in the passive voice the subject receives it. Passive = object of the active becomes subject + to be (in the tense of the active verb) + past participle + (by + agent)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Changes by tense"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Simple present: is/are + V3. Present continuous: is/are being + V3. Present perfect: has/have been + V3. Simple past: was/were + V3. Past continuous: was/were being + V3. Past perfect: had been + V3. Simple future: will be + V3. Modals: modal + be + V3 (can be done, must be done)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Special cases"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Questions: Who wrote this? - By whom was this written? Imperatives: Open the door - Let the door be opened / You are requested to open the door. Verbs with two objects: He gave me a book - I was given a book (or A book was given to me). Drop the agent when it is unknown or unimportant."
+        ]
+      ]
+    }
+  ]
+}

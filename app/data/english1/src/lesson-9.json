@@ -1,0 +1,190 @@
+{
+  "lesson": 9,
+  "title": "Direct and Indirect Speech",
+  "module": 2,
+  "summary": [
+    "## Changes",
+    "Remove the quotation marks, add 'that' (statements), 'if/whether' (yes/no questions) or the same question word. Reporting verb: said, told (with an object), asked, ordered, requested, advised, exclaimed.",
+    "## Tense shifts (when the reporting verb is in the past)",
+    "present - past; present continuous - past continuous; present perfect - past perfect; simple past - past perfect; will - would; can - could; may - might; must - had to.",
+    "## Pronouns, time and place",
+    "Pronouns change with the reporter's viewpoint. now - then; today - that day; tomorrow - the next day; yesterday - the previous day; here - there; this - that; ago - before.",
+    "## Special forms",
+    "Questions become statements (no question mark, normal word order): He asked, 'Where do you live?' - He asked where I lived. Commands: ordered/told + object + to-infinitive. Exclamations: exclaimed with joy that..."
+  ],
+  "mcq": [
+    [
+      "'I am tired,' said Ravi. - Ravi said that he ___ tired.",
+      [
+        "is",
+        "was",
+        "has been",
+        "will be"
+      ],
+      "B",
+      null,
+      {
+        "work": "Present shifts to past."
+      }
+    ],
+    [
+      "'Where do you live?' he asked me. - He asked me where I ___.",
+      [
+        "live",
+        "lived",
+        "do live",
+        "had lived"
+      ],
+      "B",
+      null,
+      {
+        "work": "Question word order becomes normal; tense shifts back."
+      }
+    ],
+    [
+      "'Close the window,' said the teacher. - The teacher ___ to close the window.",
+      [
+        "said me",
+        "told us",
+        "asked that",
+        "wanted"
+      ],
+      "B",
+      null,
+      {
+        "work": "Command - told + object + to."
+      }
+    ],
+    [
+      "In indirect speech 'tomorrow' becomes —",
+      [
+        "the next day",
+        "yesterday",
+        "today",
+        "that day"
+      ],
+      "A",
+      null,
+      {
+        "work": "Time expression shifts."
+      }
+    ],
+    [
+      "'Will you help me?' she asked. - She asked ___ I would help her.",
+      [
+        "that",
+        "if",
+        "what",
+        "who"
+      ],
+      "B",
+      null,
+      {
+        "work": "Yes/no questions take 'if/whether'."
+      }
+    ],
+    [
+      "He said, 'I have passed the examination.' Begin: He said that ...",
+      [
+        "He said that he had passed the examination.",
+        "He said that he passed the examination.",
+        "He said that he has passed the examination.",
+        "He said that he will pass the examination."
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Present perfect shifts to past perfect."
+      }
+    ],
+    [
+      "The teacher said, 'Come early tomorrow, the examination begins at eight o'clock.' Begin: The teacher told us to ...",
+      [
+        "come early the next day as the examination would begin at eight o'clock.",
+        "come early tomorrow as the examination begins at eight o'clock.",
+        "the examination will begin at eight o'clock so come early tomorrow.",
+        "come by eight o'clock as the examination will begin early the next day."
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Command becomes 'told us to'; tomorrow becomes the next day; begins becomes would begin."
+      }
+    ],
+    [
+      "He asked, 'When do you intend to make the payment?' Begin: He asked ...",
+      [
+        "when he did intend to make the payment.",
+        "when she is intending to make the payment.",
+        "when I intended to make the payment.",
+        "when they are intending to make the payment."
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Question word order becomes normal; present shifts to past."
+      }
+    ],
+    [
+      "He said to me, 'I don't believe you.' Begin: He said ...",
+      [
+        "he doesn't want to believe in me.",
+        "that he didn't believe me.",
+        "that he didn't believe in me.",
+        "I don't believe you."
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Present tense shifts to past; 'you' becomes 'me'."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Report: He said, 'I have finished my work.'",
+      "He said that he had finished his work.",
+      null
+    ],
+    [
+      "Report: The mother said to her son, 'Do not play in the sun.'",
+      "The mother advised/told her son not to play in the sun.",
+      null
+    ],
+    [
+      "Report: 'What are you doing?' she asked him.",
+      "She asked him what he was doing.",
+      null
+    ],
+    [
+      "State the steps in changing direct speech to indirect speech for a statement and a yes/no question, with an example of how pronouns change.",
+      "Remove the quotation marks, add 'that' (statements) or 'if/whether' (yes/no questions); shift the tense back and change time words; pronouns change to the reporter's viewpoint.\nHe said, 'I am tired.' → He said that he was tired.\nShe asked, 'Do you know me?' → She asked if I knew her.",
+      null
+    ],
+    [
+      "Report: (a) He said, 'Alas! I have lost my wallet.' (b) She said, 'Hurrah! We have won.'",
+      "(a) He exclaimed with sorrow that he had lost his wallet. (b) She exclaimed with joy that they had won.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Report the following dialogue: Teacher: 'Why were you late?' Boy: 'My bus broke down. I am very sorry.'",
+      "The teacher asked the boy why he had been late. The boy replied that his bus had broken down and said that he was very sorry.",
+      null
+    ],
+    [
+      "Change into direct speech: She said that she would visit us the next day.",
+      "She said, 'I will visit you tomorrow.'",
+      null
+    ]
+  ]
+}

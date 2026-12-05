@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: Articles, Determiners and Conjunctions — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Articles"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "'A' before a consonant sound (a university, a one-rupee note); 'an' before a vowel sound (an hour, an MLA). 'The' for a particular or unique thing (the sun, the Ganga, the Himalayas, the poor), superlatives (the best), and a thing already mentioned. No article with plural general nouns, languages, meals and most proper nouns."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Determiners"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "some/any (some in positive sentences and offers, any in negatives and questions), much (uncountable), many (countable), few/a few (few = hardly any; a few = some), little/a little, each/every, either/neither, enough."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Conjunctions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Coordinating: and, but, or, so, yet. Subordinating: because, although, since, if, unless, while, whereas, that. Correlatives: both...and, either...or, neither...nor, not only...but also, whether...or. Use 'though' with 'yet' never 'but' together; 'because' not with 'so'."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Gap-filling"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In the exam a short passage has blanks to be filled with one suitable word each; read the passage for meaning and check grammar (article, preposition, conjunction, auxiliary)."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "lesson": 6,
+  "title": "The High Courts and Subordinate Courts",
+  "module": 1,
+  "summary": [
+    "## The High Court",
+    "Each state (or group of states) has a High Court, the highest court in the state. It has a Chief Justice and other judges. The President appoints the judges after consulting the Chief Justice of India, the Governor of the state and the Chief Justice of the High Court. Qualifications: a citizen of India; has held a judicial office for ten years or been a High Court advocate for ten years. Retirement at 62.",
+    "## Jurisdiction",
+    "Original: matters such as cases of admiralty, marriage, divorce, wills, company law, contempt of court, revenue and disputes concerning election to Parliament and the state legislature; enforcement of Fundamental Rights by writs. Appellate: appeals in civil cases from District Courts and in criminal cases from Sessions Courts. Revisory: it can call for the records of a case in a subordinate court and revise the decision. Court of Record: records are permanent; it can punish for contempt. Judicial review and supervision over all subordinate courts. It issues writs (habeas corpus, mandamus, prohibition, certiorari, quo warranto).",
+    "## Subordinate courts and Lok Adalats",
+    "The District Judge's Court is the highest court in a district for civil cases; the Sessions Court (same judge in his criminal capacity) tries criminal cases. Below them are courts of Civil Judges and Magistrates. Lok Adalats are people's courts which settle disputes by compromise: no court fee, speedy and cheap justice, decisions are final and binding, and the burden on regular courts is reduced."
+  ],
+  "mcq": [
+    [
+      "Civil Cases : Court of District Judge :: Criminal Cases : —",
+      [
+        "Sessions Court",
+        "High Court",
+        "Lok Adalat",
+        "Supreme Court"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The Sessions Court tries criminal cases."
+      }
+    ],
+    [
+      "The collection of State Revenue falls under the ______ jurisdiction of the High Court.",
+      [
+        "Advisory",
+        "Revisory",
+        "Original",
+        "Appellate"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Revenue matters are original jurisdiction of the High Court."
+      }
+    ],
+    [
+      "Court of District Judge : Civil Cases :: Sessions Court : —",
+      [
+        "Civil",
+        "Criminal",
+        "Revenue",
+        "Constitutional"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Sessions Court is the highest criminal court in the district."
+      }
+    ],
+    [
+      "Select the candidate eligible to be appointed a High Court Judge: Q – High Court advocate for 10 years; R – advocate for 5 years.",
+      [
+        "Only Q",
+        "Only R",
+        "Both Q and R",
+        "Neither"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Ten years as an advocate (or in a judicial office) is required."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Mention any two writs issued by the High Court.",
+      "Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto (any two).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Mention any two advantages of the Lok Adalat.",
+      "It gives speedy and cheap justice (no court fee), and the decision is final and binding with no appeal; it reduces the burden on courts.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give one difference between the Sessions Court and the Court of the District Judge.",
+      "The District Judge's Court tries civil cases; the Sessions Court tries criminal cases (the same person presides over both).",
+      [
+        "ICSE 2025"
+      ]
+    ]
+  ],
+  "sa": [
+    [
+      "Who appoints the judges of the High Court? Mention any two qualifications required for a High Court judge.",
+      "The President, after consulting the Chief Justice of India, the Governor and the Chief Justice of the High Court. The person must be a citizen of India and must have held a judicial office for ten years, or been an advocate of a High Court for ten years.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention any three cases that come under the Original Jurisdiction of the High Court.",
+      "Cases of marriage and divorce, wills and probate, admiralty, company law, contempt of court, revenue matters and election petitions; enforcement of Fundamental Rights (any three).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is meant by the Original Jurisdiction of the High Court? Mention any two cases which fall under it.",
+      "Cases heard directly by the High Court in the first instance. E.g. disputes relating to elections to Parliament and the state legislature, matrimonial cases, and enforcement of Fundamental Rights.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Explain with reference to the High Court: (a) Revisory Jurisdiction (b) Court of Record.",
+      "(a) The High Court can call for the records of a case from a subordinate court and revise its decision if it finds an error of law or jurisdiction. (b) Its judgements and proceedings are recorded for permanent evidence and are quoted as precedents; it can punish for contempt of itself.",
+      [
+        "ICSE 2025"
+      ]
+    ]
+  ],
+  "la": [
+    [
+      "What are Lok Adalats? Mention any three advantages of Lok Adalats.",
+      "Lok Adalats are people's courts set up to settle disputes through conciliation and compromise outside the regular courts.\nAdvantages: (1) justice is quick and the dispute is settled in one sitting; (2) there is no court fee and the expense is low; (3) the decision is final and binding with no appeal; (4) it reduces the burden of pending cases in courts.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Describe the jurisdiction of the High Court: original, appellate, revisory, and as a Court of Record.",
+      "Original: marriage, divorce, wills, admiralty, contempt, revenue and election petitions, and writs for Fundamental Rights. Appellate: civil appeals from the District Courts and criminal appeals from the Sessions Courts. Revisory: it can examine records of subordinate courts and revise their decisions. Court of Record: its judgements are kept as records and it can punish for contempt.",
+      null
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: Agriculture in India — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Importance and types of farming"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Agriculture employs about half the workforce, provides food and raw materials for industries and exports. Subsistence farming (small holdings; to feed the family) and commercial farming (large farms; crops for sale). Intensive farming (small area, high inputs, high yield) and extensive farming (large area, low yield per hectare). Mixed farming (growing crops and rearing animals together, giving extra income and manure). Problems of Indian farmers: small holdings, dependence on the monsoon, lack of credit, poor storage and marketing."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Seasons and crops"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Kharif (June to September-October): rice, jowar, bajra, cotton, jute, groundnut, soyabean. Rabi (October-November to March-April): wheat, barley, gram, mustard. Zaid (summer): watermelon, cucumber, vegetables. Rice: transplantation of seedlings raises yield. Sugarcane: ratoon crops (not more than two). Cotton: needs black soil, labour-intensive picking, ginning separates seeds. Jute: West Bengal, retting in water to separate the fibre. Tea: hill slopes (no water-logging), fine pluck, pruning; Coffee: shade trees such as Silver Oak and Cardamom; Karnataka leads."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Soyabean and millets"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Soyabean is a protein-rich oilseed, fixes nitrogen and is an industrial raw material; millets are nutritious, drought-resistant and need little water."
+        ]
+      ]
+    }
+  ]
+}

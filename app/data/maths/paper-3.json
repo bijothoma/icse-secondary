@@ -1,0 +1,356 @@
+{
+  "subject": "maths",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2½ hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of seven (40) · Mathematics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the seven questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Every paper covers all 22 chapters; Section B takes one chapter from each unit (Commercial Mathematics, Algebra, Coordinate Geometry, Geometry, Mensuration, Trigonometry, Statistics and Probability).",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Asha buys ₹20 shares of a company which pays 9% dividend at such a price that she gets a return of 12% on her investment. The price at which she bought each share is —",
+          "options": [
+            "₹20",
+            "₹15",
+            "₹25",
+            "₹18"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Dividend on one share = 9% of ₹20 = ₹1.80.\nReturn = dividend ÷ MV × 100 = 12, so MV = 1.80 × 100 ÷ 12 = ₹15.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "If −3x ≥ 12, then —",
+          "options": [
+            "x ≥ −4",
+            "x ≤ −4",
+            "x ≥ 4",
+            "x ≤ 4"
+          ],
+          "answer": "B",
+          "work": "Dividing by −3 reverses the sign: x ≤ −4.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The quadratic equation 3x² + √7 x + 2 = 0 has —",
+          "options": [
+            "two equal real roots",
+            "two distinct real roots",
+            "more than two real roots",
+            "no real roots"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "D = (√7)² − 4(3)(2) = 7 − 24 = −17 < 0.\nSo there are no real roots.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "If (x + 3), 1, (3x − 7) and −5 are in proportion, the value of x is —",
+          "options": [
+            "−1",
+            "1",
+            "−5",
+            "5"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In a proportion the product of the extremes equals the product of the means:\n(x + 3) × (−5) = 1 × (3x − 7).\n−5x − 15 = 3x − 7, so −8x = 8 and x = −1.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "What must be added to x³ + 7x² + 3x + 2 so that the result is completely divisible by (x + 2)?",
+          "options": [
+            "−40",
+            "−16",
+            "16",
+            "40"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "f(−2) = −8 + 28 − 6 + 2 = 16.\nWe need f(−2) + c = 0, so c = −16.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "An angle in a semicircle is —",
+          "options": [
+            "90°",
+            "60°",
+            "180°",
+            "45°"
+          ],
+          "answer": "A",
+          "work": "The angle subtended by a diameter at any point of the circle is a right angle.",
+          "note": "Chapter 16."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The length of a tangent from a point 13 cm from the centre of a circle of radius 5 cm is —",
+          "options": [
+            "12 cm",
+            "8 cm",
+            "18 cm",
+            "√194 cm"
+          ],
+          "answer": "A",
+          "work": "Tangent² = 13² − 5² = 169 − 25 = 144, so the tangent = 12 cm.",
+          "note": "Chapter 17."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The total surface area of a solid sphere (S₁) of radius R and a solid hemisphere (S₂) of radius r are equal. The ratio R : r is —",
+          "options": [
+            "1 : 1",
+            "2 : 1",
+            "√3 : 2",
+            "2 : √3"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "TSA of sphere = 4πR²; TSA of solid hemisphere = 3πr².\n4πR² = 3πr², so R²/r² = 3/4 and R/r = √3/2, i.e. R : r = √3 : 2.",
+          "note": "Chapter 18."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "(1 + sin A)(1 − sin A) is equal to —",
+          "options": [
+            "cosec² A",
+            "sin² A",
+            "sec² A",
+            "cos² A"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "(1 + sin A)(1 − sin A) = 1 − sin²A = cos²A.",
+          "note": "Chapter 19."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "If the length of the shadow of a pole equals its height, the angle of elevation of the sun is —",
+          "options": [
+            "45°",
+            "30°",
+            "60°",
+            "90°"
+          ],
+          "answer": "A",
+          "work": "tan θ = height/shadow = 1, so θ = 45°.",
+          "note": "Chapter 20."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mrs. Arora bought: hair oil, price ₹1,200, GST 18%, discount ₹100; cashew nuts, price ₹600, GST 12%, no discount. Find (a) the total GST paid, (b) the total bill amount including GST.",
+          "answer": "Hair oil: taxable value = 1,200 − 100 = ₹1,100; GST = 18% of 1,100 = ₹198.\nCashew nuts: taxable value = ₹600; GST = 12% of 600 = ₹72.\n(a) Total GST = 198 + 72 = ₹270.\n(b) Total bill = 1,100 + 600 + 270 = ₹1,970.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "The nth term of an A.P. is Tₙ = 6(7 − n). Find (a) its first term and common difference, (b) the sum of its first 25 terms.",
+          "answer": "T₁ = 6(6) = 36; T₂ = 6(5) = 30.\n(a) a = 36 and d = 30 − 36 = −6.\n(b) S₂₅ = 25/2 [2(36) + 24(−6)] = 25/2 (72 − 144) = 25/2 × (−72) = −900.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "The first and last terms of a G.P. are 3 and 96 respectively. If the common ratio is 2, find (i) n, the number of terms, (ii) the sum of the n terms.",
+          "answer": "(i) l = ar^(n−1): 96 = 3 × 2^(n−1), so 2^(n−1) = 32 = 2⁵, n − 1 = 5 and n = 6.\n(ii) S₆ = 3(2⁶ − 1)/(2 − 1) = 3 × 63 = 189.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The quadrilateral ABCD has A(2, 2), B(2, −2), C(0, −1) and D(0, 1). Reflect it in the y-axis to get A′B′CD. Write the coordinates of A′ and B′, name two invariant points and name the polygon A′B′CD.",
+          "answer": "A′ = (−2, 2) and B′ = (−2, −2).\nC and D lie on the y-axis, so they are invariant points.\nIn A′B′CD, A′B′ is vertical (length 4) and CD is vertical (length 2), so A′B′ ∥ CD: it is a trapezium (isosceles, since A′D = B′C).",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 11."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Find the equation of the line passing through (2, −3) and parallel to the line 4x − 2y + 7 = 0.",
+          "answer": "Slope of 4x − 2y + 7 = 0 is 4/2 = 2.\nParallel line through (2, −3): y + 3 = 2(x − 2), so y = 2x − 7, i.e. 2x − y − 7 = 0.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Using ruler and compass only, construct a triangle ABC in which AB = 6 cm, ∠BAC = 120° and AC = 5 cm. Construct a circle passing through A, B and C. Measure and write down the radius of the circle.",
+          "answer": "Steps: draw AB = 6 cm; at A make ∠BAC = 120° with AC = 5 cm; join BC; draw the perpendicular bisectors of AB and BC (or AC); their intersection O is the centre; draw the circle with radius OA.\nBC² = 36 + 25 + 30 = 91, so BC ≈ 9.54 cm; R = BC/(2 sin 120°) ≈ 5.5 cm.\nThe radius ≈ 5.5 cm.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 15."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "In a cyclic quadrilateral ABCD, AB is a diameter and ∠ABD = 35°. Find ∠BCD.",
+          "answer": "Since AB is a diameter, ∠ADB = 90°.\nIn △ABD: ∠BAD = 180° − 90° − 35° = 55°.\nABCD is cyclic, so ∠BCD = 180° − ∠BAD = 125°.",
+          "note": "Chapter 16."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Two tangents PA and PB are drawn from an external point P to a circle with centre O. If ∠APB = 70°, find ∠AOB and ∠OAB.",
+          "answer": "OA ⟂ PA and OB ⟂ PB, so in quadrilateral OAPB: ∠AOB = 360° − 90° − 90° − 70° = 110°.\nOA = OB, so ∠OAB = (180° − 110°)/2 = 35°.",
+          "note": "Chapter 17."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "A flagpole is erected at the top of a building. The angles of elevation of the top and foot of the flagpole from a point 100 m away, on the same level as the foot of the building, are 33° and 31° respectively. Find the height of the flagpole, correct to the nearest metre. (tan 33° = 0.6494, tan 31° = 0.6009)",
+          "answer": "Height of building top (foot of flagpole) = 100 tan 31° = 100 × 0.6009 = 60.09 m.\nHeight of the top of the flagpole = 100 tan 33° = 100 × 0.6494 = 64.94 m.\nHeight of the flagpole = 64.94 − 60.09 = 4.85 ≈ 5 m.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 20."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "If the mean of the following distribution is 24, find the value of a. Marks: 0–10, 10–20, 20–30, 30–40, 40–50; students: 7, a, 8, 10, 5.",
+          "answer": "Class marks: 5, 15, 25, 35, 45.\nΣfx = 35 + 15a + 200 + 350 + 225 = 810 + 15a; Σf = 30 + a.\n(810 + 15a)/(30 + a) = 24 gives 810 + 15a = 720 + 24a.\n90 = 9a, so a = 10.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 21."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four of the seven questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Priyanka has a recurring deposit account of ₹1,000 per month at 10% per annum. If she gets ₹5,550 as interest at the time of maturity, find the total time for which the account was held. [4]\n(b) Rohit and Vinay both opened a recurring deposit account in a bank for 2 years at 8% simple interest. Vinay deposited ₹300 per month. On maturity Rohit's interest was ₹800 more than Vinay's. Find (a) the interest earned by Vinay, (b) the sum deposited by Rohit every month. [3]\n(c) Sonia had a recurring deposit account in a bank and deposited ₹600 per month for 2½ years. If the rate of interest was 10% per annum, find the maturity value of this account. [3]",
+          "answer": "(a) I = 1,000 × n(n + 1)/24 × 10/100 = 5,550.\nn(n + 1)/24 × 100 = 5,550, so n(n + 1) = 5,550 × 24 ÷ 100 = 1,332.\nTwo consecutive numbers with product 1,332: 36 × 37 = 1,332, so n = 36 months.\nTime = 36 ÷ 12 = 3 years.\n\n(b) n = 24 months; n(n + 1)/24 = 24 × 25/24 = 25 months.\n(a) Vinay's interest = 300 × 25 × 8/100 = ₹600.\n(b) Rohit's interest = 600 + 800 = ₹1,400.\n1,400 = P × 25 × 8/100 = 2P, so P = ₹700 per month.\n\n(c) n = 30 months.\nInterest = 600 × (30 × 31)/24 × 10/100 = 600 × 38.75 × 0.1 = ₹2,325.\nTotal deposits = 600 × 30 = ₹18,000.\nMaturity value = 18,000 + 2,325 = ₹20,325.",
+          "note": "Chapter 2.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) If A = [4 2; −1 1], find (A − 2I)(A − 3I). [4]\n(b) Find x and y if [3 2; 1 4] [x; y] = [7; 9]. [3]\n(c) If A = [2 3; 1 2] and I = [1 0; 0 1], find A² − 4A + I. [3]",
+          "answer": "(a) A − 2I = [4 − 2, 2; −1, 1 − 2] = [2 2; −1 −1].\nA − 3I = [4 − 3, 2; −1, 1 − 3] = [1 2; −1 −2].\nProduct = [2·1 + 2(−1), 2·2 + 2(−2); (−1)(1) + (−1)(−1), (−1)(2) + (−1)(−2)] = [0 0; 0 0].\n\n(b) Multiplying: 3x + 2y = 7 …(i) and x + 4y = 9 …(ii).\nFrom (ii) x = 9 − 4y; put in (i): 27 − 12y + 2y = 7, so 10y = 20 and y = 2.\nx = 9 − 8 = 1.\nSo x = 1 and y = 2.\n\n(c) A² = [2·2 + 3·1, 2·3 + 3·2; 1·2 + 2·1, 1·3 + 2·2] = [7 12; 4 7].\n4A = [8 12; 4 8].\nA² − 4A + I = [7 − 8 + 1, 12 − 12 + 0; 4 − 4 + 0, 7 − 8 + 1] = [0 0; 0 0].",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) A(2, 5), B(−1, 2) and C(5, 8) are the vertices of a triangle ABC. M is a point on AB such that AM : MB = 1 : 2. Find the coordinates of M and hence the equation of the line passing through C and M. [4]\n(b) ABC is a triangle with A(1, −1), B(0, 4) and C(−6, 4). D is the mid-point of BC. Find the coordinates of D and the centroid of the triangle. [3]\n(c) Find the ratio in which the line joining A(2, −3) and B(−4, 9) is divided by the y-axis. Also find the point of division. [3]",
+          "answer": "(a) M = ((1 × (−1) + 2 × 2)/3, (1 × 2 + 2 × 5)/3) = (3/3, 12/3) = (1, 4).\nSlope of CM = (8 − 4)/(5 − 1) = 1.\nEquation: y − 4 = 1(x − 1), i.e. y = x + 3.\n\n(b) D = ((0 − 6)/2, (4 + 4)/2) = (−3, 4).\nCentroid G = ((1 + 0 − 6)/3, (−1 + 4 + 4)/3) = (−5/3, 7/3).\n\n(c) Let the ratio be k : 1. x-coordinate = (k × (−4) + 1 × 2)/(k + 1) = 0, so k = ½, i.e. 1 : 2.\ny = (1 × 9 + 2 × (−3))/3 = 3/3 = 1.\nRatio = 1 : 2; the point is (0, 1).",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) △ADB and △ACB are right-angled triangles with ∠ADB = ∠BCA = 90°. AB = 10 cm, AD = 6 cm, BC = 2.4 cm and DP = 4.5 cm, where AC and BD meet at P. (a) Prove △APD ~ △BPC. (b) Find BD and PB. (c) Find PA. (d) Find area △APD : area △BPC. [4]\n(b) The model of a building is constructed with scale factor 1 : 30. (i) If the height of the model is 80 cm, find the actual height of the building in metres. (ii) If the actual volume of a tank at the top of the building is 27 m³, find the volume of the tank on the top of the model. [3]\n(c) A model of a ship is made to a scale of 1 : 300. (i) The length of the model is 2 m; find the length of the ship. (ii) The area of the deck of the ship is 1,80,000 m²; find the deck area of the model. (iii) The volume of the model is 6.5 m³; find the volume of the ship. [3]",
+          "answer": "(a) (a) ∠ADP = ∠BCP = 90° and ∠APD = ∠BPC (vertically opposite), so △APD ~ △BPC (AA).\n(b) BD = √(10² − 6²) = 8 cm. PB = BD − DP = 8 − 4.5 = 3.5 cm.\n(c) AD/BC = 6/2.4 = 2.5, so PA = 2.5 × PB = 2.5 × 3.5 = 8.75 cm.\n(d) Ratio of areas = (AD/BC)² = 2.5² = 6.25, i.e. 25 : 4.\n\n(b) (i) Actual height = 80 × 30 = 2,400 cm = 24 m.\n(ii) Volume scale = 1 : 30³ = 1 : 27,000.\nModel volume = 27 ÷ 27,000 = 0.001 m³ = 1,000 cm³.\n\n(c) (i) Ship length = 2 × 300 = 600 m.\n(ii) Area scale = 300² = 90,000. Model deck area = 1,80,000 ÷ 90,000 = 2 m².\n(iii) Volume scale = 300³ = 2.7 × 10⁷. Ship volume = 6.5 × 2.7 × 10⁷ = 1.755 × 10⁸ m³.",
+          "note": "Chapter 14.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) A hemispherical and a conical hole is scooped out of a solid wooden cylinder of height 7 cm and radius 3 cm. The radius of the hemisphere and the cone is 3 cm and the height of the cone is 3 cm. Find the volume of the remaining solid, correct to the nearest whole number. (π = 22/7) [4]\n(b) A certain number of metallic cones, each of radius 2 cm and height 3 cm, are melted and recast into a solid sphere of radius 6 cm. Find the number of cones. [3]\n(c) A hollow cylinder has external radius 8 cm, internal radius 6 cm and height 14 cm. Find the volume of the material (π = 22/7). [3]",
+          "answer": "(a) Volume of cylinder = π(3)²(7) = 63π.\nVolume of hemisphere = (2/3)π(3)³ = 18π.\nVolume of cone = ⅓π(3)²(3) = 9π.\nRemaining volume = 63π − 18π − 9π = 36π = 36 × 22/7 = 113.14 ≈ 113 cm³.\n\n(b) Volume of one cone = ⅓π(2)²(3) = 4π cm³.\nVolume of the sphere = (4/3)π(6)³ = 288π cm³.\nNumber of cones = 288π ÷ 4π = 72.\n\n(c) Volume of material = outer volume − inner volume = π(R² − r²)h = (22/7) × (64 − 36) × 14 = 22 × 28 × 2 = 1232 cm³.",
+          "note": "Chapter 18.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Prove that (1 + sin θ)/(1 − sin θ) = (sec θ + tan θ)². [4]\n(b) Prove that (1 − cos θ)(1 + cos θ)(1 + tan²θ) = tan²θ. [3]\n(c) Prove that (sec A − tan A)² = (1 − sin A)/(1 + sin A). [3]",
+          "answer": "(a) RHS = (1/cos θ + sin θ/cos θ)² = (1 + sin θ)²/cos²θ = (1 + sin θ)²/(1 − sin²θ)\n= (1 + sin θ)²/[(1 − sin θ)(1 + sin θ)] = (1 + sin θ)/(1 − sin θ) = LHS. Hence proved.\n\n(b) LHS = (1 − cos²θ)(1 + tan²θ) = sin²θ × sec²θ = sin²θ/cos²θ = tan²θ = RHS.\n\n(c) LHS = ((1 − sin A)/cos A)² = (1 − sin A)²/cos²A = (1 − sin A)²/((1 − sin A)(1 + sin A)) = (1 − sin A)/(1 + sin A) = RHS.",
+          "note": "Chapter 19."
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "(a) Two coins are tossed together. Write the sample space and find the probability of getting (i) two heads, (ii) at least one head, (iii) exactly one tail, (iv) no tail. [4]\n(b) The letters A, D, M, N, O, S, U, Y are written on separate cards and put in a box. The cards are well shuffled and one card is drawn at random. What is the probability that the card drawn is a letter of the word (a) MONDAY, (b) which does not appear in MONDAY, (c) which appears in both SUNDAY and MONDAY? [3]\n(c) A bag contains 25 cards numbered 1 to 25. A card is drawn at random. Find the probability that the number on the card is (a) a multiple of 5, (b) a perfect square, (c) a prime number. [3]",
+          "answer": "(a) Sample space = {HH, HT, TH, TT}; total = 4.\n(i) Two heads: HH, so P = 1/4.\n(ii) At least one head: HH, HT, TH, so P = 3/4.\n(iii) Exactly one tail: HT, TH, so P = 2/4 = 1/2.\n(iv) No tail: HH, so P = 1/4.\n\n(b) There are 8 cards.\n(a) Letters of MONDAY among the cards: M, O, N, D, A, Y = 6, so P = 6/8 = 3/4.\n(b) Not in MONDAY: S, U = 2, so P = 2/8 = 1/4.\n(c) In both SUNDAY and MONDAY: N, D, A, Y = 4, so P = 4/8 = 1/2.\n\n(c) Total outcomes = 25.\n(a) Multiples of 5: 5, 10, 15, 20, 25 = 5, so P = 5/25 = 1/5.\n(b) Perfect squares: 1, 4, 9, 16, 25 = 5, so P = 1/5.\n(c) Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23 = 9, so P = 9/25.",
+          "note": "Chapter 22.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "subject": "biology",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: Absorption by Roots — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Root hair and absorption"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Water and mineral salts are absorbed by the root hairs, unicellular tubular outgrowths of the epidermal cells in the root-hair zone, which increase the surface area. Cell sap of the root hair is hypertonic to the soil water (soil solution is hypotonic), so water enters by osmosis; it then passes through the cortical cells to the xylem. Path: soil water → root hair → cortex → endodermis → xylem."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Diffusion, osmosis and active transport"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Diffusion: movement of molecules from higher to lower concentration, no membrane needed (gaseous exchange). Osmosis: diffusion of water from a region of higher water concentration (hypotonic solution) to a lower one (hypertonic) through a selectively (semi) permeable membrane; the plasma membrane is the semi-permeable membrane in a plant cell. Isotonic solutions have equal concentration. Active transport: movement of ions against the concentration gradient, using energy (ATP) from respiration; it enables roots to take up mineral ions even when their concentration in the soil is lower than in the cell sap."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Turgor, plasmolysis and imbibition"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Endosmosis makes the cell turgid (turgor pressure balanced by wall pressure; the cell wall prevents bursting). Exosmosis in a hypertonic solution causes plasmolysis (the protoplasm shrinks away from the cell wall). Deplasmolysis: a plasmolysed cell regains turgidity when placed in water or a hypotonic solution. Imbibition: absorption of water by hydrophilic substances (seeds, wood, dry raisins) without a semi-permeable membrane. Applications: salting pickles or meat preserves them because the hypertonic salt solution draws water out of microbes; excess fertiliser makes the soil solution hypertonic, so roots lose water (wilting)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mineral nutrients"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Nitrogen, phosphorus and potassium (NPK) are macronutrients; roots take them as ions (nitrate, phosphate, K⁺). Magnesium is a part of chlorophyll."
+        ]
+      ]
+    }
+  ]
+}

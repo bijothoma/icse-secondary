@@ -1,0 +1,182 @@
+{
+  "subject": "chemistry",
+  "lesson": 8,
+  "title": "Hydrogen Chloride and Hydrochloric Acid",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In the laboratory preparation, HCl gas is dried by passing it through —",
+          "options": [
+            "dilute nitric acid",
+            "concentrated sulphuric acid",
+            "dilute sulphuric acid",
+            "acidified water"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Concentrated sulphuric acid is a drying agent and does not react with HCl."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The property exhibited by concentrated sulphuric acid when it is used to prepare hydrogen chloride from potassium chloride is —",
+          "options": [
+            "dehydrating property",
+            "drying property",
+            "oxidising property",
+            "non-volatile acid property"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Being non-volatile (high boiling), conc. H₂SO₄ displaces the volatile acid HCl from its salt."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The aim of the fountain experiment is to prove that —",
+          "options": [
+            "HCl turns blue litmus red",
+            "HCl is denser than air",
+            "HCl is highly soluble in water",
+            "HCl fumes in moist air"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "Water rushes up into the flask because HCl dissolves so readily that a vacuum is created."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Hydrogen chloride gas is collected by —",
+          "options": [
+            "upward displacement of air",
+            "downward displacement of air",
+            "over water",
+            "over mercury"
+          ],
+          "answer": "A",
+          "work": "HCl is heavier than air and extremely soluble in water, so it is collected by upward displacement of air."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Dense white fumes are formed when a glass rod dipped in ammonia is brought near HCl gas. The fumes are —",
+          "options": [
+            "NH₄Cl",
+            "NH₄OH",
+            "NH₃Cl",
+            "NaCl"
+          ],
+          "answer": "A",
+          "work": "NH₃ + HCl → NH₄Cl (ammonium chloride, a white solid in the form of fine particles)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Write a balanced equation for the action of hydrochloric acid on sodium bicarbonate.",
+          "answer": "NaHCO₃ + HCl → NaCl + H₂O + CO₂.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "(i) Name the acid used for the preparation of hydrogen chloride gas in the laboratory. Why is this particular acid preferred to other acids? (ii) Write the balanced chemical equation for the laboratory preparation of hydrogen chloride gas.",
+          "answer": "(i) Concentrated sulphuric acid. It is non-volatile (high boiling point), it is not oxidised by or does not react with HCl, and it can dry the gas, whereas conc. HNO₃ is volatile and oxidises HCl.\n(ii) NaCl + H₂SO₄ (conc.) → NaHSO₄ + HCl (below 200°C).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "For the preparation of hydrochloric acid in the laboratory: (i) Why is direct absorption of hydrogen chloride gas in water not feasible? (ii) What arrangement is made to dissolve HCl gas in water?",
+          "answer": "(i) HCl is extremely soluble in water; if the delivery tube dipped in water, the water would rush back into the hot generating flask (suck-back) because of the sudden fall in pressure.\n(ii) An inverted funnel is used with its rim just touching the water surface: the large area dissolves the gas, and as water rises in the funnel the level in the trough drops and breaks the contact, preventing suck-back.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State a relevant reason: (a) Hydrogen chloride gas cannot be dried over quicklime. (b) Ammonia gas is not collected over water.",
+          "answer": "(a) Quicklime (CaO) is a basic oxide and reacts with the acid gas: CaO + 2HCl → CaCl₂ + H₂O.\n(b) Ammonia is extremely soluble in water.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "State your observation when dilute hydrochloric acid is added to copper carbonate.",
+          "answer": "Brisk effervescence of colourless carbon dioxide gas (which turns lime water milky); the green solid dissolves, forming a blue-green solution of copper chloride.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Write balanced equations for dilute HCl with (a) zinc, (b) sodium hydrogen carbonate, (c) iron(II) sulphide. Also with MnO₂ on heating.",
+          "answer": "(a) Zn + 2HCl → ZnCl₂ + H₂\n(b) NaHCO₃ + HCl → NaCl + H₂O + CO₂\n(c) FeS + 2HCl → FeCl₂ + H₂S\nWith MnO₂ (heating): MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Describe the fountain experiment for HCl. What does it prove?",
+          "answer": "A flask of dry HCl gas with a jet is inverted in water coloured with blue litmus. Water rushes in as a fountain and the litmus turns red. This proves that HCl is highly soluble in water and that its solution is acidic."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "What is aqua regia? State two uses of hydrochloric acid.",
+          "answer": "A 3 : 1 mixture of concentrated hydrochloric acid and concentrated nitric acid that can dissolve noble metals like gold and platinum.\nUses of HCl: cleaning of metal surfaces before soldering/galvanising, and manufacture of chlorides, chlorine and dyes."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Describe with a labelled diagram the laboratory preparation of dry hydrogen chloride gas. Give the equations, the drying agent and the method of collection.",
+          "answer": "Apparatus: a flask containing sodium chloride, with a thistle funnel for conc. H₂SO₄, a delivery tube, a wash bottle of conc. H₂SO₄ (drying), and a gas jar for upward displacement of air.\nReaction: NaCl + H₂SO₄ → NaHSO₄ + HCl (low temperature, below 200°C).\nAt higher temperature: NaHSO₄ + NaCl → Na₂SO₄ + HCl.\nThe gas is dried by passing it through conc. H₂SO₄ and collected by upward displacement of air (it is heavier than air)."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What do you observe when (a) ammonia gas is brought near hydrogen chloride gas, (b) moist blue litmus paper is put in HCl gas, (c) silver nitrate solution is added to dilute HCl? Give the equation for (a) and (c).",
+          "answer": "(a) Dense white fumes of ammonium chloride: NH₃ + HCl → NH₄Cl.\n(b) The litmus turns red (HCl dissolves in the moisture to form an acid).\n(c) A white curdy precipitate of silver chloride forms, soluble in ammonium hydroxide: HCl + AgNO₃ → AgCl↓ + HNO₃."
+        }
+      ]
+    }
+  ]
+}

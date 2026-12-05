@@ -1,0 +1,171 @@
+{
+  "lesson": 10,
+  "title": "The Endocrine System",
+  "module": 5,
+  "summary": [
+    "## Hormones and glands",
+    "A hormone is a chemical messenger secreted by an endocrine (ductless) gland directly into the blood, acting on a target organ. Pituitary (the master gland, below the hypothalamus in the skull): anterior lobe — growth hormone (GH), TSH, ACTH, FSH, LH, prolactin (tropic hormones stimulate other endocrine glands); posterior lobe — ADH (vasopressin) and oxytocin (contraction of the uterus during childbirth). Thyroid (in the neck, front of the trachea): thyroxine (basal metabolism; needs iodine). Parathyroid: parathormone (calcium). Adrenal (above the kidneys): adrenaline (emergency hormone) from the medulla, cortisone and other cortical hormones. Pancreas (islets of Langerhans): insulin (beta cells; lowers blood sugar) and glucagon (alpha cells; raises blood sugar). Gonads: testosterone (Leydig cells of the testes), oestrogen and progesterone (ovaries).",
+    "## Disorders",
+    "Growth hormone: hyposecretion → dwarfism; hypersecretion → gigantism (children), acromegaly (adults). Thyroxine: hyposecretion → cretinism (children), myxoedema (adults), simple goitre (iodine deficiency); hypersecretion → exophthalmic goitre (Graves' disease). ADH: hyposecretion → diabetes insipidus. Insulin: hyposecretion → diabetes mellitus (high blood sugar, sugar in urine, thirst, frequent urination; controlled by diet, exercise and insulin). Adrenal cortex: hypersecretion → adrenal virilism, Cushing's syndrome; hyposecretion → Addison's disease.",
+    "## Feedback",
+    "The level of the hormone is controlled by negative feedback: high blood sugar → pancreas releases insulin → glucose goes into cells and glycogen forms in the liver → blood sugar falls → insulin release stops."
+  ],
+  "mcq": [
+    [
+      "The alpha cells of the pancreas secrete —",
+      [
+        "glycogen",
+        "glucose",
+        "glucagon",
+        "insulin"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Alpha cells secrete glucagon (raises blood sugar); beta cells secrete insulin."
+      }
+    ],
+    [
+      "Gigantism and acromegaly are due to —",
+      [
+        "hyposecretion of thyroxine",
+        "hyposecretion of growth hormone",
+        "hypersecretion of thyroxine",
+        "hypersecretion of growth hormone"
+      ],
+      "D",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "Excess growth hormone in childhood causes gigantism and in adults acromegaly."
+      }
+    ],
+    [
+      "The pituitary hormone which stimulates contraction of the uterus during childbirth is —",
+      [
+        "oxytocin",
+        "prolactin",
+        "FSH",
+        "ADH"
+      ],
+      "A",
+      [
+        "ICSE 2017"
+      ],
+      {
+        "work": "Oxytocin from the posterior lobe causes strong contractions of the uterine muscles."
+      }
+    ],
+    [
+      "Which of these is NOT a tropic hormone of the anterior pituitary?",
+      [
+        "ADH",
+        "ACTH",
+        "TSH",
+        "FSH"
+      ],
+      "A",
+      [
+        "ICSE 2017"
+      ],
+      {
+        "work": "ADH is secreted by the posterior lobe and is not tropic; ACTH, TSH and FSH stimulate other glands."
+      }
+    ],
+    [
+      "Deficiency of iodine causes —",
+      [
+        "simple goitre",
+        "diabetes",
+        "acromegaly",
+        "cretinism only"
+      ],
+      "A",
+      null,
+      {
+        "work": "Iodine is needed for thyroxine. In its absence the thyroid enlarges (simple goitre)."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Mohit, a 30-year-old man leading a sedentary life, showed high blood sugar during a routine health check-up despite normal body weight. Name (a) the hormonal disorder, (b) the hormone responsible, (c) the organ that secretes it, (d) one symptom, (e) one change in lifestyle to lower the blood sugar.",
+      "(a) Diabetes mellitus.\n(b) Insulin (deficiency).\n(c) The pancreas (beta cells of the islets of Langerhans).\n(d) Frequent urination, excessive thirst, or sugar in the urine.\n(e) Regular exercise / reduced sugar and a controlled diet.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Distinguish between diabetes mellitus and diabetes insipidus (endocrine gland concerned).",
+      "Diabetes mellitus: hyposecretion of insulin by the pancreas; sugar in blood and urine.\nDiabetes insipidus: hyposecretion of ADH (vasopressin) by the posterior lobe of the pituitary; large volumes of dilute urine without sugar.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Define the term hormone. Which lobe of the pituitary secretes oxytocin, ACTH and growth hormone?",
+      "A hormone is a chemical substance secreted by an endocrine gland into the blood which acts on a target organ to regulate its activity.\nOxytocin: posterior lobe. ACTH and growth hormone: anterior lobe.",
+      [
+        "ICSE 2024",
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Why is the pituitary gland called the master gland? What is the role of tropic hormones?",
+      "Because it controls the working of most other endocrine glands (through tropic hormones).\nTropic hormones stimulate other endocrine glands to release their hormones.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Match: (i) cretinism, (ii) diabetes insipidus, (iii) exophthalmic goitre, (iv) adrenal virilism, (v) dwarfism with (a) hypersecretion of adrenal cortex, (b) hyposecretion of thyroxine, (c) hyposecretion of growth hormone, (d) hyposecretion of vasopressin, (e) hyposecretion of adrenal cortex, (f) hypersecretion of growth hormone, (g) hypersecretion of thyroxine.",
+      "(i) – (b); (ii) – (d); (iii) – (g); (iv) – (a); (v) – (c).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "In each set pick the odd one out and name the category: (i) ACTH, TSH, ADH, FSH; (ii) cortisone, somatotropin, adrenocorticotropic hormone, vasopressin.",
+      "(i) ADH: the others are tropic (anterior pituitary) hormones.\n(ii) Cortisone: the others are pituitary hormones (cortisone is secreted by the adrenal cortex).",
+      [
+        "ICSE 2017",
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Complete: The urine output is regulated by (i) ___ secreted by the (ii) ___ lobe of the pituitary. If its secretion is reduced it causes (iii) ___. Excess glucose in urine due to hyposecretion of (iv) ___ causes (v) ___.",
+      "(i) Antidiuretic hormone (ADH).\n(ii) Posterior.\n(iii) Diabetes insipidus.\n(iv) Insulin.\n(v) Diabetes mellitus.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Where is the thyroid gland situated? Name its hormone and one disorder due to its deficiency.",
+      "In the neck, in front of the trachea. It secretes thyroxine (needs iodine). Deficiency causes cretinism in children, myxoedema in adults and simple goitre.",
+      null
+    ],
+    [
+      "Where is the pituitary gland located and why is it called the master gland?",
+      "Below the hypothalamus, in the skull. It controls the other endocrine glands through its tropic hormones.",
+      null
+    ],
+    [
+      "Name the hormone of the parathyroid gland and state its function and the effect of its deficiency.",
+      "Parathormone regulates the calcium and phosphate level in blood; its deficiency causes tetany (muscle cramps and spasms).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Name the endocrine glands which secrete the hormones (a) thyroxine, (b) adrenaline, (c) insulin, (d) testosterone, (e) oestrogen. Give one function of each hormone.",
+      "(a) Thyroid: regulates basal metabolic rate.\n(b) Adrenal medulla: prepares the body for an emergency (raises heartbeat and blood sugar).\n(c) Pancreas (islets of Langerhans): lowers blood sugar.\n(d) Testes (Leydig cells): develops male secondary sexual characters and sperm production.\n(e) Ovary: develops female secondary sexual characters and regulates the menstrual cycle."
+    ],
+    [
+      "Explain how the blood sugar level is regulated in the body. Name the disease caused by the failure of this control.",
+      "When the blood sugar rises after a meal, the beta cells of the pancreas release insulin. Insulin makes the liver and muscles convert glucose into glycogen and the cells take up glucose, so the blood sugar falls. When the blood sugar falls, the alpha cells secrete glucagon, which makes the liver convert glycogen back into glucose. This negative feedback keeps the level steady (80–120 mg/100 ml).\nFailure (insulin deficiency) causes diabetes mellitus."
+    ]
+  ]
+}

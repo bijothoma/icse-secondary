@@ -1,0 +1,33 @@
+{
+  "lesson": 2,
+  "title": "Banking (Recurring Deposit)",
+  "module": 1,
+  "summary": [
+    "## Recurring Deposit (RD)",
+    "In a recurring deposit account a person deposits a fixed sum of money every month for a fixed number of months (n). The bank pays simple interest on each instalment for the time it stays in the bank, and the maturity value is paid at the end.",
+    "## Formulae",
+    "Total deposit = P × n (P = monthly instalment, n = number of months)\nInterest I = P × n(n + 1)/(2 × 12) × r/100  (r = rate % per annum)\nMaturity value = P × n + I\nIf the time is given in years, change to months first: 2½ years = 30 months, 3 years = 36 months.",
+    "## Useful points",
+    "1. The factor n(n + 1)/24 is the equivalent time in years of 1 rupee: the first instalment stays n months, the last stays 1 month, and the average is (n + 1)/2 months.\n2. To find the rate, time or instalment, put the given interest in the formula and solve. For the time, you usually get n(n + 1) = a number — find two consecutive numbers with that product.\n3. Interest is on the instalments only, never on the interest earned.\n4. Banks usually give the answer as an exact rupee amount; keep the working in fractions to avoid errors."
+  ],
+  "mcq": [
+    ["Mr. Anuj deposits ₹500 per month for 18 months in a recurring deposit account at a certain rate. If he earns ₹570 as interest at the time of maturity, his matured amount is —", ["₹(500 × 18 + 570)", "₹(500 × 19 + 570)", "₹(500 × 18 × 19 + 570)", "₹(500 × 9 × 19 + 570)"], "A", ["ICSE 2025"], {"work": "Maturity value = total deposits + interest.\nTotal deposits = 500 × 18, so maturity value = 500 × 18 + 570."}],
+    ["A and B opened recurring deposit accounts at 9% simple interest. A deposited ₹1,500 for one year and B deposited ₹1,200 for 15 months. The amount invested by —", ["A is ₹27 more than B", "A is ₹300 more than B", "A is ₹300 less than B", "A and B are the same (₹18,000)"], "D", ["ICSE 2026"], {"work": "A: 1,500 × 12 = ₹18,000.\nB: 1,200 × 15 = ₹18,000.\nBoth have invested the same amount, ₹18,000."}],
+    ["Naveen deposits ₹800 every month in a recurring deposit account for 6 months. If he receives ₹4,884 at maturity, the interest he earns is —", ["₹84", "₹24", "₹284", "₹4,800"], "A", ["ICSE 2023"], {"work": "Total deposit = 800 × 6 = ₹4,800.\nInterest = maturity value − deposits = 4,884 − 4,800 = ₹84."}],
+    ["The monthly instalment of an RD account is ₹400 for 10 months at 12% per annum. The interest is —", ["₹220", "₹264", "₹240", "₹110"], "A", null, {"work": "I = 400 × (10 × 11)/24 × 12/100 = 400 × 110/24 × 0.12 = ₹220."}],
+    ["The equivalent time in months for each rupee of an RD of n months is —", ["n(n + 1)/2", "n(n − 1)/2", "n²", "n/2"], "A", null, {"work": "The instalments stay n, n − 1, …, 1 months. Sum = n(n + 1)/2 months for one rupee a month."}],
+    ["A man deposits ₹250 per month for 2 years. The total deposited is —", ["₹3,000", "₹6,000", "₹600", "₹500"], "B", null, {"work": "2 years = 24 months; deposits = 250 × 24 = ₹6,000."}]
+  ],
+  "sa": [
+    ["Mrs. Rao deposited ₹250 per month in a recurring deposit account for 3 years and received ₹10,110 at the time of maturity. Find the rate of interest.", "n = 36 months; deposits = 250 × 36 = ₹9,000.\nInterest = 10,110 − 9,000 = ₹1,110.\nI = 250 × (36 × 37)/24 × r/100 = 250 × 55.5 × r/100 = 138.75 r.\n138.75 r = 1,110, so r = 8% per annum.", ["ICSE 2025"]],
+    ["Rohit and Vinay both opened a recurring deposit account in a bank for 2 years at 8% simple interest. Vinay deposited ₹300 per month. On maturity Rohit's interest was ₹800 more than Vinay's. Find (a) the interest earned by Vinay, (b) the sum deposited by Rohit every month.", "n = 24 months; n(n + 1)/24 = 24 × 25/24 = 25 months.\n(a) Vinay's interest = 300 × 25 × 8/100 = ₹600.\n(b) Rohit's interest = 600 + 800 = ₹1,400.\n1,400 = P × 25 × 8/100 = 2P, so P = ₹700 per month.", ["ICSE 2026"]],
+    ["Sonia had a recurring deposit account in a bank and deposited ₹600 per month for 2½ years. If the rate of interest was 10% per annum, find the maturity value of this account.", "n = 30 months.\nInterest = 600 × (30 × 31)/24 × 10/100 = 600 × 38.75 × 0.1 = ₹2,325.\nTotal deposits = 600 × 30 = ₹18,000.\nMaturity value = 18,000 + 2,325 = ₹20,325.", ["ICSE 2018"]],
+    ["Rekha opened a recurring deposit account for 20 months. The rate of interest is 9% per annum and Rekha receives ₹441 as interest at maturity. Find the amount she deposited each month.", "n = 20; n(n + 1)/24 = 20 × 21/24 = 17.5.\nI = P × 17.5 × 9/100 = 1.575 P.\n1.575 P = 441, so P = 441 ÷ 1.575 = ₹280.", ["ICSE 2019"]],
+    ["Salman deposits ₹1,000 every month in a recurring deposit account for 2 years. If he receives ₹26,000 on maturity, find (a) the total interest Salman earns, (b) the rate of interest.", "n = 24; total deposits = 1,000 × 24 = ₹24,000.\n(a) Interest = 26,000 − 24,000 = ₹2,000.\n(b) I = 1,000 × (24 × 25)/24 × r/100 = 250 r, so 250 r = 2,000 and r = 8% per annum.", ["ICSE 2023"]]
+  ],
+  "la": [
+    ["Priyanka has a recurring deposit account of ₹1,000 per month at 10% per annum. If she gets ₹5,550 as interest at the time of maturity, find the total time for which the account was held.", "I = 1,000 × n(n + 1)/24 × 10/100 = 5,550.\nn(n + 1)/24 × 100 = 5,550, so n(n + 1) = 5,550 × 24 ÷ 100 = 1,332.\nTwo consecutive numbers with product 1,332: 36 × 37 = 1,332, so n = 36 months.\nTime = 36 ÷ 12 = 3 years.", ["ICSE 2018"]],
+    ["Mohan has a recurring deposit account in a bank for 2 years at 6% per annum simple interest. If he gets ₹1,200 as interest at maturity, find (i) the monthly instalment, (ii) the maturity amount.", "n = 24; n(n + 1)/24 = 25.\n(i) I = P × 25 × 6/100 = 1.5 P = 1,200, so P = ₹800.\n(ii) Total deposits = 800 × 24 = ₹19,200.\nMaturity amount = 19,200 + 1,200 = ₹20,400.", ["ICSE 2016"]],
+    ["Asha deposits ₹600 per month in an RD for 15 months and Bina deposits ₹450 per month for 20 months, both at 8% per annum. Who earns more interest and by how much?", "Asha: I = 600 × (15 × 16)/24 × 8/100 = 600 × 10 × 0.08 = ₹480.\nBina: I = 450 × (20 × 21)/24 × 8/100 = 450 × 17.5 × 0.08 = ₹630.\nBina earns ₹630 − ₹480 = ₹150 more."]
+  ]
+}

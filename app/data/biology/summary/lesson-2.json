@@ -1,0 +1,105 @@
+{
+  "subject": "biology",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Genetics — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Basic terms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Heredity is the transmission of characters from parents to offspring; variation is the difference between individuals. Gene: a segment of DNA that controls a trait; alleles: alternative forms of a gene (T and t); genotype: the genetic make-up (TT, Tt, tt); phenotype: the visible trait; homozygous (TT or tt) and heterozygous (Tt); dominant allele is expressed in the heterozygote, recessive allele only when homozygous."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mendel's laws"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Monohybrid cross (tall TT × dwarf tt): F₁ all tall (Tt); F₂ phenotypic ratio 3 tall : 1 dwarf, genotypic ratio 1 TT : 2 Tt : 1 tt. Law of dominance: when two contrasting alleles are present, only the dominant one is expressed in the F₁. Law of segregation (purity of gametes): the two alleles of a pair separate during gamete formation, so each gamete gets only one allele. Test cross: crossing an individual with the recessive parent to find its genotype."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "DNA and sex determination"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "DNA (Watson and Crick, 1953) is a double helix of two polynucleotide strands; each nucleotide has a phosphate, deoxyribose sugar and a nitrogenous base; the bases pair by hydrogen bonds: adenine–thymine (A–T) and guanine–cytosine (G–C). Sex determination: women are XX (all ova have X), men XY (sperms carry X or Y); the sex of the child depends on the sperm: X gives a girl, Y gives a boy (50 : 50)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Genetic disorders and mutation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sex-linked (X-linked recessive) disorders: haemophilia (blood does not clot) and colour blindness, more common in males; a carrier mother (XᶜX) × normal father (XY): 50% of sons are affected, none of the daughters (half are carriers). Albinism and sickle-cell anaemia are autosomal recessive. Typhoid, cholera, malaria are infections, not genetic. Mutation is a sudden, heritable change in the gene or chromosome. Acquired characters (Lamarck) are not inherited (cutting the tails of mice does not affect the tails of their offspring)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Dihybrid cross; Down syndrome"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mendel's dihybrid cross (round yellow × wrinkled green peas) gives a 9 : 3 : 3 : 1 ratio in F₂ and illustrates the law of independent assortment. Chromosomal disorders: Down syndrome (an extra chromosome 21; 47 chromosomes) and Turner syndrome (XO). The genotype is the genetic make-up (TT, Tt, tt) and the phenotype the visible character (tall, dwarf)."
+        ]
+      ]
+    }
+  ]
+}

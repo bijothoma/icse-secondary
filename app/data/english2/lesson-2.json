@@ -1,0 +1,171 @@
+{
+  "subject": "english2",
+  "lesson": 2,
+  "title": "The Glove and the Lions (Leigh Hunt)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Who threw the glove into the lion's den?",
+          "options": [
+            "King Francis",
+            "De Lorge",
+            "the lady",
+            "a courtier"
+          ],
+          "answer": "C",
+          "work": "The lady dropped her glove."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "De Lorge picked up the glove because —",
+          "options": [
+            "he loved the lions",
+            "the lady challenged him to prove his love",
+            "the king ordered",
+            "he lost a bet"
+          ],
+          "answer": "B",
+          "work": "The lady wished to test his love."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "De Lorge threw the glove at the lady's face to show —",
+          "options": [
+            "his clumsiness",
+            "his contempt for her vanity",
+            "his fear of the lions",
+            "his love for the king"
+          ],
+          "answer": "B",
+          "work": "He rebuked her cruel test."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The poem ends with —",
+          "options": [
+            "a feast",
+            "De Lorge's act of flinging the glove and the king's judgement 'No love, but vanity'",
+            "the death of De Lorge",
+            "the king's anger"
+          ],
+          "answer": "B",
+          "work": "'No love, but vanity...' (the king's words)"
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "In 'The Glove and the Lions', who does Count de Lorge 'sigh for'?",
+          "options": [
+            "The lions that ramped and roared",
+            "King Francis who loved a royal sport",
+            "The nobles who filled the benches",
+            "The beauteous lively dame"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "He sighed for the lady who had dropped the glove."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "King Francis exclaims, 'rightly done!'. What action of Count de Lorge does he applaud?",
+          "options": [
+            "Leaping into the pit full of angry lions",
+            "Retrieving the lady's glove from the pit",
+            "Flinging the glove angrily in the lady's face",
+            "Sighing for the 'beauteous lively dame'"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The king approves of the Count's throwing the glove in the lady's face."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What did King Francis say after De Lorge threw the glove in the lady's face?",
+          "answer": "King Francis said, 'rightly done!' and added, 'No love, but vanity, sets love a task like that.'"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Why was the lady wrong to test De Lorge?",
+          "answer": "She risked his life to show off and satisfy her vanity; love should not need dangerous proof."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Describe the lions' den as shown in the poem.",
+          "answer": "A great enclosure with fierce, roaring lions that growl and fight each other, with terrible jaws and eyes; a scene full of danger."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Describe the form of the poem and quote a vivid description of the lions.",
+          "answer": "It is a narrative poem in rhymed couplets. The lions are shown as fierce, e.g. 'with horrid laughing jaws and glaring eyes', and they ramped and roared."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Comment on the character of De Lorge.",
+          "answer": "De Lorge is brave, calm and dignified. He accepts the challenge without fear, picks up the glove, returns, and shows his anger at the lady's vanity by throwing it in her face. He values self-respect more than a worthless love."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What lesson does the poem teach?",
+          "answer": "That love must not be proved by cruel or foolish tests; vanity and thoughtlessness deserve rebuke; courage joined with dignity is admirable."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Describe the scene at the beginning of the poem. Who was the 'beauteous lively dame'? What did she do and what prompted her to do it?",
+          "answer": "King Francis sat with his nobles and ladies on the benches of an amphitheatre to watch a combat of the lions in the pit below, a 'royal sport'. The dame, whom Count de Lorge loved, dropped her glove into the pit between the lions, and challenged the Count to fetch it. She did it to test his love and out of vanity.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) Explain 'smiling lips and sharp bright eyes which always seemed the same'. (b) Why do you think Count de Lorge threw the glove in the lady's face?",
+          "answer": "(a) The lady's face wore a fixed smile and bright, shrewd eyes: her appearance showed no feeling or concern for what she had caused; she was vain and cold.\n(b) He realised she cared only for show and had risked his life merely to test him, so he showed his contempt and self-respect by throwing the glove at her; the king then remarked, 'No love, but vanity, sets love a task like that.'",
+          "years": [
+            "ICSE 2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

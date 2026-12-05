@@ -1,0 +1,69 @@
+{
+  "subject": "maths",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: Geometric Progression — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Definitions and formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A geometric progression (G.P.) is a sequence in which each term is obtained by multiplying the previous term by a fixed number r (the common ratio): a, ar, ar², …\nnth term: Tₙ = ar^(n−1); r = T₂/T₁\nSum of n terms: Sₙ = a(rⁿ − 1)/(r − 1) when r > 1, and Sₙ = a(1 − rⁿ)/(1 − r) when r < 1.\nThree numbers a, b, c are in G.P. if b² = ac (b is the geometric mean)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• For terms given as T_m and T_n, divide: Tₙ/T_m = r^(n−m), which gives r; then find a.\n• If the first and last terms are given, use l = ar^(n−1) to find n.\n• For three terms in G.P. take a/r, a, ar; the product is a³.\n• A negative ratio gives alternating signs: for r = −2 the even terms are negative and the odd terms positive."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Write the formula first, substitute, and solve the exponent equation by expressing both sides as powers of the same base (e.g. 2ⁿ = 64 = 2⁶)."
+        ]
+      ]
+    }
+  ]
+}

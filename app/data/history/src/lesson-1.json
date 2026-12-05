@@ -1,0 +1,156 @@
+{
+  "lesson": 1,
+  "title": "The Union Parliament: Lok Sabha and Rajya Sabha",
+  "module": 1,
+  "summary": [
+    "## The Parliament",
+    "The Union Parliament consists of the President and the two Houses: the Lok Sabha (House of the People) and the Rajya Sabha (Council of States). India has a federal setup with a division of powers between the Union and the states.",
+    "## Lok Sabha",
+    "Maximum strength 550 (up to 530 members from the states and 20 from the Union Territories; at present 543 elected). Members are directly elected by adults of 18 years and above. Term: 5 years, which Parliament may extend by one year at a time during a National Emergency (not beyond 6 months after the emergency ends). Qualifications: a citizen of India, at least 25 years old, name in the electoral roll, not holding an office of profit, of sound mind and not an insolvent. Speaker: elected by the members from among themselves; presides, maintains order, decides whether a bill is a money bill, has a casting vote, decides disqualification under the anti-defection law and can adjourn the House for want of quorum (one-tenth of the total membership).",
+    "## Rajya Sabha",
+    "Maximum 250 members: 238 representatives of states and Union Territories, elected by the elected members of the state legislative assemblies by the single transferable vote, and 12 nominated by the President for literature, science, art and social service. Qualifications: citizen, at least 30 years of age. It is a permanent House: it is never dissolved, and one-third of members retire every two years; the term of each member is 6 years. The Vice-President is the ex-officio Chairman; a Deputy Chairman is elected from the members.",
+    "## Parliamentary procedure",
+    "Sessions: Budget, Monsoon and Winter. Question Hour (first hour of a sitting; questions to ministers), Zero Hour, quorum (one-tenth), adjournment motion (raised by 50 members to discuss a matter of urgent public importance), no-confidence motion (moved in the Lok Sabha; if passed the Council of Ministers must resign)."
+  ],
+  "mcq": [
+    [
+      "The quorum of the Lok Sabha is —",
+      [
+        "one-fourth of the total members",
+        "one-tenth of the total members",
+        "one-half of the total members",
+        "one-third of the total members"
+      ],
+      "B",
+      null,
+      {
+        "work": "A House cannot transact business unless one-tenth of the members are present."
+      }
+    ],
+    [
+      "If an adjournment motion is passed in the Lok Sabha —",
+      [
+        "the Lok Sabha will be dissolved",
+        "the House will discuss a matter of urgent public importance",
+        "the President ends the session",
+        "the Government will fall"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Its purpose is to draw attention to a matter of urgent public importance."
+      }
+    ],
+    [
+      "Identify the correct statements about the Lok Sabha: P – has no nominated members; Q – term can be extended during emergency; R – has two nominated members; S – can be dissolved by the Speaker.",
+      [
+        "P and Q",
+        "R and S",
+        "Q and R",
+        "P and S"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The Anglo-Indian seats were abolished, so there are no nominated members; its term is extended during an emergency; the President (not the Speaker) dissolves it."
+      }
+    ],
+    [
+      "The strength of the House is 550 and only 50 members are present. The Speaker adjourns the House for lack of —",
+      [
+        "discipline",
+        "quorum",
+        "a motion",
+        "a Bill"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "One-tenth of 550 is 55; with 50 members there is no quorum."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Explain 'Question Hour' and 'Quorum'.",
+      "Question Hour is the first hour of a sitting, in which members put questions to ministers about the working of the government. Quorum is the minimum number of members (one-tenth of the total) that must be present for the House to transact business.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Why is the Rajya Sabha called a permanent House?",
+      "It is never dissolved. One-third of its members retire every two years and are replaced by newly elected members, so the House always exists.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Who elects the members of the Rajya Sabha? Mention one exclusive power of the Rajya Sabha.",
+      "The elected members of the state legislative assemblies elect them by the single transferable vote. It can pass a resolution (two-thirds majority) empowering Parliament to make laws on a state-list subject in the national interest.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Who is the Chairman of the Rajya Sabha? Who elects the Deputy Chairman?",
+      "The Vice-President of India is the ex-officio Chairman. The Deputy Chairman is elected by the members of the Rajya Sabha from among themselves.",
+      null
+    ],
+    [
+      "What is meant by the federal setup of India?",
+      "India has a division of powers between the Union (Centre) and the states, with a written Constitution and an independent judiciary; Parliament is the Union legislature.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Mention any three qualifications required to contest elections for the Lok Sabha.",
+      "(1) The person must be a citizen of India. (2) He/she must be at least 25 years old. (3) The person's name must be in the electoral roll, must not hold an office of profit under the government, must be of sound mind and not be an insolvent (any three).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Explain the composition of the Rajya Sabha.",
+      "It has a maximum of 250 members. 238 represent the states and Union Territories and are indirectly elected by the elected members of the state legislative assemblies; 12 are nominated by the President for their contribution to literature, science, art and social service.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Explain: (a) Question Hour (b) Quorum (c) No Confidence Motion.",
+      "(a) The first hour of a sitting for questions to ministers. (b) The minimum members (one-tenth) needed to hold a sitting. (c) A motion moved in the Lok Sabha, backed by 50 members, to show that it has no confidence in the Council of Ministers; if passed the ministry must resign.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mention any two exclusive powers of the Lok Sabha and two powers exclusive to the Rajya Sabha.",
+      "Lok Sabha: money bills can be introduced only in it; it alone can pass a vote of no confidence against the Council of Ministers. Rajya Sabha: it can empower Parliament by a two-thirds resolution to make laws on a state-list subject in the national interest; it can recommend the creation of new All India Services.",
+      [
+        "ICSE 2024"
+      ]
+    ]
+  ],
+  "la": [
+    [
+      "When can the term of the Lok Sabha be extended? Mention any three powers of the Lok Sabha which show its superiority over the Rajya Sabha.",
+      "The term can be extended by Parliament, one year at a time, while a National Emergency is in operation (not beyond six months after it ends).\nSuperior powers: (1) Money bills can originate only in the Lok Sabha; the Rajya Sabha can only recommend changes within 14 days. (2) The Council of Ministers is responsible only to the Lok Sabha. (3) In a joint sitting the Lok Sabha prevails because of its larger numbers (also: it decides whether a bill is a money bill).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Describe the election, term and functions of the Speaker of the Lok Sabha.",
+      "The Speaker is elected by the members of the Lok Sabha from among themselves, usually after the general election, and holds office for the term of the House. Functions: presides over the sittings and maintains order; decides whether a bill is a money bill; has a casting vote in case of a tie; decides on disqualification of members under the anti-defection law; allows motions and questions; and adjourns the House for lack of quorum or discipline.",
+      null
+    ]
+  ]
+}

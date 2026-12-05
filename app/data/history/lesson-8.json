@@ -1,0 +1,159 @@
+{
+  "subject": "history",
+  "lesson": 8,
+  "title": "Growth of Nationalism and the Indian National Congress",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The Grand Delhi Durbar of 1877 was organised by —",
+          "options": [
+            "Lord Ripon",
+            "Lord Lytton",
+            "Lord Curzon",
+            "Lord Dalhousie"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "It was held during a famine and was criticised."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The ______ aimed to introduce equality between British and Indian judges.",
+          "options": [
+            "Arms Act",
+            "Ilbert Bill",
+            "Vernacular Press Act",
+            "Rowlatt Act"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The Ilbert Bill (Lord Ripon, 1883) was opposed by the Europeans."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Who presided over the second session of the Congress?",
+          "options": [
+            "W.C. Bonnerjee",
+            "Dadabhai Naoroji",
+            "G.K. Gokhale",
+            "Tilak"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ],
+          "work": "Dadabhai Naoroji presided at Calcutta in 1886."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The Vernacular Press Act was passed in —",
+          "options": [
+            "1857",
+            "1878",
+            "1905",
+            "1919"
+          ],
+          "answer": "B",
+          "work": "Lord Lytton passed it in 1878 to curb the Indian-language press."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two repressive policies of Lord Lytton.",
+          "answer": "The Vernacular Press Act 1878 (to curb the Indian-language press), and the Arms Act 1878 (Indians needed a licence to carry arms); also the reduction of the age limit for the ICS examination.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Who presided over the second session of the Indian National Congress?",
+          "answer": "Dadabhai Naoroji (Calcutta, 1886).",
+          "years": [
+            "ICSE 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "The repressive policies of Lord Lytton became a catalyst to the growth of nationalism. Mention any three of his repressive policies.",
+          "answer": "(1) The Vernacular Press Act 1878 gagged the Indian-language newspapers. (2) The Arms Act 1878 imposed a discrimination against Indians in carrying arms. (3) The upper age limit for the ICS examination was reduced from 21 to 19 years; the Delhi Durbar of 1877 was held during a famine.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three ways in which the Press promoted nationalism.",
+          "answer": "(1) It spread the ideas of freedom, liberty and democracy. (2) It exposed the exploitation and unjust policies of the British. (3) It created political awareness and linked leaders and the masses in different regions, e.g. Kesari, The Hindu, Amrita Bazar Patrika.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Mention any three objectives of the Congress at the time of its foundation.",
+          "answer": "(1) To promote friendly relations among the nationalist workers from all over India. (2) To develop and consolidate the feeling of national unity. (3) To form public opinion on political and social problems and present demands to the government.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Mention any three economic causes of the growth of nationalism. Name two precursors of the Indian National Congress.",
+          "answer": "The drain of wealth to England, the decline of Indian handicrafts and heavy taxation, and the exploitation of peasants. The railways, post and telegraph also united the country. Precursors: the East India Association (Dadabhai Naoroji, London, 1866) and the Indian Association (Surendranath Banerjee, 1876)."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Discuss the contribution of the socio-religious reformers and the Press to the growth of nationalism in India.",
+          "answer": "Reformers: Raja Rammohan Roy campaigned against sati, founded the Brahmo Samaj and encouraged Western education and the press. Jyotiba Phule fought caste injustice and promoted education for women and the lower classes. Swami Dayanand's Arya Samaj fostered self-respect. They removed social evils, created a sense of pride in the Indian heritage and unity.\nThe Press: nationalist newspapers such as the Hindu, Amrita Bazar Patrika, Kesari and the Bengalee exposed British exploitation and spread ideas of liberty, thus creating national consciousness."
+        }
+      ]
+    }
+  ]
+}

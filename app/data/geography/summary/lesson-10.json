@@ -1,0 +1,87 @@
+{
+  "subject": "geography",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: Manufacturing Industries — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Classification"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "By ownership: public, private, joint and cooperative sector. By raw materials: agro-based (cotton textiles, sugar, jute, silk), forest-based (paper), mineral-based (iron and steel, cement), marine-based. Factors for location: raw materials, power, labour, capital, markets, transport and government policy."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Major industries"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Iron and steel: TISCO at Jamshedpur is the oldest, getting coal from Jharia and iron ore from Noamundi; others at Bhilai, Rourkela, Bokaro, Durgapur and Visakhapatnam. Visakhapatnam steel plant, in the public sector, has a port, so it can bring raw materials and export products easily. A mini-steel plant uses scrap and saves coal. Cotton textiles: widely distributed, as cotton is a pure raw material (does not lose weight), it is found in many places, and there is a large market; Mumbai (humid climate, port, cotton from the black soil), Ahmedabad (cotton near the plant) and Kolkata (port, labour, market). Sugar: seasonal, sugarcane loses sucrose if not crushed in time; moving south owing to high-sugar-content cane and cooperative mills. Silk (sericulture): Karnataka leads; silk loses market to synthetic fibres. Electronics: grows fast, as demand is high and it provides employment."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Sugar by-products"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Bagasse (paper, board, fuel), molasses (alcohol, shoe polish, carbon paper) and press-mud."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Petrochemicals"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The petrochemical industry makes plastics, synthetic fibres, rubber, detergents and fertilisers from petroleum and natural gas, and is concentrated near refineries (Mumbai, Gujarat, Haldia). The demand is high because the products are cheap and versatile."
+        ]
+      ]
+    }
+  ]
+}

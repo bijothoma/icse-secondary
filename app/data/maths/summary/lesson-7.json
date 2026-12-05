@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: Remainder and Factor Theorems — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Remainder theorem"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If a polynomial f(x) is divided by (x − a), the remainder is f(a). If it is divided by (ax − b), the remainder is f(b/a). The remainder is a constant, so f(x) = (x − a) q(x) + f(a)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Factor theorem"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "(x − a) is a factor of f(x) if and only if f(a) = 0. To factorise a cubic completely: (1) try x = ±1, ±2, ±3, … (factors of the constant term) until f(a) = 0; (2) divide f(x) by (x − a) by long division or synthetic division to get a quadratic; (3) factorise the quadratic."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Typical problems"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Find k when (x − a) is a factor: put x = a and set f(a) = 0.\n• Find k when the remainder is given: put x = a and set f(a) = the remainder.\n• Two conditions (two factors, or two remainders) give two equations in the unknown constants.\n• 'What must be added/subtracted so that f(x) is divisible by (x − a)?': the number to subtract is f(a), so the number to add is −f(a)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Show the substitution step clearly, and after division write f(x) = (x − a)(quadratic) before factorising completely. Always verify one root by substitution."
+        ]
+      ]
+    }
+  ]
+}

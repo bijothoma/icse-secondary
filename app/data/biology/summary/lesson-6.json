@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: Chemical Coordination in Plants — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Plant hormones (phytohormones)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Auxins (promote cell elongation, apical dominance, root formation, prevent fruit drop; cause phototropic and geotropic bending), gibberellins (stem elongation, seed germination, seedless and elongated fruits such as grapes), cytokinins (cell division, delay ageing, promote bud growth), abscisic acid (stress hormone: closes stomata, causes dormancy, leaf fall) and ethylene (a gaseous hormone: ripening of fruits, leaf fall). Parthenocarpy is the formation of seedless fruit without fertilisation (use of auxin or gibberellin)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tropic movements"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A tropism is a directional growth movement of a plant part in response to a stimulus: positive if towards the stimulus, negative if away from it. Phototropism (light): shoots positively, roots negatively phototropic. Geotropism (gravity): roots positively, shoots negatively geotropic. Hydrotropism (water): roots are positively hydrotropic. Chemotropism (chemicals): pollen tube growing towards the ovule. Thigmotropism (touch): tendrils of pea and cucumber twine round a support. In a germinating seed kept horizontally, the root bends down (geotropism) and the shoot upwards. When both light and gravity act, the response to gravity is usually stronger in the root. Auxin accumulates on the shaded side of a shoot, making that side grow faster so that the shoot bends toward light."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Nastic movements"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Non-directional responses such as the folding of leaves of Mimosa on touch (seismonasty) are not tropisms, because the direction of the response is not decided by the direction of the stimulus."
+        ]
+      ]
+    }
+  ]
+}

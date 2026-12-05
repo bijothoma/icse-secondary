@@ -1,0 +1,105 @@
+{
+  "subject": "physics",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Work, Energy and Power — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Work"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Work done by a force = force × displacement in the direction of the force: W = F s cos θ, where θ is the angle between the force and the displacement. Work is zero when θ = 90°, positive for 0° ≤ θ < 90° (maximum at 0°) and negative for 90° < θ ≤ 180°. SI unit: joule (J); 1 J = 10⁷ erg; 1 kgf m = 9.8 J."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Energy"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Energy is the capacity to do work (SI unit joule). Kinetic energy: K = ½mv². Gravitational potential energy: U = mgh. Law of conservation of energy: energy can neither be created nor destroyed, only changed from one form to another. In a frictionless motion the total mechanical energy (K + U) is constant. Examples: burning candle: chemical → heat + light; electric iron: electrical → heat; fan or washing machine: electrical → mechanical; photosynthesis: light → chemical; bell: kinetic → sound."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Power"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Power is the rate of doing work: P = W/t = F v. SI unit: watt (1 W = 1 J/s); 1 kW = 1000 W; 1 horse power = 746 W; 1 kW h = 3.6 × 10⁶ J (the commercial unit of energy)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• If speed doubles, K.E. becomes four times (K ∝ v²).\n• Work done by the centripetal force on a body in circular motion is zero.\n• Power while lifting at constant velocity: P = m g v.\n• Convert km/h to m/s by multiplying by 5/18 and kgf to N by multiplying by 10 (or 9.8)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Energy transformations and sources"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In a hydroelectric plant potential energy of water → kinetic energy → electrical energy; in a thermal plant chemical energy → heat → electrical; a microphone changes sound to electrical energy; a solar cell changes light to electrical energy. Energy sources are conventional (coal, petroleum, water) and non-conventional (solar, wind)."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: Electromagnetism — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Magnetic effect of current"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A current-carrying conductor produces a magnetic field around it (Oersted). The field strength increases with the current and with the number of turns of a coil. A solenoid behaves like a bar magnet; wound on soft iron it becomes an electromagnet, which is strong, temporary and its strength and polarity can be controlled (increase current, turns, or use a soft iron core; reversing the current reverses the poles). Permanent magnets (steel) keep their magnetism."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Force on a conductor and the d.c. motor"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A current-carrying conductor in a magnetic field experiences a force; its direction is given by Fleming's left-hand rule (forefinger = field, middle finger = current, thumb = force). A d.c. motor changes electrical energy into mechanical energy: parts are the armature coil, field magnets and the split-ring commutator with brushes. Its speed can be increased by increasing the current, the number of turns of the coil, or the strength of the magnet."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Electromagnetic induction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A changing magnetic flux through a coil induces an e.m.f. (Faraday). The direction of the induced current opposes the change causing it (Lenz's law); Fleming's right-hand rule gives the direction for a moving conductor. Greater speed, stronger magnet and more turns give a larger induced e.m.f. A magnet falling through a ring induces a current in one direction while approaching and in the opposite direction while leaving."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "a.c. generator and transformer"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An a.c. generator (dynamo) turns mechanical energy into electrical energy; parts: armature coil, strong field magnet, slip rings and brushes (brushes keep electrical contact with the rotating coil). India's a.c. frequency is 50 Hz. A transformer changes the voltage of a.c. using mutual induction: E_s/E_p = N_s/N_p; step-up if N_s > N_p (turns ratio > 1). It does not work on d.c. In a step-up transformer the primary coil (carrying more current) is made of thicker wire."
+        ]
+      ]
+    }
+  ]
+}

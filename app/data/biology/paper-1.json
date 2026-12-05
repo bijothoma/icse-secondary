@@ -1,0 +1,387 @@
+{
+  "subject": "biology",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Biology",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Duplicated chromosomes are joined at a point termed —",
+          "options": [
+            "centrosome",
+            "centromere",
+            "centriole",
+            "chromatid"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The two sister chromatids of a duplicated chromosome are held together at the centromere.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Four friends P, Q, R and S gave examples of genetic disorders. P: colour blindness and malaria. Q: albinism and cholera. R: haemophilia and colour blindness. S: haemophilia and albinism. Who gave the correct examples?",
+          "options": [
+            "P and Q",
+            "R and S",
+            "P and R",
+            "Q and S"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ],
+          "work": "Haemophilia, colour blindness and albinism are genetic disorders; malaria and cholera are infectious diseases. Only R and S named two genetic disorders.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Varun's mother added plenty of salt to the mango pickle. This is to — (A) enhance the colour; (B) inhibit the growth of microorganisms; (C) increase the nutritional value; (D) create a hypertonic solution.",
+          "options": [
+            "A and C",
+            "B and C",
+            "C and D",
+            "B and D"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Salt makes the surrounding medium hypertonic, so microbes lose water by exosmosis and cannot grow (B and D).",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Assertion (A): A thick cuticle reduces transpiration by acting as a barrier. Reason (R): Desert plants have large, thin leaves for transpiration.",
+          "options": [
+            "A is true and R is false",
+            "A is false and R is true",
+            "both true and R explains A",
+            "both true but R does not explain A"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A thick cuticle is waxy and waterproof, so (A) is true. Desert plants have small, thick or spiny leaves to reduce water loss, so (R) is false.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The optimum temperature for photosynthesis is —",
+          "options": [
+            "10–15°C",
+            "60–65°C",
+            "40–45°C",
+            "25–35°C"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The enzymes of photosynthesis work best at 25–35°C; at higher temperatures they are denatured.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Sunil matched tropic movements with the stimulus: P. thigmotropism – touch; Q. geotropism – water; R. chemotropism – chemicals; S. phototropism – gravity. The correct pairs are —",
+          "options": [
+            "P and R",
+            "Q and S",
+            "R and S",
+            "P and S"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Thigmotropism is a response to touch and chemotropism a response to chemicals. Geotropism is to gravity and phototropism to light.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "During ventricular systole the atrioventricular valves (P) and the semilunar valves (Q) —",
+          "options": [
+            "P close and Q open",
+            "P close and Q close",
+            "P open and Q close",
+            "P open and Q open"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "When the ventricles contract the pressure closes the AV valves (preventing backflow into the atria) and opens the semilunar valves so blood enters the aorta and pulmonary artery.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "A person suffering from kidney failure has proteins in the urine. This condition is called —",
+          "options": [
+            "haematuria",
+            "glycosuria",
+            "albuminuria",
+            "anaemia"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Presence of albumin (protein) in urine is albuminuria (damage of the glomerular filter). Blood: haematuria; sugar: glycosuria.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Bharat woke up late and missed his school bus. This situation stimulated the nerves of the sympathetic system, which resulted in —",
+          "options": [
+            "constriction of coronary arteries",
+            "muscle relaxation",
+            "decrease in respiration rate",
+            "bronchodilation"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The sympathetic system prepares the body for emergency: heart rate and breathing rate rise and the bronchi dilate.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "The alpha cells of the pancreas secrete —",
+          "options": [
+            "glycogen",
+            "glucose",
+            "glucagon",
+            "insulin"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Alpha cells secrete glucagon (raises blood sugar); beta cells secrete insulin.",
+          "note": "Chapter 10."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the organelle that forms the aster during cell division. What is the point of attachment of two chromatids of a chromosome called?",
+          "answer": "The centrosome (centrioles) forms the asters in animal cells.\nThe two chromatids are attached at the centromere.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2025"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention the two pairs of nitrogenous bases that pair with each other by hydrogen bonds in a DNA strand.",
+          "answer": "Adenine pairs with thymine (A=T, two hydrogen bonds) and guanine pairs with cytosine (G≡C, three hydrogen bonds).",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2023"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What is active transport? Give its significance in plants.",
+          "answer": "Active transport is the movement of ions or molecules across a membrane from a region of lower to higher concentration (against the concentration gradient) using energy from respiration.\nIt allows the root hairs to absorb mineral ions from the dilute soil solution.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2017"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Two well-watered, identical plants were placed in brightly lit rooms, one at 15°C and the other at 38°C. The plant in the warmer room showed wilting by the end of the day. (a) Which phenomenon resulted in the wilting? (b) Mention the factor tested.",
+          "answer": "(a) Transpiration (excess loss of water vapour from the leaves).\n(b) Temperature: a higher temperature increases the rate of transpiration.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Write the overall chemical equation for photosynthesis.",
+          "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in the presence of sunlight and chlorophyll).\n(More precisely, 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O.)",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2023",
+            "ICSE 2018",
+            "ICSE 2017"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Name the tropic movement wherein the tendrils of a pea plant twine around a support.",
+          "answer": "Thigmotropism (haptotropism): response to touch (contact).",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Name the main nitrogenous waste formed in the body. Which organ produces urea?",
+          "answer": "Urea.\nThe liver (by deamination of amino acids).",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2017"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Mohit, a 30-year-old man leading a sedentary life, showed high blood sugar during a routine health check-up despite normal body weight. Name (a) the hormonal disorder, (b) the hormone responsible, (c) the organ that secretes it, (d) one symptom, (e) one change in lifestyle to lower the blood sugar.",
+          "answer": "(a) Diabetes mellitus.\n(b) Insulin (deficiency).\n(c) The pancreas (beta cells of the islets of Langerhans).\n(d) Frequent urination, excessive thirst, or sugar in the urine.\n(e) Regular exercise / reduced sugar and a controlled diet.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Name the evolutionary process by which new species arise from existing ones.",
+          "answer": "Speciation.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 13."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Give the term for the type of waste generated in hospitals and pathological laboratories. What are biomedical wastes? Give an example.",
+          "answer": "Biomedical (biomedical/bio-hazardous) waste.\nIt is the waste produced during the diagnosis, treatment or immunisation of humans or animals, e.g. used syringes, bandages, face masks.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ],
+          "note": "Chapter 14."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Draw a neat, labelled diagram of an animal cell showing metaphase with four chromosomes. State what happens in this stage. [4]\n(b) Which is the resting but metabolically active stage of the cell cycle? Mention the number of autosomes and allosomes in a human body cell. [3]\n(c) Differentiate between karyokinesis and cytokinesis. [3]",
+          "answer": "(a) Diagram: a round cell without a cell wall; a spindle with two poles carrying centrioles and asters; four chromosomes (each with two chromatids joined at the centromere) lined up on the equatorial plate, attached to spindle fibres; no nuclear membrane or nucleolus.\nIn metaphase the chromosomes are fully condensed and arranged at the equator; the spindle fibres attach to the centromeres.\n\n(b) Interphase (the stage between two divisions, in which the cell grows and replicates its DNA).\nA human body cell has 44 autosomes and 2 allosomes (sex chromosomes).\n\n(c) Karyokinesis is the division of the nucleus (prophase to telophase), whereas cytokinesis is the division of the cytoplasm, which follows it and separates the cell into two daughter cells.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Differentiate between diffusion and osmosis, and between active and passive transport (two points each). [4]\n(b) Name the process by which root hairs absorb water from the soil. Name the unicellular outgrowths from the epidermis of roots that do this. [3]\n(c) Mention two adaptations in roots for the absorption of water from the soil. [3]",
+          "answer": "(a) Diffusion: movement of molecules from higher to lower concentration, no membrane necessary, may be of any substance. Osmosis: movement of water through a selectively permeable membrane from lower to higher solute concentration.\nActive transport: against the concentration gradient, needs energy (ATP), carried out by carrier proteins. Passive transport (diffusion, osmosis): along the gradient, no energy needed.\n\n(b) Osmosis.\nRoot hairs.\n\n(c) (1) Root hairs greatly increase the surface area for absorption.\n(2) The root hairs have thin walls and the cell sap is more concentrated (hypertonic) than the soil water, so water enters by osmosis.",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Describe the mechanism of blood clotting. Name the vitamin and the mineral necessary for it. What is the importance of clotting? [4]\n(b) The heart is enclosed by a membrane called (a) ___. The ventricles give rise to two large blood vessels called (b) ___ and ___. The flaps of the cuspid valves are kept in position by (c) ___. The (d) ___ arteries supply oxygenated blood to the walls of the heart. [3]\n(c) Name the white blood cells that (a) show phagocytosis, (b) produce antibodies. [3]",
+          "answer": "(a) When a blood vessel is injured, platelets release thromboplastin (thrombokinase). In the presence of calcium ions it converts the inactive prothrombin of the plasma into thrombin; thrombin changes the soluble fibrinogen into insoluble fibrin threads, which form a network that traps blood cells: the clot.\nVitamin K (needed for prothrombin) and calcium.\nClotting stops loss of blood and prevents entry of germs through wounds.\n\n(b) (a) pericardium.\n(b) the aorta and the pulmonary artery.\n(c) chordae tendinae (tendinous cords) attached to papillary muscles.\n(d) coronary.\n\n(c) (a) Neutrophils and monocytes.\n(b) Lymphocytes.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) Draw a labelled diagram of the human eye (section) and state the function of (a) the iris, (b) the ciliary muscles, (c) the retina, (d) the blind spot. [4]\n(b) Name the defect in the eye in which some parts of the object are in focus while other parts are blurred. [3]\n(c) Name the ear ossicle which opens into the oval window of the cochlea. Which part of the brain regulates the peristaltic movement of the alimentary canal? [3]",
+          "answer": "(a) Diagram labels: sclera, cornea, choroid, retina, iris, pupil, lens, ciliary body/muscles, suspensory ligaments, aqueous humour, vitreous humour, optic nerve, blind spot, fovea.\n(a) Iris: controls the size of the pupil and therefore the light entering the eye.\n(b) Ciliary muscles: change the curvature of the lens for focusing (accommodation).\n(c) Retina: has rods and cones; forms the image and converts light to nerve impulses.\n(d) Blind spot: where the optic nerve leaves the eye; no rods or cones, so no vision.\n\n(b) Astigmatism: the cornea (or lens) is unevenly curved; it is corrected with cylindrical lenses.\n\n(c) The stapes.\nThe medulla oblongata.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Draw a neat, labelled diagram of a mature human sperm and state the function of each part. [4]\n(b) Complete the paragraph on the human sperm: the head has a cap-like organelle called (a) ___ (lysosome/acrosome) which produces the enzyme (b) ___ (hyaluronidase/amylase) that dissolves the outer layer of the ovum. The nucleus has (c) ___ (23/46) chromosomes. The middle piece has (d) ___ (chloroplast/mitochondria). (e) ___ (semen/hymen) is a mixture of sperms and fluids from the accessory glands. [3]\n(c) Name the surgical technique for females that can be used to prevent pregnancy. [3]",
+          "answer": "(a) Diagram: head (with nucleus and a cap-like acrosome), neck, middle piece (with spirally arranged mitochondria), tail (flagellum).\nHead: carries the haploid nucleus (23 chromosomes); the acrosome contains hyaluronidase to penetrate the ovum. Middle piece: mitochondria supply energy. Tail: lashing movement that moves the sperm.\n\n(b) (a) Acrosome.\n(b) Hyaluronidase.\n(c) 23.\n(d) Mitochondria.\n(e) Semen.\n\n(c) Tubectomy: the fallopian tubes are cut and tied so that the ova cannot reach the uterus.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018",
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Describe the effects of the population explosion on the environment and on the quality of life. Suggest four measures to control it. [4]\n(b) Name the number of individuals inhabiting a unit area. [3]\n(c) Differentiate between demography and population density (definition). [3]",
+          "answer": "(a) Effects: shortage of food, water and housing; unemployment; strain on health care and education; deforestation to get land and fuel; more pollution and waste; global warming; poor quality of life.\nMeasures: education of people (especially women); raising the legal age at marriage; incentives for small families and family-planning services (contraceptives, vasectomy, tubectomy); mass media (posters, TV, street plays) to spread awareness.\n\n(b) Population density.\n\n(c) Demography is the statistical study of the size, distribution and changes of the human population. Population density is the number of individuals living per unit area (e.g. per square kilometre).",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2017"
+          ]
+        }
+      ]
+    }
+  ]
+}

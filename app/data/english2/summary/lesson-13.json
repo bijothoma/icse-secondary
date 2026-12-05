@@ -1,0 +1,87 @@
+{
+  "subject": "english2",
+  "lesson": 13,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 13: Julius Caesar, Act V — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The battle of Philippi"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Octavius and Antony confront Brutus and Cassius on the plain of Philippi and exchange insults. Before the fight, Cassius and Brutus say a farewell, in case they never meet again. Brutus's wing wins against Octavius, but Cassius's troops are beaten. Cassius, sees his friend Titinius surrounded (actually greeted by friends), thinks he is captured and orders Pindarus to kill him with the very sword that stabbed Caesar. Titinius returns, finds Cassius dead and kills himself. Brutus mourns: 'O Julius Caesar, thou art mighty yet! Thy spirit walks abroad, and turns our swords in our own proper entrails.'"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The end of Brutus"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Brutus's army is defeated. Brutus asks several friends to hold his sword for him to run on, and Strato does so. Brutus says, 'Caesar, now be still; I killed not thee with half so good a will.' Antony and Octavius arrive; Antony praises Brutus: 'This was the noblest Roman of them all', because he alone acted for the general good. Octavius takes Strato into his service and orders an honourable burial."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Themes"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Fate and free will; honour; the tragedy of a noble man; revenge and the working of Caesar's spirit."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Lucilius"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Lucilius, a friend of Brutus, pretends to be Brutus when taken by Antony's soldiers so that the real Brutus can escape. Antony admires his loyalty and keeps him as a friend."
+        ]
+      ]
+    }
+  ]
+}

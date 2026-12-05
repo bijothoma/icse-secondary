@@ -1,0 +1,191 @@
+{
+  "subject": "history",
+  "lesson": 1,
+  "title": "The Union Parliament: Lok Sabha and Rajya Sabha",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The quorum of the Lok Sabha is —",
+          "options": [
+            "one-fourth of the total members",
+            "one-tenth of the total members",
+            "one-half of the total members",
+            "one-third of the total members"
+          ],
+          "answer": "B",
+          "work": "A House cannot transact business unless one-tenth of the members are present."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "If an adjournment motion is passed in the Lok Sabha —",
+          "options": [
+            "the Lok Sabha will be dissolved",
+            "the House will discuss a matter of urgent public importance",
+            "the President ends the session",
+            "the Government will fall"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Its purpose is to draw attention to a matter of urgent public importance."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Identify the correct statements about the Lok Sabha: P – has no nominated members; Q – term can be extended during emergency; R – has two nominated members; S – can be dissolved by the Speaker.",
+          "options": [
+            "P and Q",
+            "R and S",
+            "Q and R",
+            "P and S"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Anglo-Indian seats were abolished, so there are no nominated members; its term is extended during an emergency; the President (not the Speaker) dissolves it."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The strength of the House is 550 and only 50 members are present. The Speaker adjourns the House for lack of —",
+          "options": [
+            "discipline",
+            "quorum",
+            "a motion",
+            "a Bill"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "One-tenth of 550 is 55; with 50 members there is no quorum."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "5 × 2 = 10",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Explain 'Question Hour' and 'Quorum'.",
+          "answer": "Question Hour is the first hour of a sitting, in which members put questions to ministers about the working of the government. Quorum is the minimum number of members (one-tenth of the total) that must be present for the House to transact business.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Why is the Rajya Sabha called a permanent House?",
+          "answer": "It is never dissolved. One-third of its members retire every two years and are replaced by newly elected members, so the House always exists.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Who elects the members of the Rajya Sabha? Mention one exclusive power of the Rajya Sabha.",
+          "answer": "The elected members of the state legislative assemblies elect them by the single transferable vote. It can pass a resolution (two-thirds majority) empowering Parliament to make laws on a state-list subject in the national interest.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Who is the Chairman of the Rajya Sabha? Who elects the Deputy Chairman?",
+          "answer": "The Vice-President of India is the ex-officio Chairman. The Deputy Chairman is elected by the members of the Rajya Sabha from among themselves."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "What is meant by the federal setup of India?",
+          "answer": "India has a division of powers between the Union (Centre) and the states, with a written Constitution and an independent judiciary; Parliament is the Union legislature."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Mention any three qualifications required to contest elections for the Lok Sabha.",
+          "answer": "(1) The person must be a citizen of India. (2) He/she must be at least 25 years old. (3) The person's name must be in the electoral roll, must not hold an office of profit under the government, must be of sound mind and not be an insolvent (any three).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Explain the composition of the Rajya Sabha.",
+          "answer": "It has a maximum of 250 members. 238 represent the states and Union Territories and are indirectly elected by the elected members of the state legislative assemblies; 12 are nominated by the President for their contribution to literature, science, art and social service.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Explain: (a) Question Hour (b) Quorum (c) No Confidence Motion.",
+          "answer": "(a) The first hour of a sitting for questions to ministers. (b) The minimum members (one-tenth) needed to hold a sitting. (c) A motion moved in the Lok Sabha, backed by 50 members, to show that it has no confidence in the Council of Ministers; if passed the ministry must resign.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Mention any two exclusive powers of the Lok Sabha and two powers exclusive to the Rajya Sabha.",
+          "answer": "Lok Sabha: money bills can be introduced only in it; it alone can pass a vote of no confidence against the Council of Ministers. Rajya Sabha: it can empower Parliament by a two-thirds resolution to make laws on a state-list subject in the national interest; it can recommend the creation of new All India Services.",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "When can the term of the Lok Sabha be extended? Mention any three powers of the Lok Sabha which show its superiority over the Rajya Sabha.",
+          "answer": "The term can be extended by Parliament, one year at a time, while a National Emergency is in operation (not beyond six months after it ends).\nSuperior powers: (1) Money bills can originate only in the Lok Sabha; the Rajya Sabha can only recommend changes within 14 days. (2) The Council of Ministers is responsible only to the Lok Sabha. (3) In a joint sitting the Lok Sabha prevails because of its larger numbers (also: it decides whether a bill is a money bill).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Describe the election, term and functions of the Speaker of the Lok Sabha.",
+          "answer": "The Speaker is elected by the members of the Lok Sabha from among themselves, usually after the general election, and holds office for the term of the House. Functions: presides over the sittings and maintains order; decides whether a bill is a money bill; has a casting vote in case of a tie; decides on disqualification of members under the anti-defection law; allows motions and questions; and adjourns the House for lack of quorum or discipline."
+        }
+      ]
+    }
+  ]
+}

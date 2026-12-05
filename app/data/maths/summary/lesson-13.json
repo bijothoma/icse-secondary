@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 13,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 13: Equation of a Straight Line — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Slope"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Slope (gradient) of the line through (x₁, y₁) and (x₂, y₂): m = (y₂ − y₁)/(x₂ − x₁) = tan θ, where θ is the angle the line makes with the positive x-axis. Parallel lines have equal slopes; perpendicular lines have slopes whose product is −1 (m₁m₂ = −1). The x-axis and every line parallel to it have slope 0."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Forms of the equation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Slope–intercept form: y = mx + c (c = y-intercept)\n• Point–slope form: y − y₁ = m(x − x₁)\n• Two-point form: y − y₁ = [(y₂ − y₁)/(x₂ − x₁)] (x − x₁)\n• Horizontal line: y = k (slope 0); vertical line: x = k (slope undefined); y-axis: x = 0; x-axis: y = 0\n• General form: ax + by + c = 0, slope = −a/b"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Problems"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Perpendicular to ax + by + c = 0: bx − ay + k = 0.\n• Parallel to ax + by + c = 0: ax + by + k = 0.\n• A line through the mid-point of AC and parallel to AB: find the mid-point, use the slope of AB.\n• Three points are collinear if their slopes are equal."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Convert the given equation to y = mx + c to read the slope. In 'perpendicular to AB through P' questions: find the slope of AB, take the negative reciprocal, and use y − y₁ = m(x − x₁)."
+        ]
+      ]
+    }
+  ]
+}

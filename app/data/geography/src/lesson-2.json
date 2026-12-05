@@ -1,0 +1,132 @@
+{
+  "lesson": 2,
+  "title": "Interpretation of Relief, Drainage and Settlements on a Toposheet",
+  "module": 1,
+  "summary": [
+    "## Contours and landforms",
+    "A contour is an imaginary line joining places of equal height above sea level; the vertical difference between two contours is the contour interval. Contours close together show a steep slope; far apart, a gentle slope; evenly spaced, a uniform slope. A hill: closed contours with the highest value inside. A valley: V-shaped contours pointing to higher ground. A ridge or water divide: U- or V-shaped contours pointing to lower ground. A spur: contours pointing downward from a hill. An escarpment: contours very close together on one side and wide apart on the other.",
+    "## Drainage patterns",
+    "Dendritic (tree-like, on uniform rocks), trellis (right-angled, on folded hills), radial (flow outward from a hill), parallel (on steep, uniform slopes). A perennial stream flows through the year and is a continuous blue line; seasonal streams are broken lines. A causeway is a road crossing a dry stream bed. Wells, tanks and canals are other sources of water.",
+    "## Settlements and communication",
+    "Nucleated (compact), linear (along a road or river), dispersed (scattered) settlements. Factors: water supply, level land, fertile soil, route. Roads: metalled, unmetalled, cart tracks, footpaths; railway lines (single, double, narrow gauge); airports. Land use and land cover: cultivated land, orchards, scrub, forest, built-up area."
+  ],
+  "mcq": [
+    [
+      "Contours that are very close together show —",
+      [
+        "a gentle slope",
+        "a steep slope",
+        "a plain",
+        "a valley"
+      ],
+      "B",
+      null,
+      {
+        "work": "Closely spaced contours mean the height changes rapidly."
+      }
+    ],
+    [
+      "A V-shaped contour pattern pointing towards higher ground shows —",
+      [
+        "a ridge",
+        "a spur",
+        "a valley",
+        "a hill"
+      ],
+      "C",
+      null,
+      {
+        "work": "A valley has V-shaped contours pointing up the slope."
+      }
+    ],
+    [
+      "Settlement along a road is —",
+      [
+        "nucleated",
+        "linear",
+        "dispersed",
+        "star-shaped"
+      ],
+      "B",
+      null,
+      {
+        "work": "A linear settlement is built along a road, canal or river."
+      }
+    ],
+    [
+      "Tree-like drainage pattern is called —",
+      [
+        "trellis",
+        "dendritic",
+        "radial",
+        "parallel"
+      ],
+      "B",
+      null,
+      {
+        "work": "Dendritic drainage looks like the branches of a tree."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "What is a contour and a contour interval?",
+      "A contour is a line joining places of equal height above sea level; the contour interval is the vertical height difference between two successive contours.",
+      null
+    ],
+    [
+      "How can you tell a steep slope from a gentle slope on the map?",
+      "Contours that are closely spaced show a steep slope and widely spaced contours show a gentle slope.",
+      null
+    ],
+    [
+      "Name the drainage pattern in which streams spread out from a central hill. Give an example of where it forms.",
+      "Radial drainage, formed around a conical hill or a dome.",
+      null
+    ],
+    [
+      "Why are causeways found in the area shown on a toposheet with seasonal streams?",
+      "Seasonal streams are dry for most of the year, so roads cross them through a causeway (a low submerged bridge) instead of an expensive bridge; water flows over it only after rain.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "What can you say about a perennial water source in a dry area?",
+      "It may be fed by groundwater or by a river from the hills, or by a spring, so water is available throughout the year, e.g. a tank or a large river.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Mention two reasons for very few settlements in a part of the map.",
+      "The area may be hilly, rocky or forested with steep slopes, or may lack a water supply and good land for cultivation.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "What does the symbol '.3r' (a number with a dot) mean on a toposheet?",
+      "It is a spot height or well: the dot shows the exact place and the figure the height (or depth of well) in metres.",
+      null
+    ],
+    [
+      "How are roads and railway lines shown on a toposheet?",
+      "Metalled roads are shown by double red/black lines, unmetalled roads by dashed lines, cart tracks and footpaths by thin lines; railway lines by a black line with cross marks (single or double line for the type of gauge).",
+      null
+    ],
+    [
+      "What is the relative height between two points of 840 m and 515 m? How is land use shown on a toposheet?",
+      "Relative height = 840 − 515 = 325 m. Land use and land cover are shown by colour tints and symbols, e.g. cultivated land, scrub, orchards, forest and the built-up area.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Describe how contours show: (a) a hill (b) a valley (c) a ridge.",
+      "(a) Closed concentric contours with the highest value in the centre. (b) V-shaped contours with the point of V towards the higher ground. (c) V- or U-shaped contours pointing towards lower ground, with a higher value inside the bend.",
+      null
+    ]
+  ],
+  "la": []
+}

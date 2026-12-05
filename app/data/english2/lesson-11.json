@@ -1,0 +1,203 @@
+{
+  "subject": "english2",
+  "lesson": 11,
+  "title": "Julius Caesar, Act III",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "8 × 1 = 8",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Caesar's last words were —",
+          "options": [
+            "'Et tu, Brute?'",
+            "'Long live Rome'",
+            "'Beware the ides'",
+            "'Save me, Antony'"
+          ],
+          "answer": "A",
+          "work": "He says 'Et tu, Brute? Then fall, Caesar.'"
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Who struck the first blow at Caesar?",
+          "options": [
+            "Brutus",
+            "Cassius",
+            "Casca",
+            "Cinna"
+          ],
+          "answer": "C",
+          "work": "Casca stabbed him first."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Antony turned the crowd by repeatedly saying —",
+          "options": [
+            "'Rome is great'",
+            "'Brutus is an honourable man'",
+            "'Caesar was a god'",
+            "'Burn their houses'"
+          ],
+          "answer": "B",
+          "work": "The repeated phrase becomes ironic."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Cinna the poet is killed because —",
+          "options": [
+            "he is a conspirator",
+            "he shares a name with a conspirator",
+            "he insulted the crowd",
+            "he helped Antony"
+          ],
+          "answer": "B",
+          "work": "The mob mistakes him for Cinna the conspirator."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "What does Antony describe as 'thou bleeding piece of earth'?",
+          "options": [
+            "Caesar's robe stained with his blood",
+            "The blood-soaked spot on which Caesar lies",
+            "The bloodied pedestal on which Caesar fell",
+            "Caesar's lifeless body covered in blood"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Antony addresses the dead Caesar's body."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "When Brutus says 'ambition's debt is paid', he means that ____.",
+          "options": [
+            "Caesar's greed for power resulted in his death",
+            "Caesar had left seventy-five drachmas for every citizen",
+            "Mark Antony would be permitted to speak at the funeral",
+            "The conspirators would be punished"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Caesar paid for his ambition with his life."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Which of the following does Antony NOT say about Caesar in his funeral speech?",
+          "options": [
+            "Caesar was ambitious and wanted to be crowned king",
+            "Caesar had compassion for the poor and cried when they cried",
+            "Caesar was valiant in battle and had brought riches to the Roman treasury",
+            "Caesar had left seventy-five drachmas to every Roman citizen"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Antony argues that Caesar was NOT ambitious."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Which phrase best describes Antony's mood when he says 'O mighty Caesar! dost thou lie so low?'",
+          "options": [
+            "frustration and rage",
+            "grief and sorrow",
+            "hate and anger",
+            "remorse and regret"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "He mourns over the dead Caesar."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Why does Caesar refuse Metellus Cimber's petition?",
+          "answer": "He says he is 'constant as the northern star' and will not change his decision; flattery and petitions do not move him."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What did Antony prophesy over Caesar's body?",
+          "answer": "That civil war would come, and that Italy would be filled with blood, 'Cry havoc, and let slip the dogs of war.'"
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What was in Caesar's will, as read by Antony?",
+          "answer": "He left seventy-five drachmas to every Roman citizen and his private gardens and orchards to the people."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What warnings does Caesar ignore at the start of Act III and what request does Metellus Cimber make?",
+          "answer": "He ignores the soothsayer ('The ides of March are come' - 'Ay, Caesar; but not gone') and Artemidorus's letter. Metellus Cimber kneels and petitions for the recall of his banished brother Publius; Caesar refuses."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Compare the speeches of Brutus and Antony in the Forum.",
+          "answer": "Brutus speaks in prose, with logic and honour ('I loved Rome more') and appeals to reason. Antony speaks in verse, with emotion and irony, displays Caesar's mantle and wounds, and uses the will to move the mob. Brutus is sincere but trusts the people; Antony is cunning and wins them over."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What mistakes does Brutus make in Act III?",
+          "answer": "He spares Antony, allows him to speak at the funeral without safeguards and speaks first, giving Antony the last word. These mistakes lead to the fall of the conspirators."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Antony: 'Friends, Romans, countrymen' (Act 3, Sc 2). (i) What does he say he is there for, and what for not? What is he actually there for? (ii) What three conditions had Brutus laid down? (iii) List three arguments he uses to prove Caesar was not ambitious. (iv) Why does he repeat 'Brutus is an honourable man'?",
+          "answer": "(i) He says he comes to bury Caesar, not to praise him; in fact he comes to rouse the people against the conspirators.\n(ii) He must not blame the conspirators; he must say he speaks by their permission; he must speak after Brutus from the same pulpit.\n(iii) Caesar brought many captives home whose ransoms filled the treasury; he wept when the poor cried; he thrice refused the crown at the Lupercal feast (also: the will).\n(iv) The repetition turns the praise into irony and makes the citizens doubt Brutus.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(Act 3, Sc 1: 'Pardon me, Julius! Here wast thou bay'd, brave hart') (i) Why does Antony say 'Pardon me, Julius!'? (ii) Where was Caesar 'bay'd'? Explain. (iii) Name two of the 'hunters'. Why are they 'sign'd' and 'crimson'd'? (iv) What does Cassius ask next and how does Antony respond? (v) What request does Antony make to Brutus later and who warns Brutus?",
+          "answer": "(i) He asks Caesar's pardon for shaking the bloody hands of his murderers.\n(ii) At the Capitol; Caesar was hunted down like a stag surrounded by hounds.\n(iii) Brutus and Cassius (or Casca); they are marked with his blood on their hands.\n(iv) Cassius asks whether Antony will be a friend or not; Antony says he was moved by their reasons and wants to hear why Caesar was dangerous.\n(v) He asks to speak at Caesar's funeral; Cassius warns Brutus that Antony may stir up the people, which shows Cassius is shrewd and farsighted.",
+          "years": [
+            "ICSE 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "lesson": 9,
+  "title": "The Nervous System and Sense Organs",
+  "module": 5,
+  "summary": [
+    "## Neuron and impulse",
+    "The neuron (nerve cell) has a cyton (cell body with nucleus), dendrites (receive impulses) and an axon (carries the impulse away; may be covered by a myelin sheath). A synapse is the junction between two neurons; the impulse crosses the synaptic cleft with the help of a neurotransmitter (acetylcholine). Types: sensory (afferent), motor (efferent) and mixed nerves (contain both).",
+    "## Central, peripheral and autonomic",
+    "Brain (in the cranium, covered by meninges: dura mater (outermost), arachnoid, pia mater (innermost)): cerebrum (largest; thinking, memory, voluntary action; folds are gyri and sulci), cerebellum (balance and coordination of voluntary muscles), medulla oblongata (involuntary actions: breathing, heartbeat, peristalsis), pons varolii (links the two halves of the cerebellum), thalamus and hypothalamus. Spinal cord in the vertebral column; 12 pairs of cranial nerves and 31 pairs of spinal nerves. Autonomic system: sympathetic (emergency: accelerates heartbeat, dilates pupils, bronchodilation, raises blood pressure) and parasympathetic (opposite, restores calm: constricts pupil, slows heart, increases peristalsis). Reflex action: a quick, automatic response to a stimulus controlled by the spinal cord; reflex arc: receptor → sensory neuron → spinal cord → motor neuron → effector. Conditioned reflexes are learned; natural reflexes (sneezing) are inborn.",
+    "## The eye",
+    "Sclera (outer white layer; forms the transparent cornea in front), choroid (middle, pigmented, nourishes the eye), retina (inner; rods for dim light with rhodopsin, cones for colour with iodopsin; blind spot has none), iris, pupil, lens, ciliary body (extension of the choroid; ciliary muscles change the lens shape, accommodation), aqueous humour (between cornea and lens), vitreous humour (between lens and retina). Defects: myopia (concave lens), hypermetropia (convex lens), astigmatism, cataract (opaque lens), presbyopia.",
+    "## The ear",
+    "Outer ear: pinna and auditory canal; middle ear: tympanum (ear drum), ear ossicles malleus, incus, stapes (the stapes opens into the oval window) and the Eustachian tube (equalises pressure); inner ear: cochlea (hearing), semicircular canals (dynamic equilibrium) and utriculus and sacculus (static equilibrium)."
+  ],
+  "mcq": [
+    [
+      "Bharat woke up late and missed his school bus. This situation stimulated the nerves of the sympathetic system, which resulted in —",
+      [
+        "constriction of coronary arteries",
+        "muscle relaxation",
+        "decrease in respiration rate",
+        "bronchodilation"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The sympathetic system prepares the body for emergency: heart rate and breathing rate rise and the bronchi dilate."
+      }
+    ],
+    [
+      "Owls are nocturnal animals and can see well at night. This is due to —",
+      [
+        "cones and rhodopsin",
+        "rods and iodopsin",
+        "rods and rhodopsin",
+        "cones and iodopsin"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Rods contain the pigment rhodopsin (visual purple) and are sensitive to dim light; cones contain iodopsin and give colour vision in bright light."
+      }
+    ],
+    [
+      "The ear ossicle that transports sound vibrations to the inner ear is —",
+      [
+        "stapes",
+        "malleus",
+        "incus",
+        "cochlea"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The stapes, the innermost ossicle, rests against the oval window and passes the vibrations to the cochlea."
+      }
+    ],
+    [
+      "Adjusting the focal length of the eye lens to view objects at different distances is done by —",
+      [
+        "cornea",
+        "iris",
+        "ciliary muscles",
+        "sclera"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Ciliary muscles change the thickness (curvature) of the lens: accommodation."
+      }
+    ],
+    [
+      "Stimulation of the nerves of the sympathetic nervous system —",
+      [
+        "accelerates the heartbeat",
+        "constricts the pupil of the eyes",
+        "increases peristalsis",
+        "retards the heartbeat"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The sympathetic system accelerates the heartbeat and dilates the pupil; the parasympathetic does the opposite."
+      }
+    ],
+    [
+      "The vitreous humour is present between —",
+      [
+        "cornea and iris",
+        "lens and retina",
+        "iris and lens",
+        "cornea and lens"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The vitreous humour fills the large chamber behind the lens, between the lens and the retina."
+      }
+    ],
+    [
+      "The number of pairs of spinal nerves in a human being is —",
+      [
+        "31 pairs",
+        "10 pairs",
+        "21 pairs",
+        "30 pairs"
+      ],
+      "A",
+      [
+        "ICSE 2018"
+      ],
+      {
+        "work": "There are 12 pairs of cranial nerves and 31 pairs of spinal nerves."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Name the defect in the eye in which some parts of the object are in focus while other parts are blurred.",
+      "Astigmatism: the cornea (or lens) is unevenly curved; it is corrected with cylindrical lenses.",
+      [
+        "ICSE 2026",
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Name the ear ossicle which opens into the oval window of the cochlea. Which part of the brain regulates the peristaltic movement of the alimentary canal?",
+      "The stapes.\nThe medulla oblongata.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mohan plays basketball. (a) Which part of the brain helps him concentrate on putting the ball into the basket? (b) Name the sense organ that helps to gauge the distance between the ball and the basket. (c) Name the part of the brain that coordinates all the voluntary muscles of his body.",
+      "(a) The cerebrum (the thinking and voluntary action centre).\n(b) The eye (binocular vision gives depth perception).\n(c) The cerebellum.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Which parts of the ear are responsible for (a) static equilibrium, (b) dynamic equilibrium?",
+      "(a) Utriculus and sacculus.\n(b) The semicircular canals.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Distinguish between the semicircular canals and the utriculus on the basis of their function. What are the two functions of the cerebellum?",
+      "The semicircular canals sense rotational movements of the head (dynamic equilibrium); the utriculus senses the position of the head at rest (static equilibrium).\nThe cerebellum maintains posture and body balance, and coordinates voluntary muscular movements.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is a reflex action? Differentiate between a natural reflex and a conditioned reflex.",
+      "A reflex action is a quick, automatic, involuntary response to a stimulus controlled by the spinal cord.\nNatural reflexes (sneezing, knee jerk) are inborn; conditioned reflexes (salivation on seeing food, riding a cycle) are acquired by training.",
+      [
+        "ICSE 2023",
+        "ICSE 2018",
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Name the kind of lens required to correct myopia. Which part of the cerebrum forms gyri and sulci?",
+      "A concave (diverging) lens.\nGyri and sulci are the folds of the cerebrum.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Name the part of the brain that carries impulses from one hemisphere of the cerebellum to the other. Where is the ciliary body located?",
+      "The pons varolii.\nThe ciliary body is an extension of the choroid, at the junction of the choroid and the iris.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Which layer of the eyeball provides nourishment to the eye? Which layer forms the transparent cornea? Name the outermost meninx.",
+      "The choroid (rich in blood vessels).\nThe sclera.\nThe dura mater.",
+      [
+        "ICSE 2019",
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Describe the structure of a neuron and explain how an impulse crosses a synapse.",
+      "A neuron has a cyton (cell body with nucleus), dendrites that receive impulses, and an axon that carries the impulse away.\nAt the synapse the impulse is carried across the synaptic cleft by a chemical, the neurotransmitter acetylcholine.",
+      null
+    ],
+    [
+      "Where is the brain located and by what is it covered? Name its three main parts.",
+      "The brain lies in the cranium and is covered by three membranes, the meninges, with cerebrospinal fluid. Its parts are the cerebrum, cerebellum and medulla oblongata.",
+      null
+    ],
+    [
+      "Where is the spinal cord located? Name the layers of the eye. What are the corrections for myopia and hypermetropia?",
+      "The spinal cord lies in the vertebral column. The eye has the sclera (outer white layer), the choroid and the retina.\nMyopia is corrected by a concave lens and hypermetropia by a convex lens.",
+      null
+    ],
+    [
+      "Name the parts of the middle ear and the function of the Eustachian tube.",
+      "The tympanum (ear drum) and the ear ossicles malleus, incus and stapes (which opens into the oval window). The Eustachian tube equalises the pressure on both sides of the ear drum.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Draw a labelled diagram of the human eye (section) and state the function of (a) the iris, (b) the ciliary muscles, (c) the retina, (d) the blind spot.",
+      "Diagram labels: sclera, cornea, choroid, retina, iris, pupil, lens, ciliary body/muscles, suspensory ligaments, aqueous humour, vitreous humour, optic nerve, blind spot, fovea.\n(a) Iris: controls the size of the pupil and therefore the light entering the eye.\n(b) Ciliary muscles: change the curvature of the lens for focusing (accommodation).\n(c) Retina: has rods and cones; forms the image and converts light to nerve impulses.\n(d) Blind spot: where the optic nerve leaves the eye; no rods or cones, so no vision."
+    ],
+    [
+      "Describe a reflex arc with an example and a diagram description. State what the sympathetic and parasympathetic systems do on the heart and pupil.",
+      "Example: touching a hot object. Receptor in the skin → sensory (afferent) neuron → dorsal root → spinal cord (grey matter; the relay neuron) → ventral root → motor (efferent) neuron → effector (muscle), so the hand is withdrawn before the brain feels the pain.\nSympathetic: increases heart rate and dilates the pupil (emergency). Parasympathetic: slows the heart and constricts the pupil (calm state)."
+    ]
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "subject": "history",
+  "lesson": 9,
+  "title": "The First Phase of the National Movement (1885–1907)",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Identify the odd one out among Assertive Nationalist leaders:",
+          "options": [
+            "Bipin Chandra Pal",
+            "Lala Lajpat Rai",
+            "Dadabhai Naoroji",
+            "Bal Gangadhar Tilak"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Dadabhai Naoroji was an Early (Moderate) Nationalist."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Tina follows the methods of the Early Nationalists to get a damaged road repaired. She is MOST LIKELY to —",
+          "options": [
+            "organise a violent protest",
+            "write a petition to the authorities",
+            "boycott school",
+            "refuse to pay taxes"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Early Nationalists used petitions and constitutional methods."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which action are the Early Nationalists NOT likely to adopt?",
+          "options": [
+            "Writing letters to newspapers",
+            "Holding placards peacefully",
+            "Forcibly preventing workers sent by the government",
+            "Planting saplings"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "They avoided force and agitation."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The theory of the 'Drain of Wealth' was put forward by —",
+          "options": [
+            "Tilak",
+            "Dadabhai Naoroji",
+            "Gokhale",
+            "Lajpat Rai"
+          ],
+          "answer": "B",
+          "work": "Dadabhai Naoroji explained it in 'Poverty and Un-British Rule in India'."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Imagine you are an Early Nationalist leader. Mention any two methods you would follow to fight against the British.",
+          "answer": "I would submit petitions and memoranda to the government and send delegations to England; I would hold public meetings and use the press to educate public opinion (peaceful, constitutional methods).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name three Early Nationalists. Mention two means by which they spread their ideas.",
+          "answer": "Dadabhai Naoroji, Surendranath Banerjee and Gopal Krishna Gokhale (also W.C. Bonnerjee). They spread ideas through the press, public lectures and meetings, and delegations to Britain."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "3 × 3 = 9",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Name any three objectives of the Early Nationalists.",
+          "answer": "(1) The expansion and reform of the legislative councils. (2) The Indianisation of the services by holding simultaneous ICS examinations in India. (3) Reduction in military expenditure and land revenue; protection of civil rights."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention the contributions of Dadabhai Naoroji and G.K. Gokhale to the national movement.",
+          "answer": "Dadabhai Naoroji: gave the theory of the economic drain, was the first Indian in the House of Commons and president of the Congress three times. G.K. Gokhale: a leading moderate in the Imperial Council; founded the Servants of India Society (1905) for service and mentored Gandhi."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "State two methods of the Early Nationalists and two reasons why they were criticised.",
+          "answer": "Methods: petitions and prayers; public meetings, delegations. They were criticised because their methods brought few results and the movement was confined to the educated middle class; their faith in British justice was misplaced."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Explain the aims and methods of the Early Nationalists. Why is their role important?",
+          "answer": "Aims: reform of the councils, Indianisation of services, economic reforms, civil rights. Methods: 'prayer and protest', petitions, meetings, deputations, the press. Importance: they made the Indians aware of British exploitation (drain theory), spread political education, created a national platform in the Congress and prepared the ground for the later phases of the struggle."
+        }
+      ]
+    }
+  ]
+}

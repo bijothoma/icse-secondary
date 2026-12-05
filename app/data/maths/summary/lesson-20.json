@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 20,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 20: Heights and Distances — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Angles of elevation and depression"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The angle of elevation is the angle between the horizontal and the line of sight to an object above the observer's eye. The angle of depression is the angle between the horizontal and the line of sight to an object below. The angle of depression from a point equals the angle of elevation to that point from below (alternate angles)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Method"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. Draw a neat figure; mark the right-angled triangle(s), the known lengths and the angles.\n2. Choose the ratio that links the known and the unknown side: tan θ = opposite/adjacent (height/distance), sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse.\n3. For two observations, write two equations (using the same height or the same base) and solve.\n4. Use the tables for tan 31°, 33°, 38°, 52° and so on; round as the question says."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Useful values"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "tan 30° = 1/√3 = 0.577, tan 45° = 1, tan 60° = √3 = 1.732; cot 30° = 1.732, cot 60° = 0.577.\nIf a tower of height h is seen at angles α and β from two points on opposite sides, the distance between them = h(cot α + cot β); on the same side it is h(cot α − cot β)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Do not forget to add or subtract the height of the observer if one is given. Give the answer to the accuracy asked (nearest metre / 2 significant figures)."
+        ]
+      ]
+    }
+  ]
+}

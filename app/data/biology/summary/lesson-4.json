@@ -1,0 +1,87 @@
+{
+  "subject": "biology",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Transpiration — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Transpiration"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Transpiration is the loss of water in the form of vapour from the aerial parts of a plant, mostly through the stomata (stomatal transpiration, about 90%), also through the cuticle (cuticular transpiration) and lenticels in bark (lenticular transpiration). Guttation is the loss of liquid water through hydathodes (at leaf margins or tips), seen at night or early morning when transpiration is low, as in grass and strawberry leaves."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Stomata and guard cells"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A stoma is a pore surrounded by two kidney-shaped guard cells containing chloroplasts. When the guard cells are turgid (K⁺ ions enter, water follows by osmosis) the stoma opens; when they lose water the stoma closes. Abscisic acid causes stomatal closure in drought."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Factors affecting transpiration"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Increased by light, higher temperature, low humidity, wind and a large number of stomata; decreased by high humidity, still air, darkness and less water in the soil. Adaptations to reduce transpiration: thick cuticle, sunken stomata, leaves reduced to spines or rolled up in the sun, few stomata, hairy leaves, shedding of leaves."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Significance and experiments"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Advantages: cooling, pulling water and minerals up the plant (transpiration pull), supplying water for photosynthesis. Disadvantage: excess loss causes wilting. Experiments: cobalt chloride paper turns from blue to pink (more water) to demonstrate unequal transpiration in the two surfaces of a dicot leaf (the lower surface has more stomata); Ganong's potometer measures the rate of water uptake (not exactly the rate of transpiration, because water is also used in photosynthesis and the apparatus is leak-prone); a plant covered with a polythene bag shows droplets of water vapour."
+        ]
+      ]
+    }
+  ]
+}

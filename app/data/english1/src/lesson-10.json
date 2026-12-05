@@ -1,0 +1,229 @@
+{
+  "lesson": 10,
+  "title": "Transformation and Synthesis of Sentences",
+  "module": 2,
+  "summary": [
+    "## Aim",
+    "Rewrite a sentence in the form asked without changing its meaning. Typical forms: using 'too...to', 'so...that', 'enough', 'as soon as', 'no sooner...than', 'unless', 'despite/in spite of', 'not only...but also', 'if' clauses, participles, infinitives, and changing degrees of comparison.",
+    "## Patterns",
+    "too...to = so...that ... not: He is too tired to walk - He is so tired that he cannot walk. Unless = if...not: Unless you hurry, you will be late - If you do not hurry, you will be late. No sooner had he...than: No sooner had he arrived than it rained. Not only...but also: He is not only clever but also hardworking. Despite + noun/gerund: Despite the rain, we played. Degree: Gold is more precious than silver - Silver is less precious than gold - Silver is not as precious as gold.",
+    "## Synthesis",
+    "Join two simple sentences into one compound (and, but, or), complex (who, which, because, although, when) or simple (participle, infinitive, preposition) sentence.",
+    "## Question tags",
+    "A question tag is a short question added to a statement: a positive statement takes a negative tag and a negative statement a positive tag, with the same auxiliary (She is late, isn't she? He doesn't know, does he?). 'Let's' takes 'shall we?' and an imperative takes 'will you?'."
+  ],
+  "mcq": [
+    [
+      "'No sooner had I left than it rained' - the meaning is —",
+      [
+        "it rained before I left",
+        "it rained as soon as I left",
+        "it did not rain",
+        "I left after the rain"
+      ],
+      "B",
+      null,
+      {
+        "work": "No sooner...than = immediately after."
+      }
+    ],
+    [
+      "'Unless you work hard, you will fail' means —",
+      [
+        "If you work hard, you will fail",
+        "If you do not work hard, you will fail",
+        "You will work and fail",
+        "You must fail"
+      ],
+      "B",
+      null,
+      {
+        "work": "unless = if...not"
+      }
+    ],
+    [
+      "'He is too weak to walk' means —",
+      [
+        "He is so weak that he cannot walk",
+        "He is weak and walks",
+        "He walks because he is weak",
+        "He is strong enough to walk"
+      ],
+      "A",
+      null,
+      {
+        "work": "too...to expresses a negative result."
+      }
+    ],
+    [
+      "Join with 'although': He was ill. He came to school.",
+      [
+        "Although he was ill, he came to school.",
+        "He was ill although came school.",
+        "Although he ill, he came.",
+        "He came to school because ill."
+      ],
+      "A",
+      null,
+      {
+        "work": "'Although' links contrasting clauses."
+      }
+    ],
+    [
+      "Rewrite: Rashmi was too late to hear the first speech. (Use: so ... that)",
+      [
+        "Rashmi was so late for the first speech.",
+        "Rashmi was so late that she could hear the first speech.",
+        "Rashmi is so late that she cannot hear the first speech.",
+        "Rashmi was so late that she could not hear the first speech."
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "too ... to expresses a negative result."
+      }
+    ],
+    [
+      "Unless she practises every day, she will not be able to meet her goal. (Begin with: If ...)",
+      [
+        "If she practises every day, she will be able to meet her goal.",
+        "If she practises every day, she will not be able to meet her goal.",
+        "If she does not practise every day, her goal will be met.",
+        "If she practises every day, her goal will not be met."
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "unless = if not."
+      }
+    ],
+    [
+      "Rewrite: This is the most beautiful painting in the exhibition. (Begin: No other ...)",
+      [
+        "No other painting is as beautiful as this exhibition.",
+        "No other painting in this exhibition is beautiful.",
+        "No other painting is beautiful as this painting in the exhibition.",
+        "No other painting in the exhibition is as beautiful as this one."
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Superlative to positive degree."
+      }
+    ],
+    [
+      "Join: The apples are so cheap that they cannot be good. (Use: 'too')",
+      [
+        "The apples are too cheap and good.",
+        "The apples are too cheap as well as good.",
+        "The apples are too good to be cheap.",
+        "The apples are too cheap to be good."
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "so ... that ... cannot = too ... to."
+      }
+    ],
+    [
+      "Join the sentences without 'and, but, so': The disciple was wise. The teacher did not trust him.",
+      [
+        "Although the disciple was wise yet the teacher trusted him.",
+        "Although the disciple was not wise the teacher trusted him.",
+        "Although the disciple is wise, the teacher trusted him.",
+        "Although the disciple was wise, the teacher did not trust him."
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Although expresses contrast without changing the meaning."
+      }
+    ],
+    [
+      "Join: He has failed many times. Still, he hopes to succeed.",
+      [
+        "He succeeds after he failed many times.",
+        "Despite of failing, he hopes to succeed.",
+        "In spite of many failures, he hopes to succeed.",
+        "He failed many times even though he hopes to succeed."
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "In spite of + noun."
+      }
+    ],
+    [
+      "Join: Ravi is not a technician. Ravi is not a musician.",
+      [
+        "Ravi is both a technician also a musician.",
+        "Ravi is neither a technician nor a musician.",
+        "Besides not being a technician, Ravi is a musician.",
+        "Ravi is not a musician but a technician."
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "neither ... nor."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Rewrite using 'too...to': She is so shy that she cannot speak in public.",
+      "She is too shy to speak in public.",
+      null
+    ],
+    [
+      "Rewrite with 'despite': Although it was raining, we went out.",
+      "Despite the rain, we went out.",
+      null
+    ],
+    [
+      "Change the degree: Mount Everest is the highest peak in the world.",
+      "No other peak in the world is as high as Mount Everest. / Mount Everest is higher than any other peak in the world.",
+      null
+    ],
+    [
+      "Express in three ways: Gold is more precious than silver.",
+      "Silver is less precious than gold. / Silver is not as precious as gold. / Gold is the most precious of the two metals.",
+      null
+    ],
+    [
+      "Add question tags: (a) You can swim. (b) They have not come. (c) Let's go. (d) Open the door.",
+      "(a) can't you? (b) have they? (c) shall we? (d) will you?",
+      null
+    ],
+    [
+      "Combine using 'not only ... but also' and with a participle: (a) He is a poet. He is a painter. (b) She finished her work. She went home.",
+      "(a) He is not only a poet but also a painter. (b) Having finished her work, she went home.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Combine into one sentence: (a) She opened the door. She saw a stranger. (b) He worked hard. He passed. (c) The boy is tall. He cannot reach the shelf.",
+      "(a) Opening the door, she saw a stranger. (b) He worked hard and passed. (c) The boy is not tall enough to reach the shelf.",
+      null
+    ],
+    [
+      "Rewrite as directed: (a) As soon as she saw the snake, she screamed (No sooner...). (b) He is rich but unhappy (Although...).",
+      "(a) No sooner had she seen the snake than she screamed. (b) Although he is rich, he is unhappy.",
+      null
+    ]
+  ]
+}

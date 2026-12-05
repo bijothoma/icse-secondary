@@ -1,0 +1,185 @@
+{
+  "subject": "english2",
+  "lesson": 12,
+  "title": "Julius Caesar, Act IV",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "8 × 1 = 8",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The three men who formed the Triumvirate were —",
+          "options": [
+            "Brutus, Cassius, Casca",
+            "Antony, Octavius, Lepidus",
+            "Caesar, Pompey, Crassus",
+            "Antony, Cassius, Octavius"
+          ],
+          "answer": "B",
+          "work": "Antony, Octavius and Lepidus."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Brutus accuses Cassius of having —",
+          "options": [
+            "an itching palm",
+            "a cunning mind",
+            "a weak heart",
+            "a poor army"
+          ],
+          "answer": "A",
+          "work": "He accuses him of accepting bribes."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Portia, Brutus's wife, died by —",
+          "options": [
+            "poison",
+            "stabbing herself",
+            "swallowing fire",
+            "drowning"
+          ],
+          "answer": "C",
+          "work": "She swallowed hot coals."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Caesar's ghost says he will meet Brutus at —",
+          "options": [
+            "Rome",
+            "Sardis",
+            "Philippi",
+            "Capitol"
+          ],
+          "answer": "C",
+          "work": "'Thou shalt see me at Philippi.'"
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "When Antony says 'He must be taught, and train'd, and bid go forth: a barren-spirited fellow;' he refers to ____.",
+          "options": [
+            "Octavius",
+            "Lucilius",
+            "Lucius",
+            "Lepidus"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Antony thinks Lepidus fit only to be used as an errand-runner."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Antony says, 'These many then shall die; their names are prick'd.' These words reveal that he is ____.",
+          "options": [
+            "ruthless",
+            "anxious",
+            "frustrated",
+            "angry"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "He coolly marks men for death."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Brutus says to Cassius, 'Away, slight man!' His tone is best described as ____.",
+          "options": [
+            "disappointed",
+            "argumentative",
+            "vengeful",
+            "dismissive"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "He scornfully dismisses Cassius."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "What mood does Cassius show when he says: 'Come, Antony, and young Octavius, come, / Revenge yourselves alone on Cassius'?",
+          "options": [
+            "anxious",
+            "regretful",
+            "fearful",
+            "frustrated"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "He is hurt and exasperated after the quarrel with Brutus."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What is the proscription list?",
+          "answer": "A list of persons marked for death by the Triumvirate to remove enemies; it included relatives of the three men."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Why does Antony want to get rid of Lepidus's share of power?",
+          "answer": "He thinks Lepidus is of little worth, 'a barren-spirited fellow', and only useful as an errand-runner."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What does the quarrel between Brutus and Cassius reveal about each?",
+          "answer": "Brutus is stern and idealistic about honesty; Cassius is emotional, practical and loves Brutus; the quarrel ends in reconciliation."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "In the quarrel scene, what does Brutus say about money, and why do the two generals disagree about going to Philippi?",
+          "answer": "Brutus says he can raise no money by 'vile trash' and would rather 'coin his heart'. Cassius wants to wait for the enemy; Brutus insists on meeting them at once because the tide in men's affairs, 'taken at the flood', leads to fortune."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Discuss the quarrel scene between Brutus and Cassius.",
+          "answer": "Brutus accuses Cassius of corruption and of refusing gold for his legions. Cassius is stung and says he is older and a better soldier. They shout, but Brutus's grief at Portia's death and Cassius's love for him end it in reconciliation. The scene shows the strain of the conspiracy."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What is the significance of Caesar's ghost?",
+          "answer": "It shows that Caesar's spirit is stronger than his body, reminds Brutus of guilt and predicts his defeat at Philippi. It also deepens the theme of fate."
+        }
+      ]
+    }
+  ]
+}

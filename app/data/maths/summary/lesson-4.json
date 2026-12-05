@@ -1,0 +1,105 @@
+{
+  "subject": "maths",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Linear Inequations — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Solving"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A linear inequation in one variable is solved like an equation, with these differences:\n• Multiplying or dividing both sides by a negative number reverses the inequality sign.\n• Adding or subtracting the same number on both sides keeps the sign.\n• The answer is a set of values (the solution set), drawn on a number line."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Replacement set"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The solution depends on the replacement set: N = {1, 2, 3, …}; W = {0, 1, 2, …}; Z = {…, −2, −1, 0, 1, 2, …}; R = all real numbers. For N, W or Z the solution set is a list of numbers (dots on the number line); for R it is an interval (a thick line)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Number line"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "On the number line: a hollow circle ○ at a number means that number is not included (< or >); a filled circle ● means it is included (≤ or ≥)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Combined inequations"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "a < x ≤ b is solved as two inequations at once. Solve each part separately, then take the values that satisfy both (their intersection). For −5(x − 9) ≥ 17 − 9x > x + 2, solve (i) −5(x − 9) ≥ 17 − 9x and (ii) 17 − 9x > x + 2 and combine."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Word problems"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Form the inequation from the words: 'at least' means ≥, 'at most' means ≤, 'more than' means >, 'less than' means <. Solve it and select the numbers asked for (greatest, smallest) from the replacement set N, W, Z or R."
+        ]
+      ]
+    }
+  ]
+}

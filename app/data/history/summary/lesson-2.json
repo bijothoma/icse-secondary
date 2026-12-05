@@ -1,0 +1,69 @@
+{
+  "subject": "history",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Powers of Parliament and Control over the Executive — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Powers of Parliament"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Legislative: makes laws on the Union List and the Concurrent List; on the State List in special circumstances. Financial: passes the annual Budget, controls taxation and expenditure; money bills originate in the Lok Sabha. Judicial: impeaches the President, removes judges of the Supreme Court and High Courts and can punish for breach of its privileges. Electoral: elects the President and Vice-President; elects its own presiding officers. Constitutional: amends the Constitution under Article 368 (a two-thirds majority of members present and voting, and half the states for federal matters)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Parliament can legislate on State List subjects when"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "(1) the Rajya Sabha passes a resolution by a two-thirds majority that it is necessary in the national interest; (2) a National Emergency is proclaimed; (3) two or more states request Parliament to do so; (4) to implement treaties or international agreements; (5) when President's Rule is imposed in a state."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Control over the Executive"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The Council of Ministers is collectively responsible to the Lok Sabha. Parliament controls the executive through: Question Hour and supplementary questions, Zero Hour, adjournment motions, calling attention notices, resolutions and debates, no-confidence motion, cut motions on the budget, committees such as the Public Accounts Committee, and approval of ordinances."
+        ]
+      ]
+    }
+  ]
+}

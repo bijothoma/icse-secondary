@@ -1,0 +1,153 @@
+{
+  "subject": "english2",
+  "lesson": 8,
+  "title": "The Girl Who Can (Ama Ata Aidoo)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The story is set in —",
+          "options": [
+            "India",
+            "Ghana",
+            "England",
+            "America"
+          ],
+          "answer": "B",
+          "work": "Ama Ata Aidoo is a Ghanaian writer and the story is set in Ghana."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Nana is the girl's —",
+          "options": [
+            "mother",
+            "grandmother",
+            "teacher",
+            "sister"
+          ],
+          "answer": "B",
+          "work": "Nana means grandmother."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Nana is unhappy about the girl's —",
+          "options": [
+            "clothes",
+            "thin legs",
+            "marks",
+            "speech"
+          ],
+          "answer": "B",
+          "work": "She worries about her skinny legs."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The main theme of the story is —",
+          "options": [
+            "self-belief and overcoming prejudice",
+            "love of money",
+            "fear of the dark",
+            "the power of kings"
+          ],
+          "answer": "A",
+          "work": "The girl proves that appearance does not decide worth."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Where was Adjoa born?",
+          "options": [
+            "Nigeria",
+            "Ghana",
+            "Ethiopia",
+            "Kenya"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Ama Ata Aidoo's story is set in Ghana."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "'Nana has many voices. There is a special one she uses to shut everyone up.' What do these lines tell us about Nana?",
+          "options": [
+            "She is a loud, rude woman.",
+            "She has a strong, powerful voice.",
+            "She can speak many languages.",
+            "She dominates the household."
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "She commands the household and silences others."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Why was the girl ashamed of her legs?",
+          "answer": "Nana and others called them too thin and spoke as if they made her unsuitable; she felt inferior."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What change takes place in Nana by the end?",
+          "answer": "Nana, who first criticised the girl, finally accepts and admires her ability and shows pride."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What kind of narration does the author use?",
+          "answer": "First-person narration through the girl, in simple, honest language, which helps us feel her hurt and later her confidence."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What does the narrator's success in the race teach Nana and the reader?",
+          "answer": "Her success as a runner changes Nana's traditional view of her legs; it shows that people should not be judged by appearance and that self-belief and effort matter."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Discuss the theme of the story 'The Girl Who Can'.",
+          "answer": "It shows that people should not be judged by their looks. The girl, laughed at for her thin legs, gains self-belief through her efforts and wins respect. The story also contrasts traditional prejudice and modern confidence."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Comment on the relationship between the girl and her grandmother.",
+          "answer": "At first there is tension: Nana's remarks hurt the girl. But Nana loves her, and when the girl succeeds, Nana changes her mind. Their relationship shows that older people can learn and that love can overcome prejudice."
+        }
+      ]
+    }
+  ]
+}

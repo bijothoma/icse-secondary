@@ -1,0 +1,105 @@
+{
+  "subject": "biology",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Photosynthesis — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Photosynthesis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Photosynthesis is the process by which green plants make carbohydrate (glucose) from carbon dioxide and water using light energy absorbed by chlorophyll: 6CO₂ + 12H₂O → (light, chlorophyll) → C₆H₁₂O₆ + 6O₂ + 6H₂O (simplified: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). It is the starting point of all food chains and the source of the oxygen in air. Raw materials: CO₂ (through stomata), water (from the soil through xylem). The chloroplast has grana (stacks of thylakoids, the site of the light reaction) and stroma (the dark reaction)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The two stages"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Light reaction (in grana): chlorophyll traps light, water is split (photolysis) giving O₂, and ATP and NADPH (reduced NADP) are formed; the formation of ATP from ADP using light is photophosphorylation. Dark reaction (in stroma): CO₂ is fixed and reduced to glucose using ATP and NADPH (it does not need light directly). NADP stands for nicotinamide adenine dinucleotide phosphate."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Factors"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Light intensity, CO₂ concentration, temperature (optimum 25–35°C), water and chlorophyll. Experiments: (1) destarch the plant by keeping it in the dark for 24 to 48 hours; (2) chlorophyll is necessary: variegated leaf (Coleus, croton, Tradescantia) — the green part turns blue-black with iodine, the white part brown; (3) CO₂ is necessary: a leaf kept in a flask of KOH (which absorbs CO₂) remains brown; (4) light is necessary: a leaf partly covered with black paper; (5) O₂ is released: an inverted funnel over a pond plant (Hydrilla) in water, with a test-tube collecting gas that rekindles a glowing splint."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Starch test"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Boil the leaf in water (to kill the cells and stop enzyme action), then in methylated spirit (to remove chlorophyll), dip it in warm water to soften it, spread it in a petri dish and add iodine solution: blue-black shows starch; brown shows no starch."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Chemosynthesis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Some bacteria (e.g. nitrifying and sulphur bacteria) make food without sunlight by oxidising inorganic substances such as ammonia, nitrites or hydrogen sulphide, and using the energy released to make carbohydrates; this is chemosynthesis."
+        ]
+      ]
+    }
+  ]
+}

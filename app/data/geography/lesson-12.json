@@ -1,0 +1,217 @@
+{
+  "subject": "geography",
+  "lesson": 12,
+  "title": "Waste Management",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Waste segregation means —",
+          "options": [
+            "burning waste",
+            "separating waste into types",
+            "burying waste",
+            "dumping waste at sea"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Biodegradable and non-biodegradable waste are separated."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The most harmful waste is —",
+          "options": [
+            "Plastic",
+            "Radioactive waste",
+            "Paper",
+            "Food waste"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It remains dangerous for a very long time."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Composting converts organic waste into —",
+          "options": [
+            "plastic",
+            "manure",
+            "ash only",
+            "metal"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A useful fertiliser."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The 3Rs stand for —",
+          "options": [
+            "Reduce, Reuse, Recycle",
+            "Read, Write, Recite",
+            "Reject, Remove, Repeat",
+            "Reduce, Repair, Remove"
+          ],
+          "answer": "A",
+          "work": "A strategy to manage waste."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What impact does waste accumulation have on our environment?",
+          "answer": "It pollutes air, water and soil, causes diseases, creates foul smell and breeds pests and harms wildlife.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A picture shows waste going into separate bins. (a) Name the practice. (b) State two benefits.",
+          "answer": "(a) Segregation of waste. (b) It makes recycling easier and reduces the amount going to landfills; it makes the disposal safer.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "(a) Give a reason for a substantial rise of e-waste in India. (b) What is dumping?",
+          "answer": "(a) The rapid growth in the use of electronic goods and their short life. (b) Throwing waste on open land or in landfills without treating it.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "With reference to a picture of recycling, name the method and one way to implement it at home.",
+          "answer": "Recycling (or reduce/reuse). At home, use old newspapers and glass jars again and give plastic bottles for recycling.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Explain how waste accumulation can be harmful. (Any two points)",
+          "answer": "It spoils the air and water by pollution, and spreads diseases like cholera and dengue because of germs and mosquitoes.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Why should waste management be practised in every school?",
+          "answer": "To keep the school clean and healthy, to teach students to reduce, reuse and recycle and to save resources.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Mention one advantage and one disadvantage of dumping of waste.",
+          "answer": "Advantage: it is cheap and easy. Disadvantage: it pollutes the soil and groundwater and gives out bad smell.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Define waste. Name the types of waste by source.",
+          "answer": "Waste is any unwanted material discarded after use. Types by source: household, industrial, agricultural, hospital (biomedical) and electronic waste."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "6 × 3 = 18",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Suggest three pieces of advice for a sister to help a cleaner, healthier environment.",
+          "answer": "(1) Segregate waste at home into biodegradable and non-biodegradable. (2) Reduce the use of plastic, carry a cloth bag and reuse things. (3) Compost kitchen waste and recycle paper, glass and metal.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Give a reason: (a) Waste should be segregated before disposal. (b) Dumping could be harmful. (c) Radioactive waste is the most harmful waste.",
+          "answer": "(a) It helps in recycling and safe treatment. (b) It pollutes the soil and the groundwater and spreads diseases. (c) It gives out harmful radiation for thousands of years and can cause cancer.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Explain how waste generated in: (a) households (b) industry (c) agriculture may be made useful. (One example each)",
+          "answer": "(a) Kitchen waste can be made into compost. (b) Fly ash from thermal plants can be used in bricks and cement. (c) Crop residues and cattle dung can be used to produce biogas.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) Two uses of composting. (b) Why are landfills set up far away from the city?",
+          "answer": "(a) It gives manure and reduces the volume of waste. (b) To avoid bad smell, pests and disease, and pollution of the groundwater near homes.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) How is segregation of waste helpful? (b) One way to reuse waste. (c) One benefit of composting.",
+          "answer": "(a) Different wastes can be treated separately, making recycling easier. (b) Reuse old bottles or bags. (c) It produces good manure.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) How is recycling helpful? Give an example. (b) One government initiative to manage waste.",
+          "answer": "(a) It saves resources and energy and reduces waste, e.g. making new paper from old paper. (b) Swachh Bharat Abhiyan / Solid Waste Management Rules.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

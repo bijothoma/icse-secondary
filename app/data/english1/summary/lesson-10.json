@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: Transformation and Synthesis of Sentences — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Aim"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Rewrite a sentence in the form asked without changing its meaning. Typical forms: using 'too...to', 'so...that', 'enough', 'as soon as', 'no sooner...than', 'unless', 'despite/in spite of', 'not only...but also', 'if' clauses, participles, infinitives, and changing degrees of comparison."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Patterns"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "too...to = so...that ... not: He is too tired to walk - He is so tired that he cannot walk. Unless = if...not: Unless you hurry, you will be late - If you do not hurry, you will be late. No sooner had he...than: No sooner had he arrived than it rained. Not only...but also: He is not only clever but also hardworking. Despite + noun/gerund: Despite the rain, we played. Degree: Gold is more precious than silver - Silver is less precious than gold - Silver is not as precious as gold."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Join two simple sentences into one compound (and, but, or), complex (who, which, because, although, when) or simple (participle, infinitive, preposition) sentence."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Question tags"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A question tag is a short question added to a statement: a positive statement takes a negative tag and a negative statement a positive tag, with the same auxiliary (She is late, isn't she? He doesn't know, does he?). 'Let's' takes 'shall we?' and an imperative takes 'will you?'."
+        ]
+      ]
+    }
+  ]
+}

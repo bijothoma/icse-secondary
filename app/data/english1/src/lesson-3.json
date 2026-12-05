@@ -1,0 +1,163 @@
+{
+  "lesson": 3,
+  "title": "Notice and Email Writing",
+  "module": 1,
+  "summary": [
+    "## Notice",
+    "A notice is a short formal announcement in about 50 words. Format: name of the organisation/school at the top, the word NOTICE, a heading, date, the message (what, when, where, who may attend, whom to contact), name and designation of the writer. Do not use 'I' and do not write a long paragraph; use passive or impersonal style.",
+    "## Email",
+    "An email has: To, Cc (optional), Subject, salutation, body (short paragraphs), closing, sender's name. The subject must be specific. A formal email follows the same politeness as a formal letter; an informal email may be friendlier. About 150 words.",
+    "## Marks",
+    "Content (all points covered), format (all parts present), language (accurate and brief).",
+    "## Invitation emails",
+    "An invitation email states the occasion, date, time, venue, the role of the invited person (chief guest, judge, speaker) and a polite request to confirm; it ends with 'Yours sincerely' and the sender's designation."
+  ],
+  "mcq": [
+    [
+      "A notice is usually written in about —",
+      [
+        "50 words",
+        "250 words",
+        "400 words",
+        "1000 words"
+      ],
+      "A",
+      null,
+      {
+        "work": "Notices are brief."
+      }
+    ],
+    [
+      "Which is NOT part of a notice?",
+      [
+        "heading",
+        "date",
+        "salutation 'Dear Sir'",
+        "name and designation of issuer"
+      ],
+      "C",
+      null,
+      {
+        "work": "A notice has no salutation."
+      }
+    ],
+    [
+      "The subject line of an email should be —",
+      [
+        "empty",
+        "specific and short",
+        "a full paragraph",
+        "the sender's name"
+      ],
+      "B",
+      null,
+      {
+        "work": "It tells the reader the purpose at a glance."
+      }
+    ],
+    [
+      "'Cc' in an email means —",
+      [
+        "carbon copy sent to others",
+        "compose carefully",
+        "close contact",
+        "confidential"
+      ],
+      "A",
+      null,
+      {
+        "work": "Cc sends a copy to additional recipients."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "What details must a notice about an event contain?",
+      "Event, date, time, venue, who may take part, last date to register, contact person, name and designation of the issuer.",
+      null
+    ],
+    [
+      "Write a heading for a notice about a blood donation camp.",
+      "Blood Donation Camp",
+      null
+    ],
+    [
+      "Write a suitable subject for an email applying for leave for two days.",
+      "Application for two days' leave (5-6 May)",
+      null
+    ],
+    [
+      "What style should a notice use? Say how a formal email is like a formal letter and what the examiner looks for.",
+      "A notice is brief and impersonal (passive voice), with no 'I'. A formal email is as polite as a formal letter. Marks are for content (all points), format (all parts) and language (accurate, brief).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "As Secretary of the Eco Club, write a notice for your school notice board announcing a tree-plantation drive on 5 June.",
+      "ST. MARY'S SCHOOL, DELHI\nNOTICE\n20 May 20XX\nTREE PLANTATION DRIVE\nThe Eco Club will organise a tree-plantation drive on 5 June (World Environment Day) at 8 a.m. in the school garden. Interested students of Classes 8-10 should give their names to Mr. Rao by 1 June. Bring gloves and a water bottle.\nRohit Sen\nSecretary, Eco Club",
+      null
+    ],
+    [
+      "Write an email to your teacher asking for the notes of a lesson you missed because of illness.",
+      "To: teacher@school.edu\nSubject: Request for notes - Chapter 5\nDear Ma'am,\nI was absent from 3 to 6 May owing to fever and could not attend the lessons on Chapter 5. I request you to allow me to copy the notes or share them, and I shall submit the exercises by Monday. Thank you.\nYours sincerely,\nRiya Mehta, Class X-B",
+      null
+    ],
+    [
+      "Your school is organising an Inter House Non-Flame Cooking Competition. Write a notice informing the students.",
+      "Notice: school name; NOTICE; date; heading; details: date, time, venue, rules (no fire, ingredients, team of 3), last date for names, contact teacher; name and designation of issuer.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Write an email to a famous chef inviting him/her to judge the cooking event.",
+      "To/Subject (Invitation to judge Inter House Non-Flame Cooking Competition); salutation; introduce the school and event, date, time, venue; request; thanks.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Your school is hosting an Inter School Story Writing Competition. Write a notice informing the students.",
+      "Notice with heading, date, time, venue, themes, word limit, registration deadline, contact.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Write an email to a famous person inviting him/her to be the judge on the occasion.",
+      "Formal email: subject, salutation, details of the competition, why the person is chosen, request for confirmation.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Your school is hosting an Inter School Dance Competition. Write a notice for the notice board.",
+      "Notice: heading, date, venue, categories, registration, contact; issuer's name.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Write an email to the Principal of a neighbouring school requesting him/her to send their dance teacher to judge the competition.",
+      "Formal email: subject, request, date and time, reason (expertise), thanks.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Write a notice informing Classes IX and X about the remedial classes to be held after school and asking them to register.",
+      "Notice: heading 'Remedial Classes', subjects, timings, venue, last date to register, name of the coordinator.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Write an email to the Principal of a neighbouring school inviting their pupils to attend the remedial classes. Give all details.",
+      "Formal email: subject, class details (subjects, timing, venue), how to register, thanks.",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ]
+}

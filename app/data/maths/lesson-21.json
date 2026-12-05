@@ -1,0 +1,194 @@
+{
+  "subject": "maths",
+  "lesson": 21,
+  "title": "Statistics",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The mode of the data 1, 6, 9, 8, 9, 1, 7, 8, 9 is —",
+          "options": [
+            "1",
+            "8",
+            "9",
+            "7"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Frequencies: 1 → 2, 6 → 1, 7 → 1, 8 → 2, 9 → 3.\n9 occurs most often, so the mode is 9."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The median of the observations 27, 31, 46, 52, x, x + 4, 71, 79, 85, 90 (in ascending order) is 64. The value of x is —",
+          "options": [
+            "60",
+            "61",
+            "62",
+            "66"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "There are 10 observations; the median is the mean of the 5th and 6th: (x + x + 4)/2 = 64.\n2x + 4 = 128, so x = 62."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which of the following cannot be determined graphically for a grouped frequency distribution?",
+          "options": [
+            "Median",
+            "Mode",
+            "Quartiles",
+            "Mean"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The median and quartiles are read from an ogive and the mode from a histogram. The mean is calculated, not read from a graph."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The mean of 5 numbers is 12. If one number 8 is removed, the mean of the remaining numbers is —",
+          "options": [
+            "13",
+            "12",
+            "10",
+            "14"
+          ],
+          "answer": "A",
+          "work": "Sum = 60. After removing 8: sum = 52 for 4 numbers, so mean = 13."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The class mark of the class 40–50 is —",
+          "options": [
+            "45",
+            "40",
+            "50",
+            "10"
+          ],
+          "answer": "A",
+          "work": "(40 + 50)/2 = 45."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "6 × 3 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Find the mean of the following frequency distribution using the step-deviation method. Take the assumed mean = 28. Class interval: 0–8, 8–16, 16–24, 24–32, 32–40, 40–48; frequency: 10, 20, 14, 16, 18, 22.",
+          "answer": "Class marks x: 4, 12, 20, 28, 36, 44; h = 8.\nt = (x − 28)/8: −3, −2, −1, 0, 1, 2.\nft: −30, −40, −14, 0, 18, 44; Σft = −22; Σf = 100.\nMean = A + h × Σft/Σf = 28 + 8 × (−22/100) = 28 − 1.76 = 26.24.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "For the frequency distribution x: 10, 11, 12, 13, 14, 15, 16 and f: 3, 2, 2, 6, 3, 5, 3, find (a) the mean, to the nearest whole number, (b) the median.",
+          "answer": "Σf = 24; Σfx = 30 + 22 + 24 + 78 + 42 + 75 + 48 = 319.\n(a) Mean = 319/24 = 13.29 ≈ 13.\n(b) Cumulative frequencies: 3, 5, 7, 13, … The 12th and 13th items both lie at x = 13, so the median = 13.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Draw a histogram for the following distribution of marks of 164 students and hence find the mode: 30–40: 26; 40–50: 54; 50–60: 10; 60–70: 40; 70–80: 34. (2 cm = 10 marks, 2 cm = 10 students.)",
+          "answer": "The tallest bar is 40–50 (54 students), so that is the modal class.\nBy the formula: mode = 40 + (54 − 26)/(2 × 54 − 26 − 10) × 10 = 40 + 28/72 × 10 = 40 + 3.89 = 43.9 (approx.).\nOn the histogram, the diagonals drawn from the tops of the neighbouring bars meet at a point whose x-coordinate is about 44; this is the mode.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The mean of the following numbers is 68: 45, 52, 60, x, 69, 70, 26, 81, 94. Find x and hence estimate the median.",
+          "answer": "Sum of the 8 known numbers = 45 + 52 + 60 + 69 + 70 + 26 + 81 + 94 = 497.\nTotal = 9 × 68 = 612, so x = 612 − 497 = 115.\nIn order: 26, 45, 52, 60, 69, 70, 81, 94, 115. The median is the 5th value = 69.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "If the mean of the following distribution is 24, find the value of a. Marks: 0–10, 10–20, 20–30, 30–40, 40–50; students: 7, a, 8, 10, 5.",
+          "answer": "Class marks: 5, 15, 25, 35, 45.\nΣfx = 35 + 15a + 200 + 350 + 225 = 810 + 15a; Σf = 30 + a.\n(810 + 15a)/(30 + a) = 24 gives 810 + 15a = 720 + 24a.\n90 = 9a, so a = 10.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Find the median of 12, 7, 9, 15, 10, 6.",
+          "answer": "Arrange in order: 6, 7, 9, 10, 12, 15. n = 6 is even, so median = average of the 3rd and 4th values = (9 + 10)/2 = 9.5."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A life insurance agent found the following data for distribution of ages of 100 policy holders: 20–25: 2, 25–30: 4, 30–35: 12, 35–40: 20, 40–45: 28, 45–50: 22, 50–55: 8, 55–60: 4 (cumulative frequencies 2, 6, 18, 38, 66, 88, 96, 100). Draw an ogive (2 cm = 5 years, 2 cm = 10 policy holders). Use your graph to find (a) the median age, (b) the number of policy holders whose age is above 52 years.",
+          "answer": "Plot the points (25, 2), (30, 6), (35, 18), (40, 38), (45, 66), (50, 88), (55, 96), (60, 100) and join them smoothly.\n(a) N/2 = 50: reading across from 50 on the cumulative axis gives an age of about 42 years. (Check: 40 + (50 − 38)/28 × 5 = 42.1.)\n(b) At age 52 the cumulative frequency is about 91, so the number above 52 = 100 − 91 ≈ 9.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A survey of the heights of 60 boys gave: 135–140: 4, 140–145: 8, 145–150: 20, 150–155: 14, 155–160: 7, 160–165: 6, 165–170: 1. Draw an ogive (2 cm = 10 cm of height, 2 cm = 10 boys) and estimate (i) the median, (ii) the lower quartile, (iii) the number of boys taller than 158 cm.",
+          "answer": "Cumulative frequencies: 4, 12, 32, 46, 53, 59, 60.\n(i) N/2 = 30 lies in 145–150: median ≈ 145 + (30 − 12)/20 × 5 = 149.5 cm.\n(ii) N/4 = 15: Q₁ ≈ 145 + (15 − 12)/20 × 5 = 145.75 cm.\n(iii) At 158 cm the cumulative frequency ≈ 46 + (3/5) × 7 ≈ 50, so the number above 158 cm ≈ 60 − 50 = 10.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "The table shows the scores of 160 shooters: 0–10: 9, 10–20: 13, 20–30: 20, 30–40: 26, 40–50: 30, 50–60: 22, 60–70: 15, 70–80: 10, 80–90: 8, 90–100: 7. Draw an ogive (2 cm = 10 scores, 2 cm = 20 shooters) and estimate (i) the median, (ii) the inter-quartile range, (iii) the number of shooters who scored more than 85.",
+          "answer": "Cumulative frequencies: 9, 22, 42, 68, 98, 120, 135, 145, 153, 160.\n(i) N/2 = 80: median ≈ 40 + (80 − 68)/30 × 10 = 44.\n(ii) Q₁ at 40: 20 + (40 − 22)/20 × 10 = 29; Q₃ at 120: 60. IQR = 60 − 29 = 31.\n(iii) At score 85 the cumulative frequency ≈ 145 + 4 = 149, so the number above 85 ≈ 160 − 149 = 11.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Draw a histogram for the number of runs scored by 50 batsmen: 3000–4000: 4, 4000–5000: 18, 5000–6000: 9, 6000–7000: 6, 7000–8000: 7, 8000–9000: 2, 9000–10000: 4, and estimate the mode.",
+          "answer": "The tallest bar is 4000–5000 (frequency 18), the modal class.\nMode = 4000 + (18 − 4)/(2 × 18 − 4 − 9) × 1000 = 4000 + 14/23 × 1000 ≈ 4,609 runs.\nOn the histogram, join the top corners of the modal bar to those of its neighbours; the foot of the perpendicular from the intersection gives about 4,600.",
+          "years": [
+            "ICSE 2018"
+          ]
+        }
+      ]
+    }
+  ]
+}

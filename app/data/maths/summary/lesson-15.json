@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 15,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 15: Loci and Constructions — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Loci"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A locus is the path of a point that moves under given conditions. Standard loci: (1) points at a fixed distance r from a fixed point: a circle of radius r; (2) points equidistant from two fixed points A and B: the perpendicular bisector of AB; (3) points equidistant from two intersecting lines: the bisectors of the angles between the lines; (4) points at a fixed distance from a line: two parallel lines on either side."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Triangle centres"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Circumcentre: where the perpendicular bisectors of the sides meet; it is equidistant from the three vertices and is the centre of the circumcircle. Incentre: where the angle bisectors meet; it is equidistant from the three sides and is the centre of the incircle. The medians meet at the centroid and the altitudes at the orthocentre."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Constructions (ruler and compass only)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. Circumcircle of △ABC: draw the perpendicular bisectors of two sides; their intersection O is the centre; with radius OA draw the circle.\n2. Incircle: draw the bisectors of two angles; the meeting point I is the centre; draw a perpendicular from I to a side and use it as the radius.\n3. Tangents from an external point P to a circle with centre O: join OP, draw its perpendicular bisector to get the mid-point M, draw a circle with centre M and radius MO; it cuts the given circle at two points; join P to them.\n4. Cyclic quadrilateral ABCD with D equidistant from AB and BC: D is on the bisector of ∠ABC and on the circumcircle."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Leave all arcs and construction lines visible. Write a short list of steps. Measure the required length carefully and give it with units."
+        ]
+      ]
+    }
+  ]
+}

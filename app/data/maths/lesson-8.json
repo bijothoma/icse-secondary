@@ -1,0 +1,155 @@
+{
+  "subject": "maths",
+  "lesson": 8,
+  "title": "Matrices",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Given matrix A = [2 3; 1 2] and matrix B = [2 −4], the product AB is a matrix of order —",
+          "options": [
+            "2 × 2",
+            "2 × 1",
+            "1 × 2",
+            "product AB is not possible"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A is 2 × 2 and B is 1 × 2.\nFor AB the columns of A (2) must equal the rows of B (1). They do not, so AB is not possible."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "If A is a 2 × 3 matrix and B is a 3 × 4 matrix, then AB is of order —",
+          "options": [
+            "2 × 4",
+            "3 × 3",
+            "4 × 2",
+            "not possible"
+          ],
+          "answer": "A",
+          "work": "Columns of A (3) = rows of B (3), so AB exists and has order (rows of A) × (columns of B) = 2 × 4."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "If [x 2; 3 y] = [4 2; 3 5], then x + y is —",
+          "options": [
+            "9",
+            "−1",
+            "1",
+            "20"
+          ],
+          "answer": "A",
+          "work": "Equal matrices have equal entries: x = 4 and y = 5, so x + y = 9."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "If A = [1 2; 3 4], then 2A is —",
+          "options": [
+            "[2 4; 6 8]",
+            "[3 4; 5 6]",
+            "[1 4; 9 16]",
+            "[2 2; 6 4]"
+          ],
+          "answer": "A",
+          "work": "Multiply every entry by 2: [2 4; 6 8]."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The unit matrix of order 2 × 2 is —",
+          "options": [
+            "[1 0; 0 1]",
+            "[0 1; 1 0]",
+            "[1 1; 1 1]",
+            "[0 0; 0 0]"
+          ],
+          "answer": "A",
+          "work": "The identity matrix has 1 on the main diagonal and 0 elsewhere."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "5 × 3 = 15",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Given A = [1 2; 3 4], B = [2 1; 4 2] and C = [−5 1; 7 −4], find (a) A + C, (b) B(A + C), (c) 5B, (d) B(A + C) − 5B.",
+          "answer": "(a) A + C = [1 − 5, 2 + 1; 3 + 7, 4 − 4] = [−4 3; 10 0].\n(b) B(A + C) = [2(−4) + 1(10), 2(3) + 1(0); 4(−4) + 2(10), 4(3) + 2(0)] = [2 6; 4 12].\n(c) 5B = [10 5; 20 10].\n(d) B(A + C) − 5B = [2 − 10, 6 − 5; 4 − 20, 12 − 10] = [−8 1; −16 2].",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A = [x 0; 1 1], B = [4 0; y 1] and C = [4 0; x 1]. Find the values of x and y if AB = C.",
+          "answer": "AB = [x·4 + 0·y, x·0 + 0·1; 1·4 + 1·y, 1·0 + 1·1] = [4x 0; 4 + y 1].\nAB = C gives 4x = 4 and 4 + y = x.\nSo x = 1 and y = 1 − 4 = −3.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Find x and y if [3 2; 1 4] [x; y] = [7; 9].",
+          "answer": "Multiplying: 3x + 2y = 7 …(i) and x + 4y = 9 …(ii).\nFrom (ii) x = 9 − 4y; put in (i): 27 − 12y + 2y = 7, so 10y = 20 and y = 2.\nx = 9 − 8 = 1.\nSo x = 1 and y = 2."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "If A = [2 3; 1 2] and I = [1 0; 0 1], find A² − 4A + I.",
+          "answer": "A² = [2·2 + 3·1, 2·3 + 3·2; 1·2 + 2·1, 1·3 + 2·2] = [7 12; 4 7].\n4A = [8 12; 4 8].\nA² − 4A + I = [7 − 8 + 1, 12 − 12 + 0; 4 − 4 + 0, 7 − 8 + 1] = [0 0; 0 0]."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "If A = [[2, 3], [1, 4]] and B = [[1, 0], [2, 5]], find A + B, A − B and 3A.",
+          "answer": "A + B = [[3, 3], [3, 9]]. A − B = [[1, 3], [−1, −1]]. 3A = [[6, 9], [3, 12]] (each element is multiplied by the scalar 3)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "If A = [4 2; −1 1], find (A − 2I)(A − 3I).",
+          "answer": "A − 2I = [4 − 2, 2; −1, 1 − 2] = [2 2; −1 −1].\nA − 3I = [4 − 3, 2; −1, 1 − 3] = [1 2; −1 −2].\nProduct = [2·1 + 2(−1), 2·2 + 2(−2); (−1)(1) + (−1)(−1), (−1)(2) + (−1)(−2)] = [0 0; 0 0]."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Given A = [2 3; 4 5] and A² = 7A + mI, find m, where I is the unit matrix of order 2 × 2.",
+          "answer": "A² = [2·2 + 3·4, 2·3 + 3·5; 4·2 + 5·4, 4·3 + 5·5] = [16 21; 28 37].\n7A + mI = [14 + m, 21; 28, 35 + m].\nEquating: 16 = 14 + m and 37 = 35 + m, so m = 2."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "If A = [3 1; 2 4] and B = [1 −1; 0 2], find the matrix X such that 2A − 3X = B.",
+          "answer": "3X = 2A − B = [6 − 1, 2 + 1; 4 − 0, 8 − 2] = [5 3; 4 6].\nX = ⅓ [5 3; 4 6] = [5/3 1; 4/3 2]."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "subject": "maths",
+  "lesson": 11,
+  "title": "Reflection",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The image of the point (3, −2) in the x-axis is —",
+          "options": [
+            "(3, 2)",
+            "(−3, −2)",
+            "(−3, 2)",
+            "(2, 3)"
+          ],
+          "answer": "A",
+          "work": "In the x-axis (x, y) → (x, −y), so (3, −2) → (3, 2)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The image of (4, 5) in the origin is —",
+          "options": [
+            "(−4, −5)",
+            "(4, −5)",
+            "(−4, 5)",
+            "(5, 4)"
+          ],
+          "answer": "A",
+          "work": "In the origin (x, y) → (−x, −y)."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The image of (−2, 7) in the line x = 3 is —",
+          "options": [
+            "(8, 7)",
+            "(4, 7)",
+            "(−2, −1)",
+            "(−8, 7)"
+          ],
+          "answer": "A",
+          "work": "In x = a: x → 2a − x = 6 − (−2) = 8, y stays 7. Image = (8, 7)."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A point that is its own image in a reflection lies on —",
+          "options": [
+            "the mirror line",
+            "the origin always",
+            "the x-axis only",
+            "none of these"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "work": "A point on the mirror line does not move; it is an invariant point."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The image of (a, b) in the line y = x is —",
+          "options": [
+            "(b, a)",
+            "(−a, b)",
+            "(a, −b)",
+            "(−b, −a)"
+          ],
+          "answer": "A",
+          "work": "Reflection in y = x swaps the coordinates."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Points A(1, 3), B(1, 2) and C(3, 0) are plotted. (a) Reflect A and B through the origin and name the images F and G. (b) Reflect A, B and C in the y-axis and name the images J, I and H. Write down the coordinates of all the images.",
+          "answer": "(a) Reflection in the origin: A(1, 3) → F(−1, −3); B(1, 2) → G(−1, −2).\n(b) Reflection in the y-axis: A(1, 3) → J(−1, 3); B(1, 2) → I(−1, 2); C(3, 0) → H(−3, 0).\nC lies on the x-axis, but not on the y-axis, so it moves.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A(0, 3), B(2, 1) and C(4, −1) are plotted. Reflect B and C in the y-axis as B′ and C′. Reflect A in the line BB′ and name the image A′. Write the coordinates of B′, C′ and A′ and give the geometrical name of the figure ABA′B′.",
+          "answer": "B′(−2, 1) and C′(−4, −1).\nBB′ is the line y = 1. Reflect A(0, 3): y → 2(1) − 3 = −1, so A′(0, −1).\nFigure ABA′B′: A(0, 3), B(2, 1), A′(0, −1), B′(−2, 1). All four sides = √8 and the diagonals AA′ = BB′ = 4 and cross at right angles. It is a square.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A(0, 4), B(1, 1) and C(4, 0) are plotted. Reflect A and B in the x-axis as E and D; reflect B in the origin as F; reflect B and C in the y-axis as H and G. Write the coordinates of F and name the closed figure formed by joining A, B, C, D, E, F, G, H in order.",
+          "answer": "A(0, 4) → E(0, −4); B(1, 1) → D(1, −1).\nB in the origin: F(−1, −1).\nB(1, 1) → H(−1, 1); C(4, 0) → G(−4, 0).\nCoordinates of F = (−1, −1).\nThe figure is symmetrical about both axes, a closed 8-sided star-like polygon (an octagon with its points on the axes).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The quadrilateral ABCD has A(2, 2), B(2, −2), C(0, −1) and D(0, 1). Reflect it in the y-axis to get A′B′CD. Write the coordinates of A′ and B′, name two invariant points and name the polygon A′B′CD.",
+          "answer": "A′ = (−2, 2) and B′ = (−2, −2).\nC and D lie on the y-axis, so they are invariant points.\nIn A′B′CD, A′B′ is vertical (length 4) and CD is vertical (length 2), so A′B′ ∥ CD: it is a trapezium (isosceles, since A′D = B′C).",
+          "years": [
+            "ICSE 2018"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Use a graph sheet (2 cm = 1 unit on both axes). Plot A(0, 5), B(3, 0), C(1, 0) and D(1, −5). Reflect B, C and D in the y-axis as B′, C′ and D′. Write the coordinates of B′, C′, D′ and name the closed figure ABCDD′C′B′.",
+          "answer": "B(3, 0) → B′(−3, 0); C(1, 0) → C′(−1, 0); D(1, −5) → D′(−1, −5).\nJoining A, B, C, D, D′, C′, B′ and back to A gives a figure symmetrical about the y-axis: the shape of an arrow (arrowhead) pointing upwards, with A as the tip.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Parallelogram OABC has O(0, 0), A(2, 3), B(5, 3) and C(3, 0). Reflect it (a) in the x-axis, (b) in the origin, (c) in the y-axis. Write the coordinates of the images of A, B and C in each case.",
+          "answer": "(a) x-axis: A′(2, −3), B′(5, −3), C stays (3, 0).\n(b) Origin: A′(−2, −3), B′(−5, −3), C′(−3, 0).\n(c) y-axis: A′(−2, 3), B′(−5, 3), C′(−3, 0).\nThe image of O is O itself in all three cases.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Points O(0, 0), A(4, 4), B(3, 0) and C(0, 3) are plotted (2 cm = 1 unit). Reflect A and B in the y-axis as A′ and B′ and write their coordinates. State the line of symmetry of the figure formed.",
+          "answer": "A(4, 4) → A′(−4, 4); B(3, 0) → B′(−3, 0).\nThe figure is made of a shape and its mirror image, so it is symmetrical about the y-axis (the line x = 0): the y-axis is its line of symmetry.",
+          "years": [
+            "ICSE 2016"
+          ]
+        }
+      ]
+    }
+  ]
+}

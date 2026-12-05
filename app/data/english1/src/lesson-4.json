@@ -1,0 +1,107 @@
+{
+  "lesson": 4,
+  "title": "Comprehension",
+  "module": 1,
+  "summary": [
+    "## The unseen passage",
+    "A passage of about 400-500 words is followed by questions of 1-3 marks and sometimes a summary. Read the passage twice, then the questions, and then go back to the lines concerned.",
+    "## Question types",
+    "Factual questions (answer in one sentence from the text), inference questions (say what the writer implies), vocabulary (meaning of a word in context), reference (what does 'it' refer to), tone/title, and sentence-completion. Use your own words wherever possible; do not copy long portions of the passage.",
+    "## Summary",
+    "A summary has only the main points, in your own words, in about the given number of words. Use connectors; avoid examples, quotations and repetition.",
+    "## Types of comprehension questions",
+    "Vocabulary in context: pick the meaning that fits the sentence. Reference: say which noun a pronoun ('it', 'they') stands for. Inference: say what is suggested but not stated. Title: choose a short heading that gives the main idea. Short answers: a complete sentence in your own words, with as many points as the marks. Summary: main points only, within the word limit."
+  ],
+  "mcq": [
+    [
+      "A summary should be written in —",
+      [
+        "the writer's exact words",
+        "your own words, briefly",
+        "bullet points copied from the text",
+        "the future tense"
+      ],
+      "B",
+      null,
+      {
+        "work": "A summary rephrases the main points concisely."
+      }
+    ],
+    [
+      "To find the meaning of a word in context you should —",
+      [
+        "guess without reading",
+        "use the surrounding sentences",
+        "skip the question",
+        "copy the whole sentence"
+      ],
+      "B",
+      null,
+      {
+        "work": "Context clues in the nearby text reveal the meaning."
+      }
+    ],
+    [
+      "An inference question asks —",
+      [
+        "what is stated directly",
+        "what the text suggests without saying it",
+        "the page number",
+        "only the title"
+      ],
+      "B",
+      null,
+      {
+        "work": "Inference means reading between the lines."
+      }
+    ],
+    [
+      "Pronoun reference questions ask for —",
+      [
+        "the noun the pronoun stands for",
+        "a synonym",
+        "the tense",
+        "a title"
+      ],
+      "A",
+      null,
+      {
+        "work": "Find the noun the pronoun replaces."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "What is the difference between 'a summary' and 'a paraphrase'?",
+      "A summary is a shortened account of the main points. A paraphrase restates the whole passage in other words and is about as long as the original.",
+      null
+    ],
+    [
+      "Choose the best title for a passage about saving rain water: (a) Rainy Days (b) Every Drop Counts (c) The Monsoon.",
+      "(b) Every Drop Counts - it states the main idea of conserving water.",
+      null
+    ],
+    [
+      "How should you answer a question worth two marks?",
+      "Give two distinct points in a complete sentence or two, in your own words, with no unnecessary detail.",
+      null
+    ],
+    [
+      "State two rules for writing a good summary.",
+      "Include only the main points in your own words, in the given number of words, and avoid examples, quotations and repetition.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Read: 'Plastic bags take hundreds of years to decay. They choke drains, harm cattle and poison soil. Many cities have therefore banned them, but the ban works only when citizens carry cloth bags.' Write a summary in 25 words.",
+      "Plastic bags are very slow to decay and harm drains, animals and soil; though many cities ban them, the ban succeeds only if people use cloth bags.",
+      null
+    ],
+    [
+      "Explain how to attempt an inference question.",
+      "Locate the lines in the passage; note the writer's tone and choice of words; decide what is implied but not stated; answer in your own words with a sentence beginning, e.g., 'The writer suggests that...'.",
+      null
+    ]
+  ]
+}

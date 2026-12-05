@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 21,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 21: Statistics — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mean of grouped data"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Direct method: mean = Σfx/Σf (x = class mark = (lower + upper)/2).\nShort-cut method: mean = A + Σfd/Σf, where d = x − A and A is the assumed mean.\nStep-deviation method: mean = A + h × Σft/Σf, where t = (x − A)/h and h is the class width."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Median, quartiles, mode (graphical)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ogive (cumulative frequency curve): plot the cumulative frequency against the upper class limits (less-than ogive), join smoothly. Median = value at N/2; lower quartile Q₁ at N/4; upper quartile Q₃ at 3N/4; inter-quartile range = Q₃ − Q₁. To find the number of items above a value, read the cumulative frequency at that value and subtract it from N.\nMode from a histogram: draw the histogram, take the tallest bar, join its top corners to the top corners of the neighbouring bars as in the standard construction; the x-coordinate of the intersection is the mode. By formula, mode = l + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Ungrouped data"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mean = Σx/n. Median: arrange in order; for odd n, the middle value; for even n, the average of the two middle values. Mode: the value with the highest frequency."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "For graphs follow the scale given (e.g. 2 cm = 10 kg, 2 cm = 10 students), label the axes, mark the points used to read the median and quartiles with dotted lines, and write the answers separately. Readings from graphs are accepted within a small range."
+        ]
+      ]
+    }
+  ]
+}

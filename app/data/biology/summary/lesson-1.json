@@ -1,0 +1,105 @@
+{
+  "subject": "biology",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Cell Cycle, Structure of Chromosomes and Cell Division — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Cell cycle"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The cell cycle is the sequence of events from one cell division to the next. Interphase (the resting but metabolically active stage) is divided into G₁ (growth, protein and RNA synthesis), S (DNA is replicated) and G₂ (preparation for division). It is followed by the M phase: karyokinesis (division of the nucleus) and cytokinesis (division of the cytoplasm). G₀ is a resting state of cells that do not divide."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Chromosomes"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Chromosomes are thread-like structures of DNA and histone protein seen during division. Parts: two chromatids joined at the centromere (primary constriction, which carries the kinetochore), arms and sometimes a secondary constriction. A human body cell has 46 chromosomes (44 autosomes + 2 allosomes/sex chromosomes: XX in females, XY in males) arranged in 23 homologous pairs; gametes are haploid (n = 23)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mitosis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Equational division of somatic cells giving two genetically identical diploid daughter cells; for growth, repair, replacement (e.g. old leaves replaced by new) and asexual reproduction. Stages: prophase (chromosomes condense, nuclear membrane and nucleolus disappear, spindle forms; in animal cells the centrioles move to the poles and form asters), metaphase (chromosomes line up at the equator, attached to spindle fibres at the centromere), anaphase (centromere divides, chromatids move to opposite poles), telophase (spindle fibres disappear, nuclear membrane reforms, chromosomes uncoil). Cytokinesis: in animal cells by a furrow; in plant cells by a cell plate (no asters in plant cells)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Meiosis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Reductional division in the reproductive organs forming four haploid gametes; it keeps the chromosome number constant over generations. Meiosis I: homologous chromosomes pair and exchange segments (crossing over, in prophase I, causing genetic variation) and separate; meiosis II is like mitosis. Significance: formation of gametes, constant chromosome number, variation."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Mitosis versus meiosis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mitosis: one division, two identical diploid daughter cells, in body (somatic) cells, for growth and repair, no crossing over. Meiosis: two successive divisions giving four haploid cells in the reproductive organs for gametes, with crossing over of chromatids (exchange of genes) which gives variation and keeps the chromosome number constant over generations."
+        ]
+      ]
+    }
+  ]
+}

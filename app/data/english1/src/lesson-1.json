@@ -1,0 +1,221 @@
+{
+  "lesson": 1,
+  "title": "Essay Writing",
+  "module": 1,
+  "summary": [
+    "## What the paper asks",
+    "Paper 1 (Question 1) offers a choice of essay topics: descriptive, narrative, argumentative, reflective, and a story based on a given outline or opening line. Length is about 350 words. Marks are given for content and for expression (grammar, vocabulary, spelling, punctuation).",
+    "## Structure",
+    "Introduction (one short paragraph that sets the scene or states your view), body (three or four paragraphs, one idea each, with an example or detail), conclusion (a closing thought that links back to the opening). Use linking words: moreover, however, as a result, in conclusion.",
+    "## Types",
+    "Descriptive: appeal to the five senses; use similes and strong adjectives. Narrative: events in time order with a beginning, a problem, a climax and an ending; use dialogue sparingly and keep to one tense. Argumentative: state your stand, give reasons with evidence, answer the opposite view, then conclude. Reflective: personal feelings and lessons learnt. Story from an outline: keep every given point and the given opening or closing line exactly as set.",
+    "## Common errors",
+    "Going off the topic; no paragraphs; mixing tenses; very short or very long answers; spelling slips; clichés such as 'since time immemorial'.",
+    "## Picture-based compositions",
+    "In the picture question you may write a story, a description or an account based on the picture; you must keep a clear connection with it. Note the people, place, time and the mood, and use the details to build your composition."
+  ],
+  "mcq": [
+    [
+      "An argumentative essay should necessarily contain —",
+      [
+        "only the writer's feelings",
+        "reasons for the writer's stand and an answer to the opposite view",
+        "a dialogue between two persons",
+        "a description of a place only"
+      ],
+      "B",
+      null,
+      {
+        "work": "An argumentative essay states a stand, supports it with reasons and meets the counter-argument."
+      }
+    ],
+    [
+      "The ideal length of an ICSE composition is about —",
+      [
+        "100 words",
+        "150 words",
+        "350 words",
+        "800 words"
+      ],
+      "C",
+      null,
+      {
+        "work": "The paper asks for about 350 words."
+      }
+    ],
+    [
+      "A story based on a given outline should —",
+      [
+        "ignore the outline",
+        "include every point of the outline in order",
+        "use only the first point",
+        "be written as a letter"
+      ],
+      "B",
+      null,
+      {
+        "work": "All the points of the given outline must be covered in the story."
+      }
+    ],
+    [
+      "Which linking word shows contrast?",
+      [
+        "moreover",
+        "therefore",
+        "however",
+        "similarly"
+      ],
+      "C",
+      null,
+      {
+        "work": "'However' introduces a contrasting idea."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "List the four parts of a good essay and say what each contains.",
+      "Introduction: opening and topic. Body: three or four paragraphs each with one idea and an example. Conclusion: closing thought. Title/planning: a clear plan on rough paper before writing.",
+      null
+    ],
+    [
+      "Rewrite the opening to make it more effective: 'I am going to write about my school.'",
+      "The school bell rang across the empty playground and, for a moment, I felt as if the whole building had been waiting for me. (Any vivid opening that avoids announcing the topic.)",
+      null
+    ],
+    [
+      "Write two sentences using a simile to describe a crowded railway station.",
+      "The station was like a beehive, humming with a thousand voices. Passengers pushed through the gates like water rushing through a broken dam.",
+      null
+    ],
+    [
+      "State how marks are awarded for an essay and name two errors to avoid.",
+      "Marks are given for content (relevance and ideas) and for expression (grammar, vocabulary, spelling, punctuation). Avoid going off the topic and clichés such as 'since time immemorial'; also avoid mixing tenses.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Write an essay of about 350 words on: 'A day when everything went wrong.' (narrative)",
+      "Plan: (1) Waking late; (2) missing the bus, rain; (3) forgetting the project at home; (4) the test; (5) kindness of a friend turns the day; lesson learnt.\nModel outline answer: Begin with the alarm that did not ring. Narrate in the past tense, show feelings through action (running, panting, trembling hands), build to the climax at the test, and end with a reflective sentence such as 'I learnt that a bad day is only a day, not a life.'",
+      null
+    ],
+    [
+      "Write an argumentative essay on: 'Homework should be abolished.'",
+      "Introduction: state your stand clearly. Body: for abolition - stress, no free time; against - practice and discipline; reply to the opposite view with an example. Conclusion: a balanced recommendation, e.g. less but more meaningful homework.",
+      null
+    ],
+    [
+      "Write a composition (300-350 words): 'Write an original short story beginning with the words: It was midnight and the doorbell rang...'",
+      "Plan: set the scene (a quiet house, rain); who is at the door; the tension (fear, a mystery); the turning point; an ending that surprises. Begin with the given words exactly, use the past tense, show feelings through action and keep to about 330 words.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Write a composition: 'If you could change one period in your school timetable, which one would you choose and with which subject or activity would you replace it?'",
+      "Introduction naming the period; reasons it should be changed (boring, too long, a tired time of day); what you would replace it with (sports, art, a library hour) and the benefits; closing thought on learning with joy.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Write a composition: 'Homework is a necessary evil.' Express your views either for or against this statement.",
+      "State your stand. For: revises lessons, builds discipline. Against: stress, no free time. Answer the opposite view and conclude with a balanced recommendation.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Write a composition: 'Describe your favourite restaurant or food stall, the sights and smells that attract you.'",
+      "Describe the place with the five senses (aromas of spices, sizzling sounds, colours), the owner and customers, and explain why you love eating there.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Write an original short story in which a poor tailor wins an award that changes his/her life.",
+      "Plan: the tailor's poverty and skill; a competition or recognition; the award; how life changes; a closing thought on talent and hard work.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Write a composition: 'More collaboration, less competition is the need of the hour.' (for or against)",
+      "Point out that teamwork brings better results, reduces stress and builds trust; mention healthy competition's value to answer the other side.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Describe what you see and hear in the corridors and compound during your school break. How does the scene change after the bell?",
+      "Descriptive: noise, running children, canteen queues, games; after the bell the rush to classes and sudden silence.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Your friends once played a harmless prank on you. Give an account of what happened, your response and what you learnt.",
+      "Narrative: the prank, your reaction, how you reacted with humour, and a lesson on trust and good-natured fun.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Write an original short story entitled 'A Strange Visitor'.",
+      "Introduce a quiet setting, the arrival of the visitor, what makes him/her strange, a twist and resolution.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Express your views either for or against the statement 'Junk food should be banned.'",
+      "State your stand, give reasons (health, obesity, children), counter the opposite view, conclude.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Narrate an incident in which your parents entrusted you with a difficult task: details, how you carried it out and your feelings at the end.",
+      "Narrative with a clear beginning (the task), middle (difficulties, how you solved them) and end (your feelings of pride and responsibility).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Describe how you spend a holiday afternoon. Why are such times of quietness and solitude necessary?",
+      "Describe the calm setting and your activities (reading, listening to music); explain that solitude refreshes the mind.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Write a story in which two children and their school teacher are the main characters.",
+      "A story with a clear plot: an incident at school, the teacher's wise handling, the children's change.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "'School examinations do not test intelligence.' Express your views for or against.",
+      "Discuss memory vs. understanding, stress, other talents; give a balanced conclusion.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Describe your school library: familiar sights, the students who come in, and why it is important.",
+      "Describe shelves, silence, librarian, readers and the feelings it gives; show that it widens knowledge.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Imagine you could change one thing in your school: what, why and how would you bring about the change?",
+      "Name the change, give reasons and explain the steps (request to the principal, student council, funds).",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ]
+}

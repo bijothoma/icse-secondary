@@ -1,0 +1,173 @@
+{
+  "lesson": 1,
+  "title": "Cell Cycle, Structure of Chromosomes and Cell Division",
+  "module": 1,
+  "summary": [
+    "## Cell cycle",
+    "The cell cycle is the sequence of events from one cell division to the next. Interphase (the resting but metabolically active stage) is divided into G₁ (growth, protein and RNA synthesis), S (DNA is replicated) and G₂ (preparation for division). It is followed by the M phase: karyokinesis (division of the nucleus) and cytokinesis (division of the cytoplasm). G₀ is a resting state of cells that do not divide.",
+    "## Chromosomes",
+    "Chromosomes are thread-like structures of DNA and histone protein seen during division. Parts: two chromatids joined at the centromere (primary constriction, which carries the kinetochore), arms and sometimes a secondary constriction. A human body cell has 46 chromosomes (44 autosomes + 2 allosomes/sex chromosomes: XX in females, XY in males) arranged in 23 homologous pairs; gametes are haploid (n = 23).",
+    "## Mitosis",
+    "Equational division of somatic cells giving two genetically identical diploid daughter cells; for growth, repair, replacement (e.g. old leaves replaced by new) and asexual reproduction. Stages: prophase (chromosomes condense, nuclear membrane and nucleolus disappear, spindle forms; in animal cells the centrioles move to the poles and form asters), metaphase (chromosomes line up at the equator, attached to spindle fibres at the centromere), anaphase (centromere divides, chromatids move to opposite poles), telophase (spindle fibres disappear, nuclear membrane reforms, chromosomes uncoil). Cytokinesis: in animal cells by a furrow; in plant cells by a cell plate (no asters in plant cells).",
+    "## Meiosis",
+    "Reductional division in the reproductive organs forming four haploid gametes; it keeps the chromosome number constant over generations. Meiosis I: homologous chromosomes pair and exchange segments (crossing over, in prophase I, causing genetic variation) and separate; meiosis II is like mitosis. Significance: formation of gametes, constant chromosome number, variation.",
+    "## Mitosis versus meiosis",
+    "Mitosis: one division, two identical diploid daughter cells, in body (somatic) cells, for growth and repair, no crossing over. Meiosis: two successive divisions giving four haploid cells in the reproductive organs for gametes, with crossing over of chromatids (exchange of genes) which gives variation and keeps the chromosome number constant over generations."
+  ],
+  "mcq": [
+    [
+      "Duplicated chromosomes are joined at a point termed —",
+      [
+        "centrosome",
+        "centromere",
+        "centriole",
+        "chromatid"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The two sister chromatids of a duplicated chromosome are held together at the centromere."
+      }
+    ],
+    [
+      "A male gorilla has 48 chromosomes in each of its body cells. The number of chromosomes in each of its sperms is —",
+      [
+        "24",
+        "48",
+        "12",
+        "16"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Meiosis halves the chromosome number: 48/2 = 24."
+      }
+    ],
+    [
+      "The phase of cell division in which the spindle fibres disappear is —",
+      [
+        "telophase",
+        "prophase",
+        "metaphase",
+        "anaphase"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "In telophase the chromosomes reach the poles, the spindle disappears and the nuclear membrane re-forms."
+      }
+    ],
+    [
+      "During the synthesis phase of the cell cycle, more of —",
+      [
+        "RNA is synthesised",
+        "RNA and proteins are synthesised",
+        "DNA is synthesised",
+        "glucose is synthesised"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The S phase is the period of DNA replication."
+      }
+    ],
+    [
+      "Haploid numbers of chromosomes are found in —",
+      [
+        "nephrons",
+        "neurons",
+        "skin cells",
+        "sperms"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Gametes (sperms and ova) are produced by meiosis and contain half the diploid number."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Which is the resting but metabolically active stage of the cell cycle? Mention the number of autosomes and allosomes in a human body cell.",
+      "Interphase (the stage between two divisions, in which the cell grows and replicates its DNA).\nA human body cell has 44 autosomes and 2 allosomes (sex chromosomes).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Differentiate between karyokinesis and cytokinesis.",
+      "Karyokinesis is the division of the nucleus (prophase to telophase), whereas cytokinesis is the division of the cytoplasm, which follows it and separates the cell into two daughter cells.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the organelle that forms the aster during cell division. What is the point of attachment of two chromatids of a chromosome called?",
+      "The centrosome (centrioles) forms the asters in animal cells.\nThe two chromatids are attached at the centromere.",
+      [
+        "ICSE 2023",
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the type of cell division that occurs during (1) the replacement of old leaves by new ones, (2) the formation of gametes.",
+      "(1) Mitosis (equational division, producing identical cells).\n(2) Meiosis (reductional division, producing haploid gametes).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "(i) What is the technical term for the division of the nucleus? (ii) Which cell division results in half the number of chromosomes in the daughter cells?",
+      "(i) Karyokinesis.\n(ii) Meiosis.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Name the exchange of chromatid parts between the maternal and paternal chromatids of a pair of homologous chromosomes during meiosis. State its significance.",
+      "Crossing over (it occurs in prophase I).\nIt produces new combinations of genes, so the offspring show genetic variation.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "State the exact location of the centromere.",
+      "It lies between the two chromatids of a chromosome, at the primary constriction where the sister chromatids are joined.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Define the cell cycle. Describe the structure of a chromosome.",
+      "The cell cycle is the sequence of events from one cell division to the next.\nA chromosome is a thread-like structure of DNA and histone protein seen during division, made of two chromatids joined at the centromere (primary constriction, bearing the kinetochore), with arms and sometimes a secondary constriction.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Draw a neat, labelled diagram of an animal cell showing metaphase with four chromosomes. State what happens in this stage.",
+      "Diagram: a round cell without a cell wall; a spindle with two poles carrying centrioles and asters; four chromosomes (each with two chromatids joined at the centromere) lined up on the equatorial plate, attached to spindle fibres; no nuclear membrane or nucleolus.\nIn metaphase the chromosomes are fully condensed and arranged at the equator; the spindle fibres attach to the centromeres.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Describe the stages of mitosis in an animal cell. State two differences between mitosis and meiosis.",
+      "Prophase: chromosomes condense, nuclear membrane and nucleolus vanish, the centrioles move to the poles and the spindle forms.\nMetaphase: the chromosomes line up at the equator.\nAnaphase: centromeres divide and the chromatids are pulled to opposite poles.\nTelophase: chromatids uncoil, nuclear membranes re-form, the cell cleaves (cytokinesis) into two identical cells.\nDifferences: mitosis gives two diploid identical cells in one division in body cells, with no crossing over; meiosis gives four haploid cells in two divisions in reproductive organs, with crossing over."
+    ],
+    [
+      "Explain the significance of mitosis and of meiosis.",
+      "Mitosis: growth of the organism, repair and replacement of worn-out cells, asexual reproduction, and it keeps the chromosome number and genetic make-up constant.\nMeiosis: produces haploid gametes so that the chromosome number is restored at fertilisation; crossing over and independent assortment bring variation, the raw material of evolution."
+    ]
+  ]
+}

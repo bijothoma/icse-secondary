@@ -1,0 +1,192 @@
+{
+  "subject": "physics",
+  "lesson": 3,
+  "title": "Machines",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which of the following is a class III lever?",
+          "options": [
+            "pair of scissors",
+            "wheelbarrow",
+            "crowbar",
+            "human forearm"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "In the human forearm the effort (biceps) is applied between the fulcrum (elbow) and the load (hand): class III."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The velocity ratio of a machine of a given design —",
+          "options": [
+            "does not change",
+            "depends on the load",
+            "depends on friction",
+            "decreases with use"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "V.R. depends only on the design of the machine (e.g. number of supporting strands, arm lengths). M.A. and efficiency change with load and friction."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A single movable pulley has a velocity ratio of —",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "B",
+          "work": "Two strands support the load, so the effort moves twice as far as the load: V.R. = 2."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A nutcracker is a lever of the —",
+          "options": [
+            "first class",
+            "second class",
+            "third class",
+            "none of these"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "work": "The nut (load) lies between the fulcrum (hinge) and the effort (hand): class II."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "A machine has M.A. = 3 and V.R. = 4. Its efficiency is —",
+          "options": [
+            "75%",
+            "133%",
+            "12%",
+            "25%"
+          ],
+          "answer": "A",
+          "work": "η = M.A./V.R. × 100 = 3/4 × 100 = 75%."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Without changing the dimensions of a lever, if the load is shifted towards the fulcrum, what happens to the mechanical advantage of the lever?",
+          "answer": "M.A. = effort arm ÷ load arm. Shifting the load towards the fulcrum decreases the load arm while the effort arm is unchanged, so the mechanical advantage increases.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A block and tackle pulley system of velocity ratio 3 lifts a load of 150 N when an effort of 60 N is applied. Find (i) its mechanical advantage, (ii) whether it is an ideal machine.",
+          "answer": "(i) M.A. = load ÷ effort = 150/60 = 2.5.\n(ii) V.R. = 3 and M.A. = 2.5 < V.R., so the efficiency is 2.5/3 × 100 = 83.3% < 100%. It is not an ideal machine (some work is lost against friction and the weight of the pulleys).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A pulley system has three pulleys. A load of 120 N is overcome by an effort of 50 N. Calculate the mechanical advantage and the efficiency of the system.",
+          "answer": "M.A. = 120/50 = 2.4.\nV.R. = number of pulleys supporting the load = 3.\nEfficiency = M.A./V.R. × 100 = 2.4/3 × 100 = 80%.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Meera chose a block and tackle system of 'n' pulleys instead of a single movable pulley to lift a heavy load. (a) What is the advantage of a block and tackle system over a single movable pulley? (b) Why should she connect more pulleys in the upper fixed block?",
+          "answer": "(a) The block and tackle gives a much larger mechanical advantage (equal to the number of supporting strands), so a heavy load is lifted with a smaller effort.\n(b) With the extra pulleys in the upper fixed block the effort is applied downward, which is a convenient direction (and the number of strands increases).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Name a single pulley in which the displacement of the load and of the effort are not the same. State one advantage of this pulley.",
+          "answer": "The single movable pulley (V.R. = 2): the effort moves twice as far as the load.\nAdvantage: a load can be lifted with an effort of about half its weight (M.A. = 2 for an ideal pulley).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "In a gear train the driving wheel has 40 teeth and the driven wheel 20 teeth. Find the gear ratio and state its effect on speed and torque.",
+          "answer": "Gear ratio = teeth on driven ÷ teeth on driving = 20/40 = 1/2.\nThe driven wheel turns twice as fast (speed gain) but the torque (turning effect) is halved."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Define efficiency of a machine and give two examples of a class III lever.",
+          "answer": "Efficiency η = (work output ÷ work input) × 100% = (M.A./V.R.) × 100%.\nIn a class III lever the effort lies between the fulcrum and the load: the forearm, tongs, a fishing rod."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "A load of 600 N is pulled up a smooth inclined plane 5 m long and 1 m high. Find the V.R. and the effort needed.",
+          "answer": "V.R. = l/h = 5/1 = 5. For an ideal (smooth) plane M.A. = V.R. = 5, so effort = load/5 = 600/5 = 120 N."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Two pulleys are given. Draw a block and tackle arrangement with velocity ratio 2 and mark the load, effort and tension. If the load is 48 kgf and the efficiency is 80%, calculate (a) the mechanical advantage, (b) the effort needed to lift the load.",
+          "answer": "Diagram: one fixed pulley at the top and one movable pulley carrying the load; the string is fixed to the hook of the fixed pulley, goes round the movable pulley, then over the fixed pulley; the effort E acts downward on the free end; the tension T is the same in every strand; two strands support the load, so V.R. = 2.\n(a) η = M.A./V.R., so M.A. = 0.80 × 2 = 1.6.\n(b) Effort = load/M.A. = 48/1.6 = 30 kgf.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A block and tackle system of pulleys has velocity ratio 4. (a) Draw a labelled diagram of the system showing the direction of the load and the effort. (b) What is the mechanical advantage if it is an ideal system?",
+          "answer": "(a) Diagram: two pulleys in the fixed block and two in the movable block; four strands support the movable block; load L acts downward from the movable block, effort E acts at the free end of the string, and the tension T is the same in all strands.\n(b) For an ideal machine M.A. = V.R. = 4.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A lever of length 2 m is used as a crowbar to lift a load of 600 N with the fulcrum 40 cm from the load. Find (i) the effort required, (ii) the mechanical advantage, (iii) the class of the lever.",
+          "answer": "Load arm = 0.4 m; effort arm = 2 − 0.4 = 1.6 m.\n(ii) M.A. = effort arm/load arm = 1.6/0.4 = 4.\n(i) Effort = 600/4 = 150 N.\n(iii) The fulcrum is between the load and the effort: a class I lever."
+        }
+      ]
+    }
+  ]
+}

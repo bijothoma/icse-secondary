@@ -1,0 +1,194 @@
+{
+  "lesson": 4,
+  "title": "Climate of India",
+  "module": 2,
+  "summary": [
+    "## Factors affecting the climate",
+    "Latitude (the Tropic of Cancer divides India into tropical and sub-tropical), altitude, distance from the sea (maritime and continental climate), the Himalayas (a climatic divide: they stop the cold winds of Central Asia and trap the monsoon winds, causing rain on the southern slopes), relief and the monsoon winds.",
+    "## The monsoon and the seasons",
+    "Cold weather season (December to February), hot weather season (March to May), the south-west monsoon (June to September; Arabian Sea branch and Bay of Bengal branch; Mawsynram, the rainiest place), and the retreating monsoon (October-November, with clear skies, high temperature and humidity, 'October heat', and cyclones in the Bay of Bengal; Tamil Nadu gets rain from the north-east monsoon). Kerala gets the monsoon first and loses it last. Local winds: Kalbaisakhi (Norwesters), Loo, Mango showers. Western disturbances bring winter rain to north-west India (Punjab, Haryana), useful for wheat.",
+    "## Climate data",
+    "Annual range of temperature = highest monthly mean - lowest monthly mean. Total rainfall of the rainy season = sum of June to September. A large range and low rainfall point to a continental location away from the sea; a small range and heavy rainfall to a coastal location."
+  ],
+  "mcq": [
+    [
+      "Mawsynram, the rainiest place in the world, gets the rain from —",
+      [
+        "South-west monsoon – Arabian Sea branch",
+        "South-west monsoon – Bay of Bengal branch",
+        "Western disturbance",
+        "North-east monsoon"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The Bay of Bengal branch is trapped by the Khasi Hills."
+      }
+    ],
+    [
+      "The first state to receive the south-west monsoon is —",
+      [
+        "Kerala",
+        "Assam",
+        "Gujarat",
+        "West Bengal"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "It receives the monsoon around 1 June and is the last to lose it."
+      }
+    ],
+    [
+      "Western disturbances bring rainfall in winter to —",
+      [
+        "Tamil Nadu",
+        "Punjab",
+        "Assam",
+        "Kerala"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "They originate in the Mediterranean region and benefit the wheat crop."
+      }
+    ],
+    [
+      "The Himalayas act as a climatic divide because they —",
+      [
+        "stop cold winds from Central Asia and the monsoon winds",
+        "are the tallest mountains",
+        "have glaciers",
+        "are the source of rivers"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "They shield India from the cold winds and cause monsoon rain."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Name a state which is the first to receive the summer monsoon and the last to see its retreat. Mention the weather conditions during the retreating monsoon.",
+      "Kerala. The retreating monsoon brings clear skies, high temperature and humidity (October heat), a fall in temperature at night, and cyclones in the Bay of Bengal.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "'Himalayas act as a climatic divide.' Justify with two reasons.",
+      "(1) They stop the cold, dry winds from Central Asia from entering India, so the north is warmer. (2) They block the moist monsoon winds, causing rainfall on the Indian side and making the Tibetan side dry.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Differentiate between the South-west Monsoon and the Retreating Monsoon (any two differences).",
+      "South-west monsoon: June–September, moist winds from sea to land, heavy rain. Retreating monsoon: October–November, winds turn from land to sea, clear skies, high temperature and humidity, little rain except Tamil Nadu coast.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Name the local wind that causes rainfall in Assam and West Bengal in April. How is it beneficial?",
+      "Kalbaisakhi (Norwesters). Its rain is beneficial for tea, jute and rice, and brings relief from heat.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the seasons of India and mention the duration of each season.",
+      "Cold weather season (December to February), hot weather season (March to May), south-west monsoon (June to September), retreating monsoon (October to November).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Why does maximum rainfall in India occur after the summer season?",
+      "Intense heat in the north-west creates a low-pressure area. Moist south-west monsoon winds blowing from the Arabian Sea and the Bay of Bengal rush in to fill it, bringing heavy rain from June.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "'Severe cyclonic storms are often formed over the Bay of Bengal in the retreating monsoon.' Name two states affected by tropical cyclones on the east coast.",
+      "Odisha, Andhra Pradesh and Tamil Nadu (also West Bengal).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the local winds: Kalbaisakhi, Loo, Mango showers — one feature of each.",
+      "Kalbaisakhi: thunderstorms in April–May in Bengal and Assam. Loo: hot dry wind in the north-west plains in summer. Mango showers: pre-monsoon showers in Kerala and Karnataka that help ripen mangoes.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Shyam finds the mountains ice-covered at Nainital but ice-free at Ooty in winter. Explain the difference in climate. What would he experience at Kochi?",
+      "Nainital is in the Himalayas at a higher latitude (about 29°N) and is cold, with western disturbances bringing snow; Ooty is near 11°N, in the south, where the low latitude keeps winters mild. At Kochi, a coastal town, he would find warm, humid weather with a small range of temperature, due to the moderating effect of the sea.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Station X: Jan 13.5, Feb 16.8, Mar 22.4, Apr 33.6, May 38.6, June 30.2 °C; rainfall Jun 43.9, Jul 51.4, Aug 39.8, Sep 20.9 cm. (a) Why does the temperature fall in June? (b) Total rainfall of the rainy season (c) Is X near the sea?",
+      "(a) The onset of the south-west monsoon brings clouds and rain, which lower the temperature. (b) 43.9 + 51.4 + 39.8 + 20.9 = 156.0 cm. (c) Away from the sea, because the range of temperature (38.6 - 13.5 = 25.1 °C) is very high and the winter is cool.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Station X: temperature Jan 24.0 to May 30.0, lowest 24.0; July 27.6; rainfall highest in July (61.0 cm). (a) Annual range (b) wettest month (c) wind bringing rain.",
+      "(a) Highest 30.0 - lowest 24.0 = 6.0 °C. (b) July (61.0 cm). (c) The south-west monsoon.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give a geographical reason: (a) Kolkata gets more rain than Delhi. (b) Shimla has snow in winter but Ooty does not. (c) Winter monsoons bring less rain.",
+      "(a) Kolkata is nearer the Bay of Bengal and receives the moist monsoon first. (b) Shimla is at a higher latitude (31°N) so it is cold; Ooty is near the equator (11°N) and has a mild climate. (c) They blow from land to sea and are dry; they pick up moisture only over the Bay of Bengal and bring rain to Tamil Nadu.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Station X: temperatures Jan 8.4, Jun 38.5, Jul 41.0, Dec 10.2; rainfall highest in August (18.5 cm). (a) Annual range (b) rainiest month (c) coastal or continental?",
+      "(a) 41.0 - 8.4 = 32.6 °C. (b) August. (c) Continental interior, because of the extreme range of temperature and the low rainfall.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Give a geographical reason: (a) The Malabar coast receives heavy rain in July, but the Coromandel coast is dry. (b) Punjab receives rain in winter. (c) Mumbai is warmer than Delhi in December.",
+      "(a) The Malabar coast faces the Arabian Sea branch of the monsoon (windward side of the Western Ghats) and the Coromandel coast lies in the rain shadow. (b) Western disturbances bring winter rain. (c) Mumbai has a maritime climate with moderating effects; Delhi's continental climate makes its winters cold.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Station X: temperature Jan 21.0 °C, May 28.0 °C; heavy rain in Oct (31.6 cm) and Nov (34.5 cm). (a) Annual range (b) wind bringing most rain (c) coast.",
+      "(a) 28.0 - 21.0 = 7.0 °C. (b) The retreating (north-east) monsoon. (c) The east (Coromandel) coast, i.e. Tamil Nadu.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "The temperate cyclones cause less damage than tropical cyclones. Give two points.",
+      "Temperate cyclones have lower wind speeds and move slowly over large areas; they do not bring storm surges and high waves as tropical cyclones do.",
+      [
+        "ICSE 2025"
+      ]
+    ]
+  ],
+  "la": []
+}

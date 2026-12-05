@@ -1,0 +1,166 @@
+{
+  "subject": "history",
+  "lesson": 15,
+  "title": "Independence and the Partition of India",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "India's last Viceroy who announced the plan for independence on 3 June 1947 was —",
+          "options": [
+            "Lord Wavell",
+            "Lord Mountbatten",
+            "Lord Linlithgow",
+            "Lord Irwin"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ],
+          "work": "Mountbatten was sent to speed up the transfer of power."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Cabinet Mission came to India in —",
+          "options": [
+            "1942",
+            "1946",
+            "1947",
+            "1930"
+          ],
+          "answer": "B",
+          "work": "It reached India in March 1946."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The Indian Independence Act came into effect on —",
+          "options": [
+            "15 August 1947",
+            "26 January 1950",
+            "3 June 1947",
+            "26 January 1930"
+          ],
+          "answer": "A",
+          "work": "Two dominions were created on 15 August 1947."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Under the Mountbatten Plan the princely states were —",
+          "options": [
+            "abolished",
+            "free to join India or Pakistan",
+            "forced to join India",
+            "made independent"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ],
+          "work": "They had to accede to either dominion."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "3 × 2 = 6",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "In which year did the Partition of India happen? Who was responsible for the Partition?",
+          "answer": "In 1947. The two-nation theory and the demands of the Muslim League under Jinnah, together with the British 'divide and rule' policy, led to the Partition.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Give two reasons for the acceptance of the Mountbatten Plan by the Congress.",
+          "answer": "To avoid further communal riots and civil war; to achieve freedom at once instead of waiting for an uncertain future.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Name the three members of the Cabinet Mission and the year it came to India.",
+          "answer": "Pethick-Lawrence, Stafford Cripps and A.V. Alexander; it came to India in 1946."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "3 × 3 = 9",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Identify the Viceroy. Mention any two terms of his plan with reference to the princely states.",
+          "answer": "Lord Mountbatten. The princely states would be free to join India or Pakistan according to their geographical position and the wishes of their people; British paramountcy over them would lapse and they could not claim independence.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three reasons given by the Congress to justify the acceptance of the plan.",
+          "answer": "(1) It would stop the growing violence and avoid a civil war. (2) It was impossible to maintain a united India with the League's attitude. (3) It gave immediate independence and a strong Centre in the Indian Union.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Mention any two clauses of the Mountbatten Plan with reference to Punjab and Bengal.",
+          "answer": "The provinces of Punjab and Bengal would be partitioned, with the Muslim-majority and non-Muslim majority districts deciding; a Boundary Commission would demarcate the borders; a referendum would be held in the NWFP and Sylhet."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Mention any four provisions of the Indian Independence Act of 1947.",
+          "answer": "(1) India was divided into two independent dominions, India and Pakistan, from 15 August 1947. (2) The Constituent Assembly of each dominion would frame its constitution and act as the legislature. (3) The British Crown relinquished control over the princely states; paramountcy lapsed. (4) Each dominion would have a Governor-General appointed by the Crown; the office of the Secretary of State for India was abolished.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Mention any four clauses of the Cabinet Mission Plan.",
+          "answer": "(1) A Union of India comprising British India and the states, with the Centre controlling defence, foreign affairs and communications. (2) Provinces to be grouped in three sections (A, B, C). (3) A Constituent Assembly elected by the provincial assemblies would frame the constitution. (4) An Interim government of Indian leaders to be formed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: Modals, Auxiliaries and Subject-Verb Agreement — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Modals"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Can/could (ability, permission), may/might (possibility, permission), must (necessity, strong probability), should/ought to (advice), will/would (future, polite request), shall (offer: Shall I help?), need not (absence of necessity), used to (past habit), had better (strong advice)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Primary auxiliaries"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "be, do, have help to form tenses, questions and negatives: She does not know. Have they finished?"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Subject-verb agreement"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A verb agrees with its subject in number and person. Two subjects joined by 'and' take a plural verb (except when they form one idea: Bread and butter is...). 'Either...or', 'neither...nor': the verb agrees with the nearer subject. Words like each, every, everyone, none (usually singular), news, mathematics, physics take a singular verb. A collective noun (team, committee) takes singular when taken as one unit. 'One of the + plural noun' takes a singular verb: One of my friends is ill."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Common errors"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Do not use 'can' for 'may' in formal permission; avoid 'He don't'; 'The police are' (plural)."
+        ]
+      ]
+    }
+  ]
+}

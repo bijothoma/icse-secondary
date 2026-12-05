@@ -1,0 +1,69 @@
+{
+  "subject": "maths",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Quadratic Equations in One Variable — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Solving ax² + bx + c = 0"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "By factorisation: split the middle term and equate each factor to zero.\nBy formula: x = [−b ± √(b² − 4ac)] ÷ 2a.\nThe discriminant D = b² − 4ac decides the nature of roots:\n• D > 0 and a perfect square: real, distinct, rational roots\n• D > 0 but not a perfect square: real, distinct, irrational roots\n• D = 0: real and equal roots (x = −b/2a)\n• D < 0: no real roots"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Rounding in answers"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "When the question asks for 'correct to 2 decimal places' or 'to 3 significant figures', use the formula, take the square root from the tables and round at the end. Give both roots."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Problems leading to quadratics"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Steps: (1) let the unknown be x; (2) form the equation from the words; (3) clear fractions and write it as ax² + bx + c = 0; (4) solve; (5) reject roots that do not make sense (negative speed, fractional number of persons).\nSpeed/time: time = distance ÷ speed; if the speed falls by 20 km/h, the time rises. Numbers: consecutive numbers x, x + 1; product or sum of reciprocals gives the equation."
+        ]
+      ]
+    }
+  ]
+}

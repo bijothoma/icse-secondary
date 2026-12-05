@@ -1,0 +1,238 @@
+{
+  "subject": "geography",
+  "lesson": 8,
+  "title": "Mineral and Energy Resources",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The leading producer of iron ore in India is —",
+          "options": [
+            "Odisha",
+            "Gujarat",
+            "Punjab",
+            "Kerala"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Odisha has the largest reserves of high-grade ore."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Bhakra Nangal project is built on the river —",
+          "options": [
+            "Beas",
+            "Sutlej",
+            "Ravi",
+            "Yamuna"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A joint venture of Punjab, Haryana, Rajasthan and Himachal."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "An offshore oil field of India is —",
+          "options": [
+            "Digboi",
+            "Mumbai High",
+            "Naharkatiya",
+            "Ankleshwar"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Mumbai High lies in the Arabian Sea."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The variety of coal used in the iron and steel industry is —",
+          "options": [
+            "Lignite",
+            "Bituminous",
+            "Peat",
+            "Anthracite"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Coking coal is bituminous."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "State two advantages that natural gas has over coal.",
+          "answer": "It is cleaner and does not produce ash or smoke, and it can be piped easily to users. It has a high calorific value.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Where do workers in the iron ore mines of Odisha work? State two uses of copper.",
+          "answer": "In Keonjhar, Mayurbhanj and Sundargarh districts. Copper is used in electric wires and cables, and for making utensils and alloys.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Name a non-conventional source that can be harnessed using India's vast coastline. State one advantage of geothermal energy.",
+          "answer": "Tidal (or wave) energy. Geothermal energy is renewable and clean (it does not pollute the air).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "How is biogas formed? Mention one advantage over other non-conventional sources.",
+          "answer": "It is formed from animal dung and agricultural waste decomposing in the absence of air. The residue is a good manure and it also helps in waste disposal.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Name any three varieties of coal produced in India. Which is the best?",
+          "answer": "Anthracite, bituminous, lignite, peat. Anthracite is the best quality.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Name the state which is the largest producer of iron ore and one mining area in it.",
+          "answer": "Odisha; Keonjhar (or Mayurbhanj, Sundargarh).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Name the state that leads in manganese production. Why is it important to the iron and steel industry?",
+          "answer": "Madhya Pradesh. Manganese is used for making steel hard, tough and resistant to rust.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Why are fossil fuels not sustainable? Name two non-conventional sources.",
+          "answer": "They are exhaustible and cause pollution. Solar and wind energy (also tidal, geothermal, biogas)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "8 × 3 = 24",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) The Bhakra Nangal project is a joint venture of which state governments? (b) Name the river. (c) Mention two benefits.",
+          "answer": "(a) Punjab, Haryana, Rajasthan and Himachal Pradesh. (b) Sutlej. (c) Irrigation to large areas and hydroelectric power; flood control.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Give one word: (a) renewable energy from the rise and fall of ocean water (b) an ore of aluminium (c) a mineral that makes steel strong and rust-resistant.",
+          "answer": "(a) Tidal energy. (b) Bauxite. (c) Manganese.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Give a reason: (a) Iron ore is called a versatile mineral. (b) Windmills on agricultural farms are beneficial to farmers. (c) Coal is the most preferred source of energy in Indian industries.",
+          "answer": "(a) It is used to make steel, machines, tools and many other goods. (b) They give extra income without much loss of cultivable land. (c) It is available in plenty in India and is cheaper.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "A picture shows a hydroelectric dam. (a) Which energy? (b) Why is it cheaper in the long run? (c) Name a project in North India.",
+          "answer": "(a) Hydel (water) power. (b) After the dam is built, water is free and it is renewable with low running costs. (c) Bhakra Nangal.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Mention two ways in which the Hirakud dam has helped the people of Odisha. (b) Across which river is it built?",
+          "answer": "(a) It irrigates fields and generates electricity (also controls floods). (b) The Mahanadi.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Give reasons: (a) Geothermal energy is not popular in India. (b) Solar energy is gaining popularity. (c) Petroleum is a harmful source of energy.",
+          "answer": "(a) There are only a few suitable sites and the cost is high. (b) India has plenty of sunshine; it is free and pollution-free. (c) Burning it causes air pollution and global warming.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "(a) How is Bhakra Nangal beneficial to Punjab? (b) Name two states where coal is mined in abundance. (c) One advantage of wind energy.",
+          "answer": "(a) It provides irrigation and electricity. (b) Jharkhand and Odisha (also Chhattisgarh). (c) It is renewable and pollution-free.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Name: (a) a mineral used to generate nuclear energy (b) the non-conventional energy source with the most widespread potential (c) an offshore oil field. Why is conventional energy not eco-friendly?",
+          "answer": "(a) Uranium. (b) Solar energy. (c) Mumbai High. Burning coal and oil pollutes the air, and they are exhaustible.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

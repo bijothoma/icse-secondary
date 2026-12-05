@@ -1,0 +1,194 @@
+{
+  "subject": "physics",
+  "lesson": 9,
+  "title": "Household Circuits",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Identify the safety device that protects an electric circuit in case of excess current and can also be used as a switch.",
+          "options": [
+            "fuse",
+            "MCB",
+            "earth wire",
+            "neutral wire"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A miniature circuit breaker (MCB) trips (and can be reset) on overload and can be switched on and off by hand. A fuse cannot be reset."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Which wire is connected to the top terminal of a three-pin socket?",
+          "options": [
+            "live wire",
+            "neutral wire",
+            "earth wire",
+            "any of them"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "The top (thicker) terminal of a three-pin socket is the earth terminal, connected to the metal body of the appliance."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The wire in a household circuit which is also called the phase wire is the —",
+          "options": [
+            "live wire",
+            "neutral wire",
+            "earth wire",
+            "none"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "The live wire is also called the phase wire."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "In the new colour code, the wire connected to the metal body of the appliance has the colour —",
+          "options": [
+            "brown",
+            "light blue",
+            "green with yellow stripes",
+            "red"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The earth wire (connected to the metal body) is green with yellow stripes in the new convention; live is brown and neutral light blue."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "A fuse wire should have —",
+          "options": [
+            "high resistance and low melting point",
+            "low resistance and high melting point",
+            "high resistance and high melting point",
+            "low resistance and low melting point"
+          ],
+          "answer": "A",
+          "work": "It must heat quickly (high resistivity) and melt easily (low melting point)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "A fuse is rated 5 A. Can it be used with a geyser rated 1540 W, 220 V? Write Yes or No, with supporting calculation.",
+          "answer": "Current drawn by the geyser = P/V = 1540/220 = 7 A.\nThis is more than the 5 A rating, so the fuse would melt. No.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "(i) A fuse is rated 8 A. Can it be used with an electrical appliance rated 5 kW, 200 V? Give a reason. (ii) Name two safety devices connected to the live wire of a household circuit.",
+          "answer": "(i) I = P/V = 5000/200 = 25 A, which is much greater than 8 A. No: the fuse would blow.\n(ii) A fuse and a switch (an MCB can be used in place of the fuse).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "(i) Write one advantage of connecting electrical appliances in parallel. (ii) What characteristic should a fuse wire have? (iii) Which wire in a power circuit is connected to the metallic body of the appliance?",
+          "answer": "(i) Each appliance gets the full mains voltage (220 V) and works independently of the others.\n(ii) It should have a low melting point and a high specific resistance.\n(iii) The earth wire.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "According to the new colour convention, which colour of wire is connected to (i) the metal body of the appliance, (ii) the switch of the appliance?",
+          "answer": "(i) Green with yellow stripes (earth wire).\n(ii) Brown (live wire): switches are placed on the live wire.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "A geyser is rated 240 W–220 V. Explain the meaning of this statement.",
+          "answer": "When the geyser is connected to a 220 V supply it consumes electrical energy at the rate of 240 joules per second (it uses 240 W of power).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "State the characteristics required in a material to be used as an effective fuse wire.",
+          "answer": "The material should have a high resistivity (so that it heats quickly) and a low melting point (so that it melts when the current exceeds the safe limit).",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Why is the switch always connected to the live wire and not to the neutral wire?",
+          "answer": "If the switch were in the neutral wire, the appliance would stay connected to the live wire when 'off' and touching it could cause a shock. With the switch in the live wire, the appliance is completely cut off from the live supply when it is off."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Why are household appliances connected in parallel and not in series? How are dual-control (staircase) switches used?",
+          "answer": "In parallel each appliance gets the full voltage and works independently of the others; in series the current would be the same through all and the voltage would be shared.\nTwo two-way switches allow one lamp to be controlled from two places, e.g. at the top and bottom of a staircase."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "How should the rating of a fuse be chosen? State the function of the earth wire.",
+          "answer": "The fuse rating must be slightly above the normal current of the circuit, so it blows only on overload.\nThe earth wire gives protection against electric shock by carrying leakage current to the ground."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "An electric bulb is rated 100 W–220 V. Find (i) its resistance, (ii) the current it draws, (iii) the energy consumed in kW h in 10 hours, and (iv) the cost at ₹5 per kW h.",
+          "answer": "(i) R = V²/P = 220²/100 = 484 Ω.\n(ii) I = P/V = 100/220 = 0.4545 A ≈ 0.45 A.\n(iii) Energy = 0.1 kW × 10 h = 1 kW h.\n(iv) Cost = 1 × 5 = ₹5."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A house has 5 bulbs of 60 W, 2 fans of 80 W and a TV of 120 W, each used for 6 hours a day. Find the total energy consumed in 30 days and the bill at ₹6 per unit.",
+          "answer": "Total power = 5 × 60 + 2 × 80 + 120 = 300 + 160 + 120 = 580 W = 0.58 kW.\nEnergy per day = 0.58 × 6 = 3.48 kW h; for 30 days = 104.4 kW h.\nBill = 104.4 × 6 = ₹626.40."
+        }
+      ]
+    }
+  ]
+}

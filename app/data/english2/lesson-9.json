@@ -1,0 +1,171 @@
+{
+  "subject": "english2",
+  "lesson": 9,
+  "title": "The Pedestrian (Ray Bradbury)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Leonard Mead is a —",
+          "options": [
+            "policeman",
+            "writer",
+            "doctor",
+            "teacher"
+          ],
+          "answer": "B",
+          "work": "He tells the car he is a writer."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The story is set in the year —",
+          "options": [
+            "1953",
+            "2003",
+            "2053",
+            "2153"
+          ],
+          "answer": "C",
+          "work": "The story is set in A.D. 2053."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Mead is taken to the —",
+          "options": [
+            "Hospital",
+            "Psychiatric Center for Research on Regressive Tendencies",
+            "Police station",
+            "Courthouse"
+          ],
+          "answer": "B",
+          "work": "He is declared eccentric and taken for treatment."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The robot police car symbolises —",
+          "options": [
+            "freedom",
+            "state control and technology",
+            "friendship",
+            "nature"
+          ],
+          "answer": "B",
+          "work": "It stands for mechanical authority."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "What were the people in Mead's neighbourhood doing when he was out walking at night?",
+          "options": [
+            "Watching television",
+            "Reading magazines",
+            "Driving to the gas station",
+            "Staring out of their windows"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "They sat inside watching television."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Choose the sequence of events in 'The Pedestrian': 1. One night, as he was nearing home, he was stopped by a police car. 2. Since his answers were considered odd, he was forced into the car. 3. Leonard Mead loved to walk through the empty streets at night. 4. A metallic voice asked him a series of questions.",
+          "options": [
+            "2, 1, 3, 4",
+            "1, 3, 4, 2",
+            "3, 1, 4, 2",
+            "4, 1, 2, 3"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "He loved to walk (3), was stopped (1), questioned (4), and taken away (2)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Why is Mead's behaviour considered strange?",
+          "answer": "In 2053 people stay indoors watching television; walking outdoors at night is unusual and suspicious."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Why does the police car say there are no writers?",
+          "answer": "Because books and magazines are no longer produced or read; television has replaced them."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What is ironic in the ending?",
+          "answer": "Mead is treated as the mad one, while the real madness is a world cut off from nature; his house, the only one with lights, stays bright."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What answers of Mead make the police car suspicious?",
+          "answer": "He says he is a writer but there are no jobs for writers, that he is walking to take the air, that he has no viewing screen (television) and that he has no wife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "What warning does Bradbury give in 'The Pedestrian'?",
+          "answer": "He warns that excessive dependence on technology can make people passive, isolate them from nature and punish individuality. A society that forbids walking and thinking becomes lifeless."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe the setting of the story and its effect.",
+          "answer": "The silent, dark, empty street, the grey light of television in the houses and the lonely walker create a sense of a dead city, emphasising loneliness and the dehumanising effect of technology."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "In which year is the story set? What did Mead 'most dearly love to do'? To what does Bradbury compare Mead's walk through the city at night, and why is it suitable?",
+          "answer": "It is set in 2053. Mead most loved walking alone at night. The walk is compared to walking through a graveyard: the houses are dark and silent like tombs and only ghostly flickers of television light show behind the windows.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Where is Mead taken at the end? What does the author observe about Mead's house as the car drives away? Name two dangers the author warns against.",
+          "answer": "To the Psychiatric Center for Research on Regressive Tendencies. His house, the only one with lights on in the dark street, stands bright and warm. The warnings are against excessive dependence on technology and against the loss of individuality and human contact.",
+          "years": [
+            "ICSE 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

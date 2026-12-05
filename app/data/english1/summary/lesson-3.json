@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: Notice and Email Writing — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A notice is a short formal announcement in about 50 words. Format: name of the organisation/school at the top, the word NOTICE, a heading, date, the message (what, when, where, who may attend, whom to contact), name and designation of the writer. Do not use 'I' and do not write a long paragraph; use passive or impersonal style."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Email"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An email has: To, Cc (optional), Subject, salutation, body (short paragraphs), closing, sender's name. The subject must be specific. A formal email follows the same politeness as a formal letter; an informal email may be friendlier. About 150 words."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Marks"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Content (all points covered), format (all parts present), language (accurate and brief)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Invitation emails"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An invitation email states the occasion, date, time, venue, the role of the invited person (chief guest, judge, speaker) and a polite request to confirm; it ends with 'Yours sincerely' and the sender's designation."
+        ]
+      ]
+    }
+  ]
+}

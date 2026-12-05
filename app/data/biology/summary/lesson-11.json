@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: The Reproductive System — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Male reproductive system"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Testes (in the scrotal sacs, outside the abdomen, where the temperature is 2–3°C lower than the body temperature, which is needed for sperm formation); inside are seminiferous tubules (sperm production by meiosis) and Leydig (interstitial) cells that secrete testosterone. Path of sperms: seminiferous tubules → efferent ducts → epididymis (storage and maturation) → sperm duct (vas deferens) → ejaculatory duct → urethra. Accessory glands: seminal vesicles, prostate gland and Cowper's glands add fluid (alkaline) to form semen. Sperm: head (nucleus, with acrosome that releases hyaluronidase to dissolve the egg membrane), middle piece (mitochondria for energy), tail (movement). The testes descend through the inguinal canal into the scrotum just before birth."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Female reproductive system"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ovaries (produce ova and oestrogen and progesterone), fallopian tubes (oviducts; fertilisation takes place in the upper part, the ampulla), uterus (womb; the endometrium receives the embryo), cervix and vagina. Graafian follicle: the developed part of the ovary containing a mature ovum; after ovulation it becomes the corpus luteum, which secretes progesterone. Menstrual cycle (about 28 days): menstrual phase (days 1–5, shedding of the endometrium), follicular phase (follicle matures; FSH, oestrogen), ovulation (about day 14; LH), luteal phase (corpus luteum, progesterone). Menarche (start at puberty) and menopause (permanent stopping at about 45–50 years)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Fertilisation, pregnancy, birth"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Fertilisation: fusion of the haploid sperm (n = 23) with the ovum (n = 23) forming the diploid zygote (2n = 46) in the fallopian tube. Zygote → morula → blastocyst → implantation in the uterine wall. Placenta: exchange of food, oxygen and wastes between mother and foetus (it also secretes hormones, protects the foetus and acts as a barrier to some germs); the foetus is surrounded by amniotic fluid (a shock absorber). Gestation lasts about 9 months (280 days). Oxytocin causes labour contractions; prolactin stimulates milk. Contraception: tubectomy (female sterilisation), vasectomy (male), condoms, copper-T, pills."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "lesson": 9,
+  "title": "Agriculture in India",
+  "module": 2,
+  "summary": [
+    "## Importance and types of farming",
+    "Agriculture employs about half the workforce, provides food and raw materials for industries and exports. Subsistence farming (small holdings; to feed the family) and commercial farming (large farms; crops for sale). Intensive farming (small area, high inputs, high yield) and extensive farming (large area, low yield per hectare). Mixed farming (growing crops and rearing animals together, giving extra income and manure). Problems of Indian farmers: small holdings, dependence on the monsoon, lack of credit, poor storage and marketing.",
+    "## Seasons and crops",
+    "Kharif (June to September-October): rice, jowar, bajra, cotton, jute, groundnut, soyabean. Rabi (October-November to March-April): wheat, barley, gram, mustard. Zaid (summer): watermelon, cucumber, vegetables. Rice: transplantation of seedlings raises yield. Sugarcane: ratoon crops (not more than two). Cotton: needs black soil, labour-intensive picking, ginning separates seeds. Jute: West Bengal, retting in water to separate the fibre. Tea: hill slopes (no water-logging), fine pluck, pruning; Coffee: shade trees such as Silver Oak and Cardamom; Karnataka leads.",
+    "## Soyabean and millets",
+    "Soyabean is a protein-rich oilseed, fixes nitrogen and is an industrial raw material; millets are nutritious, drought-resistant and need little water."
+  ],
+  "mcq": [
+    [
+      "The cropping season in which bajra is grown is —",
+      [
+        "Kharif",
+        "Rabi",
+        "Zaid",
+        "Summer only"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Sown with the monsoon in June–July."
+      }
+    ],
+    [
+      "The Indian state which leads in jute production is —",
+      [
+        "West Bengal",
+        "Punjab",
+        "Gujarat",
+        "Kerala"
+      ],
+      "A",
+      [
+        "ICSE 2026",
+        "ICSE 2024"
+      ],
+      {
+        "work": "Humid climate and alluvial soil of the Ganga delta."
+      }
+    ],
+    [
+      "Fine pluck is associated with —",
+      [
+        "tea",
+        "coffee",
+        "cotton",
+        "sugarcane"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Picking the top two leaves and a bud."
+      }
+    ],
+    [
+      "Separating the jute fibre by soaking the stems in water is —",
+      [
+        "ginning",
+        "retting",
+        "ratooning",
+        "pruning"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Retting rots the stalks so the fibre can be taken out."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Differentiate between subsistence farming and commercial farming.",
+      "Subsistence farming: small farm, the family consumes the produce. Commercial farming: large farm, crops grown for sale in markets.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Name a state that leads in the production of jute. Mention a geographical factor.",
+      "West Bengal. Alluvial soil, high temperature and heavy rainfall and abundant water for retting.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Mention two climatic conditions that favour the cultivation of groundnut.",
+      "Warm climate (20-30°C) and moderate rainfall of 50-75 cm; well-drained soil with a dry harvest season.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give two reasons why Maharashtra has emerged as an important sugarcane producing state.",
+      "Fertile black soil and tropical climate; irrigation facilities and cooperative sugar mills.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Why is agriculture considered an important sector of the Indian economy? (Any two points)",
+      "It provides food for the people, employs nearly half of the workforce and gives raw material to industries such as cotton, jute and sugar.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "What is mixed farming? Mention one advantage.",
+      "Growing crops and raising animals on the same farm. It gives a regular income and animals give manure.",
+      [
+        "ICSE 2024",
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Differentiate between intensive farming and extensive farming.",
+      "Intensive farming: small holdings with heavy use of labour, fertilisers and irrigation giving high yield. Extensive farming: large areas with low inputs and low yield per hectare.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the crop seasons of India and one crop of each.",
+      "Kharif (June–October): rice. Rabi (October–April): wheat. Zaid (summer): watermelon or vegetables.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "(a) Why are Silver Oak and Cardamom trees planted in coffee plantations? (b) State two climatic conditions that favour coffee.",
+      "(a) They provide shade, since coffee needs protection from the direct sun, and Cardamom is an additional crop. (b) A warm and humid climate of 15-28°C and rainfall of 150-250 cm.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "(a) Name the season for Bajra. (b) Why is wheat not cultivated extensively in West Bengal and the extreme south? (c) Why is soyabean gaining popularity?",
+      "(a) Kharif. (b) Wheat needs a cool growing season and moderate rainfall, but it is hot and humid there. (c) It is rich in protein, an oilseed with many uses, and improves soil fertility by fixing nitrogen.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Give a reason: (a) Trees are planted in between rows of coffee plants. (b) Cotton cultivation requires plenty of cheap labour. (c) Hill slopes are best suited for tea.",
+      "(a) For shade. (b) The bolls must be picked by hand and in a short time. (c) The slopes ensure drainage, as tea does not tolerate stagnant water.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Explain: (a) Mixed farming (b) Zaid (c) Transplantation.",
+      "(a) Cultivation of crops with rearing of animals. (b) The crop season between March and June, e.g. watermelon. (c) Raising rice seedlings in a nursery and planting them in the flooded field, giving a higher yield.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give a reason: (a) West Bengal is a leading producer of jute. (b) Millets are fast becoming popular. (c) More than two ratoon crops are not advisable for sugarcane.",
+      "(a) Suitable soil and climate, plenty of water for retting. (b) They are nutritious, need little water and are drought-resistant. (c) The yield and the sugar content fall.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(a) Explain 'fine pluck' in tea. (b) Which state leads in coffee? (c) Why is cotton a Kharif crop?",
+      "(a) Plucking only the top two leaves and a bud which gives the best tea. (b) Karnataka. (c) It needs a long frost-free warm season and is sown with the monsoon rain.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(a) One advantage of transplantation of rice. (b) What is ginning? (c) Name two pulses.",
+      "(a) Gives a higher yield and saves seed, as the weak plants are rejected. (b) Separating the cotton fibre from the seeds. (c) Gram and tur (arhar).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(a) What is retting? (b) Soil for tea. (c) Why is pruning necessary for tea? Mention two problems of farmers.",
+      "(a) Soaking jute stalks in water to loosen the fibre. (b) Well-drained, deep, acidic loamy soil rich in humus. (c) Pruning gives fresh shoots and keeps the bushes at a convenient height. Problems: small holdings, dependence on the monsoon.",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ],
+  "la": []
+}

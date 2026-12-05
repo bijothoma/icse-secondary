@@ -1,0 +1,550 @@
+{
+  "subject": "geography",
+  "lesson": 3,
+  "title": "The Map of India: Locating Physical and Economic Features",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "39 × 1 = 39",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which is an old fold mountain range of India?",
+          "options": [
+            "Aravalli",
+            "Himalayas",
+            "Western Ghats",
+            "Satpura"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Aravalli range is the oldest fold mountain range."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The river known as the 'Sorrow of Bihar' is —",
+          "options": [
+            "Gandak",
+            "Kosi",
+            "Son",
+            "Ghaghara"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Kosi changes its course and floods Bihar."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The Gulf of Kutch is in the state of —",
+          "options": [
+            "Maharashtra",
+            "Gujarat",
+            "Goa",
+            "Kerala"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It is on the Arabian Sea coast of Gujarat."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The Karakoram Pass lies in —",
+          "options": [
+            "Ladakh/Jammu and Kashmir",
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Himachal Pradesh"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It is in the north, in the Karakoram range."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Which of these oil fields lies offshore in the Arabian Sea?",
+          "options": [
+            "Digboi",
+            "Bombay High",
+            "Ankleshwar",
+            "Naharkatiya"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Bombay High lies in the Arabian Sea off Mumbai."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The shared capital of Punjab and Haryana is —",
+          "options": [
+            "Chandigarh",
+            "Shimla",
+            "Jaipur",
+            "Dehradun"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Chandigarh is a Union Territory and capital of both."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The Western Ghats are known in the south as the —",
+          "options": [
+            "Sahyadri",
+            "Nilgiris only",
+            "Eastern Ghats",
+            "Purvanchal"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In Maharashtra they are called the Sahyadri."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The river Krishna rises in the —",
+          "options": [
+            "Western Ghats near Mahabaleshwar",
+            "Amarkantak",
+            "Nasik",
+            "Himalayas"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It flows east into the Bay of Bengal."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The Tropic of Cancer passes through —",
+          "options": [
+            "Rajasthan, Gujarat and West Bengal",
+            "Kerala",
+            "Punjab",
+            "Tamil Nadu"
+          ],
+          "answer": "A",
+          "work": "It passes through eight states including Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and West Bengal."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "The Standard Meridian of India (82°30'E) passes through —",
+          "options": [
+            "Prayagraj (Allahabad) near Mirzapur",
+            "Delhi",
+            "Mumbai",
+            "Chennai"
+          ],
+          "answer": "A",
+          "work": "IST is based on it."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "The Shipki La pass lies in —",
+          "options": [
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Sikkim",
+            "Arunachal Pradesh"
+          ],
+          "answer": "A",
+          "work": "It connects Himachal Pradesh with Tibet."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "The Nathu La pass is in —",
+          "options": [
+            "Sikkim",
+            "Ladakh",
+            "Himachal Pradesh",
+            "Nagaland"
+          ],
+          "answer": "A",
+          "work": "It links Sikkim and Tibet."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "The Palghat Gap connects —",
+          "options": [
+            "Kerala and Tamil Nadu",
+            "Gujarat and Rajasthan",
+            "Maharashtra and Goa",
+            "Assam and Nagaland"
+          ],
+          "answer": "A",
+          "work": "It is a pass in the Western Ghats."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "The Thar Desert is in —",
+          "options": [
+            "Rajasthan",
+            "Gujarat only",
+            "Punjab",
+            "Maharashtra"
+          ],
+          "answer": "A",
+          "work": "The Great Indian Desert lies mainly in Rajasthan."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "Which is the highest peak of India (in the Indian territory)?",
+          "options": [
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Mt Everest",
+            "K2"
+          ],
+          "answer": "A",
+          "work": "Kanchenjunga (8,598 m) in Sikkim."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "The Deccan Plateau lies between —",
+          "options": [
+            "the Western and Eastern Ghats",
+            "the Himalayas and Vindhyas",
+            "the Aravallis and the Satpuras",
+            "the Ganga and the Brahmaputra"
+          ],
+          "answer": "A",
+          "work": "It is a triangular plateau between the two Ghats."
+        },
+        {
+          "id": "1.17",
+          "type": "mcq",
+          "q": "Chilika Lake is in —",
+          "options": [
+            "Odisha",
+            "Andhra Pradesh",
+            "Tamil Nadu",
+            "West Bengal"
+          ],
+          "answer": "A",
+          "work": "A brackish lagoon on the Odisha coast."
+        },
+        {
+          "id": "1.18",
+          "type": "mcq",
+          "q": "Wular Lake is in —",
+          "options": [
+            "Jammu and Kashmir",
+            "Rajasthan",
+            "Himachal",
+            "Uttarakhand"
+          ],
+          "answer": "A",
+          "work": "A freshwater lake in Kashmir."
+        },
+        {
+          "id": "1.19",
+          "type": "mcq",
+          "q": "The Palk Strait separates India from —",
+          "options": [
+            "Sri Lanka",
+            "Maldives",
+            "Myanmar",
+            "Bangladesh"
+          ],
+          "answer": "A",
+          "work": "Between Tamil Nadu and Sri Lanka."
+        },
+        {
+          "id": "1.20",
+          "type": "mcq",
+          "q": "Digboi is famous for —",
+          "options": [
+            "oil",
+            "iron ore",
+            "coal",
+            "mica"
+          ],
+          "answer": "A",
+          "work": "It is an old oil field in Assam."
+        },
+        {
+          "id": "1.21",
+          "type": "mcq",
+          "q": "Jharia is a centre of —",
+          "options": [
+            "coal mining",
+            "iron ore",
+            "bauxite",
+            "manganese"
+          ],
+          "answer": "A",
+          "work": "In Jharkhand."
+        },
+        {
+          "id": "1.22",
+          "type": "mcq",
+          "q": "The Kolar Gold Fields are in —",
+          "options": [
+            "Karnataka",
+            "Odisha",
+            "Bihar",
+            "Gujarat"
+          ],
+          "answer": "A",
+          "work": "Karnataka."
+        },
+        {
+          "id": "1.23",
+          "type": "mcq",
+          "q": "Black soil is mainly found in —",
+          "options": [
+            "the Deccan lava region (Maharashtra)",
+            "the Ganga plain",
+            "Rajasthan desert",
+            "Kerala"
+          ],
+          "answer": "A",
+          "work": "Weathered basalt."
+        },
+        {
+          "id": "1.24",
+          "type": "mcq",
+          "q": "Laterite soil is found in —",
+          "options": [
+            "Kerala, Karnataka and the north-east",
+            "the Ganga plain",
+            "Punjab",
+            "Gujarat only"
+          ],
+          "answer": "A",
+          "work": "Heavy rainfall regions."
+        },
+        {
+          "id": "1.25",
+          "type": "mcq",
+          "q": "A river which flows west into the Arabian Sea is the —",
+          "options": [
+            "Narmada",
+            "Mahanadi",
+            "Godavari",
+            "Krishna"
+          ],
+          "answer": "A",
+          "work": "Narmada and Tapi flow westwards."
+        },
+        {
+          "id": "1.26",
+          "type": "mcq",
+          "q": "The Ganga and the Brahmaputra together form the —",
+          "options": [
+            "Sundarbans delta",
+            "Kutch delta",
+            "Konkan delta",
+            "Malabar delta"
+          ],
+          "answer": "A",
+          "work": "The largest delta."
+        },
+        {
+          "id": "1.27",
+          "type": "mcq",
+          "q": "Which city is on the banks of the Hooghly?",
+          "options": [
+            "Kolkata",
+            "Patna",
+            "Surat",
+            "Chennai"
+          ],
+          "answer": "A",
+          "work": "Kolkata."
+        },
+        {
+          "id": "1.28",
+          "type": "mcq",
+          "q": "Which is the most densely populated region of India?",
+          "options": [
+            "The Northern (Ganga) Plains",
+            "The Thar desert",
+            "The Himalayas",
+            "The Deccan"
+          ],
+          "answer": "A",
+          "work": "Fertile plains support a dense population."
+        },
+        {
+          "id": "1.29",
+          "type": "mcq",
+          "q": "Mumbai is a port on the —",
+          "options": [
+            "Arabian Sea",
+            "Bay of Bengal",
+            "Indian Ocean only",
+            "Gulf of Khambhat"
+          ],
+          "answer": "A",
+          "work": "West coast."
+        },
+        {
+          "id": "1.30",
+          "type": "mcq",
+          "q": "The south-west monsoon winds in India blow from —",
+          "options": [
+            "the south-west to the north-east",
+            "the north-east to the south-west",
+            "the north to the south",
+            "the east to the west"
+          ],
+          "answer": "A",
+          "work": "Moist winds from the Indian Ocean."
+        },
+        {
+          "id": "1.31",
+          "type": "mcq",
+          "q": "Western disturbances bring winter rain to —",
+          "options": [
+            "north-west India",
+            "south India",
+            "the north-east",
+            "the east coast"
+          ],
+          "answer": "A",
+          "work": "Punjab, Haryana, Himachal and Kashmir."
+        },
+        {
+          "id": "1.32",
+          "type": "mcq",
+          "q": "Ludhiana is famous for —",
+          "options": [
+            "hosiery and textiles",
+            "ship building",
+            "steel",
+            "tea"
+          ],
+          "answer": "A",
+          "work": "A centre of industry in Punjab."
+        },
+        {
+          "id": "1.33",
+          "type": "mcq",
+          "q": "Which is the capital of Kerala?",
+          "options": [
+            "Thiruvananthapuram",
+            "Kochi",
+            "Kozhikode",
+            "Thrissur"
+          ],
+          "answer": "A",
+          "work": "The capital; Kochi is its largest port city."
+        },
+        {
+          "id": "1.34",
+          "type": "mcq",
+          "q": "The Great Himalayas (Himadri) lie —",
+          "options": [
+            "north of the Lesser Himalayas",
+            "south of the Shiwaliks",
+            "in the Deccan",
+            "in Rajasthan"
+          ],
+          "answer": "A",
+          "work": "They are the highest, northernmost range."
+        },
+        {
+          "id": "1.35",
+          "type": "mcq",
+          "q": "The river Godavari is also called the —",
+          "options": [
+            "Dakshin Ganga",
+            "Sorrow of Bengal",
+            "Ganga of the east",
+            "Narmada of the south"
+          ],
+          "answer": "A",
+          "work": "The longest peninsular river."
+        },
+        {
+          "id": "1.36",
+          "type": "mcq",
+          "q": "The Sundarbans mangrove forests are in —",
+          "options": [
+            "West Bengal",
+            "Kerala",
+            "Gujarat",
+            "Goa"
+          ],
+          "answer": "A",
+          "work": "At the Ganga-Brahmaputra delta."
+        },
+        {
+          "id": "1.37",
+          "type": "mcq",
+          "q": "The Konkan Coast lies between —",
+          "options": [
+            "Mumbai and Goa",
+            "Chennai and Vishakhapatnam",
+            "Kochi and Mangalore",
+            "Surat and Mumbai"
+          ],
+          "answer": "A",
+          "work": "On the west coast."
+        },
+        {
+          "id": "1.38",
+          "type": "mcq",
+          "q": "The Bhakra Nangal Dam is built across the —",
+          "options": [
+            "Sutlej",
+            "Beas",
+            "Ravi",
+            "Yamuna"
+          ],
+          "answer": "A",
+          "work": "In Himachal Pradesh and Punjab."
+        },
+        {
+          "id": "1.39",
+          "type": "mcq",
+          "q": "Which city is known as the Silicon Valley of India?",
+          "options": [
+            "Bengaluru",
+            "Hyderabad",
+            "Pune",
+            "Chennai"
+          ],
+          "answer": "A",
+          "work": "A major IT centre."
+        }
+      ]
+    }
+  ]
+}

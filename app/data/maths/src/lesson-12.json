@@ -1,0 +1,145 @@
+{
+  "lesson": 12,
+  "title": "Section and Mid-point Formula",
+  "module": 5,
+  "summary": [
+    "## Section formula",
+    "If P divides the line segment joining A(x₁, y₁) and B(x₂, y₂) internally in the ratio m₁ : m₂ (AP : PB), then\nP = ( (m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂) ).",
+    "## Mid-point and centroid",
+    "Mid-point of AB: ( (x₁ + x₂)/2, (y₁ + y₂)/2 ).\nCentroid of the triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃): G = ( (x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3 ); it divides each median in the ratio 2 : 1.\nThe point equidistant from all vertices of a right triangle is the mid-point of the hypotenuse.",
+    "## Ratio and collinearity",
+    "• To find the ratio in which a line meets the axes: let the ratio be k : 1 and put the y-coordinate (for the x-axis) or x-coordinate (for the y-axis) of the dividing point equal to 0.\n• Three points are collinear if the slope of AB equals the slope of BC.\n• If the ratio is given as a fraction, convert it: 2/3 means 2 : 3.",
+    "## Exam tips",
+    "Write the formula with the values substituted before simplifying. For the coordinates of points on the axes, use (a, 0) for the x-axis and (0, b) for the y-axis."
+  ],
+  "mcq": [
+    [
+      "In the right triangle AOB with A(0, 2y), O(0, 0) and B(2x, 0), the point equidistant from the three vertices is —",
+      [
+        "(x, y)",
+        "(y, x)",
+        "(2x, 0)",
+        "(0, 2y)"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "In a right triangle the circumcentre is the mid-point of the hypotenuse AB.\nMid-point of A(0, 2y) and B(2x, 0) = (x, y)."
+      }
+    ],
+    [
+      "The points A(x, y), B(3, −2) and C(4, −5) are collinear. The value of y in terms of x is —",
+      [
+        "3x − 11",
+        "11 − 3x",
+        "3x − 7",
+        "7 − 3x"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Slope of BC = (−5 + 2)/(4 − 3) = −3.\nSlope of AB = (y + 2)/(x − 3) = −3, so y + 2 = −3x + 9 and y = 7 − 3x."
+      }
+    ],
+    [
+      "The mid-point of the line joining (4, −2) and (−2, 6) is —",
+      [
+        "(1, 2)",
+        "(2, 4)",
+        "(1, 4)",
+        "(3, 2)"
+      ],
+      "A",
+      null,
+      {
+        "work": "((4 − 2)/2, (−2 + 6)/2) = (1, 2)."
+      }
+    ],
+    [
+      "The centroid of the triangle with vertices (1, 2), (3, 4) and (5, 9) is —",
+      [
+        "(3, 5)",
+        "(9, 15)",
+        "(2, 3)",
+        "(3, 6)"
+      ],
+      "A",
+      null,
+      {
+        "work": "((1 + 3 + 5)/3, (2 + 4 + 9)/3) = (3, 5)."
+      }
+    ],
+    [
+      "The point that divides the line joining (0, 0) and (6, 9) in the ratio 1 : 2 is —",
+      [
+        "(2, 3)",
+        "(3, 4.5)",
+        "(4, 6)",
+        "(1, 2)"
+      ],
+      "A",
+      null,
+      {
+        "work": "((1 × 6 + 2 × 0)/3, (1 × 9 + 2 × 0)/3) = (2, 3)."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "A(−10, −2) and B(2, 10) are two end points of a line segment. If AB intersects the x-axis at P, find (a) the ratio in which P divides AB, (b) the coordinates of P.",
+      "Let P divide AB in the ratio k : 1. P is on the x-axis, so its y-coordinate is 0:\n(k × 10 + 1 × (−2))/(k + 1) = 0, so 10k = 2 and k = 1/5.\n(a) Ratio AP : PB = 1 : 5.\n(b) x = (1 × 2 + 5 × (−10))/6 = −48/6 = −8.\nP = (−8, 0).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "M and N are two points on the x-axis and y-axis respectively. P(3, 2) divides the line segment MN in the ratio 2 : 3. Find (i) the coordinates of M and N, (ii) the slope of the line MN.",
+      "Let M = (a, 0) and N = (0, b).\nx-coordinate of P: (2 × 0 + 3 × a)/5 = 3, so a = 5.\ny-coordinate of P: (2 × b + 3 × 0)/5 = 2, so b = 5.\n(i) M = (5, 0), N = (0, 5).\n(ii) Slope of MN = (5 − 0)/(0 − 5) = −1.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "ABC is a triangle with A(1, −1), B(0, 4) and C(−6, 4). D is the mid-point of BC. Find the coordinates of D and the centroid of the triangle.",
+      "D = ((0 − 6)/2, (4 + 4)/2) = (−3, 4).\nCentroid G = ((1 + 0 − 6)/3, (−1 + 4 + 4)/3) = (−5/3, 7/3)."
+    ],
+    [
+      "Find the ratio in which the line joining A(2, −3) and B(−4, 9) is divided by the y-axis. Also find the point of division.",
+      "Let the ratio be k : 1. x-coordinate = (k × (−4) + 1 × 2)/(k + 1) = 0, so k = ½, i.e. 1 : 2.\ny = (1 × 9 + 2 × (−3))/3 = 3/3 = 1.\nRatio = 1 : 2; the point is (0, 1)."
+    ],
+    [
+      "Find the point which divides A(−3, 4) and B(5, −2) in the ratio 3 : 2. Also find B if M(1, 4) is the mid-point of A(−3, 2) and B.",
+      "m₁ : m₂ = 3 : 2: x = (3 × 5 + 2 × (−3))/5 = 9/5, y = (3 × (−2) + 2 × 4)/5 = 2/5. The point is (9/5, 2/5).\nMid-point: (−3 + x)/2 = 1 ⇒ x = 5; (2 + y)/2 = 4 ⇒ y = 6. So B = (5, 6).",
+      null
+    ],
+    [
+      "Find the point P that divides the line joining A(2, 5) and B(8, 11) internally in the ratio 1 : 2 using the section formula.",
+      "P = ((1 × 8 + 2 × 2)/3, (1 × 11 + 2 × 5)/3) = (12/3, 21/3) = (4, 7).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A(2, 5), B(−1, 2) and C(5, 8) are the vertices of a triangle ABC. M is a point on AB such that AM : MB = 1 : 2. Find the coordinates of M and hence the equation of the line passing through C and M.",
+      "M = ((1 × (−1) + 2 × 2)/3, (1 × 2 + 2 × 5)/3) = (3/3, 12/3) = (1, 4).\nSlope of CM = (8 − 4)/(5 − 1) = 1.\nEquation: y − 4 = 1(x − 1), i.e. y = x + 3.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "A line AB meets the x-axis at A and the y-axis at B. The point P(4, −1) divides AB in the ratio 1 : 2. Find (i) the coordinates of A and B, (ii) the equation of the line through P perpendicular to AB.",
+      "Let A = (a, 0) and B = (0, b). P divides AB in the ratio 1 : 2.\nx: (1 × 0 + 2 × a)/3 = 4, so a = 6. y: (1 × b + 2 × 0)/3 = −1, so b = −3.\n(i) A = (6, 0), B = (0, −3).\n(ii) Slope of AB = (−3 − 0)/(0 − 6) = 1/2, so the perpendicular slope is −2.\nLine through P(4, −1): y + 1 = −2(x − 4), i.e. y = −2x + 7 (2x + y = 7).",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Show that the points A(1, 2), B(3, 6) and C(5, 10) are collinear and find the ratio in which B divides AC.",
+      "Slope of AB = (6 − 2)/(3 − 1) = 2; slope of BC = (10 − 6)/(5 − 3) = 2.\nEqual slopes with the common point B, so the points are collinear.\nLet B divide AC in the ratio k : 1: x = (5k + 1)/(k + 1) = 3, so 5k + 1 = 3k + 3 and k = 1.\nB divides AC in the ratio 1 : 1: it is the mid-point of AC."
+    ]
+  ]
+}

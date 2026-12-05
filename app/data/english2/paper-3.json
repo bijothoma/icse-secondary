@@ -1,0 +1,330 @@
+{
+  "subject": "english2",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Literature in English (Paper 2) layout: Section A 16, Sections B, C and D 16 each + one more question",
+  "instructions": [
+    "Section A is compulsory. Attempt one question from each of Sections B, C and D, and one other question from any Section of your choice.",
+    "Each question in Sections B-D carries 16 marks: parts (i) to (iv) 3 marks each and part (v) 4 marks. Marks: Section A 16 + one question each from B, C and D (3 × 16) + one other question of your choice (16) = 80.",
+    "Section A covers all three sections (6 drama, 5 prose and 5 poetry questions, spread over every text) and the six questions in B-D cover all three Acts, four stories and the poems.",
+    "Short extracts of Shakespeare and the poems in the public domain are quoted; for other texts questions are asked on the story or poem."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answers.",
+      "marks": "16 × 1 = 16",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "What does Antony describe as 'thou bleeding piece of earth'?",
+          "options": [
+            "Caesar's robe stained with his blood",
+            "The blood-soaked spot on which Caesar lies",
+            "The bloodied pedestal on which Caesar fell",
+            "Caesar's lifeless body covered in blood"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Antony addresses the dead Caesar's body.",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "When Brutus says 'ambition's debt is paid', he means that ____.",
+          "options": [
+            "Caesar's greed for power resulted in his death",
+            "Caesar had left seventy-five drachmas for every citizen",
+            "Mark Antony would be permitted to speak at the funeral",
+            "The conspirators would be punished"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Caesar paid for his ambition with his life.",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "When Antony says 'He must be taught, and train'd, and bid go forth: a barren-spirited fellow;' he refers to ____.",
+          "options": [
+            "Octavius",
+            "Lucilius",
+            "Lucius",
+            "Lepidus"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Antony thinks Lepidus fit only to be used as an errand-runner.",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Antony says, 'These many then shall die; their names are prick'd.' These words reveal that he is ____.",
+          "options": [
+            "ruthless",
+            "anxious",
+            "frustrated",
+            "angry"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "He coolly marks men for death.",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Towards the end of the play Pindarus reports that Titinius had been captured. What does Cassius do on hearing this?",
+          "options": [
+            "He orders an immediate attack",
+            "He decides to flee the battlefield",
+            "He persuades Pindarus to help him take his life",
+            "He surrenders to Antony's forces"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Cassius has Pindarus stab him.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Who holds the sword on which Brutus runs?",
+          "options": [
+            "Clitus",
+            "Strato",
+            "Volumnius",
+            "Dardanius"
+          ],
+          "answer": "B",
+          "work": "Clitus, Dardanius and Volumnius refuse; Strato holds the sword for Brutus.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The narrator rejected the final photograph because —",
+          "options": [
+            "it was blurred",
+            "it was too expensive",
+            "it was retouched and did not look like him",
+            "it was small"
+          ],
+          "answer": "C",
+          "work": "He wanted an honest likeness.",
+          "note": "With the Photographer (Stephen Leacock)."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The story ends with —",
+          "options": [
+            "the woman's arrest",
+            "Martin escaping",
+            "the woman saying 'Hello, Martin'",
+            "the father's return"
+          ],
+          "answer": "C",
+          "work": "The cliffhanger ending leaves Martin trapped.",
+          "note": "The Elevator (William Sleator)."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Nana is unhappy about the girl's —",
+          "options": [
+            "clothes",
+            "thin legs",
+            "marks",
+            "speech"
+          ],
+          "answer": "B",
+          "work": "She worries about her skinny legs.",
+          "note": "The Girl Who Can (Ama Ata Aidoo)."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "Mead is taken to the —",
+          "options": [
+            "Hospital",
+            "Psychiatric Center for Research on Regressive Tendencies",
+            "Police station",
+            "Courthouse"
+          ],
+          "answer": "B",
+          "work": "He is declared eccentric and taken for treatment.",
+          "note": "The Pedestrian (Ray Bradbury)."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "Franz was late because —",
+          "options": [
+            "he was ill",
+            "he was tempted to play truant",
+            "he lost his way",
+            "his mother stopped him"
+          ],
+          "answer": "B",
+          "work": "The day was bright and warm.",
+          "note": "The Last Lesson (Alphonse Daudet)."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "The poem is set mainly in —",
+          "options": [
+            "a forest",
+            "a house where people have lived and died",
+            "a church",
+            "a battlefield"
+          ],
+          "answer": "B",
+          "work": "The poem is about houses where men have lived and died.",
+          "note": "Haunted Houses (H.W. Longfellow)."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "De Lorge threw the glove at the lady's face to show —",
+          "options": [
+            "his clumsiness",
+            "his contempt for her vanity",
+            "his fear of the lions",
+            "his love for the king"
+          ],
+          "answer": "B",
+          "work": "He rebuked her cruel test.",
+          "note": "The Glove and the Lions (Leigh Hunt)."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "The poem ends on a note of —",
+          "options": [
+            "despair",
+            "hope and healing",
+            "anger",
+            "humour"
+          ],
+          "answer": "B",
+          "work": "Our senses are restored and we can 'be better'.",
+          "note": "When Great Trees Fall (Maya Angelou)."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "The word 'considerable' in the title is —",
+          "options": [
+            "literal and serious",
+            "ironic and humorous",
+            "an insult",
+            "a technical term"
+          ],
+          "answer": "B",
+          "work": "A tiny speck is called considerable for humorous effect.",
+          "note": "A Considerable Speck (Robert Frost)."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "Who finally stops the song?",
+          "options": [
+            "the king",
+            "the police",
+            "a billy goat",
+            "the villagers"
+          ],
+          "answer": "C",
+          "work": "The goat charges and bellows at the singer.",
+          "note": "The Power of Music (Sukumar Ray)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section B - Drama: Julius Caesar (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Question 2 - Julius Caesar, Act 4, Scene 1\nRead the extract and answer the questions that follow:\nAntony: This is a slight unmeritable man,\nMeet to be sent on errands: is it fit,\nThe three-fold world divided, he should stand\nOne of the three to share it?\n\n(i) Who is the 'slight unmeritable man'? Where has Antony sent him? [3]\n(ii) Explain 'Meet to be sent on errands'. [3]\n(iii) Who are 'the three'? What is meant by 'the three-fold world divided'? [3]\n(iv) What is the proscription and what has Lepidus agreed to? [3]\n(v) What does the scene reveal of Antony's character? How does Octavius reply? [4]",
+          "answer": "(i) Lepidus. Antony has sent him to Caesar's house to fetch the will.\n(ii) He is fit only to run errands, not to share power.\n(iii) Antony, Octavius and Lepidus, the Triumvirate. The Roman world is divided among the three rulers.\n(iv) A list of Romans condemned to death. Lepidus has agreed to the death of his own brother in exchange for Antony's nephew.\n(v) Antony is cold, ruthless and a clever schemer who looks down on a weaker partner. Octavius answers that Antony once trusted Lepidus and took his vote in condemning men to death, showing Octavius's firmness and calculation.",
+          "note": "Julius Caesar, Act IV"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Question 3 - Julius Caesar, Act 5, Scene 3\nRead the extract and answer the questions that follow:\nCassius: Come hither, sirrah:\nIn Parthia did I take thee prisoner;\nAnd then I swore thee, saving of thy life,\nThat whatsoever I did bid thee do,\nThou shouldst attempt it. Come now, keep thine oath;\nNow be a freeman: and with this good sword,\nThat ran through Caesar's bowels, search this bosom.\n\n(i) To whom is Cassius speaking? What has made him order this? [3]\n(ii) Explain 'Now be a freeman'. [3]\n(iii) Why does Cassius mention the sword that 'ran through Caesar's bowels'? [3]\n(iv) What does Pindarus do after the death of Cassius? [3]\n(v) What was Cassius's mistake? What does this scene show about him? [4]",
+          "answer": "(i) He speaks to Pindarus, his bondman. He believes that Titinius has been captured by the enemy.\n(ii) Cassius promises freedom to Pindarus in return for killing him now.\n(iii) It was the sword used to stab Caesar; he feels he deserves to die by it as revenge, and he calls it 'good', a sign of his fatalism.\n(iv) He kills Cassius with the sword, and then flees far from Rome, saying that he will 'run where never Roman shall take note of him'.\n(v) Titinius had not been captured; he was greeted by friends. Cassius's mistake of trusting a distant report shows his despair and hasty judgement, in contrast to the calmer Brutus.",
+          "note": "Julius Caesar, Act V"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section C - Prose: Short Stories (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Question 4 - 'The Last Lesson' (character study)\n(i) Describe how Franz changes during the lesson. [3]\n(ii) What does Franz regret? [3]\n(iii) How does M. Hamel blame himself and the parents? [3]\n(iv) What sounds are heard at noon and how does M. Hamel react? [3]\n(v) What qualities of M. Hamel make him a memorable character? [4]",
+          "answer": "(i) He starts as a careless boy who hates lessons but becomes attentive and regretful, understanding his teacher and his language.\n(ii) He regrets that he wasted time in play and did not learn French properly, and that he will never learn it in school again.\n(iii) He says that he had often sent the pupils to water his flowers instead of teaching, and that the parents were not eager to teach their children; he says all are to blame.\n(iv) The church clock strikes twelve and the Angelus rings; the Prussians' trumpets sound. M. Hamel turns pale, cannot speak, writes 'Vive la France!' and signals dismissal.\n(v) He is dedicated, patriotic, humble and dignified in defeat.",
+          "note": "The Last Lesson"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Question 5 - 'The Elevator' (character and theme)\n(i) Describe the woman who frightens Martin. [3]\n(ii) How does Martin react when she is waiting in the elevator and smiles? [3]\n(iii) What does Martin's father say that makes Martin feel helpless? [3]\n(iv) What does the title suggest about the elevator in the story? [3]\n(v) Discuss the theme of fear and parental neglect in the story. [4]",
+          "answer": "(i) She is large and heavy with a pig-like face, wears a shabby green coat and has sharp blue eyes, and she stares at him without speaking.\n(ii) He panics, runs for the stairs, trips and breaks his leg.\n(iii) He calls him a coward and tells him to grow up and use the elevator.\n(iv) It is a trap, a closed space with no escape; it stands for his fear and helplessness.\n(v) Martin's fears grow because no adult listens to him; the father's dismissal leaves him alone with his fear, which becomes real in the end.",
+          "note": "The Elevator"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Section D - Poetry (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Question 6 - 'The Power of Music' by Sukumar Ray\n(i) Who is Bhisma Lochan Sharma and what is he famous for? [3]\n(ii) How did the people react to his singing? [3]\n(iii) Mention three ridiculous effects of his voice. [3]\n(iv) How does the poem end? [3]\n(v) What is ironic about the title? What is the poet's purpose? [4]",
+          "answer": "(i) A singer with a loud, terrible voice who sings in summer.\n(ii) They were terrified, turned pale and begged him to stop, but he did not listen.\n(iii) Birds turn turtle in the sky, fish dive deep, trees and houses collapse.\n(iv) A wise billy goat charges and bellows at him and silences him, and peace returns.\n(v) The title promises beauty, but the poem shows the destructive power of noise. The poet wants to amuse and to mock the harm of poor performance.",
+          "note": "The Power of Music"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Question 7 - 'Haunted Houses' by H.W. Longfellow\nRead the extract and answer the questions that follow:\nThe stranger at my fireside cannot see\nThe forms I see, nor hear the sounds I hear;\nHe but perceives what is; while unto me\nAll that has been is visible and clear.\n\n(i) Who is the 'stranger' and what can he not see? [3]\n(ii) What does 'He but perceives what is' mean? [3]\n(iii) What can the poet see that the stranger cannot? [3]\n(iv) Which line in the poem says that we do not truly own the houses and lands we live in? [3]\n(v) How does the poem connect the spirit-world with the world of the senses? [4]",
+          "answer": "(i) A visitor who knows nothing of the house's past; he cannot see the spirits the speaker sees.\n(ii) He sees only the present and the physical.\n(iii) 'All that has been' - the past and the spirits of the dead.\n(iv) 'We have no title-deeds to house or lands'; earlier owners from their graves still hold their old estates.\n(v) The spirit world surrounds this world of sense like an atmosphere, and a vital, finer air reaches it through the earthly mist.",
+          "note": "Haunted Houses"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "subject": "english1",
+  "lesson": 9,
+  "title": "Direct and Indirect Speech",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "9 × 1 = 9",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "'I am tired,' said Ravi. - Ravi said that he ___ tired.",
+          "options": [
+            "is",
+            "was",
+            "has been",
+            "will be"
+          ],
+          "answer": "B",
+          "work": "Present shifts to past."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "'Where do you live?' he asked me. - He asked me where I ___.",
+          "options": [
+            "live",
+            "lived",
+            "do live",
+            "had lived"
+          ],
+          "answer": "B",
+          "work": "Question word order becomes normal; tense shifts back."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "'Close the window,' said the teacher. - The teacher ___ to close the window.",
+          "options": [
+            "said me",
+            "told us",
+            "asked that",
+            "wanted"
+          ],
+          "answer": "B",
+          "work": "Command - told + object + to."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "In indirect speech 'tomorrow' becomes —",
+          "options": [
+            "the next day",
+            "yesterday",
+            "today",
+            "that day"
+          ],
+          "answer": "A",
+          "work": "Time expression shifts."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "'Will you help me?' she asked. - She asked ___ I would help her.",
+          "options": [
+            "that",
+            "if",
+            "what",
+            "who"
+          ],
+          "answer": "B",
+          "work": "Yes/no questions take 'if/whether'."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "He said, 'I have passed the examination.' Begin: He said that ...",
+          "options": [
+            "He said that he had passed the examination.",
+            "He said that he passed the examination.",
+            "He said that he has passed the examination.",
+            "He said that he will pass the examination."
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Present perfect shifts to past perfect."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The teacher said, 'Come early tomorrow, the examination begins at eight o'clock.' Begin: The teacher told us to ...",
+          "options": [
+            "come early the next day as the examination would begin at eight o'clock.",
+            "come early tomorrow as the examination begins at eight o'clock.",
+            "the examination will begin at eight o'clock so come early tomorrow.",
+            "come by eight o'clock as the examination will begin early the next day."
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Command becomes 'told us to'; tomorrow becomes the next day; begins becomes would begin."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "He asked, 'When do you intend to make the payment?' Begin: He asked ...",
+          "options": [
+            "when he did intend to make the payment.",
+            "when she is intending to make the payment.",
+            "when I intended to make the payment.",
+            "when they are intending to make the payment."
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Question word order becomes normal; present shifts to past."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "He said to me, 'I don't believe you.' Begin: He said ...",
+          "options": [
+            "he doesn't want to believe in me.",
+            "that he didn't believe me.",
+            "that he didn't believe in me.",
+            "I don't believe you."
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Present tense shifts to past; 'you' becomes 'me'."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "5 × 2 = 10",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Report: He said, 'I have finished my work.'",
+          "answer": "He said that he had finished his work."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Report: The mother said to her son, 'Do not play in the sun.'",
+          "answer": "The mother advised/told her son not to play in the sun."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Report: 'What are you doing?' she asked him.",
+          "answer": "She asked him what he was doing."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State the steps in changing direct speech to indirect speech for a statement and a yes/no question, with an example of how pronouns change.",
+          "answer": "Remove the quotation marks, add 'that' (statements) or 'if/whether' (yes/no questions); shift the tense back and change time words; pronouns change to the reporter's viewpoint.\nHe said, 'I am tired.' → He said that he was tired.\nShe asked, 'Do you know me?' → She asked if I knew her."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Report: (a) He said, 'Alas! I have lost my wallet.' (b) She said, 'Hurrah! We have won.'",
+          "answer": "(a) He exclaimed with sorrow that he had lost his wallet. (b) She exclaimed with joy that they had won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Report the following dialogue: Teacher: 'Why were you late?' Boy: 'My bus broke down. I am very sorry.'",
+          "answer": "The teacher asked the boy why he had been late. The boy replied that his bus had broken down and said that he was very sorry."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Change into direct speech: She said that she would visit us the next day.",
+          "answer": "She said, 'I will visit you tomorrow.'"
+        }
+      ]
+    }
+  ]
+}

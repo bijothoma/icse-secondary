@@ -1,0 +1,159 @@
+{
+  "lesson": 19,
+  "title": "Trigonometric Identities",
+  "module": 8,
+  "summary": [
+    "## Basic identities",
+    "sin²θ + cos²θ = 1 ⇒ sin²θ = 1 − cos²θ, cos²θ = 1 − sin²θ\n1 + tan²θ = sec²θ ⇒ sec²θ − tan²θ = 1\n1 + cot²θ = cosec²θ ⇒ cosec²θ − cot²θ = 1\ntan θ = sin θ/cos θ; cot θ = cos θ/sin θ; sec θ = 1/cos θ; cosec θ = 1/sin θ\nsin³θ + cos³θ = (sin θ + cos θ)(1 − sin θ cos θ); sin³θ − cos³θ = (sin θ − cos θ)(1 + sin θ cos θ)",
+    "## Complementary angles",
+    "sin(90° − θ) = cos θ, cos(90° − θ) = sin θ, tan(90° − θ) = cot θ. Hence sin 57° = cos 33°, tan 33° = cot 57°, etc. Values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, tan 60° = √3, tan 30° = 1/√3.",
+    "## Proving identities",
+    "1. Start with the more complicated side (usually the left) and reduce it to the other side.\n2. Convert everything into sin and cos.\n3. Use (a + b)(a − b) = a² − b² and the cube factorisations above.\n4. Multiply numerator and denominator by the conjugate to clear a sum or difference in the denominator.\n5. Write 'LHS = RHS. Hence proved.'"
+  ],
+  "mcq": [
+    [
+      "(1 + sin A)(1 − sin A) is equal to —",
+      [
+        "cosec² A",
+        "sin² A",
+        "sec² A",
+        "cos² A"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "(1 + sin A)(1 − sin A) = 1 − sin²A = cos²A."
+      }
+    ],
+    [
+      "Statement 1: sin²θ + cos²θ = 1. Statement 2: cosec²θ + cot²θ = 1. Which is valid?",
+      [
+        "only 1",
+        "only 2",
+        "both 1 and 2",
+        "neither 1 nor 2"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Statement 1 is the basic identity and is true.\nThe correct identity is cosec²θ − cot²θ = 1, so Statement 2 is false."
+      }
+    ],
+    [
+      "sec²θ − tan²θ equals —",
+      [
+        "1",
+        "0",
+        "sin θ",
+        "cos²θ"
+      ],
+      "A",
+      null,
+      {
+        "work": "1 + tan²θ = sec²θ, so sec²θ − tan²θ = 1."
+      }
+    ],
+    [
+      "sin 30° + cos 60° equals —",
+      [
+        "1",
+        "½",
+        "2",
+        "0"
+      ],
+      "A",
+      null,
+      {
+        "work": "sin 30° = ½ and cos 60° = ½, so the sum is 1."
+      }
+    ],
+    [
+      "If sin θ = 3/5, cos θ equals (θ acute) —",
+      [
+        "4/5",
+        "3/4",
+        "5/4",
+        "5/3"
+      ],
+      "A",
+      null,
+      {
+        "work": "cos²θ = 1 − 9/25 = 16/25, so cos θ = 4/5."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Prove that (sec θ − cos θ)(cosec θ − sin θ) = sin θ cos θ.",
+      "LHS = (1/cos θ − cos θ)(1/sin θ − sin θ) = [(1 − cos²θ)/cos θ] × [(1 − sin²θ)/sin θ]\n= (sin²θ/cos θ)(cos²θ/sin θ) = sin θ cos θ = RHS. Hence proved.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Prove the identity (sin²θ − 1)(tan²θ + 1) + 1 = 0.",
+      "LHS = (−cos²θ)(sec²θ) + 1 (since sin²θ − 1 = −cos²θ and tan²θ + 1 = sec²θ)\n= −cos²θ × (1/cos²θ) + 1 = −1 + 1 = 0 = RHS. Hence proved.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Prove that (cosec θ − sin θ)(sec θ − cos θ)(tan θ + cot θ) = 1.",
+      "cosec θ − sin θ = (1 − sin²θ)/sin θ = cos²θ/sin θ.\nsec θ − cos θ = (1 − cos²θ)/cos θ = sin²θ/cos θ.\ntan θ + cot θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ).\nProduct = (cos²θ/sin θ)(sin²θ/cos θ) × 1/(sin θ cos θ) = (sin θ cos θ)/(sin θ cos θ) = 1.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Prove that cos A/(1 − sin A) = sec A + tan A.",
+      "LHS = cos A(1 + sin A)/[(1 − sin A)(1 + sin A)] = cos A(1 + sin A)/(1 − sin²A)\n= cos A(1 + sin A)/cos²A = (1 + sin A)/cos A = sec A + tan A = RHS. Hence proved.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Prove that (1 − cos θ)(1 + cos θ)(1 + tan²θ) = tan²θ.",
+      "LHS = (1 − cos²θ)(1 + tan²θ) = sin²θ × sec²θ = sin²θ/cos²θ = tan²θ = RHS.",
+      null
+    ],
+    [
+      "Prove that (sec A − tan A)² = (1 − sin A)/(1 + sin A).",
+      "LHS = ((1 − sin A)/cos A)² = (1 − sin A)²/cos²A = (1 − sin A)²/((1 − sin A)(1 + sin A)) = (1 − sin A)/(1 + sin A) = RHS.",
+      null
+    ],
+    [
+      "Prove that 1/(1 + sin A) + 1/(1 − sin A) = 2 sec²A.",
+      "LHS = [(1 − sin A) + (1 + sin A)]/(1 − sin²A) = 2/cos²A = 2 sec²A = RHS.",
+      null
+    ],
+    [
+      "Using complementary angles, evaluate sin 25° / cos 65° + tan 20° · tan 70°.",
+      "cos 65° = cos(90° − 25°) = sin 25°, so the first term is 1. tan 70° = cot 20°, so tan 20° · tan 70° = 1. Total = 2.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Factorise sin³θ + cos³θ. Hence prove that (sin³θ + cos³θ)/(sin θ + cos θ) + sin θ cos θ = 1.",
+      "sin³θ + cos³θ = (sin θ + cos θ)(sin²θ − sin θ cos θ + cos²θ) = (sin θ + cos θ)(1 − sin θ cos θ).\nLHS = (sin θ + cos θ)(1 − sin θ cos θ)/(sin θ + cos θ) + sin θ cos θ\n= 1 − sin θ cos θ + sin θ cos θ = 1 = RHS. Hence proved.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Prove that (1 + cot θ − cosec θ)(1 + tan θ + sec θ) = 2.",
+      "LHS = (1 + cos θ/sin θ − 1/sin θ)(1 + sin θ/cos θ + 1/cos θ)\n= [(sin θ + cos θ − 1)/sin θ] × [(cos θ + sin θ + 1)/cos θ]\n= [(sin θ + cos θ)² − 1]/(sin θ cos θ) = (sin²θ + cos²θ + 2 sin θ cos θ − 1)/(sin θ cos θ)\n= 2 sin θ cos θ/(sin θ cos θ) = 2 = RHS. Hence proved.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Prove that (1 + sin θ)/(1 − sin θ) = (sec θ + tan θ)².",
+      "RHS = (1/cos θ + sin θ/cos θ)² = (1 + sin θ)²/cos²θ = (1 + sin θ)²/(1 − sin²θ)\n= (1 + sin θ)²/[(1 − sin θ)(1 + sin θ)] = (1 + sin θ)/(1 − sin θ) = LHS. Hence proved."
+    ]
+  ]
+}

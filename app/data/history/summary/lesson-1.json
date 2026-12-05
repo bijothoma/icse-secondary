@@ -1,0 +1,87 @@
+{
+  "subject": "history",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: The Union Parliament: Lok Sabha and Rajya Sabha — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The Parliament"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The Union Parliament consists of the President and the two Houses: the Lok Sabha (House of the People) and the Rajya Sabha (Council of States). India has a federal setup with a division of powers between the Union and the states."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Lok Sabha"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Maximum strength 550 (up to 530 members from the states and 20 from the Union Territories; at present 543 elected). Members are directly elected by adults of 18 years and above. Term: 5 years, which Parliament may extend by one year at a time during a National Emergency (not beyond 6 months after the emergency ends). Qualifications: a citizen of India, at least 25 years old, name in the electoral roll, not holding an office of profit, of sound mind and not an insolvent. Speaker: elected by the members from among themselves; presides, maintains order, decides whether a bill is a money bill, has a casting vote, decides disqualification under the anti-defection law and can adjourn the House for want of quorum (one-tenth of the total membership)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Rajya Sabha"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Maximum 250 members: 238 representatives of states and Union Territories, elected by the elected members of the state legislative assemblies by the single transferable vote, and 12 nominated by the President for literature, science, art and social service. Qualifications: citizen, at least 30 years of age. It is a permanent House: it is never dissolved, and one-third of members retire every two years; the term of each member is 6 years. The Vice-President is the ex-officio Chairman; a Deputy Chairman is elected from the members."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Parliamentary procedure"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sessions: Budget, Monsoon and Winter. Question Hour (first hour of a sitting; questions to ministers), Zero Hour, quorum (one-tenth), adjournment motion (raised by 50 members to discuss a matter of urgent public importance), no-confidence motion (moved in the Lok Sabha; if passed the Council of Ministers must resign)."
+        ]
+      ]
+    }
+  ]
+}

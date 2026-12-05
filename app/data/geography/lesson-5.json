@@ -1,0 +1,242 @@
+{
+  "subject": "geography",
+  "lesson": 5,
+  "title": "Soil Resources of India",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Choose the true characteristic of Laterite soil:",
+          "options": [
+            "Clayey soil",
+            "Moisture-retentive",
+            "Rich in calcium",
+            "Undergoes desilication"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Heavy rain leaches silica away (desilication)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The soil best suited to cotton is —",
+          "options": [
+            "black soil",
+            "alluvial",
+            "laterite",
+            "desert"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Black soil retains moisture."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The soil found on the summits of the Eastern and Western Ghats is —",
+          "options": [
+            "alluvial",
+            "laterite",
+            "black",
+            "desert"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Laterite soil is formed in heavy rain areas."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The new, fertile alluvium deposited by floods is called —",
+          "options": [
+            "Bhangar",
+            "Khadar",
+            "Regur",
+            "Terai"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Khadar is renewed each flood."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "(a) Name the soil component derived from the decay of dead plants and animals. (b) Why is it important for agriculture?",
+          "answer": "(a) Humus. (b) It adds nutrients to the soil, improves its structure and increases its water-holding capacity.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name the soil found in large parts of the Ganga plain. Give two properties which help it produce a variety of crops.",
+          "answer": "Alluvial soil. It is fertile, rich in potash, lime and humus (from flood deposits), and porous and easily ploughed, so it grows rice, wheat, sugarcane, jute and pulses.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What is meant by soil erosion? Name any two agents.",
+          "answer": "The removal of the fertile top layer of soil. Agents: running water, wind, glaciers, overgrazing and deforestation.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Why is Black soil found suitable for the production of cotton? (Any two points)",
+          "answer": "It retains moisture for a long time, which cotton needs; it is rich in lime, iron, magnesium and potash that cotton needs and is a clayey soil.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Give one difference between: (a) Alluvial soil of Uttarakhand and of West Bengal (b) Transported soil and residual soil.",
+          "answer": "(a) The alluvial soil of Uttarakhand (Bhabar–Terai) is coarse and is deposited in the foothills; that of West Bengal is fine and deltaic. (b) Transported soil is carried and deposited from another place by rivers or wind; residual soil is formed in the same place by weathering of the parent rock.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Mention two characteristics of Black soil.",
+          "answer": "It is clayey and moisture-retentive; it develops wide cracks in summer; it is rich in lime, iron and magnesium.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Why is Black soil suitable for dry farming?",
+          "answer": "Its clayey texture retains moisture for long, so crops can grow with little rain."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Which crops suit laterite soil? Why does it need fertilisers?",
+          "answer": "Tea, coffee, rubber and cashew. Leaching has removed its nutrients and it has little humus, so manures and fertilisers are needed."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "9 × 3 = 27",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Give a geographical reason: (a) In arid regions, trees are planted in rows perpendicular to the wind. (b) Black soil does not get leached. (c) It is difficult to grow rice in red soil without irrigation.",
+          "answer": "(a) The rows of trees (shelter belts) slow the wind and prevent wind erosion. (b) It is clayey, compact and sticky, so water does not percolate and wash away the nutrients. (c) Red soil is porous and has poor moisture retention, so rice, which needs standing water, needs irrigation.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) What is soil conservation? (b) Name two areas in North India where it is required. (c) Name two methods.",
+          "answer": "(a) Methods used to prevent erosion and maintain the fertility of the soil. (b) The Himalayan foothills (Shiwaliks) and the ravines of the Chambal. (c) Contour ploughing, terrace farming, afforestation, shelter belts, check dams (any two).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Give a reason: (a) Soil conservation is the need of the hour. (b) Red soil has poor water retention. (c) Laterite soils are infertile.",
+          "answer": "(a) Fertile soil is being lost quickly by erosion, and takes thousands of years to form; food security depends on it. (b) It is porous and coarse-grained, so water drains quickly. (c) Heavy rain leaches away the nutrients, leaving a soil poor in humus.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "With reference to Black soil: (a) How is it formed? (b) How does it retain moisture for long? (c) Mention two minerals present.",
+          "answer": "(a) By the weathering of the Deccan basaltic lava rocks. (b) It is clayey with very fine particles, so it holds water and swells when wet. (c) Lime and iron (also magnesium, potash, alumina).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "With reference to Laterite soil: (a) How is it formed? (b) How can it be made productive? (c) Name one region where it is found.",
+          "answer": "(a) In regions of high temperature and heavy rain, where leaching removes silica and leaves iron and aluminium oxides. (b) By using manures, fertilisers and irrigation. (c) Kerala, Karnataka, Odisha, Assam or Meghalaya (any one).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Mention two causes of soil erosion. (b) Mention a soil conservation method suitable for hilly areas.",
+          "answer": "(a) Deforestation and overgrazing; heavy rain and strong winds. (b) Terrace farming, contour ploughing.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Give a geographical reason: (a) Terrace farming is ideal for hilly areas. (b) Khadar soils are preferred to Bhangar. (c) The foothills of the Himalayas have been affected by soil erosion.",
+          "answer": "(a) Terraces reduce the speed of running water and hold the soil on steep slopes. (b) Khadar is new alluvium, replaced every year by floods, and is more fertile; Bhangar is old and has kankar. (c) Deforestation and steep slopes, with heavy rain, cause erosion.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Name the soil that varies in texture, and two soil conservation methods for arid regions.",
+          "answer": "Alluvial soil (coarse to fine). Arid regions: shelter belts of trees, stabilising sand dunes by planting grass, controlled grazing.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.9",
+          "type": "open",
+          "q": "Mention two characteristics of desert soil and of mountain soil.",
+          "answer": "Desert soil is sandy, low in humus and moisture, found in Rajasthan; fertile when irrigated. Mountain soil is thin, stony and varies with altitude, found on hill slopes; it suits tea, fruits and potatoes with care."
+        }
+      ]
+    }
+  ]
+}

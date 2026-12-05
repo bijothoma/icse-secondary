@@ -1,0 +1,234 @@
+{
+  "subject": "chemistry",
+  "lesson": 1,
+  "title": "Periodic Properties and Variations",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In period 3, the element whose electron affinity is zero is —",
+          "options": [
+            "neon",
+            "sulphur",
+            "sodium",
+            "argon"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Noble gases have a completely filled outer shell and gain no electron, so their electron affinity is zero. Neon is in period 2; argon is the period 3 noble gas."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Among the elements carbon, nitrogen, lithium and beryllium, the one with the largest atomic radius is —",
+          "options": [
+            "carbon",
+            "nitrogen",
+            "lithium",
+            "beryllium"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "These are in period 2, and atomic size decreases from left to right. Lithium is the leftmost, so it is the largest."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "In the 2nd period, neon has the maximum ionisation potential because —",
+          "options": [
+            "it has an unstable electronic configuration",
+            "it easily accepts electrons",
+            "it easily loses electrons",
+            "its outermost shell is completely filled"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A completely filled octet is very stable, so a great deal of energy is needed to remove an electron."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Four ions are given: Li⁺, Al³⁺, Cl⁻, K⁺ (atomic numbers: Li = 3, Al = 13, Cl = 17, K = 19). The pair with the same electronic configuration is —",
+          "options": [
+            "Al³⁺ and K⁺",
+            "Cl⁻ and K⁺",
+            "Li⁺ and K⁺",
+            "Li⁺ and Al³⁺"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Cl⁻ = 17 + 1 = 18 electrons (2, 8, 8); K⁺ = 19 − 1 = 18 electrons (2, 8, 8). Al³⁺ has 10 electrons and Li⁺ has 2."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The electronic configuration of an element is 2, 8, 2. The hydroxide of this element can produce ___ hydroxyl ions per molecule.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The element is magnesium (valency 2), whose hydroxide is Mg(OH)₂, giving two OH⁻ ions per molecule."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "X, Y and Z are three metals in successive order belonging to the same group; the atomic radius of X is the smallest. The best reducing agent is —",
+          "options": [
+            "X",
+            "Y",
+            "Z",
+            "all three are the same"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Down a group the atomic size increases, so the outer electron is lost more easily. Z, the largest atom, is the best electron donor (reducing agent)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the element with the highest ionisation potential in each of the following sets: (a) Al, Cl, Mg; (b) Ne, O, F.",
+          "answer": "(a) Chlorine: ionisation potential increases across a period, so Cl (group 17) is higher than Mg and Al.\n(b) Neon: a noble gas with a completely filled outer shell.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Arrange the following as instructed: (a) carbon, fluorine, beryllium (decreasing order of atomic size); (c) potassium, lithium, sodium (increasing order of ionisation potential).",
+          "answer": "(a) Be > C > F (atomic size decreases from left to right in period 2).\n(c) K < Na < Li (ionisation potential decreases down group 1).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Arrange as instructed: (a) Al, K, Mg, Ca (decreasing reactivity); (b) N, Be, O, C (increasing non-metallic character); (c) P, Si, F, Be (decreasing number of valence electrons).",
+          "answer": "(a) K > Ca > Mg > Al.\n(b) Be < C < N < O.\n(c) F (7) > P (5) > Si (4) > Be (2).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "In Period 3 of the periodic table, element B is placed to the left of element A. Choose the correct word: (i) B would have (lower/higher) metallic character than A. (ii) A would probably have (lesser/higher) electron affinity than B. (iii) A would have (greater/smaller) atomic size than B.",
+          "answer": "(i) Higher.\n(ii) Higher.\n(iii) Smaller.\nReason: moving from left to right in a period, metallic character and atomic size decrease and electron affinity increases.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Arrange as instructed: (i) He, Ar, Ne (increasing number of electron shells); (ii) Na, Li, K (increasing ionisation energy); (iii) F, Cl, Br (increasing electronegativity); (iv) Na, K, Li (increasing atomic size).",
+          "answer": "(i) He (1 shell) < Ne (2) < Ar (3).\n(ii) K < Na < Li.\n(iii) Br < Cl < F.\n(iv) Li < Na < K.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "(a) If an element has a low ionisation energy, is it likely to be metallic or non-metallic? (b) If an element has seven electrons in its outermost shell, will it have the largest or the smallest atomic size among the elements of the same period?",
+          "answer": "(a) Metallic: it loses electrons easily.\n(b) The smallest: an element with 7 valence electrons is in group 17, near the right end of the period.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Complete with < or >: (i) The ionisation potential of potassium is ___ that of sodium. (ii) The electronegativity of iodine is ___ that of chlorine.",
+          "answer": "(i) < : the ionisation potential decreases down a group, so K < Na.\n(ii) < : electronegativity decreases down a group, so I < Cl.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "The atomic numbers of two atoms X and Y are 14 and 8. State (a) the period to which X belongs, (b) the formula of the compound formed between X and Y. (Do not identify X and Y.)",
+          "answer": "X: 2, 8, 4 — three shells, so period 3 (group 14, valency 4).\nY: 2, 6 — valency 2.\nCompound XY₂ (the elements are silicon and oxygen, giving SiO₂).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Identify an element in period 1 which can be placed in both group 1 and group 17 of the periodic table.",
+          "answer": "Hydrogen: it has 1 valence electron (like group 1, forming H⁺) and needs one electron to complete its duplet (like group 17, forming H⁻).",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Element A belongs to group 15 and period 2 of the periodic table. (a) Identify the element A. (b) Write the formula of the compound formed when A combines with hydrogen. (c) Draw the dot-and-cross structure of the compound in (b).",
+          "answer": "(a) Period 2 and group 15: 5 valence electrons (2, 5), so A is nitrogen.\n(b) Valency 3, so the compound is NH₃ (ammonia).\n(c) The N atom (5 outer electrons, shown as ×) shares one pair with each of the three H atoms (one electron each, shown as •), leaving one lone pair on N: H • × N × • H with a lone pair on N and the third H bonded below.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Define electronegativity. How does it vary (i) across a period, (ii) down a group? Which element is the most electronegative?",
+          "answer": "Electronegativity is the tendency of an atom to attract the shared pair of electrons towards itself when combined in a compound.\n(i) It increases across a period (smaller atoms, greater nuclear pull).\n(ii) It decreases down a group (larger atoms).\nFluorine is the most electronegative element.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "The elements Na, Mg, Al, Si, P, S, Cl and Ar are in period 3. Name the element with (i) the largest atomic size, (ii) the highest ionisation potential, (iii) the highest electronegativity, (iv) zero electron affinity.",
+          "answer": "(i) Sodium (leftmost).\n(ii) Argon (completely filled shell).\n(iii) Chlorine (excluding the noble gas).\n(iv) Argon."
+        }
+      ]
+    }
+  ]
+}

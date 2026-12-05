@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Human Population — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Terms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Population is the number of individuals of a species in a given area. Demography is the statistical study of human populations. Population density: the number of individuals per unit area. Natality (birth rate): the number of live births per thousand persons per year; mortality (death rate): the number of deaths per thousand per year; growth rate = natality − mortality (plus migration). The population of India is over 140 crore (about 17% of the world's population)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Population explosion"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Rapid increase of population, mainly because of falling death rate (better medical care, vaccines, sanitation, food supplies) while the birth rate remains high. Reasons for the high birth rate in India: illiteracy and poverty; early marriage; desire for a male child; lack of family planning awareness; religious and social beliefs; a high proportion of the population in the reproductive age. Effects: pressure on resources (food, water, land, housing, energy, healthcare, education), unemployment, pollution, deforestation and global warming."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Control of population"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Education (especially of women), raising the age of marriage, incentives for small families, mass media: posters, film shows, street plays, radio and TV for rural audiences; contraceptive methods: surgical (vasectomy in males, tubectomy in females), barrier (condoms, diaphragm), intra-uterine devices (copper-T) and oral pills. The 'Hum Do, Hamare Do' slogan and the National Population Policy encourage small families."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "lesson": 13,
+  "title": "Julius Caesar, Act V",
+  "module": 3,
+  "summary": [
+    "## The battle of Philippi",
+    "Octavius and Antony confront Brutus and Cassius on the plain of Philippi and exchange insults. Before the fight, Cassius and Brutus say a farewell, in case they never meet again. Brutus's wing wins against Octavius, but Cassius's troops are beaten. Cassius, sees his friend Titinius surrounded (actually greeted by friends), thinks he is captured and orders Pindarus to kill him with the very sword that stabbed Caesar. Titinius returns, finds Cassius dead and kills himself. Brutus mourns: 'O Julius Caesar, thou art mighty yet! Thy spirit walks abroad, and turns our swords in our own proper entrails.'",
+    "## The end of Brutus",
+    "Brutus's army is defeated. Brutus asks several friends to hold his sword for him to run on, and Strato does so. Brutus says, 'Caesar, now be still; I killed not thee with half so good a will.' Antony and Octavius arrive; Antony praises Brutus: 'This was the noblest Roman of them all', because he alone acted for the general good. Octavius takes Strato into his service and orders an honourable burial.",
+    "## Themes",
+    "Fate and free will; honour; the tragedy of a noble man; revenge and the working of Caesar's spirit.",
+    "## Lucilius",
+    "Lucilius, a friend of Brutus, pretends to be Brutus when taken by Antony's soldiers so that the real Brutus can escape. Antony admires his loyalty and keeps him as a friend."
+  ],
+  "mcq": [
+    [
+      "Cassius dies by —",
+      [
+        "falling in battle",
+        "being killed by Pindarus with the sword that killed Caesar",
+        "poison",
+        "drowning"
+      ],
+      "B",
+      null,
+      {
+        "work": "He orders Pindarus to stab him."
+      }
+    ],
+    [
+      "Brutus dies by —",
+      [
+        "Antony's sword",
+        "falling on his sword held by Strato",
+        "poison",
+        "execution"
+      ],
+      "B",
+      null,
+      {
+        "work": "Strato holds the sword and Brutus runs on it."
+      }
+    ],
+    [
+      "'This was the noblest Roman of them all' is spoken by —",
+      [
+        "Octavius",
+        "Antony",
+        "Cassius",
+        "Strato"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Antony praises Brutus."
+      }
+    ],
+    [
+      "Cassius kills himself because he —",
+      [
+        "thinks Titinius is captured",
+        "is wounded",
+        "loses his sword",
+        "hears of Portia's death"
+      ],
+      "A",
+      null,
+      {
+        "work": "He misreads the distant scene."
+      }
+    ],
+    [
+      "Towards the end of the play Pindarus reports that Titinius had been captured. What does Cassius do on hearing this?",
+      [
+        "He orders an immediate attack",
+        "He decides to flee the battlefield",
+        "He persuades Pindarus to help him take his life",
+        "He surrenders to Antony's forces"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Cassius has Pindarus stab him."
+      }
+    ],
+    [
+      "Who holds the sword on which Brutus runs?",
+      [
+        "Clitus",
+        "Strato",
+        "Volumnius",
+        "Dardanius"
+      ],
+      "B",
+      null,
+      {
+        "work": "Clitus, Dardanius and Volumnius refuse; Strato holds the sword for Brutus."
+      }
+    ],
+    [
+      "Who falsely reports to Cassius that Titinius has been captured?",
+      [
+        "Messala",
+        "Pindarus",
+        "Lucilius",
+        "Cato"
+      ],
+      "B",
+      null,
+      {
+        "work": "Pindarus, on a hill, misreports the scene and Cassius, in despair, has him kill him."
+      }
+    ],
+    [
+      "Lucilius shows his loyalty to Brutus by —",
+      [
+        "running away",
+        "pretending to be Brutus when captured",
+        "killing Antony",
+        "surrendering Brutus"
+      ],
+      "B",
+      null,
+      {
+        "work": "He says he is Brutus, so that the enemy takes him instead of the real Brutus."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Why does Antony call Brutus 'the noblest Roman'?",
+      "Because all the other conspirators acted out of envy of Caesar; Brutus alone acted from honest concern for Rome.",
+      null
+    ],
+    [
+      "What did Brutus mean by 'Caesar, now be still'?",
+      "That he has avenged Caesar by his own death; he killed himself more willingly than he killed Caesar.",
+      null
+    ],
+    [
+      "How does Titinius react to Cassius's death?",
+      "He is grieved, praises Cassius, and kills himself with Cassius's sword.",
+      null
+    ],
+    [
+      "What happens in the battle of Philippi on the two wings?",
+      "Brutus's wing wins against Octavius, but Cassius's troops are beaten; Cassius misjudges the situation and takes his own life.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe the death of Brutus and the final tribute paid to him.",
+      "Defeated, Brutus asks several friends to hold his sword, and Strato agrees. He runs on it with the words 'Caesar, now be still'. Antony then says he was the noblest Roman because he acted for the common good, and Octavius orders an honourable burial.",
+      null
+    ],
+    [
+      "How does Act V show that 'Caesar's spirit walks abroad'?",
+      "Brutus believes Caesar's ghost causes the defeat and suicides: swords turn against their owners, and both Cassius and Brutus die by the same weapon that killed Caesar; the dead Caesar triumphs.",
+      null
+    ],
+    [
+      "(Act 5, Sc 1) (i) Why does Brutus say 'No, Cassius, no'? What do 'whether we shall meet again I know not' imply? (ii) What is 'the work which the ides of March begun'? What would happen if they lose? (iii) What strange occurrence had Cassius told Messala about? (iv) How does Brutus die and how does it contradict his philosophy?",
+      "(i) He will never be led bound in triumph through Rome; his great mind will not bear it. The words imply that they may both die in the battle.\n(ii) The assassination of Caesar. If they lose, Antony and Octavius will rule Rome as tyrants.\n(iii) Two eagles had settled on the standards at Sardis and fed from the soldiers' hands, but at Philippi ravens, crows and kites flew over the army like a sign of death.\n(iv) He runs on his sword held by Strato. This contradicts his earlier belief that suicide is 'cowardly and vile' (as he said of Cato).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "(Act 5, Sc 3) (i) Explain 'O Julius Caesar, thou art mighty yet!' (ii) What were Cassius's last thoughts and how did Titinius honour him? (iii) What does Brutus promise ('I shall find time, Cassius')? (iv) Why does Brutus not want the funerals in the camp? (v) How did Lucilius show his loyalty?",
+      "(i) Caesar's spirit still has power: it has made the conspirators kill themselves with their own swords.\n(ii) Cassius thought Titinius had been captured and died by the sword that killed Caesar; Titinius placed a garland on his head.\n(iii) To mourn Cassius properly later; he puts the battle first, which shows his sense of duty and grief.\n(iv) It would lower the army's morale; the funeral is held at Thasos.\n(v) Lucilius pretended to be Brutus when captured, to save him; Antony rewarded him by taking him into his friendship, which shows Antony's generosity.",
+      [
+        "ICSE 2026"
+      ]
+    ]
+  ]
+}

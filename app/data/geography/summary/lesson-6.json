@@ -1,0 +1,51 @@
+{
+  "subject": "geography",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: Natural Vegetation of India — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Types of forests"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Tropical Evergreen (rainfall over 200 cm, temperature 25-27°C; Western Ghats, North-east, Andaman and Nicobar; tall hardwoods such as rosewood, ebony, mahogany; no season of shedding leaves so they never look bare). Tropical Deciduous (rainfall 70-200 cm; shed leaves in the dry season; teak, sal; commercially the most exploited as the timber is valuable and accessible). Tropical Desert (rainfall below 50 cm; thorny scrub, cacti, long roots, small spiny leaves). Littoral and Swamp (mangroves; Sundari tree in the Sundarbans; stilt and aerial roots). Montane (varies with altitude; conifers at higher altitudes with conical shape)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Importance and conservation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Forests give timber, fuel, fodder, raw materials for industries, medicinal plants, check soil erosion and floods, absorb carbon dioxide and release oxygen, maintain the water cycle and provide homes for wildlife. Causes of loss of forests: expanding population, agriculture, mining, urbanisation, fires. Conservation: afforestation, agroforestry, social forestry and linear plantations (along roads, railways), controlled grazing, protection of wildlife sanctuaries."
+        ]
+      ]
+    }
+  ]
+}

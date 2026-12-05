@@ -1,0 +1,69 @@
+{
+  "subject": "english1",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Prepositions and Phrasal Verbs — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Prepositions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A preposition shows the relation of a noun or pronoun to another word. Common uses: time (at 5 o'clock, on Monday, in June), place (in the room, on the table, at the gate), direction (to, towards, into), cause (die of, suffer from), tools (cut with a knife)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Dependent prepositions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Adjective + preposition: afraid of, good at, fond of, jealous of, keen on, married to, proud of, tired of. Verb + preposition: depend on, insist on, apologise for, believe in, listen to, laugh at, complain about, prevent from, congratulate on. Noun + preposition: reason for, cause of, interest in."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Phrasal verbs"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A verb + particle with a special meaning: give up (stop), look after (take care of), put off (postpone), call off (cancel), turn down (refuse), run out of (exhaust), look into (investigate), carry on (continue), break down (stop working). In the exam you fill gaps with the missing preposition or with the correct phrasal verb."
+        ]
+      ]
+    }
+  ]
+}

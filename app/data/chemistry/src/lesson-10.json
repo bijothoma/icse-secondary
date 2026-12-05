@@ -1,0 +1,172 @@
+{
+  "lesson": 10,
+  "title": "Sulphuric Acid",
+  "module": 7,
+  "summary": [
+    "## Manufacture: the Contact process",
+    "Raw material: sulphur or iron pyrites burnt in air: S + O₂ → SO₂ (4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂). The purified, dry SO₂ and excess air are passed over vanadium pentoxide (V₂O₅) catalyst at 450°C and 1–2 atm: 2SO₂ + O₂ ⇌ 2SO₃ (exothermic). SO₃ is not absorbed directly in water because the reaction is so violent that a dense mist (fog) of sulphuric acid droplets forms, which is difficult to condense; instead it is dissolved in 98% H₂SO₄ to form oleum, which is then diluted: SO₃ + H₂SO₄ → H₂S₂O₇; H₂S₂O₇ + H₂O → 2H₂SO₄.",
+    "## Properties of dilute and concentrated acid",
+    "Dilute H₂SO₄ shows typical acid properties: Mg + H₂SO₄ → MgSO₄ + H₂; ZnO + H₂SO₄ → ZnSO₄ + H₂O; Na₂SO₃ + H₂SO₄ → Na₂SO₄ + H₂O + SO₂; FeS + H₂SO₄ → FeSO₄ + H₂S (rotten-egg smell); it is a dibasic acid giving both HSO₄⁻ and SO₄²⁻, and so forms two series of salts. Concentrated H₂SO₄: (1) non-volatile acid (prepares HCl and HNO₃); (2) oxidising agent: C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O; S + 2H₂SO₄ → 3SO₂ + 2H₂O; Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O; (3) dehydrating agent: it removes the elements of water from sugar (C₁₂H₂₂O₁₁ → 12C + 11H₂O: black spongy mass of sugar charcoal), from ethanol (C₂H₅OH → C₂H₄ + H₂O at 170°C), from hydrated CuSO₄·5H₂O (blue to white); (4) drying agent (dries gases other than NH₃ and H₂S).",
+    "## Hints",
+    "Conc. H₂SO₄ on dilution: always add acid to water slowly, with stirring (the dilution is highly exothermic). Test for sulphate: BaCl₂ gives a white precipitate insoluble in dilute HCl. To distinguish H₂SO₄ and HNO₃ with barium chloride: only H₂SO₄ gives a white precipitate.",
+    "## Reaction with metals",
+    "Dilute sulphuric acid reacts with active metals to give hydrogen: Zn + H₂SO₄ → ZnSO₄ + H₂. Concentrated sulphuric acid, when hot, oxidises copper: Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O. It does not dissolve noble metals like gold."
+  ],
+  "mcq": [
+    [
+      "A non-metal which reacts with concentrated sulphuric acid to form two gases that turn lime water milky is —",
+      [
+        "sulphur",
+        "carbon",
+        "oxygen",
+        "nitrogen"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O; both CO₂ and SO₂ turn lime water milky. Sulphur gives only SO₂."
+      }
+    ],
+    [
+      "In the reaction S + 2H₂SO₄ → 3SO₂ + 2H₂O, the oxidising agent is —",
+      [
+        "sulphur",
+        "sulphuric acid",
+        "sulphur dioxide",
+        "water"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Sulphur is oxidised (0 → +4) by sulphuric acid, which is itself reduced (S: +6 → +4). So H₂SO₄ is the oxidising agent."
+      }
+    ],
+    [
+      "In the reaction S + 2H₂SO₄ → 3SO₂ + 2H₂O, sulphuric acid acts as a —",
+      [
+        "non-volatile acid",
+        "dibasic acid",
+        "oxidising agent",
+        "reducing agent"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "H₂SO₄ oxidises sulphur to SO₂ while itself being reduced to SO₂."
+      }
+    ],
+    [
+      "Assertion (A): In the Contact process, SO₃ gas is not directly dissolved in water to obtain sulphuric acid. Reason (R): Dense fog or misty droplets of sulphuric acid are formed which are difficult to condense.",
+      [
+        "A true, R true, R explains A",
+        "A true, R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "SO₃ reacts violently with water and forms an acid mist that does not condense easily, which is why SO₃ is absorbed in conc. H₂SO₄ to form oleum instead."
+      }
+    ],
+    [
+      "The catalyst used in the Contact process is —",
+      [
+        "vanadium pentoxide",
+        "iron",
+        "nickel",
+        "platinum"
+      ],
+      "A",
+      null,
+      {
+        "work": "V₂O₅ catalyses 2SO₂ + O₂ ⇌ 2SO₃ at about 450°C."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Complete and balance: C₁₂H₂₂O₁₁ with concentrated H₂SO₄. State your observation.",
+      "C₁₂H₂₂O₁₁ → 12C + 11H₂O (conc. H₂SO₄ removes water).\nThe white sugar crystals turn into a black, spongy mass of sugar charcoal; steam and fumes are evolved.",
+      [
+        "ICSE 2026",
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Write balanced equations for (i) the oxidising action of concentrated sulphuric acid on carbon, (ii) the behaviour of H₂SO₄ as an acid when it reacts with magnesium, (iii) the dehydrating property of conc. H₂SO₄ with sugar.",
+      "(i) C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O.\n(ii) Mg + H₂SO₄ (dilute) → MgSO₄ + H₂.\n(iii) C₁₂H₂₂O₁₁ → 12C + 11H₂O.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Write balanced chemical equations to show how SO₃ is converted to sulphuric acid in the Contact process.",
+      "SO₃ + H₂SO₄ → H₂S₂O₇ (oleum).\nH₂S₂O₇ + H₂O → 2H₂SO₄.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Which property of sulphuric acid is shown by the reaction of concentrated sulphuric acid with (i) ethanol, (ii) carbon?",
+      "(i) Dehydrating property: ethanol loses water to form ethene (C₂H₅OH → C₂H₄ + H₂O at 170°C).\n(ii) Oxidising property: carbon is oxidised to CO₂ while the acid is reduced to SO₂.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State one relevant observation for each: (i) action of dilute hydrochloric acid on iron(II) sulphide, (ii) action of concentrated sulphuric acid on hydrated copper sulphate.",
+      "(i) A colourless gas with the smell of rotten eggs (H₂S) is evolved.\n(ii) The blue crystals turn white (anhydrous copper sulphate), as the acid removes the water of crystallisation.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Differentiate between sulphuric acid and nitric acid using barium chloride solution.",
+      "On adding BaCl₂ solution, dilute sulphuric acid gives a white precipitate of barium sulphate (insoluble in dilute HCl); nitric acid gives no precipitate.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Rewrite adding the correct word: (a) Sulphuric acid acts as a dehydrating agent. (b) Ammonia reacts with chlorine to give ammonium chloride and nitrogen.",
+      "(a) Concentrated sulphuric acid acts as a dehydrating agent (the dilute acid does not).\n(b) Excess ammonia reacts with chlorine to give ammonium chloride and nitrogen: 8NH₃ + 3Cl₂ → 6NH₄Cl + N₂ (with excess chlorine, NCl₃ forms instead).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Why must concentrated sulphuric acid always be added to water and not water to the acid?",
+      "Dilution is highly exothermic. Adding acid slowly to water, with stirring, lets the heat spread safely; adding water to the acid makes the water boil and spit acid dangerously.",
+      null
+    ],
+    [
+      "What is meant by a dibasic acid? Give the equation for the reaction of FeS with dilute sulphuric acid.",
+      "A dibasic acid can give two replaceable hydrogen ions and forms two series of salts (HSO₄⁻ and SO₄²⁻).\nFeS + H₂SO₄ → FeSO₄ + H₂S (rotten-egg smell).",
+      null
+    ],
+    [
+      "Write the equations for the reactions of (a) dilute H₂SO₄ with zinc (b) hot concentrated H₂SO₄ with copper.",
+      "(a) Zn + H₂SO₄ → ZnSO₄ + H₂.\n(b) Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe the manufacture of sulphuric acid by the Contact process. Give the catalyst, the temperature, the equations, and explain why SO₃ is not absorbed directly in water.",
+      "1. Sulphur or pyrites is burnt in air: S + O₂ → SO₂. The gas is purified and dried.\n2. SO₂ and excess O₂ are passed over V₂O₅ at about 450°C and 1–2 atm: 2SO₂ + O₂ ⇌ 2SO₃.\n3. SO₃ is absorbed in 98% conc. H₂SO₄ to give oleum: SO₃ + H₂SO₄ → H₂S₂O₇.\n4. The oleum is diluted with water: H₂S₂O₇ + H₂O → 2H₂SO₄.\nSO₃ is not dissolved directly in water because the reaction is violent and produces a mist of sulphuric acid droplets that is difficult to condense."
+    ],
+    [
+      "Explain, with an equation for each, the (a) oxidising, (b) dehydrating, (c) non-volatile-acid properties of concentrated sulphuric acid.",
+      "(a) Oxidising: S + 2H₂SO₄ → 3SO₂ + 2H₂O (or Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O).\n(b) Dehydrating: C₂H₅OH → C₂H₄ + H₂O (170°C), or sugar → carbon + steam.\n(c) Non-volatile: NaCl + H₂SO₄ → NaHSO₄ + HCl (it displaces the volatile HCl from NaCl) and NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃."
+    ]
+  ]
+}

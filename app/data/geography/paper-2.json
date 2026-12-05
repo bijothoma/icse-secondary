@@ -1,0 +1,487 @@
+{
+  "subject": "geography",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Geography (H.C.G. Paper 2) layout · Part I (30), Part II (50)",
+  "instructions": [
+    "Part I is compulsory. The topographical map and outline map questions are asked here in written form, as the map sheets cannot be reproduced; practise them with a Survey of India sheet and an outline map of India.",
+    "Part II: attempt any five of the nine questions; each is 10 marks, split (a) 2, (b) 2, (c) 3 and (d) 3. The nine questions cover climate, soil, natural vegetation, water, minerals and energy, agriculture, industries, transport and waste management.",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Part I (compulsory): topographical map skills (answer all, 2 marks each).",
+      "marks": "5 × 2 = 10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "What is a spot height? How is it different from a bench mark?",
+          "answer": "A spot height is a point on the map with its height marked by a dot and a figure. A bench mark is a point whose height has been surveyed accurately above mean sea level and is marked BM.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "open",
+          "q": "How can the area of a part of a toposheet be calculated?",
+          "answer": "Count the full squares (each 1 sq km at 1:50,000), count the squares that are more than half as full squares and ignore the ones with less than half; or add up partly covered squares as halves.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.3",
+          "type": "open",
+          "q": "Which symbols or colours are used for the following on a Survey of India map: (a) cultivated land (b) a pucca road (c) a temple (d) a seasonal stream?",
+          "answer": "Cultivated land – a light yellow (or white) tint; a metalled road – a red double line (black for unmetalled); a temple – a conventional symbol such as a small flag on a building; a seasonal stream – a broken blue line.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.4",
+          "type": "open",
+          "q": "Name the drainage pattern in which streams spread out from a central hill. Give an example of where it forms.",
+          "answer": "Radial drainage, formed around a conical hill or a dome.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.5",
+          "type": "open",
+          "q": "Why are causeways found in the area shown on a toposheet with seasonal streams?",
+          "answer": "Seasonal streams are dry for most of the year, so roads cross them through a causeway (a low submerged bridge) instead of an expensive bridge; water flows over it only after rain.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 2."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Part I (compulsory): the Map of India (name and locate; 1 mark each).",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "mcq",
+          "q": "The Nathu La pass is in —",
+          "options": [
+            "Sikkim",
+            "Ladakh",
+            "Himachal Pradesh",
+            "Nagaland"
+          ],
+          "answer": "A",
+          "work": "It links Sikkim and Tibet.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.2",
+          "type": "mcq",
+          "q": "The Palghat Gap connects —",
+          "options": [
+            "Kerala and Tamil Nadu",
+            "Gujarat and Rajasthan",
+            "Maharashtra and Goa",
+            "Assam and Nagaland"
+          ],
+          "answer": "A",
+          "work": "It is a pass in the Western Ghats.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "mcq",
+          "q": "The Thar Desert is in —",
+          "options": [
+            "Rajasthan",
+            "Gujarat only",
+            "Punjab",
+            "Maharashtra"
+          ],
+          "answer": "A",
+          "work": "The Great Indian Desert lies mainly in Rajasthan.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "mcq",
+          "q": "Which is the highest peak of India (in the Indian territory)?",
+          "options": [
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Mt Everest",
+            "K2"
+          ],
+          "answer": "A",
+          "work": "Kanchenjunga (8,598 m) in Sikkim.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.5",
+          "type": "mcq",
+          "q": "The Deccan Plateau lies between —",
+          "options": [
+            "the Western and Eastern Ghats",
+            "the Himalayas and Vindhyas",
+            "the Aravallis and the Satpuras",
+            "the Ganga and the Brahmaputra"
+          ],
+          "answer": "A",
+          "work": "It is a triangular plateau between the two Ghats.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.6",
+          "type": "mcq",
+          "q": "Chilika Lake is in —",
+          "options": [
+            "Odisha",
+            "Andhra Pradesh",
+            "Tamil Nadu",
+            "West Bengal"
+          ],
+          "answer": "A",
+          "work": "A brackish lagoon on the Odisha coast.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.7",
+          "type": "mcq",
+          "q": "Wular Lake is in —",
+          "options": [
+            "Jammu and Kashmir",
+            "Rajasthan",
+            "Himachal",
+            "Uttarakhand"
+          ],
+          "answer": "A",
+          "work": "A freshwater lake in Kashmir.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.8",
+          "type": "mcq",
+          "q": "The Palk Strait separates India from —",
+          "options": [
+            "Sri Lanka",
+            "Maldives",
+            "Myanmar",
+            "Bangladesh"
+          ],
+          "answer": "A",
+          "work": "Between Tamil Nadu and Sri Lanka.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.9",
+          "type": "mcq",
+          "q": "Digboi is famous for —",
+          "options": [
+            "oil",
+            "iron ore",
+            "coal",
+            "mica"
+          ],
+          "answer": "A",
+          "work": "It is an old oil field in Assam.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.10",
+          "type": "mcq",
+          "q": "Jharia is a centre of —",
+          "options": [
+            "coal mining",
+            "iron ore",
+            "bauxite",
+            "manganese"
+          ],
+          "answer": "A",
+          "work": "In Jharkhand.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Part I (compulsory): choose the correct answers.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "mcq",
+          "q": "The first state to receive the south-west monsoon is —",
+          "options": [
+            "Kerala",
+            "Assam",
+            "Gujarat",
+            "West Bengal"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It receives the monsoon around 1 June and is the last to lose it.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "3.2",
+          "type": "mcq",
+          "q": "The soil best suited to cotton is —",
+          "options": [
+            "black soil",
+            "alluvial",
+            "laterite",
+            "desert"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Black soil retains moisture.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "3.3",
+          "type": "mcq",
+          "q": "The Sundari tree is found in —",
+          "options": [
+            "the Sundarbans (littoral forests)",
+            "Rajasthan",
+            "the Western Ghats",
+            "the Himalayas"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "It gives the name to the Sundarbans.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "3.4",
+          "type": "mcq",
+          "q": "Tank irrigation is most popular in —",
+          "options": [
+            "Punjab",
+            "Peninsular India (Tamil Nadu, Karnataka)",
+            "Bihar",
+            "Assam"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ],
+          "work": "The rocky plateau has no perennial rivers.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "3.5",
+          "type": "mcq",
+          "q": "The Bhakra Nangal project is built on the river —",
+          "options": [
+            "Beas",
+            "Sutlej",
+            "Ravi",
+            "Yamuna"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A joint venture of Punjab, Haryana, Rajasthan and Himachal.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "3.6",
+          "type": "mcq",
+          "q": "The Indian state which leads in jute production is —",
+          "options": [
+            "West Bengal",
+            "Punjab",
+            "Gujarat",
+            "Kerala"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ],
+          "work": "Humid climate and alluvial soil of the Ganga delta.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "3.7",
+          "type": "mcq",
+          "q": "On the basis of ownership the Visakhapatnam steel plant is a —",
+          "options": [
+            "private sector industry",
+            "public sector industry",
+            "cooperative industry",
+            "joint sector industry"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "It is owned by the government.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "3.8",
+          "type": "mcq",
+          "q": "The cheapest mode of transport for bulky goods is —",
+          "options": [
+            "airways",
+            "roadways",
+            "waterways",
+            "pipelines only"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Water transport is inexpensive for heavy goods.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "3.9",
+          "type": "mcq",
+          "q": "The most harmful waste is —",
+          "options": [
+            "Plastic",
+            "Radioactive waste",
+            "Paper",
+            "Food waste"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It remains dangerous for a very long time.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "3.10",
+          "type": "mcq",
+          "q": "The Kolar Gold Fields are in —",
+          "options": [
+            "Karnataka",
+            "Odisha",
+            "Bihar",
+            "Gujarat"
+          ],
+          "answer": "A",
+          "work": "Karnataka.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Part II: attempt any five questions (10 marks each).",
+      "marks": "5 × 10 = 50",
+      "type": "open",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(a) Differentiate between the South-west Monsoon and the Retreating Monsoon (any two differences). [2]\n(b) Name the local wind that causes rainfall in Assam and West Bengal in April. How is it beneficial? [2]\n(c) Station X: temperature Jan 24.0 to May 30.0, lowest 24.0; July 27.6; rainfall highest in July (61.0 cm). (a) Annual range (b) wettest month (c) wind bringing rain. [3]\n(d) Give a geographical reason: (a) Kolkata gets more rain than Delhi. (b) Shimla has snow in winter but Ooty does not. (c) Winter monsoons bring less rain. [3]",
+          "answer": "(a) South-west monsoon: June–September, moist winds from sea to land, heavy rain. Retreating monsoon: October–November, winds turn from land to sea, clear skies, high temperature and humidity, little rain except Tamil Nadu coast.\n\n(b) Kalbaisakhi (Norwesters). Its rain is beneficial for tea, jute and rice, and brings relief from heat.\n\n(c) (a) Highest 30.0 - lowest 24.0 = 6.0 °C. (b) July (61.0 cm). (c) The south-west monsoon.\n\n(d) (a) Kolkata is nearer the Bay of Bengal and receives the moist monsoon first. (b) Shimla is at a higher latitude (31°N) so it is cold; Ooty is near the equator (11°N) and has a mild climate. (c) They blow from land to sea and are dry; they pick up moisture only over the Bay of Bengal and bring rain to Tamil Nadu.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(a) What is meant by soil erosion? Name any two agents. [2]\n(b) Why is Black soil found suitable for the production of cotton? (Any two points) [2]\n(c) Give a reason: (a) Soil conservation is the need of the hour. (b) Red soil has poor water retention. (c) Laterite soils are infertile. [3]\n(d) With reference to Black soil: (a) How is it formed? (b) How does it retain moisture for long? (c) Mention two minerals present. [3]",
+          "answer": "(a) The removal of the fertile top layer of soil. Agents: running water, wind, glaciers, overgrazing and deforestation.\n\n(b) It retains moisture for a long time, which cotton needs; it is rich in lime, iron, magnesium and potash that cotton needs and is a clayey soil.\n\n(c) (a) Fertile soil is being lost quickly by erosion, and takes thousands of years to form; food security depends on it. (b) It is porous and coarse-grained, so water drains quickly. (c) Heavy rain leaches away the nutrients, leaving a soil poor in humus.\n\n(d) (a) By the weathering of the Deccan basaltic lava rocks. (b) It is clayey with very fine particles, so it holds water and swells when wet. (c) Lime and iron (also magnesium, potash, alumina).",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(a) Mention the climatic condition suitable for tropical evergreen forests. [2]\n(b) How is a tropical monsoon forest useful to the Indian economy? (Any two points) [2]\n(c) State any three differences between tropical deciduous and tropical desert vegetation. [3]\n(d) Mention two causes of the decrease in the forest cover of India and a conservation method. [3]",
+          "answer": "(a) A hot and humid climate: rainfall over 200 cm and temperature of about 25-27°C.\n\n(b) It provides valuable timber such as teak and sal; also gives fuel, bamboo, lac, gum and tendu leaves for industries.\n\n(c) Deciduous: rainfall 70-200 cm, tall trees such as teak and sal, shed leaves in the dry season, valuable timber. Desert: rainfall below 50 cm, thorny bushes and cacti, evergreen with spines, no timber, long roots.\n\n(d) Causes: expansion of agriculture and settlements, mining and industries, forest fires and overgrazing. Conservation: afforestation or agroforestry.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(a) Mention one advantage and one disadvantage of well irrigation. [2]\n(b) Suggest two measures to overcome the scarcity of water in metropolitan cities. [2]\n(c) Give a reason: (a) Tank irrigation is not common in Northern India. (b) Canal irrigation is important in Punjab. (c) All farmers do not use tubewell irrigation even if conditions are favourable. [3]\n(d) State any three objectives of rainwater harvesting. [3]",
+          "answer": "(a) Advantage: cheap and a farmer can control the supply. Disadvantage: the water table may fall; it cannot irrigate large areas.\n\n(b) Rainwater harvesting in buildings; recycling of waste water and checking leakages in pipes.\n\n(c) (a) The north is flat with perennial rivers and canals; the soil is porous, so tanks cannot hold water. (b) Perennial rivers and a level plain make canal digging easy. (c) The cost of installing a tubewell and the electricity for pumping is high.\n\n(d) (1) To meet the scarcity of water. (2) To recharge the groundwater. (3) To reduce flooding and soil erosion; to improve the quality of water.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.5",
+          "type": "open",
+          "q": "(a) Name a non-conventional source that can be harnessed using India's vast coastline. State one advantage of geothermal energy. [2]\n(b) How is biogas formed? Mention one advantage over other non-conventional sources. [2]\n(c) Give a reason: (a) Iron ore is called a versatile mineral. (b) Windmills on agricultural farms are beneficial to farmers. (c) Coal is the most preferred source of energy in Indian industries. [3]\n(d) A picture shows a hydroelectric dam. (a) Which energy? (b) Why is it cheaper in the long run? (c) Name a project in North India. [3]",
+          "answer": "(a) Tidal (or wave) energy. Geothermal energy is renewable and clean (it does not pollute the air).\n\n(b) It is formed from animal dung and agricultural waste decomposing in the absence of air. The residue is a good manure and it also helps in waste disposal.\n\n(c) (a) It is used to make steel, machines, tools and many other goods. (b) They give extra income without much loss of cultivable land. (c) It is available in plenty in India and is cheaper.\n\n(d) (a) Hydel (water) power. (b) After the dam is built, water is free and it is renewable with low running costs. (c) Bhakra Nangal.",
+          "note": "Chapter 8.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.6",
+          "type": "open",
+          "q": "(a) Mention two climatic conditions that favour the cultivation of groundnut. [2]\n(b) Give two reasons why Maharashtra has emerged as an important sugarcane producing state. [2]\n(c) Give a reason: (a) Trees are planted in between rows of coffee plants. (b) Cotton cultivation requires plenty of cheap labour. (c) Hill slopes are best suited for tea. [3]\n(d) Explain: (a) Mixed farming (b) Zaid (c) Transplantation. [3]",
+          "answer": "(a) Warm climate (20-30°C) and moderate rainfall of 50-75 cm; well-drained soil with a dry harvest season.\n\n(b) Fertile black soil and tropical climate; irrigation facilities and cooperative sugar mills.\n\n(c) (a) For shade. (b) The bolls must be picked by hand and in a short time. (c) The slopes ensure drainage, as tea does not tolerate stagnant water.\n\n(d) (a) Cultivation of crops with rearing of animals. (b) The crop season between March and June, e.g. watermelon. (c) Raising rice seedlings in a nursery and planting them in the flooded field, giving a higher yield.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.7",
+          "type": "open",
+          "q": "(a) State any two factors for the growth of the cotton textile industry in Kolkata. [2]\n(b) 'Karnataka is the leading state for silk production.' Give two reasons. [2]\n(c) (a) Name the iron and steel plant at Chhattisgarh. (b) Where does it get 1. iron ore 2. coal? [3]\n(d) An industry makes by-products used for shoe polish, carbon paper and cardboard. (a) Name it. (b) Two by-products. [3]",
+          "answer": "(a) The Kolkata port and a market for the goods; cheap labour from Bihar/Jharkhand and power from the Raniganj coal.\n\n(b) Mulberry plants grow well in the climate and soil; there is a tradition of sericulture, and government support (Mysore silk).\n\n(c) (a) Bhilai Steel Plant. (b) Iron ore from Dalli-Rajhara; coal from Korba/Jharia.\n\n(d) (a) The sugar industry. (b) Molasses and bagasse (also press mud).",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.8",
+          "type": "open",
+          "q": "(a) Why is a well-developed transport network important for India? Mention two advantages of road transport. [2]\n(b) Why is road transport an important means of transport in India? (Two reasons) [2]\n(c) Name: (a) the mode that ensures comfortable journeys, especially for elders and children (b) the highway connecting Silchar to Porbandar (c) the cheapest means of transport for bulky goods. [3]\n(d) Give a reason: (a) Airways are the most efficient to connect Northeast India with the rest. (b) Railways are easily developed in the Northern Plains. (c) Rivers of peninsular India are not ideal for inland water transport. [3]",
+          "answer": "(a) It links areas of production and markets and promotes trade and national unity. Roads give door-to-door service and are suitable for short distances and hilly areas.\n\n(b) It is cheaper to build than railways and provides door-to-door service; it reaches the remote villages and mountains.\n\n(c) (a) Railways. (b) The East-West Corridor. (c) Waterways.\n\n(d) (a) The hilly terrain, forests and rivers make roads and railways difficult. (b) Flat land and fewer obstacles. (c) They are seasonal, with rapids and waterfalls.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.9",
+          "type": "open",
+          "q": "(a) (a) Give a reason for a substantial rise of e-waste in India. (b) What is dumping? [2]\n(b) With reference to a picture of recycling, name the method and one way to implement it at home. [2]\n(c) Explain how waste generated in: (a) households (b) industry (c) agriculture may be made useful. (One example each) [3]\n(d) (a) Two uses of composting. (b) Why are landfills set up far away from the city? [3]",
+          "answer": "(a) (a) The rapid growth in the use of electronic goods and their short life. (b) Throwing waste on open land or in landfills without treating it.\n\n(b) Recycling (or reduce/reuse). At home, use old newspapers and glass jars again and give plastic bottles for recycling.\n\n(c) (a) Kitchen waste can be made into compost. (b) Fly ash from thermal plants can be used in bricks and cement. (c) Crop residues and cattle dung can be used to produce biogas.\n\n(d) (a) It gives manure and reduces the volume of waste. (b) To avoid bad smell, pests and disease, and pollution of the groundwater near homes.",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "lesson": 8,
+  "title": "Current Electricity",
+  "module": 4,
+  "summary": [
+    "## Ohm's law and resistance",
+    "At constant temperature V = I R. Resistance R = ρ l/A, where the specific resistance (resistivity) ρ depends on the material (and temperature) but not on the length or area. Unit of resistance: ohm (Ω); of ρ: Ω m. For a metal ρ increases with temperature; for semiconductors it decreases. A superconductor has almost zero resistance near absolute zero. Doubling the length of a wire doubles R but leaves ρ unchanged.",
+    "## Combination of resistors",
+    "Series: R = R₁ + R₂ + …; the same current flows through all, voltages add. Parallel: 1/R = 1/R₁ + 1/R₂ + …; for two resistors R = R₁R₂/(R₁ + R₂); the voltage is the same across each and the equivalent resistance is less than the smallest. In a V–I graph the slope gives R; the combination with the smaller slope has the smaller resistance.",
+    "## E.m.f., terminal voltage, internal resistance",
+    "E.m.f. ε is the potential difference across a cell when no current flows (open circuit). Terminal voltage V = ε − I r when the current I flows (r = internal resistance), so V < ε when the cell is in use; V = ε in an open circuit. With a rheostat, increasing the current lowers the terminal voltage.",
+    "## Electrical energy and power",
+    "Energy (heat) H = V I t = I² R t = V² t/R joules. Power P = V I = I² R = V²/R (W). A lamp rated 240 W–220 V takes 240 J every second when connected to 220 V. Commercial unit: 1 kW h = 3.6 × 10⁶ J."
+  ],
+  "mcq": [
+    [
+      "The correct formula for the equivalent resistance of two resistors R₁ and R₂ connected in parallel is —",
+      [
+        "R₁ + R₂",
+        "R₁R₂/(R₁ + R₂)",
+        "(R₁ + R₂)/R₁R₂",
+        "R₁ − R₂"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "1/R = 1/R₁ + 1/R₂ = (R₁ + R₂)/(R₁R₂), so R = R₁R₂/(R₁ + R₂)."
+      }
+    ],
+    [
+      "In a closed circuit containing a bulb and a cell, the e.m.f. (ε) and the terminal voltage (V) are related as (I is the current and r the internal resistance) —",
+      [
+        "V = ε + Ir",
+        "V = ε − Ir",
+        "V = Ir − ε",
+        "V = ε × Ir"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The cell loses Ir across its own internal resistance, so the terminal voltage V = ε − Ir."
+      }
+    ],
+    [
+      "The specific resistance of a conductor depends on its —",
+      [
+        "length",
+        "material",
+        "area of cross-section",
+        "radius"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "ρ is a property of the material (and temperature); R depends on length and area, but ρ does not."
+      }
+    ],
+    [
+      "When a current I flows through a wire of resistance R for time t, the electrical energy produced is —",
+      [
+        "I²Rt",
+        "IR²t",
+        "IRt²",
+        "I Rt"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "H = I²Rt (Joule's law of heating)."
+      }
+    ],
+    [
+      "The correct relation for e.m.f. (ε) and terminal voltage (V) is —",
+      [
+        "ε = V always",
+        "V > ε always",
+        "V < ε when the cell is in use",
+        "none of these"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "When a current flows, V = ε − Ir, so V < ε. Only in an open circuit are they equal."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "A resistance R is connected across a cell with a switch and a rheostat in series. A voltmeter is connected across the cell. The current in the circuit is increased using the rheostat. (a) How will the voltmeter reading change? (b) Justify your answer.",
+      "(a) The voltmeter reading decreases.\n(b) The voltmeter reads the terminal voltage V = ε − Ir. When I increases, the drop Ir across the internal resistance increases, so V decreases.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "How does an increase in temperature affect the specific resistance of (i) a metal, (ii) a semiconductor?",
+      "(i) The specific resistance of a metal increases with temperature (more frequent collisions of electrons with vibrating ions).\n(ii) The specific resistance of a semiconductor decreases with temperature (more charge carriers are released).",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A music system draws a current of 400 mA when connected to a 12 V battery. (i) What is its resistance? (ii) After several hours the system stops playing when the current drops to 320 mA. At what battery voltage does it stop playing?",
+      "(i) R = V/I = 12/0.4 = 30 Ω.\n(ii) V = I R = 0.32 × 30 = 9.6 V.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Calculate the quantity of heat produced in a 20 Ω resistor carrying a current of 2.5 A in 5 minutes.",
+      "H = I²Rt = (2.5)² × 20 × (5 × 60) = 6.25 × 20 × 300 = 37,500 J = 37.5 kJ.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Five bulbs are connected in series in a room. One bulb is fused. It is removed and the remaining four bulbs are connected in series to the same supply. What will be the effect on (a) the resistance, (b) the intensity of light? (increases, decreases or remains the same)",
+      "(a) Total resistance decreases (one resistor less in series).\n(b) The current increases, so each bulb glows brighter: the intensity of light increases.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A current flows through a metallic conductor for a long period. State the change you would expect in its (a) resistance, (b) resistivity.",
+      "The heating effect raises the temperature of the conductor, so for a metal both the resistance and the resistivity increase.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "You have three resistors of 2 Ω, 3 Ω and 5 Ω. How will you join them so that the total resistance is more than 7 Ω? Calculate the equivalent resistance.",
+      "Join all three in series: R = 2 + 3 + 5 = 10 Ω, which is more than 7 Ω.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Define specific resistance. What happens to the specific resistance of a conductor if its length is doubled?",
+      "Specific resistance is the resistance of a conductor of unit length and unit cross-section: ρ = RA/l (unit Ω m).\nIt does not change when the length is doubled (it depends on the material and temperature only); the resistance doubles.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is a superconductor? A lamp is marked 240 W – 220 V. State what this means and find the current it draws.",
+      "A superconductor has almost zero resistance near absolute zero.\nThe lamp uses 240 J every second when connected to a 220 V supply.\nI = P/V = 240/220 = 1.09 A.",
+      null
+    ],
+    [
+      "In a V–I graph for two conductors, how do you tell which has the smaller resistance?",
+      "The slope of the V–I graph is the resistance (R = V/I); the conductor with the smaller slope has the smaller resistance.",
+      null
+    ],
+    [
+      "State Ohm's law. A wire of resistance 20 Ω has a potential difference of 12 V across it. Find the current and the heat produced in 10 s.",
+      "Ohm's law: at constant temperature the current through a conductor is proportional to the potential difference across it, V = IR. I = V/R = 12/20 = 0.6 A. Heat H = I²Rt = 0.36 × 20 × 10 = 72 J.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "The resistors 6 Ω and 3 Ω are connected in parallel and the combination is joined in series with a 4 Ω resistor and a cell of e.m.f. 12 V and negligible internal resistance. Find (i) the equivalent resistance, (ii) the current drawn from the cell, (iii) the potential difference across the 4 Ω resistor, (iv) the heat produced in the 4 Ω resistor in 1 minute.",
+      "(i) Parallel part: 6 × 3/(6 + 3) = 2 Ω. Total R = 2 + 4 = 6 Ω.\n(ii) I = V/R = 12/6 = 2 A.\n(iii) V across 4 Ω = 2 × 4 = 8 V.\n(iv) H = I²Rt = 2² × 4 × 60 = 960 J."
+    ],
+    [
+      "A cell of e.m.f. 1.5 V and internal resistance 0.5 Ω is connected to a resistor of 2.5 Ω. Find the current, the terminal voltage and the power dissipated in the external resistor.",
+      "Total resistance = 2.5 + 0.5 = 3 Ω; I = 1.5/3 = 0.5 A.\nTerminal voltage V = ε − Ir = 1.5 − 0.5 × 0.5 = 1.25 V (also I R = 0.5 × 2.5 = 1.25 V).\nPower in the resistor = I² R = 0.25 × 2.5 = 0.625 W."
+    ],
+    [
+      "Two resistors of 10 Ω and 15 Ω are connected (a) in series, (b) in parallel to a 30 V supply. Find the total current in each case.",
+      "(a) R = 25 Ω; I = 30/25 = 1.2 A.\n(b) R = 10 × 15/25 = 6 Ω; I = 30/6 = 5 A."
+    ]
+  ]
+}

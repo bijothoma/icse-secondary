@@ -1,0 +1,205 @@
+{
+  "subject": "biology",
+  "lesson": 10,
+  "title": "The Endocrine System",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The alpha cells of the pancreas secrete —",
+          "options": [
+            "glycogen",
+            "glucose",
+            "glucagon",
+            "insulin"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Alpha cells secrete glucagon (raises blood sugar); beta cells secrete insulin."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Gigantism and acromegaly are due to —",
+          "options": [
+            "hyposecretion of thyroxine",
+            "hyposecretion of growth hormone",
+            "hypersecretion of thyroxine",
+            "hypersecretion of growth hormone"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "Excess growth hormone in childhood causes gigantism and in adults acromegaly."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The pituitary hormone which stimulates contraction of the uterus during childbirth is —",
+          "options": [
+            "oxytocin",
+            "prolactin",
+            "FSH",
+            "ADH"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "Oxytocin from the posterior lobe causes strong contractions of the uterine muscles."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which of these is NOT a tropic hormone of the anterior pituitary?",
+          "options": [
+            "ADH",
+            "ACTH",
+            "TSH",
+            "FSH"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "ADH is secreted by the posterior lobe and is not tropic; ACTH, TSH and FSH stimulate other glands."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Deficiency of iodine causes —",
+          "options": [
+            "simple goitre",
+            "diabetes",
+            "acromegaly",
+            "cretinism only"
+          ],
+          "answer": "A",
+          "work": "Iodine is needed for thyroxine. In its absence the thyroid enlarges (simple goitre)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "10 × 2 = 20",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mohit, a 30-year-old man leading a sedentary life, showed high blood sugar during a routine health check-up despite normal body weight. Name (a) the hormonal disorder, (b) the hormone responsible, (c) the organ that secretes it, (d) one symptom, (e) one change in lifestyle to lower the blood sugar.",
+          "answer": "(a) Diabetes mellitus.\n(b) Insulin (deficiency).\n(c) The pancreas (beta cells of the islets of Langerhans).\n(d) Frequent urination, excessive thirst, or sugar in the urine.\n(e) Regular exercise / reduced sugar and a controlled diet.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Distinguish between diabetes mellitus and diabetes insipidus (endocrine gland concerned).",
+          "answer": "Diabetes mellitus: hyposecretion of insulin by the pancreas; sugar in blood and urine.\nDiabetes insipidus: hyposecretion of ADH (vasopressin) by the posterior lobe of the pituitary; large volumes of dilute urine without sugar.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Define the term hormone. Which lobe of the pituitary secretes oxytocin, ACTH and growth hormone?",
+          "answer": "A hormone is a chemical substance secreted by an endocrine gland into the blood which acts on a target organ to regulate its activity.\nOxytocin: posterior lobe. ACTH and growth hormone: anterior lobe.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Why is the pituitary gland called the master gland? What is the role of tropic hormones?",
+          "answer": "Because it controls the working of most other endocrine glands (through tropic hormones).\nTropic hormones stimulate other endocrine glands to release their hormones.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Match: (i) cretinism, (ii) diabetes insipidus, (iii) exophthalmic goitre, (iv) adrenal virilism, (v) dwarfism with (a) hypersecretion of adrenal cortex, (b) hyposecretion of thyroxine, (c) hyposecretion of growth hormone, (d) hyposecretion of vasopressin, (e) hyposecretion of adrenal cortex, (f) hypersecretion of growth hormone, (g) hypersecretion of thyroxine.",
+          "answer": "(i) – (b); (ii) – (d); (iii) – (g); (iv) – (a); (v) – (c).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "In each set pick the odd one out and name the category: (i) ACTH, TSH, ADH, FSH; (ii) cortisone, somatotropin, adrenocorticotropic hormone, vasopressin.",
+          "answer": "(i) ADH: the others are tropic (anterior pituitary) hormones.\n(ii) Cortisone: the others are pituitary hormones (cortisone is secreted by the adrenal cortex).",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Complete: The urine output is regulated by (i) ___ secreted by the (ii) ___ lobe of the pituitary. If its secretion is reduced it causes (iii) ___. Excess glucose in urine due to hyposecretion of (iv) ___ causes (v) ___.",
+          "answer": "(i) Antidiuretic hormone (ADH).\n(ii) Posterior.\n(iii) Diabetes insipidus.\n(iv) Insulin.\n(v) Diabetes mellitus.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Where is the thyroid gland situated? Name its hormone and one disorder due to its deficiency.",
+          "answer": "In the neck, in front of the trachea. It secretes thyroxine (needs iodine). Deficiency causes cretinism in children, myxoedema in adults and simple goitre."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Where is the pituitary gland located and why is it called the master gland?",
+          "answer": "Below the hypothalamus, in the skull. It controls the other endocrine glands through its tropic hormones."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Name the hormone of the parathyroid gland and state its function and the effect of its deficiency.",
+          "answer": "Parathormone regulates the calcium and phosphate level in blood; its deficiency causes tetany (muscle cramps and spasms)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Name the endocrine glands which secrete the hormones (a) thyroxine, (b) adrenaline, (c) insulin, (d) testosterone, (e) oestrogen. Give one function of each hormone.",
+          "answer": "(a) Thyroid: regulates basal metabolic rate.\n(b) Adrenal medulla: prepares the body for an emergency (raises heartbeat and blood sugar).\n(c) Pancreas (islets of Langerhans): lowers blood sugar.\n(d) Testes (Leydig cells): develops male secondary sexual characters and sperm production.\n(e) Ovary: develops female secondary sexual characters and regulates the menstrual cycle."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Explain how the blood sugar level is regulated in the body. Name the disease caused by the failure of this control.",
+          "answer": "When the blood sugar rises after a meal, the beta cells of the pancreas release insulin. Insulin makes the liver and muscles convert glucose into glycogen and the cells take up glucose, so the blood sugar falls. When the blood sugar falls, the alpha cells secrete glucagon, which makes the liver convert glycogen back into glucose. This negative feedback keeps the level steady (80–120 mg/100 ml).\nFailure (insulin deficiency) causes diabetes mellitus."
+        }
+      ]
+    }
+  ]
+}

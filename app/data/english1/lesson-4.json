@@ -1,0 +1,121 @@
+{
+  "subject": "english1",
+  "lesson": 4,
+  "title": "Comprehension",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A summary should be written in —",
+          "options": [
+            "the writer's exact words",
+            "your own words, briefly",
+            "bullet points copied from the text",
+            "the future tense"
+          ],
+          "answer": "B",
+          "work": "A summary rephrases the main points concisely."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "To find the meaning of a word in context you should —",
+          "options": [
+            "guess without reading",
+            "use the surrounding sentences",
+            "skip the question",
+            "copy the whole sentence"
+          ],
+          "answer": "B",
+          "work": "Context clues in the nearby text reveal the meaning."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "An inference question asks —",
+          "options": [
+            "what is stated directly",
+            "what the text suggests without saying it",
+            "the page number",
+            "only the title"
+          ],
+          "answer": "B",
+          "work": "Inference means reading between the lines."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Pronoun reference questions ask for —",
+          "options": [
+            "the noun the pronoun stands for",
+            "a synonym",
+            "the tense",
+            "a title"
+          ],
+          "answer": "A",
+          "work": "Find the noun the pronoun replaces."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What is the difference between 'a summary' and 'a paraphrase'?",
+          "answer": "A summary is a shortened account of the main points. A paraphrase restates the whole passage in other words and is about as long as the original."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Choose the best title for a passage about saving rain water: (a) Rainy Days (b) Every Drop Counts (c) The Monsoon.",
+          "answer": "(b) Every Drop Counts - it states the main idea of conserving water."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "How should you answer a question worth two marks?",
+          "answer": "Give two distinct points in a complete sentence or two, in your own words, with no unnecessary detail."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State two rules for writing a good summary.",
+          "answer": "Include only the main points in your own words, in the given number of words, and avoid examples, quotations and repetition."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Read: 'Plastic bags take hundreds of years to decay. They choke drains, harm cattle and poison soil. Many cities have therefore banned them, but the ban works only when citizens carry cloth bags.' Write a summary in 25 words.",
+          "answer": "Plastic bags are very slow to decay and harm drains, animals and soil; though many cities ban them, the ban succeeds only if people use cloth bags."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Explain how to attempt an inference question.",
+          "answer": "Locate the lines in the passage; note the writer's tone and choice of words; decide what is implied but not stated; answer in your own words with a sentence beginning, e.g., 'The writer suggests that...'."
+        }
+      ]
+    }
+  ]
+}

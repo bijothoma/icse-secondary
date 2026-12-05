@@ -1,0 +1,220 @@
+{
+  "subject": "chemistry",
+  "lesson": 2,
+  "title": "Chemical Bonding",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which of the following element pairs will form an ionic bond?",
+          "options": [
+            "elements of group 1 and group 2",
+            "elements of group 14 and group 16",
+            "elements of group 2 and group 17",
+            "elements of group 15 and group 18"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A metal of group 2 (loses 2 electrons) combines with a non-metal of group 17 (gains 1 electron) by electron transfer, e.g. MgCl₂."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The compound with the highest melting point among methane, sodium chloride, ammonia and ethanol is —",
+          "options": [
+            "methane",
+            "sodium chloride",
+            "ammonia",
+            "ethanol"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Sodium chloride is an ionic solid with strong electrostatic forces; the others are covalent molecules with weak intermolecular forces."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "In the molecule of water, the oxygen atom has —",
+          "options": [
+            "one shared pair of electrons",
+            "three shared pairs of electrons",
+            "two lone pairs of electrons",
+            "one lone pair of electrons"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Oxygen has 6 valence electrons: 2 are shared with the two H atoms (two shared pairs) and 4 remain as two lone pairs."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The compound that does not have a lone pair of electrons is —",
+          "options": [
+            "water",
+            "ammonia",
+            "carbon tetrachloride",
+            "hydrogen chloride"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "In CCl₄ all four valence electrons of carbon are shared with chlorine atoms, and the chlorine lone pairs belong to Cl, not to the central atom. Of the molecules, only CCl₄ has no lone pair on its central atom."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "An element with atomic number 19 will most likely combine chemically with the element whose atomic number is —",
+          "options": [
+            "17",
+            "11",
+            "18",
+            "20"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "Atomic number 19 (K, 2, 8, 8, 1) is a metal that loses one electron; element 17 (Cl, 2, 8, 7) gains one: they form an ionic compound, KCl."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Which compound is polar covalent?",
+          "options": [
+            "HCl",
+            "CCl₄",
+            "NaCl",
+            "CH₄"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "HCl has an unsymmetrical shared pair (Cl is more electronegative than H). CCl₄ and CH₄ are symmetrical non-polar molecules and NaCl is ionic."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Fill in the blanks: (a) Metals are good [oxidising agents / reducing agents] because they are electron [acceptors / donors]. (b) Electrovalent compounds have [high / low] melting points.",
+          "answer": "(a) Reducing agents; donors.\n(b) High: strong electrostatic forces hold the ions together in a crystal lattice.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "State the type of bonding in (i) water, (ii) calcium oxide.",
+          "answer": "(i) Water has covalent (polar covalent) bonds, formed by sharing electrons between oxygen and hydrogen.\n(ii) Calcium oxide has an electrovalent (ionic) bond: Ca²⁺ and O²⁻.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Give reasons: (a) Inert gases do not form ions. (b) Covalent compounds have a low melting and boiling point.",
+          "answer": "(a) Their outermost shell is already complete (octet or duplet), so they neither lose nor gain electrons.\n(b) Covalent compounds consist of molecules held together by weak intermolecular forces, which need little energy to overcome.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Draw the electron dot structure of (a) a molecule of methane, (b) a molecule of nitrogen. [Atomic number: N = 7, C = 6, H = 1]",
+          "answer": "(a) Methane: carbon (2, 4) shares its 4 valence electrons with 4 hydrogen atoms, forming four single bonds: each H has a shared pair (duplet) and carbon has 8 electrons.\n(b) Nitrogen N₂: each N (2, 5) shares three electrons with the other, forming a triple bond :N ≡ N:, with one lone pair on each atom.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Draw the electron dot structure of (a) the ammonium ion, (b) a molecule of nitrogen. [N = 7, H = 1]",
+          "answer": "(a) NH₃ has a lone pair on N. An H⁺ ion (no electrons) shares this lone pair, forming a co-ordinate bond: the four N–H bonds are identical and the ion carries a charge of +1.\n(b) :N ≡ N: (a triple bond, one lone pair on each N).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "(i) What do you understand by a lone pair of electrons? (ii) Draw the electron dot diagram of the hydronium ion. [H = 1, O = 8]",
+          "answer": "(i) A lone pair is a pair of valence electrons that is not shared with any other atom during bond formation.\n(ii) H₃O⁺: oxygen (2, 6) forms two covalent bonds with two H atoms, and uses one of its lone pairs to form a co-ordinate bond with H⁺. The ion has three O–H bonds and one lone pair left on oxygen; it carries a +1 charge.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Define electronegativity and state what is meant by a polar covalent bond.",
+          "answer": "Electronegativity is the tendency of an atom to attract the shared pair of electrons towards itself in a compound.\nA polar covalent bond is one in which the electrons are shared unequally between the two atoms (as in HCl), so one end of the bond is slightly positive and the other slightly negative.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "What drives atoms to form chemical bonds? Explain the octet and duplet rules.",
+          "answer": "Atoms combine to attain the stable electronic configuration of the nearest noble gas: an octet (8 electrons) in the outer shell, or a duplet (2 electrons) for hydrogen and helium."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Draw an electron dot diagram to show the formation of (i) methane, (ii) magnesium chloride. [H = 1, C = 6, Mg = 12, Cl = 17]",
+          "answer": "(i) Carbon (2, 4) has 4 outer electrons; each of four hydrogen atoms contributes 1 electron; four shared pairs are formed, so C has an octet and each H has a duplet: H–C–H with two more H.\n(ii) Magnesium (2, 8, 2) loses 2 electrons to form Mg²⁺ (2, 8). Each chlorine (2, 8, 7) gains one electron to form Cl⁻ (2, 8, 8). One Mg²⁺ ion pairs with two Cl⁻ ions: [Cl]⁻ [Mg]²⁺ [Cl]⁻, an ionic compound.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Compare ionic and covalent compounds on (a) melting point, (b) solubility in water, (c) electrical conductivity, (d) the particles present.",
+          "answer": "(a) Ionic: high; covalent: low.\n(b) Ionic: soluble in water; covalent: generally insoluble in water (soluble in organic solvents).\n(c) Ionic: conduct in the molten state or in solution; covalent: do not conduct (except polar ones ionising in water).\n(d) Ionic: oppositely charged ions; covalent: molecules."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Explain the formation of (i) an ammonium ion and (ii) the nature of the bonds in it. How is it different from the bond in NaCl?",
+          "answer": "(i) The N atom in NH₃ has a lone pair; the H⁺ ion has an empty orbital. The lone pair is donated to H⁺, forming a fourth N–H bond: NH₃ + H⁺ → NH₄⁺.\n(ii) Three bonds are normal covalent bonds and one is a co-ordinate (dative) covalent bond; once formed all four are identical.\nIn NaCl the bond is ionic (complete transfer of an electron), whereas the bonds in NH₄⁺ are formed by sharing."
+        }
+      ]
+    }
+  ]
+}

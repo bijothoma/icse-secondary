@@ -1,0 +1,205 @@
+{
+  "lesson": 12,
+  "title": "Radioactivity and Nuclear Energy",
+  "module": 6,
+  "summary": [
+    "## The nucleus",
+    "The nucleus contains protons and neutrons (nucleons). Atomic number Z = number of protons (= electrons in a neutral atom); mass number A = protons + neutrons. Isotopes: same Z, different A (C-12, C-14). Isobars: same A, different Z (Ar-40 and Ca-40). A nucleus with too many or too few neutrons (an unstable n/p ratio) tends to be radioactive.",
+    "## Radioactive radiations",
+    "Alpha (α): helium nucleus ₂He⁴, positively charged, highest ionising power, lowest penetration, deflected least in a magnetic or electric field (heavy). Beta (β): fast electron ₋₁e⁰, deflected more, moderate ionising and penetrating power. Gamma (γ): electromagnetic radiation, no charge, not deflected, lowest ionising power, highest penetration. Radioactivity is a nuclear phenomenon: it is not affected by temperature, pressure or chemical changes (oxidation, forming compounds), and the rate of decay is not changed by the surroundings.",
+    "## Changes in the nucleus",
+    "α-emission: Z decreases by 2 and A by 4 (the daughter moves two groups to the left in the periodic table). β-emission: Z increases by 1, A unchanged (one group to the right). γ-emission: no change in Z or A. Example: ₉₂U²³⁸ → ₉₀Th²³⁴ + ₂He⁴. Uses: carbon dating (C-14), treating cancer (Co-60, γ), tracers, sterilisation.",
+    "## Nuclear energy",
+    "Fission: a heavy nucleus (U-235) splits after capturing a neutron into two lighter nuclei, 2–3 neutrons and energy: ₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ₃₆Kr⁹² + 3 ₀n¹ + energy. U-235 is more easily fissionable than U-238. A chain reaction in a reactor is controlled; in an atomic bomb it is uncontrolled. Fusion: light nuclei combine to form a heavier nucleus with release of energy (the source of the Sun's energy); it needs very high temperature (about 10⁷ K), so it is called a thermonuclear reaction. Fusion gives more energy per unit mass and produces no radioactive waste.",
+    "## Half-life and safety",
+    "The half-life of a radioactive element is the time in which half of the nuclei in a sample decay (it is constant for an isotope; e.g. radium-226 about 1,600 years). After n half-lives the fraction left is (1/2)ⁿ. Hazards of nuclear radiation: ionisation of body cells causes burns, cancer and genetic damage; safety needs lead and concrete shielding, protective suits, and safe storage and disposal of nuclear waste."
+  ],
+  "mcq": [
+    [
+      "An atom of lithium contains 3 electrons, 3 protons and 4 neutrons. Its mass number is —",
+      [
+        "3",
+        "4",
+        "7",
+        "10"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Mass number = protons + neutrons = 3 + 4 = 7."
+      }
+    ],
+    [
+      "A radioactive element P emits one α-particle and transforms into a new element Q. The position of Q in the periodic table will be —",
+      [
+        "one group to the left of P",
+        "one group to the right of P",
+        "two groups to the right of P",
+        "two groups to the left of P"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "α-emission reduces the atomic number by 2, so the new element is two places (groups) to the left of P."
+      }
+    ],
+    [
+      "A radioactive nucleus containing 128 nucleons emits a β⁻ particle. After the emission the number of nucleons is —",
+      [
+        "128",
+        "129",
+        "124",
+        "127"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "A β⁻ particle is an electron produced when a neutron changes to a proton: the mass number is unchanged, 128."
+      }
+    ],
+    [
+      "A radioactive element is placed in an evacuated chamber. The rate of radioactive decay will —",
+      [
+        "decrease",
+        "increase",
+        "remain unchanged",
+        "depend on the surrounding temperature"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Radioactive decay is a nuclear process independent of external conditions such as pressure, temperature or surroundings."
+      }
+    ],
+    [
+      "Which of the radiations suffer maximum deflection in a magnetic field?",
+      [
+        "alpha radiations",
+        "beta radiations",
+        "gamma radiations",
+        "X-radiations"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "β particles are charged and very light, so they are deflected the most; α is charged but heavy (small deflection); γ and X-rays are uncharged."
+      }
+    ],
+    [
+      "Which of the following is a radioisotope?",
+      [
+        "O-16",
+        "C-14",
+        "N-14",
+        "He-4"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "C-14 has an unstable nucleus (excess neutrons), is radioactive and is used for carbon dating."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Give two differences between nuclear fission and nuclear fusion.",
+      "(1) Fission is the splitting of a heavy nucleus into lighter nuclei; fusion is the joining of light nuclei into a heavier nucleus.\n(2) Fission can occur at ordinary temperature when bombarded by neutrons, and it produces radioactive waste; fusion needs extremely high temperature and pressure and produces no radioactive waste (and releases more energy per unit mass).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Complete the nuclear reaction: ₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ___ + 3 ₀n¹ + energy.",
+      "Mass number: 235 + 1 = 236 = 141 + A + 3 × 1, so A = 92.\nAtomic number: 92 = 56 + Z, so Z = 36.\nThe missing nucleus is krypton, ₃₆Kr⁹².",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(i) Why is a nuclear fusion reaction called a thermonuclear reaction? (ii) Complete the reaction: ₂He³ + ₁H² → ₂He⁴ + ___ + energy.",
+      "(i) Fusion needs a very high temperature (about 10⁷ K) so that the nuclei have enough kinetic energy to overcome their electrostatic repulsion.\n(ii) The missing particle is ₁H¹ (a proton): mass 3 + 2 = 4 + 1, charge 2 + 1 = 2 + 1.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Is it possible for a hydrogen nucleus to emit an alpha particle? Give a reason.",
+      "No. An α-particle consists of 2 protons and 2 neutrons, but a hydrogen nucleus has only one proton (and at most 2 neutrons), so it cannot supply an α-particle.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "An element ZSᴬ decays to ₈₅R²²² after emitting 2 α particles and 1 β particle. Find the atomic number and the mass number of S.",
+      "Going backwards: after β, Z = 85 − 1 = 84 (β emission raised Z by 1) and A is unchanged at 222.\nBefore the 2 α particles: Z = 84 + 4 = 88, A = 222 + 8 = 230.\nS has atomic number 88 and mass number 230.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "A radioactive substance is oxidised. Will there be any change in the nature of its radioactivity? Give a reason.",
+      "No. Radioactivity is a nuclear phenomenon; oxidation (a chemical change) involves only the outer electrons, so it does not affect the nucleus or its radioactivity.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "How is the radioactivity of a radioisotope affected if it undergoes a chemical change? Give a reason.",
+      "It is not affected: radioactivity depends on the nucleus, and a chemical change involves only the electrons in the outer shells of the atoms.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(i) Name the isotope of uranium that is easily fissionable. (ii) Give a reason. (iii) Write the nuclear reaction when uranium-238 emits an α particle to form a thorium nucleus.",
+      "(i) Uranium-235.\n(ii) The U-235 nucleus is less stable and readily captures slow neutrons, so it splits easily (only about 0.7% of natural uranium).\n(iii) ₉₂U²³⁸ → ₉₀Th²³⁴ + ₂He⁴.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "(i) What do you understand by nuclear fusion? (ii) Nuclear power plants use fission. What is the advantage of producing electricity by fusion?",
+      "(i) Fusion is the combining of two light nuclei to form a heavier nucleus with release of a large amount of energy.\n(ii) Fusion gives more energy per unit mass, its fuel (hydrogen) is plentiful, and it does not produce harmful radioactive waste.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State two uses of radioactive isotopes. How is a chain reaction controlled in a nuclear reactor?",
+      "Carbon dating with C-14, treating cancer with Co-60 (γ-rays), tracers and sterilisation (any two).\nIn a reactor the chain reaction is controlled by absorbing neutrons with control rods (cadmium or boron) and slowing them with a moderator.",
+      null
+    ],
+    [
+      "Why are some nuclei radioactive? What happens to Z and A in alpha decay? Complete: U-238 (Z = 92) → ? + He-4.",
+      "A nucleus with too many or too few neutrons (unstable n/p ratio) tends to be radioactive.\nIn α-decay Z decreases by 2 and A by 4; the daughter moves two groups to the left in the periodic table.\nU-238 (Z = 92) → Th-234 (Z = 90) + He-4 (Z = 2).",
+      null
+    ],
+    [
+      "The half-life of a substance is 20 days. What fraction remains after 60 days? State two safety measures when handling radioactive substances.",
+      "60 days is 3 half-lives, so the fraction left = (1/2)³ = 1/8.\nSafety: handle with tongs and keep sources in lead-lined containers; use protective clothing and monitor exposure; dispose of nuclear waste in shielded storage.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Radiations from a radioactive source pass through an electric field applied perpendicular to their path. They follow three paths A, B and C (B is undeflected; A is deflected a little towards the negative plate and C is deflected a lot towards the positive plate). (i) Name the radiation B. (ii) Why does C deflect more than A? (iii) Which causes the least biological damage externally? (iv) Which radiation is used in carbon dating?",
+      "A is the α-radiation (positive, heavy); B is γ (uncharged); C is β (negative, light).\n(i) B is gamma radiation.\n(ii) β-particles are much lighter than α-particles (about 1/7300 of the mass), so for similar fields they are deflected more.\n(iii) Alpha radiation does the least external damage because it cannot penetrate the skin.\n(iv) β-radiation from carbon-14 is used in carbon dating."
+    ],
+    [
+      "Name three radiations from radioactive substances and compare them in terms of charge, nature, ionising power and penetrating power.",
+      "α: helium nucleus, charge +2, highest ionising power, lowest penetrating power (stopped by paper).\nβ: electron, charge −1, moderate ionising power, moderate penetration (stopped by a few mm of aluminium).\nγ: electromagnetic wave, no charge, lowest ionising power, highest penetrating power (needs thick lead or concrete)."
+    ]
+  ]
+}

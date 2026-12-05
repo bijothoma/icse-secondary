@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Analytical Chemistry — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Action of NaOH and NH₄OH on solutions of cations"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Add a few drops, then excess.\n• Cu²⁺ (blue solution): pale blue ppt with both; insoluble in excess NaOH; dissolves in excess NH₄OH to give a deep inky blue solution.\n• Fe²⁺ (green): dirty green ppt, insoluble in excess of either.\n• Fe³⁺ (yellow-brown): reddish-brown ppt, insoluble in excess.\n• Zn²⁺: white ppt, soluble in excess of both NaOH and NH₄OH.\n• Pb²⁺: white (chalky) ppt, soluble in excess NaOH, insoluble in excess NH₄OH.\n• Ca²⁺: white ppt with NaOH (insoluble in excess); no ppt (or very slight) with NH₄OH.\n• NH₄⁺: gives ammonia gas on heating with NaOH."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tests for anions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• Carbonate: dilute HCl gives CO₂ (turns lime water milky; does not affect acidified K₂Cr₂O₇).\n• Sulphite: dilute acid gives SO₂ (turns acidified K₂Cr₂O₇ from orange to green).\n• Sulphide: dilute acid gives H₂S (rotten-egg smell; turns lead acetate paper silvery black).\n• Chloride: AgNO₃ gives a white ppt soluble in NH₄OH; with conc. H₂SO₄ gives HCl.\n• Nitrate: warm with conc. H₂SO₄ and copper turnings → reddish-brown NO₂; brown ring test with freshly prepared FeSO₄ and conc. H₂SO₄ down the side.\n• Sulphate: BaCl₂ (or Ba(NO₃)₂) gives a white ppt insoluble in dilute HCl or HNO₃."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Flame test and gases"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Flame colours: K⁺ lilac, Na⁺ yellow, Ca²⁺ brick red, Cu²⁺ bluish-green. Gases: NH₃ (pungent; dense white fumes with HCl; turns moist red litmus blue), Cl₂ (bleaches; turns moist starch iodide paper blue-black), HCl (white fumes with NH₃), SO₂ (suffocating; green with K₂Cr₂O₇), H₂S (rotten eggs), NO₂ (reddish-brown). Distinguishing pairs: lead nitrate vs zinc nitrate with NH₄OH or NaOH; HCl vs H₂SO₄ with lead nitrate or BaCl₂."
+        ]
+      ]
+    }
+  ]
+}

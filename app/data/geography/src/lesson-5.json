@@ -1,0 +1,198 @@
+{
+  "lesson": 5,
+  "title": "Soil Resources of India",
+  "module": 2,
+  "summary": [
+    "## Types of soil",
+    "Alluvial soil: deposited by rivers in the Northern Plains and coastal plains; Khadar (new, fertile) and Bhangar (old, less fertile); rich in potash and lime, poor in nitrogen and humus; best for rice, wheat, sugarcane, jute. Black soil (regur): formed by weathering of basaltic lava in the Deccan; clayey, rich in lime, iron, magnesium and potash, moisture-retentive, cracks in summer; best for cotton. Red soil: formed from crystalline rocks; porous, coloured by iron oxide; poor in nitrogen and humus; needs irrigation for rice; millets, groundnut. Laterite soil: formed in heavy rainfall by leaching, which removes silica; poor, acidic; with fertilisers suits tea, coffee, rubber, cashew. Desert soil, mountain soil.",
+    "## Humus and soil erosion",
+    "Humus is the dark organic matter from decayed plants and animals; it makes the soil fertile and holds water. Soil erosion is the removal of the top soil by running water, wind, glaciers, overgrazing and deforestation (gully, sheet and wind erosion).",
+    "## Soil conservation",
+    "Afforestation, contour ploughing, terrace farming on slopes, strip cropping, shelter belts of trees perpendicular to wind in arid regions, check dams, controlled grazing and crop rotation. Areas needing conservation: the Himalayan foothills (Shiwaliks), Chambal ravines, the arid regions of Rajasthan."
+  ],
+  "mcq": [
+    [
+      "Choose the true characteristic of Laterite soil:",
+      [
+        "Clayey soil",
+        "Moisture-retentive",
+        "Rich in calcium",
+        "Undergoes desilication"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Heavy rain leaches silica away (desilication)."
+      }
+    ],
+    [
+      "The soil best suited to cotton is —",
+      [
+        "black soil",
+        "alluvial",
+        "laterite",
+        "desert"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Black soil retains moisture."
+      }
+    ],
+    [
+      "The soil found on the summits of the Eastern and Western Ghats is —",
+      [
+        "alluvial",
+        "laterite",
+        "black",
+        "desert"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Laterite soil is formed in heavy rain areas."
+      }
+    ],
+    [
+      "The new, fertile alluvium deposited by floods is called —",
+      [
+        "Bhangar",
+        "Khadar",
+        "Regur",
+        "Terai"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Khadar is renewed each flood."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "(a) Name the soil component derived from the decay of dead plants and animals. (b) Why is it important for agriculture?",
+      "(a) Humus. (b) It adds nutrients to the soil, improves its structure and increases its water-holding capacity.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Name the soil found in large parts of the Ganga plain. Give two properties which help it produce a variety of crops.",
+      "Alluvial soil. It is fertile, rich in potash, lime and humus (from flood deposits), and porous and easily ploughed, so it grows rice, wheat, sugarcane, jute and pulses.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "What is meant by soil erosion? Name any two agents.",
+      "The removal of the fertile top layer of soil. Agents: running water, wind, glaciers, overgrazing and deforestation.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Why is Black soil found suitable for the production of cotton? (Any two points)",
+      "It retains moisture for a long time, which cotton needs; it is rich in lime, iron, magnesium and potash that cotton needs and is a clayey soil.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Give one difference between: (a) Alluvial soil of Uttarakhand and of West Bengal (b) Transported soil and residual soil.",
+      "(a) The alluvial soil of Uttarakhand (Bhabar–Terai) is coarse and is deposited in the foothills; that of West Bengal is fine and deltaic. (b) Transported soil is carried and deposited from another place by rivers or wind; residual soil is formed in the same place by weathering of the parent rock.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Mention two characteristics of Black soil.",
+      "It is clayey and moisture-retentive; it develops wide cracks in summer; it is rich in lime, iron and magnesium.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Why is Black soil suitable for dry farming?",
+      "Its clayey texture retains moisture for long, so crops can grow with little rain.",
+      null
+    ],
+    [
+      "Which crops suit laterite soil? Why does it need fertilisers?",
+      "Tea, coffee, rubber and cashew. Leaching has removed its nutrients and it has little humus, so manures and fertilisers are needed.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Give a geographical reason: (a) In arid regions, trees are planted in rows perpendicular to the wind. (b) Black soil does not get leached. (c) It is difficult to grow rice in red soil without irrigation.",
+      "(a) The rows of trees (shelter belts) slow the wind and prevent wind erosion. (b) It is clayey, compact and sticky, so water does not percolate and wash away the nutrients. (c) Red soil is porous and has poor moisture retention, so rice, which needs standing water, needs irrigation.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "(a) What is soil conservation? (b) Name two areas in North India where it is required. (c) Name two methods.",
+      "(a) Methods used to prevent erosion and maintain the fertility of the soil. (b) The Himalayan foothills (Shiwaliks) and the ravines of the Chambal. (c) Contour ploughing, terrace farming, afforestation, shelter belts, check dams (any two).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Give a reason: (a) Soil conservation is the need of the hour. (b) Red soil has poor water retention. (c) Laterite soils are infertile.",
+      "(a) Fertile soil is being lost quickly by erosion, and takes thousands of years to form; food security depends on it. (b) It is porous and coarse-grained, so water drains quickly. (c) Heavy rain leaches away the nutrients, leaving a soil poor in humus.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "With reference to Black soil: (a) How is it formed? (b) How does it retain moisture for long? (c) Mention two minerals present.",
+      "(a) By the weathering of the Deccan basaltic lava rocks. (b) It is clayey with very fine particles, so it holds water and swells when wet. (c) Lime and iron (also magnesium, potash, alumina).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "With reference to Laterite soil: (a) How is it formed? (b) How can it be made productive? (c) Name one region where it is found.",
+      "(a) In regions of high temperature and heavy rain, where leaching removes silica and leaves iron and aluminium oxides. (b) By using manures, fertilisers and irrigation. (c) Kerala, Karnataka, Odisha, Assam or Meghalaya (any one).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(a) Mention two causes of soil erosion. (b) Mention a soil conservation method suitable for hilly areas.",
+      "(a) Deforestation and overgrazing; heavy rain and strong winds. (b) Terrace farming, contour ploughing.",
+      [
+        "ICSE 2024",
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Give a geographical reason: (a) Terrace farming is ideal for hilly areas. (b) Khadar soils are preferred to Bhangar. (c) The foothills of the Himalayas have been affected by soil erosion.",
+      "(a) Terraces reduce the speed of running water and hold the soil on steep slopes. (b) Khadar is new alluvium, replaced every year by floods, and is more fertile; Bhangar is old and has kankar. (c) Deforestation and steep slopes, with heavy rain, cause erosion.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the soil that varies in texture, and two soil conservation methods for arid regions.",
+      "Alluvial soil (coarse to fine). Arid regions: shelter belts of trees, stabilising sand dunes by planting grass, controlled grazing.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention two characteristics of desert soil and of mountain soil.",
+      "Desert soil is sandy, low in humus and moisture, found in Rajasthan; fertile when irrigated. Mountain soil is thin, stony and varies with altitude, found on hill slopes; it suits tea, fruits and potatoes with care.",
+      null
+    ]
+  ],
+  "la": []
+}

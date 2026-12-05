@@ -1,0 +1,153 @@
+{
+  "subject": "english2",
+  "lesson": 6,
+  "title": "With the Photographer (Stephen Leacock)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The narrator went to the photographer to have —",
+          "options": [
+            "a passport photo",
+            "a portrait to leave behind",
+            "a wedding photo",
+            "a group photograph"
+          ],
+          "answer": "B",
+          "work": "He wanted his friends and family to remember him."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The photographer kept the narrator waiting for —",
+          "options": [
+            "ten minutes",
+            "an hour",
+            "a day",
+            "a week"
+          ],
+          "answer": "B",
+          "work": "He made him wait an hour."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The narrator rejected the final photograph because —",
+          "options": [
+            "it was blurred",
+            "it was too expensive",
+            "it was retouched and did not look like him",
+            "it was small"
+          ],
+          "answer": "C",
+          "work": "He wanted an honest likeness."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The tone of the story is —",
+          "options": [
+            "tragic",
+            "satirical and humorous",
+            "mysterious",
+            "religious"
+          ],
+          "answer": "B",
+          "work": "Leacock mocks vanity and arrogance humorously."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Choose the sequence of events in 'With the Photographer': 1. Even as he was protesting, the photographer took a candid photograph. 2. At the studio, the photographer's criticism made the author feel worthless. 3. Disturbed by the criticisms, the author voiced his protest. 4. The author wanted to have his photograph taken.",
+          "options": [
+            "3, 2, 1, 4",
+            "4, 2, 3, 1",
+            "2, 3, 4, 1",
+            "1, 4, 3, 2"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "He came for a photograph (4), was criticised (2), protested (3), and was photographed unawares (1)."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "In 'With the Photographer', the narrator asks the photographer, 'Is it me?' because ____.",
+          "options": [
+            "he is delighted with the photographer's skill",
+            "he looks very handsome in the photograph",
+            "he is unable to recognise his own face",
+            "he is ashamed of how he looks in the picture"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The retouched portrait looks so unlike him."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "How does the photographer treat the narrator when he enters the studio?",
+          "answer": "Coldly; he ignores him, makes him wait an hour and later treats him as an object to be arranged."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What absurd instructions does the photographer give?",
+          "answer": "To lower his ears, close his mouth, expand his lungs and turn his head repeatedly."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Why does the narrator leave in tears?",
+          "answer": "The photographer has distorted his face in the portrait and cannot understand his wish for a true likeness; he feels humiliated."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What does the photographer do in the studio and what is the narrator's final reaction?",
+          "answer": "He places the narrator on a stool before an old-fashioned camera, says his face is 'quite wrong' and gives absurd instructions. When the narrator returns on Saturday the proof is so heavily retouched that it hardly resembles him; he refuses it and leaves in tears."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Comment on the humour in 'With the Photographer'.",
+          "answer": "Leacock achieves humour by exaggeration: the photographer's fussy remarks, the narrator's expectation of a kiss, and the ridiculous demands. Understatement and irony deepen the comic effect while exposing vanity."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What is the central message of the story?",
+          "answer": "Appearance should be accepted naturally; artificial perfection is false, and people should be treated with respect. A real likeness is more valuable than a flattering lie."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "subject": "history",
+  "lesson": 12,
+  "title": "The Civil Disobedience Movement (1930–34)",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The Dandi March launched the —",
+          "options": [
+            "Non-Cooperation Movement",
+            "Civil Disobedience Movement",
+            "Quit India Movement",
+            "Khilafat Movement"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Gandhi broke the salt law at Dandi on 6 April 1930."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Poorna Swaraj resolution was passed at the —",
+          "options": [
+            "Lahore Session",
+            "Surat Session",
+            "Lucknow Session",
+            "Calcutta Session"
+          ],
+          "answer": "A",
+          "work": "At Lahore in December 1929."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Gandhi chose to defy the salt law because the salt tax —",
+          "options": [
+            "hurt only the rich",
+            "affected every Indian, especially the poor",
+            "was a new tax introduced in 1930",
+            "was imposed by the Congress"
+          ],
+          "answer": "B",
+          "work": "It was an unjust tax that every Indian had to pay."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The Gandhi-Irwin Pact was signed in —",
+          "options": [
+            "1929",
+            "1930",
+            "1931",
+            "1932"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "It was signed in March 1931."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two causes of the Civil Disobedience Movement.",
+          "answer": "The Simon Commission without Indian members, and the declaration of Poorna Swaraj by the Congress at Lahore (also the Viceroy's rejection of Gandhi's eleven demands).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What was the Nehru Report? Mention any two programmes of the Civil Disobedience Movement.",
+          "answer": "A report of 1928 by a committee headed by Motilal Nehru proposing dominion status and a constitution for India; the British rejected it. Programmes: breaking the salt law, non-payment of taxes, boycott of foreign cloth and liquor, picketing."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Name the march being led by Gandhiji. Which movement did this march launch?",
+          "answer": "The Dandi (Salt) March, which launched the Civil Disobedience Movement.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any four clauses of the Gandhi-Irwin Pact.",
+          "answer": "(1) The Congress agreed to suspend the Civil Disobedience Movement. (2) It agreed to attend the Second Round Table Conference. (3) The government agreed to release all political prisoners not convicted of violence. (4) It agreed to allow people to make salt for domestic use, to withdraw ordinances and to lift the ban on the Congress.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Mention two conditions that the Congress agreed to and two conditions that the British government agreed to under the Gandhi-Irwin Pact.",
+          "answer": "Congress: suspension of the movement; participation in the Second Round Table Conference. British: release of political prisoners not convicted of violence; permission for domestic salt manufacture; withdrawal of ordinances.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Mention any three results of the Civil Disobedience Movement.",
+          "answer": "(1) Large numbers of women and peasants joined the national movement. (2) The British were forced to talk to the Congress (Gandhi-Irwin Pact, Round Table Conferences). (3) The boycott of foreign goods and the salt law broken increased self-reliance and national feeling."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Describe the Dandi March and mention its importance.",
+          "answer": "On 12 March 1930 Gandhi began a march of about 240 miles from Sabarmati to Dandi with 78 volunteers, and on 6 April broke the salt law by picking up salt. This was the start of the Civil Disobedience Movement. It was a symbolic attack on an unjust tax, and made people of all classes, including women, join the struggle. It attracted worldwide attention and showed the strength of non-violence."
+        }
+      ]
+    }
+  ]
+}

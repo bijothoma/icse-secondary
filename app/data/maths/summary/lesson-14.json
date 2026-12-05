@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 14,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 14: Similarity — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Similar triangles"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Two triangles are similar if their corresponding angles are equal (and so the corresponding sides are in the same ratio). Tests: AA (two angles equal), SAS (one angle equal and the sides including it proportional), SSS (three sides proportional). Basic proportionality (Thales) theorem: a line parallel to one side of a triangle divides the other two sides in the same ratio."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Areas"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "For similar triangles: Area₁ : Area₂ = (side₁)² : (side₂)² = (corresponding altitudes)² = (corresponding medians)². So ratio of sides = √(ratio of areas)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scale factor (maps and models)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If the scale is 1 : k, then actual length = k × model length; actual area = k² × model area; actual volume = k³ × model volume. Always convert units (1 km = 1,00,000 cm = 1,000 m)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. State which test proves the similarity (AA is most common: vertically opposite angles, common angle, alternate angles of parallel lines, right angles).\n2. Write the ratio of corresponding sides in the order of the similarity statement.\n3. For area questions, square the ratio of sides."
+        ]
+      ]
+    }
+  ]
+}

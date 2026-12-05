@@ -1,0 +1,172 @@
+{
+  "subject": "history",
+  "lesson": 19,
+  "title": "The United Nations: Aims and Organs",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The International Court of Justice has ______ judges.",
+          "options": [
+            "15",
+            "10",
+            "9",
+            "5"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ],
+          "work": "Fifteen judges are elected for nine years."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Which organ gives special power (veto) to its permanent members?",
+          "options": [
+            "The General Assembly",
+            "The International Court of Justice",
+            "The Security Council",
+            "The Trusteeship Council"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Five permanent members have veto power."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which of the following is NOT an objective of the UN?",
+          "options": [
+            "Disarm",
+            "Disengage",
+            "Decolonise",
+            "Develop"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Disengage is not an aim of the UN."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The non-permanent members of the Security Council are elected for —",
+          "options": [
+            "1 year",
+            "2 years",
+            "5 years",
+            "9 years"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Ten members, elected for two years each by the General Assembly."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "1 × 2 = 2",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "When and where was the United Nations founded? Where is its headquarters?",
+          "answer": "On 24 October 1945, after the Second World War, at San Francisco; its headquarters is at New York."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "6 × 3 = 18",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Mention any three objectives of the United Nations Organisation.",
+          "answer": "(1) To maintain international peace and security. (2) To develop friendly relations among nations. (3) To promote cooperation in solving economic, social and cultural problems and to protect human rights.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "The General Assembly is the deliberative organ. Mention any three functions of the General Assembly.",
+          "answer": "(1) It discusses and makes recommendations on international questions. (2) It approves the UN budget. (3) It elects the non-permanent members of the Security Council and, with it, the judges of the ICJ; it admits new members.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "What is the composition of the Security Council? What is the term of the non-permanent members?",
+          "answer": "Fifteen members: five permanent (USA, UK, France, Russia, China) and ten non-permanent. The non-permanent members are elected by the General Assembly for two years.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Mention any three functions of the International Court of Justice.",
+          "answer": "(1) It settles legal disputes between member states. (2) It gives advisory opinions to the UN organs and agencies. (3) It interprets treaties and the principles of international law.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "What is the composition of the General Assembly?",
+          "answer": "It includes all the member states of the UN. Each member state has up to five representatives but only one vote.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Mention any three functions of the Security Council.",
+          "answer": "(1) It maintains peace and security in the world. (2) It investigates disputes and recommends settlement; it orders sanctions or military action against an aggressor. (3) It recommends the admission of new members and the appointment of the Secretary-General.",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Describe the organs of the United Nations.",
+          "answer": "The six principal organs: the General Assembly (all members; deliberative), the Security Council (15 members; peace and security), the Economic and Social Council, the Trusteeship Council, the International Court of Justice (15 judges at The Hague) and the Secretariat headed by the Secretary-General. They work to maintain world peace and promote cooperation."
+        }
+      ]
+    }
+  ]
+}

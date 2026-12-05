@@ -1,0 +1,377 @@
+{
+  "subject": "physics",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Physics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "For a body to be in dynamic equilibrium, its —",
+          "options": [
+            "momentum should be zero",
+            "acceleration should be zero",
+            "kinetic energy should be zero",
+            "velocity should be zero"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Dynamic equilibrium means the body moves with constant velocity, so its acceleration is zero (the resultant force and moment are zero). Its velocity, momentum and K.E. need not be zero.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The energy transformation taking place during photosynthesis in plants is —",
+          "options": [
+            "heat to chemical",
+            "chemical to light",
+            "light to chemical",
+            "chemical to heat"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Chlorophyll absorbs light energy and stores it as chemical energy in glucose: light → chemical.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which of the following is a class III lever?",
+          "options": [
+            "pair of scissors",
+            "wheelbarrow",
+            "crowbar",
+            "human forearm"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "In the human forearm the effort (biceps) is applied between the fulcrum (elbow) and the load (hand): class III.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "When a ray of light passes from one optical medium to another, which of the following quantities does NOT change?",
+          "options": [
+            "amplitude of the wave",
+            "frequency of the wave",
+            "wavelength of the wave",
+            "speed of the wave"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The frequency is fixed by the source. The speed and wavelength change with the medium (and the amplitude changes slightly on reflection and refraction).",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The distance (v) of a virtual image formed by a lens of focal length 15 cm never exceeds a certain finite value. This value is —",
+          "options": [
+            "less than 15 cm",
+            "between 15 cm and 30 cm",
+            "less than or equal to 30 cm",
+            "less than or equal to 15 cm"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A virtual image that always stays at a finite distance is formed only by a concave lens. For a concave lens the image lies between O and F, so v ≤ f = 15 cm.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "When a blackened bulb thermometer is moved beyond the red region of the visible spectrum, there is a rapid rise in the temperature. This is due to the presence of —",
+          "options": [
+            "infrared radiations",
+            "ultraviolet radiations",
+            "X-rays",
+            "radio waves"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The region beyond the red end of the visible spectrum contains infrared (heat) radiation, which is absorbed by the blackened bulb and heats it.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Equal volumes of water are added to three cylindrical jars A, B and C of the same height and radii r_A, r_B and r_C respectively, with r_B < r_A < r_C. If you blow air across the mouth of the jars, which jar will produce the shrillest note?",
+          "options": [
+            "jar A",
+            "jar B",
+            "jar C",
+            "all will produce notes of the same shrillness"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "For equal volumes, the jar with the smallest radius has the highest water level, so the shortest air column.\nFrequency ∝ 1/length of the air column, so the jar B (smallest radius) gives the highest frequency, i.e. the shrillest note.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The correct formula for the equivalent resistance of two resistors R₁ and R₂ connected in parallel is —",
+          "options": [
+            "R₁ + R₂",
+            "R₁R₂/(R₁ + R₂)",
+            "(R₁ + R₂)/R₁R₂",
+            "R₁ − R₂"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "1/R = 1/R₁ + 1/R₂ = (R₁ + R₂)/(R₁R₂), so R = R₁R₂/(R₁ + R₂).",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "Identify the safety device that protects an electric circuit in case of excess current and can also be used as a switch.",
+          "options": [
+            "fuse",
+            "MCB",
+            "earth wire",
+            "neutral wire"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A miniature circuit breaker (MCB) trips (and can be reset) on overload and can be switched on and off by hand. A fuse cannot be reset.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "The energy conversion in a washing machine is from —",
+          "options": [
+            "magnetic to electrical",
+            "electrical to mechanical",
+            "electrical to magnetic",
+            "mechanical to electrical"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A washing machine uses an electric motor, which converts electrical energy into mechanical energy.",
+          "note": "Chapter 10."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "The two forces 20 gf and 12 gf act on a half-metre rod pivoted at its centre, at perpendicular distances of 6 cm and 10 cm from the pivot on opposite sides. (i) Is the rod in equilibrium? (ii) If the direction of the 20 gf force is reversed, what is the magnitude of the resultant moment?",
+          "answer": "(i) Moment of 20 gf = 20 × 6 = 120 gf cm; moment of 12 gf = 12 × 10 = 120 gf cm, in opposite senses. The moments are equal and opposite, so the rod is in equilibrium.\n(ii) After reversing the 20 gf force, both moments act in the same sense: resultant moment = 120 + 120 = 240 gf cm.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "(i) Derive a relationship between the S.I. and C.G.S. units of work. (ii) A force acts on a body and displaces it by a distance S in a direction at an angle θ with the direction of the force. What should be the value of θ to get the maximum positive work?",
+          "answer": "(i) 1 joule = 1 newton × 1 metre = 10⁵ dyne × 10² cm = 10⁷ dyne cm = 10⁷ erg.\n(ii) W = F S cos θ is maximum when cos θ = 1, i.e. θ = 0°.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Without changing the dimensions of a lever, if the load is shifted towards the fulcrum, what happens to the mechanical advantage of the lever?",
+          "answer": "M.A. = effort arm ÷ load arm. Shifting the load towards the fulcrum decreases the load arm while the effort arm is unchanged, so the mechanical advantage increases.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "A rectangular glass block of refractive index 1.5 has an air bubble trapped in it. Seen from the surface AB, it appears to be 4 cm deep. (a) Calculate the actual depth of the bubble from AB. (b) For which colour of light, blue or yellow, will the apparent depth be greater?",
+          "answer": "(a) μ = real depth/apparent depth, so real depth = 1.5 × 4 = 6 cm.\n(b) μ is greater for blue than for yellow, so the apparent depth (= real depth/μ) is smaller for blue. The apparent depth is greater for yellow light.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "An object placed in front of a convex lens forms an image of the same size on a screen. Moving the object 12 cm closer to the lens results in a real image three times the size of the object. Calculate the focal length of the lens.",
+          "answer": "Same size image: u = −2f.\nAfter moving the object 12 cm closer: u = −(2f − 12), real and magnified 3 times, so m = v/u = −3.\nFor a lens m = f/(f + u): f/(f − 2f + 12) = f/(12 − f) = −3, so f = −36 + 3f and f = 18 cm.\nCheck: u = −24 cm, 1/v = 1/18 − 1/24 = 1/72, v = 72 cm, m = 72/(−24) = −3.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "An electromagnetic radiation is used for photography in fog. (i) Identify the radiation. (ii) Why is it ideal for this purpose?",
+          "answer": "(i) Infrared radiation.\n(ii) It has a longer wavelength than visible light, so it is scattered very little by the fog droplets and passes through them.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "(i) Define resonant vibrations. (ii) Which characteristic of sound makes it possible to recognise a person by his voice without seeing him?",
+          "answer": "(i) When the frequency of an externally applied periodic force is equal to the natural frequency of the body, the body vibrates with a large amplitude: these are resonant vibrations.\n(ii) The quality (timbre) of the voice.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "A music system draws a current of 400 mA when connected to a 12 V battery. (i) What is its resistance? (ii) After several hours the system stops playing when the current drops to 320 mA. At what battery voltage does it stop playing?",
+          "answer": "(i) R = V/I = 12/0.4 = 30 Ω.\n(ii) V = I R = 0.32 × 30 = 9.6 V.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "A fuse is rated 5 A. Can it be used with a geyser rated 1540 W, 220 V? Write Yes or No, with supporting calculation.",
+          "answer": "Current drawn by the geyser = P/V = 1540/220 = 7 A.\nThis is more than the 5 A rating, so the fuse would melt. No.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Which of the two, alternating current or direct current, produces a varying magnetic field when it flows through a conductor? State the frequency of the a.c. supply in India.",
+          "answer": "Alternating current: its magnitude and direction keep changing, so the magnetic field it produces also varies.\nThe frequency of the a.c. supply in India is 50 Hz.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 10."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Akash suspends a weight of 2 N at one end X of a uniform metre scale and a weight of 5 N at the other end Y. He balances the ruler horizontally on a knife edge placed at 70 cm from X. Draw a diagram and calculate the weight of the ruler. [4]\n(b) Complete: (a) A car is moving in uniform circular motion. The direction of friction between the tyres and the path is [towards the centre / tangential to the path]. (b) In uniform circular motion the centrifugal force acts [towards the centre / away from the centre / along the tangential direction]. [3]\n(c) A stone of mass m is rotated in a circular path with uniform speed by tying a string. (i) Is the speed uniform or variable? (ii) Is the acceleration uniform? In which direction does it act? (iii) What kind of force acts on the hand and in what direction? [3]",
+          "answer": "(a) The weight W of the uniform ruler acts at its centre, the 50 cm mark. The pivot is at 70 cm, so the 2 N weight is 70 cm to its left, W is 20 cm to its left, and the 5 N weight (at 100 cm) is 30 cm to its right.\nClockwise moment = anticlockwise moment: 5 × 30 = 2 × 70 + W × 20.\n150 = 140 + 20 W, so W = 0.5 N.\n\n(b) (a) Towards the centre: friction between the tyres and the road provides the centripetal force.\n(b) Away from the centre: the centrifugal force is the reaction to the centripetal force and acts radially outwards.\n\n(c) (i) The speed is uniform (constant), but the velocity is variable because its direction keeps changing.\n(ii) The acceleration has a constant magnitude v²/r, but its direction keeps changing, so it is not a uniform (constant) acceleration. It acts towards the centre along the radius.\n(iii) The hand feels the reaction to the centripetal force, the centrifugal pull, directed away from the centre along the string.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2026",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) A ray of light is incident normally on one of the two equal faces of a right-angled isosceles glass prism (critical angle of glass 42°). Trace the path of the ray and state the angle through which it is deviated. [4]\n(b) A type of glass has a refractive index of 1.8. (a) Calculate the speed of light in this glass (speed of light in air = 3 × 10⁸ m/s). (b) If the width of the block is doubled, what will be the speed of light in the block? [3]\n(c) A ray of light enters a rectangular glass slab submerged in water at an angle of incidence of 55°. Does this ray undergo total internal reflection when it moves from water to glass? Justify. (The critical angle for the glass–water interface is 54°.) [3]",
+          "answer": "(a) At the first face the ray is incident along the normal, so it goes in undeviated.\nIt reaches the hypotenuse at an angle of incidence of 45°. Since 45° > 42° (the critical angle), it is totally internally reflected.\nThe reflected ray travels to the other equal face and meets it along the normal (i = 0°), so it leaves undeviated.\nThe ray is turned through 90°.\n\n(b) (a) v = c/μ = 3 × 10⁸/1.8 = 1.67 × 10⁸ m/s.\n(b) The speed depends only on the material, not on the thickness, so it remains 1.67 × 10⁸ m/s.\n\n(c) No. Total internal reflection requires light to travel from a denser to a rarer medium. Going from water to glass, the light enters an optically denser medium (the critical angle of 54° applies to light going from glass to water), so it bends towards the normal and is refracted.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) A person is standing at the sea shore. An observer on a ship anchored between a vertical cliff and the person fires a gun. The person hears two sounds, 2 s and 3 s after seeing the smoke. If the speed of sound in air is 320 m/s, calculate (i) the distance between the observer on the ship and the person, (ii) the distance between the cliff and the observer on the ship. [4]\n(b) Two waves of the same pitch have amplitudes in the ratio 1 : 3. What will be the ratio of their (i) intensities, (ii) frequencies? [3]\n(c) The ratio of the amplitudes of two waves is 3 : 4. What is the ratio of their (i) loudness, (ii) frequencies? [3]",
+          "answer": "(a) (i) The first sound travels directly: d = 320 × 2 = 640 m.\n(ii) The second sound is the echo from the cliff, so it travels ship → cliff → ship → person.\nTotal path = 320 × 3 = 960 m = 2x + 640 (x = ship–cliff distance), so 2x = 320 and x = 160 m.\n\n(b) (i) Intensity ∝ amplitude², so I₁ : I₂ = 1² : 3² = 1 : 9.\n(ii) The same pitch means the same frequency: 1 : 1.\n\n(c) (i) Loudness ∝ amplitude²: 9 : 16.\n(ii) A change in amplitude does not affect the frequency: 1 : 1.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) The resistors 6 Ω and 3 Ω are connected in parallel and the combination is joined in series with a 4 Ω resistor and a cell of e.m.f. 12 V and negligible internal resistance. Find (i) the equivalent resistance, (ii) the current drawn from the cell, (iii) the potential difference across the 4 Ω resistor, (iv) the heat produced in the 4 Ω resistor in 1 minute. [4]\n(b) A resistance R is connected across a cell with a switch and a rheostat in series. A voltmeter is connected across the cell. The current in the circuit is increased using the rheostat. (a) How will the voltmeter reading change? (b) Justify your answer. [3]\n(c) How does an increase in temperature affect the specific resistance of (i) a metal, (ii) a semiconductor? [3]",
+          "answer": "(a) (i) Parallel part: 6 × 3/(6 + 3) = 2 Ω. Total R = 2 + 4 = 6 Ω.\n(ii) I = V/R = 12/6 = 2 A.\n(iii) V across 4 Ω = 2 × 4 = 8 V.\n(iv) H = I²Rt = 2² × 4 × 60 = 960 J.\n\n(b) (a) The voltmeter reading decreases.\n(b) The voltmeter reads the terminal voltage V = ε − Ir. When I increases, the drop Ir across the internal resistance increases, so V decreases.\n\n(c) (i) The specific resistance of a metal increases with temperature (more frequent collisions of electrons with vibrating ions).\n(ii) The specific resistance of a semiconductor decreases with temperature (more charge carriers are released).",
+          "note": "Chapter 8.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) 104 g of water at 30°C is taken in a calorimeter made of copper of mass 42 g. When a certain mass of ice at 0°C is added to it, the final temperature of the mixture after the ice has melted is 10°C. Find the mass of ice added. (c of water = 4.2 J g⁻¹ °C⁻¹, L of ice = 336 J g⁻¹, c of copper = 0.4 J g⁻¹ °C⁻¹) [4]\n(b) A metal piece of thermal capacity 40 J K⁻¹ absorbs 800 J of heat. Calculate the rise in the temperature of this metal piece. [3]\n(c) Calculate the amount of heat absorbed by 200 g of paraffin wax to melt completely at its melting point. (Specific latent heat of fusion = 146 J g⁻¹) [3]",
+          "answer": "(a) Heat lost by water = 104 × 4.2 × (30 − 10) = 8,736 J.\nHeat lost by the calorimeter = 42 × 0.4 × 20 = 336 J.\nTotal heat lost = 9,072 J.\nHeat gained by ice = m × 336 + m × 4.2 × (10 − 0) = 378 m.\n378 m = 9,072, so m = 24 g.\n\n(b) Δt = Q/C = 800/40 = 20 K (20 °C).\n\n(c) Q = m L = 200 × 146 = 29,200 J.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Radiations from a radioactive source pass through an electric field applied perpendicular to their path. They follow three paths A, B and C (B is undeflected; A is deflected a little towards the negative plate and C is deflected a lot towards the positive plate). (i) Name the radiation B. (ii) Why does C deflect more than A? (iii) Which causes the least biological damage externally? (iv) Which radiation is used in carbon dating? [4]\n(b) Give two differences between nuclear fission and nuclear fusion. [3]\n(c) Complete the nuclear reaction: ₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ___ + 3 ₀n¹ + energy. [3]",
+          "answer": "(a) A is the α-radiation (positive, heavy); B is γ (uncharged); C is β (negative, light).\n(i) B is gamma radiation.\n(ii) β-particles are much lighter than α-particles (about 1/7300 of the mass), so for similar fields they are deflected more.\n(iii) Alpha radiation does the least external damage because it cannot penetrate the skin.\n(iv) β-radiation from carbon-14 is used in carbon dating.\n\n(b) (1) Fission is the splitting of a heavy nucleus into lighter nuclei; fusion is the joining of light nuclei into a heavier nucleus.\n(2) Fission can occur at ordinary temperature when bombarded by neutrons, and it produces radioactive waste; fusion needs extremely high temperature and pressure and produces no radioactive waste (and releases more energy per unit mass).\n\n(c) Mass number: 235 + 1 = 236 = 141 + A + 3 × 1, so A = 92.\nAtomic number: 92 = 56 + Z, so Z = 36.\nThe missing nucleus is krypton, ₃₆Kr⁹².",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        }
+      ]
+    }
+  ]
+}

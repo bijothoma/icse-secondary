@@ -1,0 +1,191 @@
+{
+  "lesson": 10,
+  "title": "Manufacturing Industries",
+  "module": 2,
+  "summary": [
+    "## Classification",
+    "By ownership: public, private, joint and cooperative sector. By raw materials: agro-based (cotton textiles, sugar, jute, silk), forest-based (paper), mineral-based (iron and steel, cement), marine-based. Factors for location: raw materials, power, labour, capital, markets, transport and government policy.",
+    "## Major industries",
+    "Iron and steel: TISCO at Jamshedpur is the oldest, getting coal from Jharia and iron ore from Noamundi; others at Bhilai, Rourkela, Bokaro, Durgapur and Visakhapatnam. Visakhapatnam steel plant, in the public sector, has a port, so it can bring raw materials and export products easily. A mini-steel plant uses scrap and saves coal. Cotton textiles: widely distributed, as cotton is a pure raw material (does not lose weight), it is found in many places, and there is a large market; Mumbai (humid climate, port, cotton from the black soil), Ahmedabad (cotton near the plant) and Kolkata (port, labour, market). Sugar: seasonal, sugarcane loses sucrose if not crushed in time; moving south owing to high-sugar-content cane and cooperative mills. Silk (sericulture): Karnataka leads; silk loses market to synthetic fibres. Electronics: grows fast, as demand is high and it provides employment.",
+    "## Sugar by-products",
+    "Bagasse (paper, board, fuel), molasses (alcohol, shoe polish, carbon paper) and press-mud.",
+    "## Petrochemicals",
+    "The petrochemical industry makes plastics, synthetic fibres, rubber, detergents and fertilisers from petroleum and natural gas, and is concentrated near refineries (Mumbai, Gujarat, Haldia). The demand is high because the products are cheap and versatile."
+  ],
+  "mcq": [
+    [
+      "The oldest iron and steel industry of India is located at —",
+      [
+        "Bhilai",
+        "Jamshedpur",
+        "Rourkela",
+        "Bokaro"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "TISCO was started in 1907."
+      }
+    ],
+    [
+      "On the basis of ownership the Visakhapatnam steel plant is a —",
+      [
+        "private sector industry",
+        "public sector industry",
+        "cooperative industry",
+        "joint sector industry"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "It is owned by the government."
+      }
+    ],
+    [
+      "Mini steel plants help in the conservation of —",
+      [
+        "coal",
+        "water",
+        "iron ore",
+        "bauxite"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "They use scrap and electric furnaces."
+      }
+    ],
+    [
+      "Sericulture is the rearing of —",
+      [
+        "silkworms",
+        "honeybees",
+        "fish",
+        "sheep"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Silk industry."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Give two reasons why not all areas of India are suitable for large-scale industry.",
+      "Large industry needs raw materials, power, labour, transport and a market, which are not available everywhere; it also needs capital.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "State two arguments in favour: 'The electronics industry is crucial for the Indian economy.'",
+      "It provides employment to many people, earns foreign exchange through exports, and is the base for computers, telecommunications and other industries.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "State any two factors for the growth of the cotton textile industry in Kolkata.",
+      "The Kolkata port and a market for the goods; cheap labour from Bihar/Jharkhand and power from the Raniganj coal.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "'Karnataka is the leading state for silk production.' Give two reasons.",
+      "Mulberry plants grow well in the climate and soil; there is a tradition of sericulture, and government support (Mysore silk).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "(a) Based on the ownership what type of industry is the Visakhapatnam Steel Plant? (b) What is meant by the cooperative sector industry?",
+      "(a) Public sector. (b) An industry owned and run by a group of producers or raw-material suppliers, e.g. sugar mills in Maharashtra.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Explain: (a) Sericulture (b) Integrated steel plant.",
+      "(a) The rearing of silkworms to produce silk. (b) A plant that has all the steps of steel making (blast furnace, steel-making and rolling) in one place, e.g. Bhilai.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "How are industries important for India? (Two points) Differentiate agro-based and forest-based industries.",
+      "They give employment and raise the national income. Agro-based industries use farm produce (sugar, cotton); forest-based ones use forest produce (paper, furniture).",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ],
+  "sa": [
+    [
+      "Give a reason: (a) Work in sugar mills is seasonal. (b) The cotton textile industry is widely distributed. (c) Visakhapatnam steel plant has a unique locational advantage.",
+      "(a) Sugarcane is crushed only in the 4-6 months after harvest. (b) Cotton is a light, pure raw material and is grown in many regions; the demand is high. (c) It is on the coast with its own port, so it can import and export easily, and is linked with the Bailadila ore.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "(a) Name the oldest iron and steel industry. (b) Where is it located? (c) Name a centre from which it gets coal.",
+      "(a) TISCO (Tata Iron and Steel Company). (b) Jamshedpur (Jharkhand). (c) Jharia.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "(a) Name the iron and steel plant at Chhattisgarh. (b) Where does it get 1. iron ore 2. coal?",
+      "(a) Bhilai Steel Plant. (b) Iron ore from Dalli-Rajhara; coal from Korba/Jharia.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "An industry makes by-products used for shoe polish, carbon paper and cardboard. (a) Name it. (b) Two by-products.",
+      "(a) The sugar industry. (b) Molasses and bagasse (also press mud).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give a reason: (a) Mini steel plants help conserve coal. (b) Sugar industry is shifting to the south. (c) The electronic industry is growing fast.",
+      "(a) They use electric furnaces and steel scrap, not coal. (b) South India has higher-sugar-content cane, a longer crushing season and cooperatives. (c) Demand for electronic goods has grown and the government encourages it.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(a) Two conditions that favour the cotton textile industry in Ahmedabad. (b) One advantage of locating a steel plant at Rourkela.",
+      "(a) Cotton from the black soils of Gujarat and a dry climate with cheap power. (b) It is near the iron ore of Odisha and coal of Jharkhand, and has a good railway network.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "(a) What made Mumbai a centre for cotton textiles? (b) Why are petrochemical products in great demand?",
+      "(a) Humid climate (threads do not break easily), the port for importing machinery, cotton from the black soil region, and a large market and capital. (b) They are used for plastics, synthetic fibres, fertilisers and many other products.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(a) Two problems of the sugar industry. (b) Where is Tata Steel? (c) Why is the silk industry losing its market?",
+      "(a) Seasonal working and old machinery; shortage of cane and low yield. (b) Jamshedpur. (c) Competition from cheaper synthetic fibres.",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ],
+  "la": []
+}

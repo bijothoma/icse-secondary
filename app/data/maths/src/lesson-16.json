@@ -1,0 +1,32 @@
+{
+  "lesson": 16,
+  "title": "Circles",
+  "module": 6,
+  "summary": [
+    "## Chord properties",
+    "• A perpendicular from the centre to a chord bisects the chord; the line joining the centre to the mid-point of a chord is perpendicular to it.\n• Equal chords are equidistant from the centre, and chords equidistant from the centre are equal.",
+    "## Angle properties",
+    "• The angle at the centre is twice the angle at the circumference on the same arc: ∠AOB = 2∠ACB.\n• Angles in the same segment are equal.\n• The angle in a semicircle is a right angle (AB a diameter ⇒ ∠ACB = 90°).\n• Equal arcs (or equal chords) subtend equal angles at the centre and at the circumference.",
+    "## Cyclic quadrilateral",
+    "A quadrilateral whose four vertices lie on a circle is cyclic.\n• Opposite angles are supplementary: ∠A + ∠C = 180° and ∠B + ∠D = 180°.\n• The exterior angle equals the interior opposite angle.\n• Converse: if a pair of opposite angles is supplementary, the quadrilateral is cyclic.",
+    "## Exam tips",
+    "Give a reason beside every step ('angle in the same segment', 'opposite angles of a cyclic quadrilateral', 'angle in a semicircle', 'angle at the centre is twice…'). Mark the diagram as you go."
+  ],
+  "mcq": [
+    ["In a cyclic quadrilateral ABCD, if ∠A = 80°, then ∠C is —", ["100°", "80°", "10°", "280°"], "A", null, {"work": "Opposite angles of a cyclic quadrilateral add up to 180°: ∠C = 180° − 80° = 100°."}],
+    ["An angle in a semicircle is —", ["90°", "60°", "180°", "45°"], "A", null, {"work": "The angle subtended by a diameter at any point of the circle is a right angle."}],
+    ["If an arc subtends an angle of 70° at the centre, the angle it subtends at a point on the remaining part of the circle is —", ["35°", "70°", "140°", "110°"], "A", null, {"work": "The angle at the circumference is half the angle at the centre: 70° ÷ 2 = 35°."}],
+    ["The exterior angle of a cyclic quadrilateral is equal to —", ["the interior opposite angle", "the adjacent interior angle", "twice the interior opposite angle", "180°"], "A", null, {"work": "The exterior angle plus the adjacent interior angle = 180°, and so does the opposite interior angle; hence they are equal."}]
+  ],
+  "sa": [
+    ["PQRS is a cyclic quadrilateral. Given ∠QPS = 73°, ∠PQS = 55° and ∠PSR = 82°, calculate (i) ∠QRS, (ii) ∠RQS, (iii) ∠PRQ.", "(i) ∠QRS = 180° − ∠QPS = 180° − 73° = 107° (opposite angles of a cyclic quadrilateral).\n(ii) In △PQS: ∠PSQ = 180° − 73° − 55° = 52°.\n∠QSR = ∠PSR − ∠PSQ = 82° − 52° = 30°.\nIn △QRS: ∠RQS = 180° − 107° − 30° = 43°.\n(iii) ∠PRQ = ∠PSQ = 52° (angles in the same segment).", ["ICSE 2018"]],
+    ["In the figure AD is a diameter and O is the centre of the circle. AD is parallel to BC and ∠CBD = 32°. Find (i) ∠OBD, (ii) ∠AOB.", "(i) AD ∥ BC, so ∠ADB = ∠CBD = 32° (alternate angles).\nOB = OD (radii), so ∠OBD = ∠ODB = 32°.\n(ii) ∠AOB is the exterior angle of △OBD: ∠AOB = ∠OBD + ∠ODB = 32° + 32° = 64°.", ["ICSE 2016"]],
+    ["In a cyclic quadrilateral ABCD, AB is a diameter and ∠ABD = 35°. Find ∠BCD.", "Since AB is a diameter, ∠ADB = 90°.\nIn △ABD: ∠BAD = 180° − 90° − 35° = 55°.\nABCD is cyclic, so ∠BCD = 180° − ∠BAD = 125°."],
+    ["The angle subtended by a chord at the centre of a circle is 130°. Find the angle it subtends at a point on the major arc and at a point on the minor arc.", "Major arc: ∠ = ½ × 130° = 65°.\nMinor arc: the two points are on opposite arcs, so the angles are supplementary: 180° − 65° = 115°."]
+  ],
+  "la": [
+    ["In the figure, ABCDE is a pentagon inscribed in a circle such that AC is a diameter and the side BC ∥ AE. If ∠BAC = 50°, find, giving reasons, (i) ∠ACB, (ii) ∠EDC, (iii) ∠BEC. Hence prove that BE is also a diameter.", "(i) AC is a diameter, so ∠ABC = 90° (angle in a semicircle). ∠ACB = 180° − 90° − 50° = 40°.\n(ii) BC ∥ AE, so ∠EAC = ∠ACB = 40° (alternate angles).\nACDE is cyclic, so ∠EDC = 180° − ∠EAC = 140°.\n(iii) ∠BEC = ∠BAC = 50° (angles in the same segment).\nAlso ∠AEC = 90° (semicircle), so ∠ACE = 90° − 40° = 50°.\n∠BCE = ∠ACB + ∠ACE = 40° + 50° = 90°.\nAn angle of 90° at C on the circle means BE subtends a right angle there, so BE is a diameter.", ["ICSE 2019"]],
+    ["In the figure O is the centre of the circle. ABCD is a cyclic quadrilateral with ∠BAD = 100° and ∠ABD = 30°. Find ∠BCD, ∠ADB and ∠BOD.", "∠BCD = 180° − ∠BAD = 80° (cyclic quadrilateral).\nIn △ABD: ∠ADB = 180° − 100° − 30° = 50°.\nThe angle at the centre is twice the angle at the circumference: ∠BOD = 2 × ∠BCD = 2 × 80° = 160° (the angle ∠BAD = 100° stands on the arc BCD, which subtends the reflex angle 200° at O)."],
+    ["A chord of length 16 cm is drawn in a circle of radius 10 cm. Find the distance of the chord from the centre.", "The perpendicular from the centre bisects the chord: half-chord = 8 cm.\nDistance² = 10² − 8² = 100 − 64 = 36.\nDistance = 6 cm."]
+  ]
+}

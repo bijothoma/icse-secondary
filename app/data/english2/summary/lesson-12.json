@@ -1,0 +1,69 @@
+{
+  "subject": "english2",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Julius Caesar, Act IV — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scene 1"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Antony, Octavius and Lepidus sit in Rome as the Triumvirate and draw up a list of those to be killed (the proscription), including their own relatives. Antony sends Lepidus to fetch Caesar's will and, in his absence, calls him 'a slight, unmeritable man' unfit to share power. They plan to meet Brutus and Cassius's growing army."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scene 2-3: Brutus's tent near Sardis"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Brutus and Cassius quarrel. Brutus accuses Cassius of having an 'itching palm' (taking bribes) and refusing him money for his army; Cassius is hurt: 'Do not presume too much upon my love.' Brutus says he can raise no money by 'vile trash' and had rather 'coin his heart'. The quarrel ends in reconciliation. Brutus reveals that Portia, his wife, is dead (she swallowed fire). They decide to march to Philippi: Cassius wants to wait, Brutus insists on meeting the enemy at once, and the tide in men's affairs 'taken at the flood' leads to fortune."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The ghost"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "That night, in his tent, Brutus sees the ghost of Caesar, who says, 'Thou shalt see me at Philippi.' Brutus calls his servants, who have seen nothing."
+        ]
+      ]
+    }
+  ]
+}

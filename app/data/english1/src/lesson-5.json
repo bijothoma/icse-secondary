@@ -1,0 +1,194 @@
+{
+  "lesson": 5,
+  "title": "Prepositions and Phrasal Verbs",
+  "module": 2,
+  "summary": [
+    "## Prepositions",
+    "A preposition shows the relation of a noun or pronoun to another word. Common uses: time (at 5 o'clock, on Monday, in June), place (in the room, on the table, at the gate), direction (to, towards, into), cause (die of, suffer from), tools (cut with a knife).",
+    "## Dependent prepositions",
+    "Adjective + preposition: afraid of, good at, fond of, jealous of, keen on, married to, proud of, tired of. Verb + preposition: depend on, insist on, apologise for, believe in, listen to, laugh at, complain about, prevent from, congratulate on. Noun + preposition: reason for, cause of, interest in.",
+    "## Phrasal verbs",
+    "A verb + particle with a special meaning: give up (stop), look after (take care of), put off (postpone), call off (cancel), turn down (refuse), run out of (exhaust), look into (investigate), carry on (continue), break down (stop working). In the exam you fill gaps with the missing preposition or with the correct phrasal verb."
+  ],
+  "mcq": [
+    [
+      "She is afraid ___ dogs.",
+      [
+        "from",
+        "of",
+        "at",
+        "with"
+      ],
+      "B",
+      null,
+      {
+        "work": "afraid of"
+      }
+    ],
+    [
+      "The match was ___ off because of rain.",
+      [
+        "called",
+        "put",
+        "taken",
+        "set"
+      ],
+      "A",
+      null,
+      {
+        "work": "call off = cancel"
+      }
+    ],
+    [
+      "He apologised ___ being late.",
+      [
+        "for",
+        "of",
+        "at",
+        "on"
+      ],
+      "A",
+      null,
+      {
+        "work": "apologise for"
+      }
+    ],
+    [
+      "We have run ___ of sugar.",
+      [
+        "off",
+        "out",
+        "away",
+        "up"
+      ],
+      "B",
+      null,
+      {
+        "work": "run out of = have no more"
+      }
+    ],
+    [
+      "She insisted ___ paying the bill.",
+      [
+        "to",
+        "on",
+        "for",
+        "at"
+      ],
+      "B",
+      null,
+      {
+        "work": "insist on"
+      }
+    ],
+    [
+      "He is jealous ___ his brother's success.",
+      [
+        "of",
+        "at",
+        "on",
+        "with"
+      ],
+      "A",
+      null,
+      {
+        "work": "jealous of"
+      }
+    ],
+    [
+      "The thief was caught ___ the police.",
+      [
+        "with",
+        "by",
+        "from",
+        "to"
+      ],
+      "B",
+      null,
+      {
+        "work": "agent after a passive verb takes 'by'"
+      }
+    ],
+    [
+      "She was tired ___ waiting.",
+      [
+        "of",
+        "at",
+        "by",
+        "from"
+      ],
+      "A",
+      null,
+      {
+        "work": "tired of"
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Fill in the blanks with suitable prepositions: (a) He is good ___ mathematics. (b) The train arrives ___ 6 p.m. (c) She was born ___ 12 March.",
+      "(a) at (b) at (c) on",
+      null
+    ],
+    [
+      "Replace the underlined words with a phrasal verb: The teacher asked us to postpone the meeting.",
+      "put off",
+      null
+    ],
+    [
+      "Use 'look into' and 'give up' in sentences of your own.",
+      "The police will look into the matter. He decided to give up smoking.",
+      null
+    ],
+    [
+      "Fill in the blanks with suitable words: (a) He acted according ___ my instructions. (b) They scaled up the wall ___ means of a rope. (c) Gina has a passion ___ music. (d) Father patted Jai ___ his back. (e) I have not seen Sonia ___ last May. (f) They worked ___ the night. (g) The cost was ___ her means. (h) The event happened ___ he was born.",
+      "(a) to (b) by (c) for (d) on (e) since (f) through (g) beyond (h) before",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Fill in the blanks: (e) The police got the fire ___ control. (f) There is a bridge ___ the river. (g) The driver jumped ___ the car. (h) I have not seen my uncle ___ last summer.",
+      "(e) under (f) over/across (g) out of (h) since",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Fill in the blanks: (e) I often go to school ___ my friend. (f) I have left my keys ___ home. (g) Prove your worth ___ doing something. (h) I have not slept ___ yesterday.",
+      "(e) with (f) at (g) by (h) since",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Fill in the blanks: (e) We borrowed the bikes ___ our uncle. (f) The police station is ___ the right. (g) I looked at the stars ___ the telescope. (h) There was an accident ___ the crossroads.",
+      "(e) from (f) on (g) through (h) at",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Give the preposition for each: (a) die ___ cancer (b) cut ___ a knife (c) walk ___ the room (d) listen ___ music (e) congratulate ___ success.",
+      "(a) of (b) with (c) into (d) to (e) on",
+      null
+    ],
+    [
+      "Choose the dependent preposition: (a) She is jealous ___ his success. (b) We insisted ___ going. (c) He apologised ___ the delay. (d) They congratulated her ___ her win.",
+      "(a) of (b) on (c) for (d) on",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Complete the passage with suitable words: Ravi was fond ___ cricket and was keen ___ joining the school team. He did not give ___ though he failed twice, and finally succeeded ___ getting selected.",
+      "of; on; up; in",
+      null
+    ],
+    [
+      "Rewrite using a phrasal verb: (a) The doctor will examine the patient. (b) The flight was cancelled. (c) The old man died in 2010.",
+      "(a) The doctor will look into/look at the patient. (b) The flight was called off. (c) The old man passed away in 2010.",
+      null
+    ]
+  ]
+}

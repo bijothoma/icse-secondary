@@ -1,0 +1,87 @@
+{
+  "subject": "biology",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: The Nervous System and Sense Organs — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Neuron and impulse"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The neuron (nerve cell) has a cyton (cell body with nucleus), dendrites (receive impulses) and an axon (carries the impulse away; may be covered by a myelin sheath). A synapse is the junction between two neurons; the impulse crosses the synaptic cleft with the help of a neurotransmitter (acetylcholine). Types: sensory (afferent), motor (efferent) and mixed nerves (contain both)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Central, peripheral and autonomic"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Brain (in the cranium, covered by meninges: dura mater (outermost), arachnoid, pia mater (innermost)): cerebrum (largest; thinking, memory, voluntary action; folds are gyri and sulci), cerebellum (balance and coordination of voluntary muscles), medulla oblongata (involuntary actions: breathing, heartbeat, peristalsis), pons varolii (links the two halves of the cerebellum), thalamus and hypothalamus. Spinal cord in the vertebral column; 12 pairs of cranial nerves and 31 pairs of spinal nerves. Autonomic system: sympathetic (emergency: accelerates heartbeat, dilates pupils, bronchodilation, raises blood pressure) and parasympathetic (opposite, restores calm: constricts pupil, slows heart, increases peristalsis). Reflex action: a quick, automatic response to a stimulus controlled by the spinal cord; reflex arc: receptor → sensory neuron → spinal cord → motor neuron → effector. Conditioned reflexes are learned; natural reflexes (sneezing) are inborn."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The eye"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sclera (outer white layer; forms the transparent cornea in front), choroid (middle, pigmented, nourishes the eye), retina (inner; rods for dim light with rhodopsin, cones for colour with iodopsin; blind spot has none), iris, pupil, lens, ciliary body (extension of the choroid; ciliary muscles change the lens shape, accommodation), aqueous humour (between cornea and lens), vitreous humour (between lens and retina). Defects: myopia (concave lens), hypermetropia (convex lens), astigmatism, cataract (opaque lens), presbyopia."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The ear"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Outer ear: pinna and auditory canal; middle ear: tympanum (ear drum), ear ossicles malleus, incus, stapes (the stapes opens into the oval window) and the Eustachian tube (equalises pressure); inner ear: cochlea (hearing), semicircular canals (dynamic equilibrium) and utriculus and sacculus (static equilibrium)."
+        ]
+      ]
+    }
+  ]
+}

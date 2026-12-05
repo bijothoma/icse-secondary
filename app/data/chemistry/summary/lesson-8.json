@@ -1,0 +1,87 @@
+{
+  "subject": "chemistry",
+  "lesson": 8,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 8: Hydrogen Chloride and Hydrochloric Acid — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Laboratory preparation of hydrogen chloride"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Reactants: sodium chloride (or potassium chloride) and concentrated sulphuric acid. NaCl + H₂SO₄ → NaHSO₄ + HCl (below 200°C, gentle heating); NaHSO₄ + NaCl → Na₂SO₄ + HCl (about 200°C and above). Conc. H₂SO₄ is used because it is non-volatile and has a high boiling point, so it displaces the volatile HCl; concentrated H₂SO₄ is also the drying agent (HCl is dried by passing through it). HCl is collected by upward displacement of air (it is denser than air, 1.28 times). Quicklime and P₂O₅ cannot be used for drying (they react with HCl)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Properties"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A colourless gas with a pungent smell, fumes in moist air, extremely soluble in water (about 450 volumes in 1 volume). Fountain experiment: proves high solubility (and, with blue litmus, that the solution is acidic: the water turns red). In water HCl ionises: HCl + H₂O → H₃O⁺ + Cl⁻. With ammonia, HCl gives dense white fumes of NH₄Cl: NH₃ + HCl → NH₄Cl, the test for each gas. It does not burn or support combustion."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hydrochloric acid"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Laboratory preparation: HCl gas is dissolved in water using an inverted funnel just dipping in the water. Direct absorption is not feasible because HCl is so soluble that water would suck back into the generating flask; the funnel increases the surface area and the water level in the funnel falls (preventing suck-back). Reactions of dilute HCl: metals (Zn + 2HCl → ZnCl₂ + H₂), bases/oxides, carbonates and bicarbonates (NaHCO₃ + HCl → NaCl + H₂O + CO₂), sulphites (SO₂), sulphides (H₂S). Test: with AgNO₃ solution gives a white curdy precipitate of AgCl soluble in NH₄OH. HCl with MnO₂ on heating gives chlorine: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Aqua regia and uses"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Aqua regia is a mixture of three parts concentrated HCl and one part concentrated HNO₃; it dissolves gold and platinum. Uses of HCl: cleaning metals before galvanising/soldering, making chlorides, chlorine and glucose from starch, in laboratory reagents and the manufacture of dyes."
+        ]
+      ]
+    }
+  ]
+}

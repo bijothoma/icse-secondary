@@ -1,0 +1,191 @@
+{
+  "subject": "history",
+  "lesson": 3,
+  "title": "The President and the Vice-President",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "During a hung assembly the President appoints the Prime Minister. Which power is exercised?",
+          "options": [
+            "Executive power",
+            "Discretionary power",
+            "Judicial power",
+            "Financial power"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The President acts on his own judgement when no party has a majority."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "President's Rule in a state is proclaimed on the recommendation of —",
+          "options": [
+            "the Chief Justice",
+            "the Governor",
+            "the Vice-President",
+            "the Speaker"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Governor reports to the President about the breakdown of the constitutional machinery."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which emergency is declared when the security of the nation is threatened?",
+          "options": [
+            "Financial",
+            "Constitutional",
+            "General (National) Emergency",
+            "President's Rule"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Article 352."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The salaries and allowances of the ministers are decided by —",
+          "options": [
+            "the President",
+            "Parliament",
+            "the Prime Minister",
+            "the Supreme Court"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Parliament fixes them by law."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "3 × 2 = 6",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two reasons for the indirect election of the President.",
+          "answer": "(1) A direct election would involve huge cost and time. (2) The President is only a nominal head; a directly elected President might claim real powers and clash with the Prime Minister.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What are the three types of emergencies that can be proclaimed by the President?",
+          "answer": "A National Emergency (Article 352), a State Emergency or President's Rule (Article 356) and a Financial Emergency (Article 360).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "State the qualifications of the President and the Vice-President.",
+          "answer": "Both must be citizens of India, at least 35 years old, and must not hold an office of profit. The President must be qualified to be elected to the Lok Sabha; the Vice-President must be qualified to be a member of the Rajya Sabha."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "5 × 3 = 15",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Give any two reasons to justify the need for indirect election of the President. What is the composition of the Electoral College?",
+          "answer": "Reasons: the cost and delay of a nationwide election; to keep the President a constitutional head so that real power remains with the Prime Minister.\nElectoral College: elected members of both Houses of Parliament and the elected members of the state legislative assemblies (including Delhi and Puducherry).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three legislative powers of the President.",
+          "answer": "(1) He summons and prorogues the Houses and dissolves the Lok Sabha. (2) He addresses Parliament and nominates 12 members to the Rajya Sabha. (3) He gives assent to bills and can issue ordinances when Parliament is not in session.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Mention any three powers of the Vice-President in his/her role as Chairman of the Rajya Sabha.",
+          "answer": "(1) He presides over its sittings. (2) He maintains order and decides points of order. (3) He has a casting vote in a tie; he allows questions and motions and can adjourn the House or suspend members.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Explain the impeachment process through which the Parliament can remove the President from power.",
+          "answer": "The President can be removed only for violating the Constitution. A resolution signed by one-fourth of the members of either House is moved after 14 days' notice. It must be passed by two-thirds of the total membership of that House. The other House investigates the charge, and if it is passed by two-thirds of its total membership, the President is removed.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "State the judicial powers of the President. When does the Vice-President act as the President?",
+          "answer": "The President can grant pardons, reprieves, respites and remissions or commute sentences (Article 72) and can suspend, remit or commute the death sentence. The Vice-President acts as the President when the office falls vacant (by death, resignation or removal) until a new President is elected, for up to six months."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "With reference to the powers of the President, mention: (a) any two financial powers (b) any two executive powers.",
+          "answer": "(a) Financial: no money bill can be introduced without his prior recommendation; he causes the annual budget to be laid before Parliament; he controls the Contingency Fund.\n(b) Executive: he appoints the Prime Minister and, on his advice, the Council of Ministers; he appoints the Governors, judges and the Attorney-General.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Mention any four discretionary and emergency powers of the President.",
+          "answer": "(1) He appoints the Prime Minister when no party gets a majority. (2) He can return a bill (other than a money bill) once for reconsideration. (3) He can proclaim a National Emergency on the written advice of the Cabinet. (4) He can impose President's Rule in a state on the Governor's report and a Financial Emergency under Article 360."
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "Explain the powers of the President in an emergency.",
+          "answer": "National Emergency (Article 352): when the security of India is threatened by war, external aggression or armed rebellion; the Union gets control over states and Fundamental Rights can be suspended. State Emergency (President's Rule, Article 356): when the constitutional machinery fails in a state, the President on the Governor's report takes over the state's administration. Financial Emergency (Article 360): when the financial stability of India is threatened; the President can direct states to follow financial principles and reduce salaries."
+        }
+      ]
+    }
+  ]
+}

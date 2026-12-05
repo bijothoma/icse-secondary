@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Letter Writing — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Two kinds"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Letters are informal (to a friend or relative) or formal (to a principal, an editor, an authority, a company). The paper gives a situation with a hint of the points to include and asks for 200-250 words."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Format of a formal letter"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sender's address and date (top right); receiver's designation and address (left); salutation (Dear Sir/Madam); subject line (bold, brief); body in 3 short paragraphs (purpose, details, request); subscription (Yours faithfully if you do not know the name; Yours sincerely if you do); signature and name. Tone: polite, impersonal, complete."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Format of an informal letter"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Sender's address and date; salutation (Dear Ravi / Dear Aunt); friendly body with greetings; closing (Yours lovingly, Your friend); no subject line. Tone: warm and conversational."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Use the given points; do not invent names of real persons; stay within the word limit; keep a clear beginning and ending."
+        ]
+      ]
+    }
+  ]
+}

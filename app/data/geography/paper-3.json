@@ -1,0 +1,492 @@
+{
+  "subject": "geography",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Geography (H.C.G. Paper 2) layout · Part I (30), Part II (50)",
+  "instructions": [
+    "Part I is compulsory. The topographical map and outline map questions are asked here in written form, as the map sheets cannot be reproduced; practise them with a Survey of India sheet and an outline map of India.",
+    "Part II: attempt any five of the nine questions; each is 10 marks, split (a) 2, (b) 2, (c) 3 and (d) 3. The nine questions cover climate, soil, natural vegetation, water, minerals and energy, agriculture, industries, transport and waste management.",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Part I (compulsory): topographical map skills (answer all, 2 marks each).",
+      "marks": "5 × 2 = 10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "What does the black horizontal line between two northings at a causeway or a bridge show?",
+          "answer": "A causeway or bridge across a stream; a black line across the blue line shows where a road crosses a river or a dry stream.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "open",
+          "q": "What is the use of the map index (key) on a toposheet?",
+          "answer": "It explains the conventional symbols and colours used for roads, settlements, water, vegetation and boundaries so the user can read the map.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.3",
+          "type": "open",
+          "q": "Define 'relative height' and give an example.",
+          "answer": "The difference in the height of two places. If one place is at 480 m and another at 360 m, the relative height is 120 m.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.4",
+          "type": "open",
+          "q": "What can you say about a perennial water source in a dry area?",
+          "answer": "It may be fed by groundwater or by a river from the hills, or by a spring, so water is available throughout the year, e.g. a tank or a large river.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.5",
+          "type": "open",
+          "q": "Mention two reasons for very few settlements in a part of the map.",
+          "answer": "The area may be hilly, rocky or forested with steep slopes, or may lack a water supply and good land for cultivation.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 2."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Part I (compulsory): the Map of India (name and locate; 1 mark each).",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "mcq",
+          "q": "Black soil is mainly found in —",
+          "options": [
+            "the Deccan lava region (Maharashtra)",
+            "the Ganga plain",
+            "Rajasthan desert",
+            "Kerala"
+          ],
+          "answer": "A",
+          "work": "Weathered basalt.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.2",
+          "type": "mcq",
+          "q": "Laterite soil is found in —",
+          "options": [
+            "Kerala, Karnataka and the north-east",
+            "the Ganga plain",
+            "Punjab",
+            "Gujarat only"
+          ],
+          "answer": "A",
+          "work": "Heavy rainfall regions.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "mcq",
+          "q": "A river which flows west into the Arabian Sea is the —",
+          "options": [
+            "Narmada",
+            "Mahanadi",
+            "Godavari",
+            "Krishna"
+          ],
+          "answer": "A",
+          "work": "Narmada and Tapi flow westwards.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "mcq",
+          "q": "The Ganga and the Brahmaputra together form the —",
+          "options": [
+            "Sundarbans delta",
+            "Kutch delta",
+            "Konkan delta",
+            "Malabar delta"
+          ],
+          "answer": "A",
+          "work": "The largest delta.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.5",
+          "type": "mcq",
+          "q": "Which city is on the banks of the Hooghly?",
+          "options": [
+            "Kolkata",
+            "Patna",
+            "Surat",
+            "Chennai"
+          ],
+          "answer": "A",
+          "work": "Kolkata.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.6",
+          "type": "mcq",
+          "q": "Which is the most densely populated region of India?",
+          "options": [
+            "The Northern (Ganga) Plains",
+            "The Thar desert",
+            "The Himalayas",
+            "The Deccan"
+          ],
+          "answer": "A",
+          "work": "Fertile plains support a dense population.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.7",
+          "type": "mcq",
+          "q": "Mumbai is a port on the —",
+          "options": [
+            "Arabian Sea",
+            "Bay of Bengal",
+            "Indian Ocean only",
+            "Gulf of Khambhat"
+          ],
+          "answer": "A",
+          "work": "West coast.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.8",
+          "type": "mcq",
+          "q": "The south-west monsoon winds in India blow from —",
+          "options": [
+            "the south-west to the north-east",
+            "the north-east to the south-west",
+            "the north to the south",
+            "the east to the west"
+          ],
+          "answer": "A",
+          "work": "Moist winds from the Indian Ocean.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.9",
+          "type": "mcq",
+          "q": "Western disturbances bring winter rain to —",
+          "options": [
+            "north-west India",
+            "south India",
+            "the north-east",
+            "the east coast"
+          ],
+          "answer": "A",
+          "work": "Punjab, Haryana, Himachal and Kashmir.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.10",
+          "type": "mcq",
+          "q": "Ludhiana is famous for —",
+          "options": [
+            "hosiery and textiles",
+            "ship building",
+            "steel",
+            "tea"
+          ],
+          "answer": "A",
+          "work": "A centre of industry in Punjab.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Part I (compulsory): choose the correct answers.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "mcq",
+          "q": "Western disturbances bring rainfall in winter to —",
+          "options": [
+            "Tamil Nadu",
+            "Punjab",
+            "Assam",
+            "Kerala"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "They originate in the Mediterranean region and benefit the wheat crop.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "3.2",
+          "type": "mcq",
+          "q": "The soil found on the summits of the Eastern and Western Ghats is —",
+          "options": [
+            "alluvial",
+            "laterite",
+            "black",
+            "desert"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Laterite soil is formed in heavy rain areas.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "3.3",
+          "type": "mcq",
+          "q": "Tropical Monsoon forests are also called —",
+          "options": [
+            "Tropical Evergreen forests",
+            "Tropical Deciduous forests",
+            "Montane forests",
+            "Mangroves"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "They shed their leaves in the dry season.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "3.4",
+          "type": "mcq",
+          "q": "Groundwater is replenished by —",
+          "options": [
+            "rainwater harvesting",
+            "more tubewells",
+            "deforestation",
+            "mining"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Harvesting recharges the water table.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "3.5",
+          "type": "mcq",
+          "q": "An offshore oil field of India is —",
+          "options": [
+            "Digboi",
+            "Mumbai High",
+            "Naharkatiya",
+            "Ankleshwar"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Mumbai High lies in the Arabian Sea.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "3.6",
+          "type": "mcq",
+          "q": "Fine pluck is associated with —",
+          "options": [
+            "tea",
+            "coffee",
+            "cotton",
+            "sugarcane"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Picking the top two leaves and a bud.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "3.7",
+          "type": "mcq",
+          "q": "Mini steel plants help in the conservation of —",
+          "options": [
+            "coal",
+            "water",
+            "iron ore",
+            "bauxite"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "They use scrap and electric furnaces.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "3.8",
+          "type": "mcq",
+          "q": "The Golden Quadrilateral joins —",
+          "options": [
+            "Delhi, Mumbai, Chennai, Kolkata",
+            "Delhi, Jaipur, Agra, Kanpur",
+            "Mumbai, Pune, Nagpur, Goa",
+            "Chennai, Kochi, Bengaluru, Hyderabad"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It links the four metros.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "3.9",
+          "type": "mcq",
+          "q": "Composting converts organic waste into —",
+          "options": [
+            "plastic",
+            "manure",
+            "ash only",
+            "metal"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A useful fertiliser.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "3.10",
+          "type": "mcq",
+          "q": "Which is the capital of Kerala?",
+          "options": [
+            "Thiruvananthapuram",
+            "Kochi",
+            "Kozhikode",
+            "Thrissur"
+          ],
+          "answer": "A",
+          "work": "The capital; Kochi is its largest port city.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Part II: attempt any five questions (10 marks each).",
+      "marks": "5 × 10 = 50",
+      "type": "open",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(a) Name the seasons of India and mention the duration of each season. [2]\n(b) Why does maximum rainfall in India occur after the summer season? [2]\n(c) Station X: temperatures Jan 8.4, Jun 38.5, Jul 41.0, Dec 10.2; rainfall highest in August (18.5 cm). (a) Annual range (b) rainiest month (c) coastal or continental? [3]\n(d) Give a geographical reason: (a) The Malabar coast receives heavy rain in July, but the Coromandel coast is dry. (b) Punjab receives rain in winter. (c) Mumbai is warmer than Delhi in December. [3]",
+          "answer": "(a) Cold weather season (December to February), hot weather season (March to May), south-west monsoon (June to September), retreating monsoon (October to November).\n\n(b) Intense heat in the north-west creates a low-pressure area. Moist south-west monsoon winds blowing from the Arabian Sea and the Bay of Bengal rush in to fill it, bringing heavy rain from June.\n\n(c) (a) 41.0 - 8.4 = 32.6 °C. (b) August. (c) Continental interior, because of the extreme range of temperature and the low rainfall.\n\n(d) (a) The Malabar coast faces the Arabian Sea branch of the monsoon (windward side of the Western Ghats) and the Coromandel coast lies in the rain shadow. (b) Western disturbances bring winter rain. (c) Mumbai has a maritime climate with moderating effects; Delhi's continental climate makes its winters cold.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(a) Give one difference between: (a) Alluvial soil of Uttarakhand and of West Bengal (b) Transported soil and residual soil. [2]\n(b) Mention two characteristics of Black soil. [2]\n(c) With reference to Laterite soil: (a) How is it formed? (b) How can it be made productive? (c) Name one region where it is found. [3]\n(d) (a) Mention two causes of soil erosion. (b) Mention a soil conservation method suitable for hilly areas. [3]",
+          "answer": "(a) (a) The alluvial soil of Uttarakhand (Bhabar–Terai) is coarse and is deposited in the foothills; that of West Bengal is fine and deltaic. (b) Transported soil is carried and deposited from another place by rivers or wind; residual soil is formed in the same place by weathering of the parent rock.\n\n(b) It is clayey and moisture-retentive; it develops wide cracks in summer; it is rich in lime, iron and magnesium.\n\n(c) (a) In regions of high temperature and heavy rain, where leaching removes silica and leaves iron and aluminium oxides. (b) By using manures, fertilisers and irrigation. (c) Kerala, Karnataka, Odisha, Assam or Meghalaya (any one).\n\n(d) (a) Deforestation and overgrazing; heavy rain and strong winds. (b) Terrace farming, contour ploughing.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(a) State two ways in which forests protect the environment. [2]\n(b) Mention two ways in which Tropical Desert vegetation has adapted. [2]\n(c) Give a reason: (a) Mountains have varied vegetation. (b) Stilt-like roots are a feature of littoral forest. (c) Tropical evergreen forests do not look bare at any time of the year. [3]\n(d) Mention how rising population led to the loss of forests and two forest conservation methods. [3]",
+          "answer": "(a) They prevent soil erosion and floods, and absorb carbon dioxide while giving out oxygen, so they purify the air.\n\n(b) Long roots go deep for water; thick stems store water; small spiny leaves reduce transpiration.\n\n(c) (a) Temperature falls with altitude, so vegetation changes in zones. (b) They support the trees in soft, muddy tidal soil. (c) Different trees shed leaves at different times so the forest always has leaves.\n\n(d) More land is cleared for farming, houses and industries. Methods: afforestation; controlled grazing; use of substitute for fuel; protection through sanctuaries.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(a) Mention one advantage and one disadvantage of tank irrigation. [2]\n(b) What is the advantage of drip irrigation? Why is it not practised on a large scale in India? [2]\n(c) Give a reason: (a) Sprinkler irrigation is gaining popularity. (b) Tubewell irrigation is used in Punjab. (c) North India has more area under canal irrigation. [3]\n(d) Name the water conservation practice shown in a picture of rooftop collection. How does it reduce floods? Why is conservation necessary? [3]",
+          "answer": "(a) Advantage: suits the uneven peninsular plateau and stores rainwater. Disadvantage: tanks dry up in dry years and silt up.\n\n(b) It supplies water directly to the roots so that very little is wasted. It is expensive to install and maintain, and the farms are small.\n\n(c) (a) It saves water and suits undulating land. (b) Alluvial soil with plentiful groundwater and money for pumps. (c) The perennial rivers and the level plains.\n\n(d) Rainwater harvesting. It stores the rain instead of letting it run off and cause flooding. Conservation is necessary because of the scarcity of fresh water, growing demand and falling groundwater.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.5",
+          "type": "open",
+          "q": "(a) Name any three varieties of coal produced in India. Which is the best? [2]\n(b) Name the state which is the largest producer of iron ore and one mining area in it. [2]\n(c) (a) Mention two ways in which the Hirakud dam has helped the people of Odisha. (b) Across which river is it built? [3]\n(d) Give reasons: (a) Geothermal energy is not popular in India. (b) Solar energy is gaining popularity. (c) Petroleum is a harmful source of energy. [3]",
+          "answer": "(a) Anthracite, bituminous, lignite, peat. Anthracite is the best quality.\n\n(b) Odisha; Keonjhar (or Mayurbhanj, Sundargarh).\n\n(c) (a) It irrigates fields and generates electricity (also controls floods). (b) The Mahanadi.\n\n(d) (a) There are only a few suitable sites and the cost is high. (b) India has plenty of sunshine; it is free and pollution-free. (c) Burning it causes air pollution and global warming.",
+          "note": "Chapter 8.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.6",
+          "type": "open",
+          "q": "(a) Why is agriculture considered an important sector of the Indian economy? (Any two points) [2]\n(b) What is mixed farming? Mention one advantage. [2]\n(c) Give a reason: (a) West Bengal is a leading producer of jute. (b) Millets are fast becoming popular. (c) More than two ratoon crops are not advisable for sugarcane. [3]\n(d) (a) Explain 'fine pluck' in tea. (b) Which state leads in coffee? (c) Why is cotton a Kharif crop? [3]",
+          "answer": "(a) It provides food for the people, employs nearly half of the workforce and gives raw material to industries such as cotton, jute and sugar.\n\n(b) Growing crops and raising animals on the same farm. It gives a regular income and animals give manure.\n\n(c) (a) Suitable soil and climate, plenty of water for retting. (b) They are nutritious, need little water and are drought-resistant. (c) The yield and the sugar content fall.\n\n(d) (a) Plucking only the top two leaves and a bud which gives the best tea. (b) Karnataka. (c) It needs a long frost-free warm season and is sown with the monsoon rain.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.7",
+          "type": "open",
+          "q": "(a) (a) Based on the ownership what type of industry is the Visakhapatnam Steel Plant? (b) What is meant by the cooperative sector industry? [2]\n(b) Explain: (a) Sericulture (b) Integrated steel plant. [2]\n(c) Give a reason: (a) Mini steel plants help conserve coal. (b) Sugar industry is shifting to the south. (c) The electronic industry is growing fast. [3]\n(d) (a) Two conditions that favour the cotton textile industry in Ahmedabad. (b) One advantage of locating a steel plant at Rourkela. [3]",
+          "answer": "(a) (a) Public sector. (b) An industry owned and run by a group of producers or raw-material suppliers, e.g. sugar mills in Maharashtra.\n\n(b) (a) The rearing of silkworms to produce silk. (b) A plant that has all the steps of steel making (blast furnace, steel-making and rolling) in one place, e.g. Bhilai.\n\n(c) (a) They use electric furnaces and steel scrap, not coal. (b) South India has higher-sugar-content cane, a longer crushing season and cooperatives. (c) Demand for electronic goods has grown and the government encourages it.\n\n(d) (a) Cotton from the black soils of Gujarat and a dry climate with cheap power. (b) It is near the iron ore of Odisha and coal of Jharkhand, and has a good railway network.",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.8",
+          "type": "open",
+          "q": "(a) Give a reason: (a) the Northern Plain is best suited to railways (b) Railways are managed by the Central Government. [2]\n(b) Mention two advantages and one disadvantage of inland water transport. [2]\n(c) Why has the airway become more popular than other means of transport? (Any three reasons) [3]\n(d) (a) Why are roadways considered more important than any other means? (b) Two advantages of railways. [3]",
+          "answer": "(a) (a) The flat land and many rivers with bridges make it easy to lay tracks. (b) Because of their strategic importance and the large investment.\n\n(b) Advantages: cheap, fuel-efficient, no traffic. Disadvantage: slow and limited to the course of rivers; depends on the season.\n\n(c) (1) It is the fastest means. (2) It reaches the areas not accessible by other modes. (3) It is comfortable and safe, and also used in emergencies and for perishables.\n\n(d) (a) They reach every village, are cheap and provide door-to-door service. (b) They carry bulky goods and passengers over long distances cheaply and are safe.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.9",
+          "type": "open",
+          "q": "(a) Explain how waste accumulation can be harmful. (Any two points) [2]\n(b) Why should waste management be practised in every school? [2]\n(c) (a) How is segregation of waste helpful? (b) One way to reuse waste. (c) One benefit of composting. [3]\n(d) (a) How is recycling helpful? Give an example. (b) One government initiative to manage waste. [3]",
+          "answer": "(a) It spoils the air and water by pollution, and spreads diseases like cholera and dengue because of germs and mosquitoes.\n\n(b) To keep the school clean and healthy, to teach students to reduce, reuse and recycle and to save resources.\n\n(c) (a) Different wastes can be treated separately, making recycling easier. (b) Reuse old bottles or bags. (c) It produces good manure.\n\n(d) (a) It saves resources and energy and reduces waste, e.g. making new paper from old paper. (b) Swachh Bharat Abhiyan / Solid Waste Management Rules.",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

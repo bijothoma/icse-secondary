@@ -1,0 +1,164 @@
+{
+  "lesson": 14,
+  "title": "Pollution",
+  "module": 8,
+  "summary": [
+    "## Pollution and pollutants",
+    "A pollutant is any substance (or form of energy) added to the environment in a quantity that harms living things. Biodegradable pollutants (sewage, paper, vegetable waste, dung, flowers, hay) are broken down by microbes; non-biodegradable pollutants (plastic, styrofoam, DDT, metal cans, e-waste, glass) persist and accumulate in food chains (biomagnification).",
+    "## Types",
+    "Air pollution: CO (binds with haemoglobin, a deadly gas), SO₂ and NOₓ (acid rain: damages plants, buildings, kills aquatic life, makes the soil acidic), CFCs from refrigerators and aerosols (ozone depletion), CO₂ and methane (greenhouse effect, global warming and climate change). Water pollution: sewage, industrial effluents, pesticides, oil spills, thermal pollution (hot water released by power plants decreases oxygen); effects: cholera, typhoid, eutrophication. Soil pollution: fertilisers, pesticides, plastics. Noise pollution: unwanted sound above 80 dB from aircraft (airports), traffic and loudspeakers; causes hearing loss, stress, hypertension and sleep disturbance. Radioactive and thermal pollution from nuclear plants.",
+    "## Waste management",
+    "Biomedical waste (hospital and pathological lab waste: used bandages, syringes, face masks) must be segregated and incinerated or autoclaved. The three Rs: reduce, reuse, recycle; segregation of wastes into biodegradable (green bin) and non-biodegradable (blue bin); composting; sewage treatment. Swachh Bharat Abhiyan (launched on 2 October 2014) aims at improved sanitation, eliminating open defecation and better solid waste management."
+  ],
+  "mcq": [
+    [
+      "What does the Swachh Bharat Abhiyan aim to achieve in India?",
+      [
+        "increase in deforestation to dump waste",
+        "expansion of landfill areas to accommodate more waste",
+        "improved sanitation and solid waste management",
+        "greater industrial waste production"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Swachh Bharat (Clean India) Mission promotes sanitation, cleanliness and proper solid waste management."
+      }
+    ],
+    [
+      "Many nuclear power plants are built near water sources and release water used for cooling back into the stream. This causes —",
+      [
+        "radiation pollution",
+        "water pollution",
+        "industrial pollution",
+        "thermal pollution"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The warm water raises the temperature of the stream and lowers its dissolved oxygen: thermal pollution."
+      }
+    ],
+    [
+      "Which one of the following is a biodegradable waste?",
+      [
+        "metal cans",
+        "e-waste",
+        "plastic",
+        "flowers"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Flowers are broken down by decomposers; metals, e-waste and plastics are non-biodegradable."
+      }
+    ],
+    [
+      "The prime source of chlorofluorocarbons is —",
+      [
+        "vehicular emissions",
+        "industrial effluents",
+        "domestic sewage",
+        "refrigeration equipment"
+      ],
+      "D",
+      [
+        "ICSE 2017"
+      ],
+      {
+        "work": "CFCs are used in refrigerators, air conditioners and aerosol sprays."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Give the term for the type of waste generated in hospitals and pathological laboratories. What are biomedical wastes? Give an example.",
+      "Biomedical (biomedical/bio-hazardous) waste.\nIt is the waste produced during the diagnosis, treatment or immunisation of humans or animals, e.g. used syringes, bandages, face masks.",
+      [
+        "ICSE 2026",
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "State any two disadvantages of living close to an airport.",
+      "(1) Noise pollution: loud noise damages hearing and causes stress and sleeplessness.\n(2) Air pollution by the fuel emissions of aircraft (and the risk of accidents).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "State any two harmful effects of acid rain.",
+      "(1) It damages plants, crops and forests and makes the soil acidic.\n(2) It corrodes buildings, statues and metals and kills the life in lakes (any two).",
+      [
+        "ICSE 2025",
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Write any two objectives of the Swachh Bharat Abhiyan. Give two examples of water pollutants.",
+      "Objectives: eliminate open defecation by building toilets; improve cleanliness and solid waste management in villages and towns.\nWater pollutants: sewage and industrial effluents (also pesticides and detergents).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Carbon monoxide is dangerous when inhaled in excess. Comment on the statement.",
+      "CO combines with haemoglobin about 200 times more readily than oxygen, forming stable carboxyhaemoglobin, so the blood cannot carry oxygen to the tissues; this leads to headache, unconsciousness and death.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "In each set, pick the odd one and name the category to which the others belong: (a) used bandages, pesticides, face masks, syringes; (b) dust, smoke, carbon monoxide, effluents.",
+      "(a) Odd: pesticides; the others are biomedical waste.\n(b) Odd: effluents; the others are air pollutants.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the pollutants that cannot be broken down into simple and harmless products. In each set pick the odd term: sewage, newspaper, styrofoam, hay.",
+      "Non-biodegradable pollutants.\nOdd term: styrofoam; the others are biodegradable wastes.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Define a pollutant. Distinguish biodegradable and non-biodegradable pollutants and name the dustbin colours used.",
+      "A pollutant is any substance (or form of energy) added to the environment in a quantity that harms living things.\nBiodegradable wastes are broken down by microbes; non-biodegradable ones (plastic, styrofoam, DDT, metal cans, e-waste, glass) persist and accumulate in food chains (biomagnification).\nGreen bin: biodegradable; blue bin: non-biodegradable.",
+      null
+    ],
+    [
+      "State the effects of noise pollution on health.",
+      "Hearing loss, stress, hypertension and sleep disturbance.",
+      null
+    ],
+    [
+      "Mention three methods of waste management at home and in the community.",
+      "(1) Segregation into biodegradable and non-biodegradable waste. (2) Composting of kitchen waste and recycling of paper, glass and metals. (3) Reduce, reuse and recycle, and safe disposal of hospital and electronic waste.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "The diagram depicts the climate change on Earth. (a) Name the climatic phenomenon for the increase in the Earth's temperature. (b) Mention one reason for this warming. (c) What measure can be taken to prevent this climate change?",
+      "(a) Global warming (the greenhouse effect).\n(b) The increased amount of greenhouse gases (CO₂, methane) from burning fossil fuels and deforestation traps the heat in the atmosphere.\n(c) Plant more trees, reduce the burning of fossil fuels, use renewable energy such as solar, and save energy.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Explain the causes and effects of noise pollution and suggest two measures to control it.",
+      "Causes: aircraft and traffic, loudspeakers, factories, crackers.\nEffects: hearing loss, stress and irritability, high blood pressure, sleeplessness.\nControl: planting trees along roads, silencers, banning loudspeakers and crackers at night, ear protection and sound-proofing, keeping airports away from residential areas."
+    ],
+    [
+      "What is acid rain? Name the gases responsible and give its effects.",
+      "Rain with a pH below 5.6, formed when oxides of sulphur and nitrogen from industries and vehicles dissolve in rain water to give sulphuric and nitric acids.\nEffects: damages plants and buildings (marble, as in the Taj Mahal), makes lake and soil water acidic, and kills fish."
+    ]
+  ]
+}

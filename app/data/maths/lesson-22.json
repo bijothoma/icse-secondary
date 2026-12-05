@@ -1,0 +1,176 @@
+{
+  "subject": "maths",
+  "lesson": 22,
+  "title": "Probability",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A letter is chosen at random from all the letters of the English alphabet. The probability that the letter chosen is a vowel is —",
+          "options": [
+            "5/26",
+            "21/26",
+            "1/26",
+            "4/26"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "There are 5 vowels out of 26 letters, so P = 5/26."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A die is thrown once. The probability of getting a number greater than 4 is —",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/2",
+            "2/3"
+          ],
+          "answer": "A",
+          "work": "Favourable: 5, 6 (2 outcomes) out of 6, so P = 2/6 = 1/3."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The probability of an event that is certain to happen is —",
+          "options": [
+            "1",
+            "0",
+            "½",
+            "−1"
+          ],
+          "answer": "A",
+          "work": "A sure event has probability 1."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which of the following cannot be the probability of an event?",
+          "options": [
+            "0.25",
+            "67%",
+            "5/4",
+            "0"
+          ],
+          "answer": "C",
+          "work": "A probability lies between 0 and 1; 5/4 > 1."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "If P(E) = 0.35, then P(not E) is —",
+          "options": [
+            "0.65",
+            "0.35",
+            "1.35",
+            "0.55"
+          ],
+          "answer": "A",
+          "work": "P(not E) = 1 − 0.35 = 0.65."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "7 × 3 = 21",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "The letters A, D, M, N, O, S, U, Y are written on separate cards and put in a box. The cards are well shuffled and one card is drawn at random. What is the probability that the card drawn is a letter of the word (a) MONDAY, (b) which does not appear in MONDAY, (c) which appears in both SUNDAY and MONDAY?",
+          "answer": "There are 8 cards.\n(a) Letters of MONDAY among the cards: M, O, N, D, A, Y = 6, so P = 6/8 = 3/4.\n(b) Not in MONDAY: S, U = 2, so P = 2/8 = 1/4.\n(c) In both SUNDAY and MONDAY: N, D, A, Y = 4, so P = 4/8 = 1/2.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A bag contains 25 cards numbered 1 to 25. A card is drawn at random. Find the probability that the number on the card is (a) a multiple of 5, (b) a perfect square, (c) a prime number.",
+          "answer": "Total outcomes = 25.\n(a) Multiples of 5: 5, 10, 15, 20, 25 = 5, so P = 5/25 = 1/5.\n(b) Perfect squares: 1, 4, 9, 16, 25 = 5, so P = 1/5.\n(c) Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23 = 9, so P = 9/25.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "There are 25 discs numbered 1 to 25 in a closed box. A disc is drawn at random. Find the probability that the number is (i) an odd number, (ii) divisible by 2 and 3 both, (iii) a number less than 16.",
+          "answer": "(i) Odd numbers from 1 to 25: 13, so P = 13/25.\n(ii) Divisible by 6: 6, 12, 18, 24 = 4, so P = 4/25.\n(iii) Numbers less than 16: 1 to 15 = 15, so P = 15/25 = 3/5.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Cards bearing the numbers 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20 are kept in a bag. A card is drawn at random. Find the probability of getting a card which is (i) a prime number, (ii) a number divisible by 4, (iii) a multiple of 6, (iv) an odd number.",
+          "answer": "Total = 10.\n(i) Prime: only 2, so P = 1/10.\n(ii) Divisible by 4: 4, 8, 12, 16, 20 = 5, so P = 5/10 = 1/2.\n(iii) Multiples of 6: 6, 12, 18 = 3, so P = 3/10.\n(iv) Odd: none, so P = 0.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "A game of numbers has cards marked 11, 12, 13, …, 40. A card is drawn at random. Find the probability that the number on the card is (i) a perfect square, (ii) divisible by 7.",
+          "answer": "Total cards = 40 − 11 + 1 = 30.\n(i) Perfect squares: 16, 25, 36 = 3, so P = 3/30 = 1/10.\n(ii) Divisible by 7: 14, 21, 28, 35 = 4, so P = 4/30 = 2/15.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "In a survey of 40 families, 12 had no child, 18 had one child and 10 had two children. Find the probability that a family chosen at random has one child. Is 1 a prime number? Find the probability of drawing a prime from cards numbered 1 to 20.",
+          "answer": "P(one child) = 18/40 = 9/20 (frequency of the event ÷ total frequency).\n1 is neither prime nor composite.\nPrimes up to 20: 2, 3, 5, 7, 11, 13, 17, 19 (8 numbers), so P = 8/20 = 2/5."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "A bag has 4 red, 5 blue and 3 green balls. One ball is drawn at random. Find P(red) and P(not blue).",
+          "answer": "Total = 12. P(red) = 4/12 = 1/3. P(blue) = 5/12, so P(not blue) = 1 − 5/12 = 7/12."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Two coins are tossed together. Write the sample space and find the probability of getting (i) two heads, (ii) at least one head, (iii) exactly one tail, (iv) no tail.",
+          "answer": "Sample space = {HH, HT, TH, TT}; total = 4.\n(i) Two heads: HH, so P = 1/4.\n(ii) At least one head: HH, HT, TH, so P = 3/4.\n(iii) Exactly one tail: HT, TH, so P = 2/4 = 1/2.\n(iv) No tail: HH, so P = 1/4."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A survey was conducted on 300 families having 2 children each. The number of families with 0, 1 and 2 girl children was 40, 165 and 95 respectively. If one family is selected at random, find the probability that it has (a) one girl child, (b) one or more girl child, (c) no boy child.",
+          "answer": "Total families = 300.\n(a) One girl: 165/300 = 11/20.\n(b) One or more girl: 165 + 95 = 260, so P = 260/300 = 13/15.\n(c) No boy child means both children are girls: 95/300 = 19/60."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A card is drawn at random from a well-shuffled pack of 52 cards. Find the probability that it is (a) a king, (b) a red card, (c) a face card, (d) the ace of spades.",
+          "answer": "Total = 52.\n(a) Kings: 4, so P = 4/52 = 1/13.\n(b) Red cards: 26, so P = 26/52 = 1/2.\n(c) Face cards (J, Q, K in four suits): 12, so P = 12/52 = 3/13.\n(d) One ace of spades: P = 1/52."
+        }
+      ]
+    }
+  ]
+}

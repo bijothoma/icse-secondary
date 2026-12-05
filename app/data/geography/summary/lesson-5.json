@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Soil Resources of India — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Types of soil"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Alluvial soil: deposited by rivers in the Northern Plains and coastal plains; Khadar (new, fertile) and Bhangar (old, less fertile); rich in potash and lime, poor in nitrogen and humus; best for rice, wheat, sugarcane, jute. Black soil (regur): formed by weathering of basaltic lava in the Deccan; clayey, rich in lime, iron, magnesium and potash, moisture-retentive, cracks in summer; best for cotton. Red soil: formed from crystalline rocks; porous, coloured by iron oxide; poor in nitrogen and humus; needs irrigation for rice; millets, groundnut. Laterite soil: formed in heavy rainfall by leaching, which removes silica; poor, acidic; with fertilisers suits tea, coffee, rubber, cashew. Desert soil, mountain soil."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Humus and soil erosion"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Humus is the dark organic matter from decayed plants and animals; it makes the soil fertile and holds water. Soil erosion is the removal of the top soil by running water, wind, glaciers, overgrazing and deforestation (gully, sheet and wind erosion)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Soil conservation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Afforestation, contour ploughing, terrace farming on slopes, strip cropping, shelter belts of trees perpendicular to wind in arid regions, check dams, controlled grazing and crop rotation. Areas needing conservation: the Himalayan foothills (Shiwaliks), Chambal ravines, the arid regions of Rajasthan."
+        ]
+      ]
+    }
+  ]
+}

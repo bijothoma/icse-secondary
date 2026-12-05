@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: Direct and Indirect Speech — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Changes"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Remove the quotation marks, add 'that' (statements), 'if/whether' (yes/no questions) or the same question word. Reporting verb: said, told (with an object), asked, ordered, requested, advised, exclaimed."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tense shifts (when the reporting verb is in the past)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "present - past; present continuous - past continuous; present perfect - past perfect; simple past - past perfect; will - would; can - could; may - might; must - had to."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Pronouns, time and place"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Pronouns change with the reporter's viewpoint. now - then; today - that day; tomorrow - the next day; yesterday - the previous day; here - there; this - that; ago - before."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Special forms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Questions become statements (no question mark, normal word order): He asked, 'Where do you live?' - He asked where I lived. Commands: ordered/told + object + to-infinitive. Exclamations: exclaimed with joy that..."
+        ]
+      ]
+    }
+  ]
+}

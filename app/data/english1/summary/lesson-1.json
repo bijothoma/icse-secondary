@@ -1,0 +1,105 @@
+{
+  "subject": "english1",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Essay Writing — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "What the paper asks"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Paper 1 (Question 1) offers a choice of essay topics: descriptive, narrative, argumentative, reflective, and a story based on a given outline or opening line. Length is about 350 words. Marks are given for content and for expression (grammar, vocabulary, spelling, punctuation)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Structure"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Introduction (one short paragraph that sets the scene or states your view), body (three or four paragraphs, one idea each, with an example or detail), conclusion (a closing thought that links back to the opening). Use linking words: moreover, however, as a result, in conclusion."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Types"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Descriptive: appeal to the five senses; use similes and strong adjectives. Narrative: events in time order with a beginning, a problem, a climax and an ending; use dialogue sparingly and keep to one tense. Argumentative: state your stand, give reasons with evidence, answer the opposite view, then conclude. Reflective: personal feelings and lessons learnt. Story from an outline: keep every given point and the given opening or closing line exactly as set."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Common errors"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Going off the topic; no paragraphs; mixing tenses; very short or very long answers; spelling slips; clichés such as 'since time immemorial'."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Picture-based compositions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In the picture question you may write a story, a description or an account based on the picture; you must keep a clear connection with it. Note the people, place, time and the mood, and use the details to build your composition."
+        ]
+      ]
+    }
+  ]
+}

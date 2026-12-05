@@ -1,0 +1,505 @@
+{
+  "subject": "geography",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Geography (H.C.G. Paper 2) layout · Part I (30), Part II (50)",
+  "instructions": [
+    "Part I is compulsory. The topographical map and outline map questions are asked here in written form, as the map sheets cannot be reproduced; practise them with a Survey of India sheet and an outline map of India.",
+    "Part II: attempt any five of the nine questions; each is 10 marks, split (a) 2, (b) 2, (c) 3 and (d) 3. The nine questions cover climate, soil, natural vegetation, water, minerals and energy, agriculture, industries, transport and waste management.",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Part I (compulsory): topographical map skills (answer all, 2 marks each).",
+      "marks": "5 × 2 = 10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "What is a four-figure and a six-figure grid reference?",
+          "answer": "A four-figure reference locates a 1 km square (eastings then northings); a six-figure reference divides the square into tenths in each direction and locates a point to within 100 m.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "open",
+          "q": "What does the Representative Fraction 1:50,000 mean? How many cm on the map represent 2.5 km?",
+          "answer": "1 cm on the map represents 50,000 cm = 0.5 km on the ground. 2.5 km is 5 cm on the map.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.3",
+          "type": "open",
+          "q": "Name the eight cardinal points.",
+          "answer": "North, north-east, east, south-east, south, south-west, west and north-west.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.4",
+          "type": "open",
+          "q": "What is a contour and a contour interval?",
+          "answer": "A contour is a line joining places of equal height above sea level; the contour interval is the vertical height difference between two successive contours.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.5",
+          "type": "open",
+          "q": "How can you tell a steep slope from a gentle slope on the map?",
+          "answer": "Contours that are closely spaced show a steep slope and widely spaced contours show a gentle slope.",
+          "note": "Chapter 2."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Part I (compulsory): the Map of India (name and locate; 1 mark each).",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "mcq",
+          "q": "Which is an old fold mountain range of India?",
+          "options": [
+            "Aravalli",
+            "Himalayas",
+            "Western Ghats",
+            "Satpura"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Aravalli range is the oldest fold mountain range.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.2",
+          "type": "mcq",
+          "q": "The river known as the 'Sorrow of Bihar' is —",
+          "options": [
+            "Gandak",
+            "Kosi",
+            "Son",
+            "Ghaghara"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Kosi changes its course and floods Bihar.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "mcq",
+          "q": "The Gulf of Kutch is in the state of —",
+          "options": [
+            "Maharashtra",
+            "Gujarat",
+            "Goa",
+            "Kerala"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It is on the Arabian Sea coast of Gujarat.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "mcq",
+          "q": "The Karakoram Pass lies in —",
+          "options": [
+            "Ladakh/Jammu and Kashmir",
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Himachal Pradesh"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It is in the north, in the Karakoram range.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.5",
+          "type": "mcq",
+          "q": "Which of these oil fields lies offshore in the Arabian Sea?",
+          "options": [
+            "Digboi",
+            "Bombay High",
+            "Ankleshwar",
+            "Naharkatiya"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Bombay High lies in the Arabian Sea off Mumbai.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.6",
+          "type": "mcq",
+          "q": "The shared capital of Punjab and Haryana is —",
+          "options": [
+            "Chandigarh",
+            "Shimla",
+            "Jaipur",
+            "Dehradun"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Chandigarh is a Union Territory and capital of both.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.7",
+          "type": "mcq",
+          "q": "The Western Ghats are known in the south as the —",
+          "options": [
+            "Sahyadri",
+            "Nilgiris only",
+            "Eastern Ghats",
+            "Purvanchal"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In Maharashtra they are called the Sahyadri.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.8",
+          "type": "mcq",
+          "q": "The river Krishna rises in the —",
+          "options": [
+            "Western Ghats near Mahabaleshwar",
+            "Amarkantak",
+            "Nasik",
+            "Himalayas"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It flows east into the Bay of Bengal.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.9",
+          "type": "mcq",
+          "q": "The Tropic of Cancer passes through —",
+          "options": [
+            "Rajasthan, Gujarat and West Bengal",
+            "Kerala",
+            "Punjab",
+            "Tamil Nadu"
+          ],
+          "answer": "A",
+          "work": "It passes through eight states including Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and West Bengal.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.10",
+          "type": "mcq",
+          "q": "The Standard Meridian of India (82°30'E) passes through —",
+          "options": [
+            "Prayagraj (Allahabad) near Mirzapur",
+            "Delhi",
+            "Mumbai",
+            "Chennai"
+          ],
+          "answer": "A",
+          "work": "IST is based on it.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Part I (compulsory): choose the correct answers.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "mcq",
+          "q": "Mawsynram, the rainiest place in the world, gets the rain from —",
+          "options": [
+            "South-west monsoon – Arabian Sea branch",
+            "South-west monsoon – Bay of Bengal branch",
+            "Western disturbance",
+            "North-east monsoon"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Bay of Bengal branch is trapped by the Khasi Hills.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "3.2",
+          "type": "mcq",
+          "q": "Choose the true characteristic of Laterite soil:",
+          "options": [
+            "Clayey soil",
+            "Moisture-retentive",
+            "Rich in calcium",
+            "Undergoes desilication"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Heavy rain leaches silica away (desilication).",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "3.3",
+          "type": "mcq",
+          "q": "Which forest has trees with stilt roots?",
+          "options": [
+            "Tropical Evergreen",
+            "Littoral",
+            "Montane",
+            "Deciduous"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Mangroves grow in marshy tidal areas.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "3.4",
+          "type": "mcq",
+          "q": "Which irrigation method gives uniform distribution of water and saves it?",
+          "options": [
+            "Canal",
+            "Sprinkler / drip irrigation",
+            "Inundation canal",
+            "Tank"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Spraying or dripping reduces evaporation and wastage.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "3.5",
+          "type": "mcq",
+          "q": "The leading producer of iron ore in India is —",
+          "options": [
+            "Odisha",
+            "Gujarat",
+            "Punjab",
+            "Kerala"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Odisha has the largest reserves of high-grade ore.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "3.6",
+          "type": "mcq",
+          "q": "The cropping season in which bajra is grown is —",
+          "options": [
+            "Kharif",
+            "Rabi",
+            "Zaid",
+            "Summer only"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Sown with the monsoon in June–July.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "3.7",
+          "type": "mcq",
+          "q": "The oldest iron and steel industry of India is located at —",
+          "options": [
+            "Bhilai",
+            "Jamshedpur",
+            "Rourkela",
+            "Bokaro"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "TISCO was started in 1907.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "3.8",
+          "type": "mcq",
+          "q": "The highway connecting Silchar in Assam to Porbandar in Gujarat is the —",
+          "options": [
+            "Golden Quadrilateral",
+            "East-West Corridor",
+            "North-South Corridor",
+            "Grand Trunk Road"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "It is one of the national highway corridors.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "3.9",
+          "type": "mcq",
+          "q": "Waste segregation means —",
+          "options": [
+            "burning waste",
+            "separating waste into types",
+            "burying waste",
+            "dumping waste at sea"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Biodegradable and non-biodegradable waste are separated.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "3.10",
+          "type": "mcq",
+          "q": "The Shipki La pass lies in —",
+          "options": [
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Sikkim",
+            "Arunachal Pradesh"
+          ],
+          "answer": "A",
+          "work": "It connects Himachal Pradesh with Tibet.",
+          "note": "Chapter 3."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Part II: attempt any five questions (10 marks each).",
+      "marks": "5 × 10 = 50",
+      "type": "open",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(a) Name a state which is the first to receive the summer monsoon and the last to see its retreat. Mention the weather conditions during the retreating monsoon. [2]\n(b) 'Himalayas act as a climatic divide.' Justify with two reasons. [2]\n(c) Shyam finds the mountains ice-covered at Nainital but ice-free at Ooty in winter. Explain the difference in climate. What would he experience at Kochi? [3]\n(d) Station X: Jan 13.5, Feb 16.8, Mar 22.4, Apr 33.6, May 38.6, June 30.2 °C; rainfall Jun 43.9, Jul 51.4, Aug 39.8, Sep 20.9 cm. (a) Why does the temperature fall in June? (b) Total rainfall of the rainy season (c) Is X near the sea? [3]",
+          "answer": "(a) Kerala. The retreating monsoon brings clear skies, high temperature and humidity (October heat), a fall in temperature at night, and cyclones in the Bay of Bengal.\n\n(b) (1) They stop the cold, dry winds from Central Asia from entering India, so the north is warmer. (2) They block the moist monsoon winds, causing rainfall on the Indian side and making the Tibetan side dry.\n\n(c) Nainital is in the Himalayas at a higher latitude (about 29°N) and is cold, with western disturbances bringing snow; Ooty is near 11°N, in the south, where the low latitude keeps winters mild. At Kochi, a coastal town, he would find warm, humid weather with a small range of temperature, due to the moderating effect of the sea.\n\n(d) (a) The onset of the south-west monsoon brings clouds and rain, which lower the temperature. (b) 43.9 + 51.4 + 39.8 + 20.9 = 156.0 cm. (c) Away from the sea, because the range of temperature (38.6 - 13.5 = 25.1 °C) is very high and the winter is cool.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(a) (a) Name the soil component derived from the decay of dead plants and animals. (b) Why is it important for agriculture? [2]\n(b) Name the soil found in large parts of the Ganga plain. Give two properties which help it produce a variety of crops. [2]\n(c) Give a geographical reason: (a) In arid regions, trees are planted in rows perpendicular to the wind. (b) Black soil does not get leached. (c) It is difficult to grow rice in red soil without irrigation. [3]\n(d) (a) What is soil conservation? (b) Name two areas in North India where it is required. (c) Name two methods. [3]",
+          "answer": "(a) (a) Humus. (b) It adds nutrients to the soil, improves its structure and increases its water-holding capacity.\n\n(b) Alluvial soil. It is fertile, rich in potash, lime and humus (from flood deposits), and porous and easily ploughed, so it grows rice, wheat, sugarcane, jute and pulses.\n\n(c) (a) The rows of trees (shelter belts) slow the wind and prevent wind erosion. (b) It is clayey, compact and sticky, so water does not percolate and wash away the nutrients. (c) Red soil is porous and has poor moisture retention, so rice, which needs standing water, needs irrigation.\n\n(d) (a) Methods used to prevent erosion and maintain the fertility of the soil. (b) The Himalayan foothills (Shiwaliks) and the ravines of the Chambal. (c) Contour ploughing, terrace farming, afforestation, shelter belts, check dams (any two).",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(a) Why are forests important for the Indian economy? [2]\n(b) Identify the forest conservation methods: (a) combining agricultural crops, forest crops and animal rearing on the same land (b) planting trees along roads, railway lines and hill slopes. [2]\n(c) Name the vegetation of marshy areas. Give an adaptive feature and a region where it is found. [3]\n(d) Give a reason: (a) Desert vegetation has long roots. (b) Trees at higher altitudes are conical. (c) Tropical Monsoon forests are called Tropical Deciduous forests. [3]",
+          "answer": "(a) They provide timber, fuel, raw materials for industries (paper, matches, furniture), medicinal plants and employment.\n\n(b) (a) Agroforestry. (b) Linear plantation (a form of social forestry).\n\n(c) Mangrove (littoral) vegetation. Adaptation: stilt or aerial roots (pneumatophores) for breathing and support in the soft ground. Found in the Sundarbans (also Mahanadi and Godavari deltas).\n\n(d) (a) To reach the water table far below. (b) To allow snow to slide off easily. (c) They shed their leaves in the dry season to reduce loss of water.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(a) Raghu wants uniform water distribution with water conservation. Name the method and how it conserves water. [2]\n(b) What is the difference between Inundation canals and Perennial canals? [2]\n(c) (a) How is groundwater different from surface water? (b) Why is the groundwater level declining? (c) Name one conservation measure. [3]\n(d) Give a reason: (a) Wells are common in Northern India. (b) Many state governments have restricted tubewells. (c) Tank irrigation is popular in Karnataka. [3]",
+          "answer": "(a) Sprinkler irrigation. It sprays water in the form of rain, so there is little wastage, runoff or evaporation.\n\n(b) Inundation canals are cut from rivers without a dam or barrage and carry water only in the flood season. Perennial canals are taken from rivers with dams or barrages and carry water throughout the year.\n\n(c) (a) Groundwater is stored beneath the surface in rocks and is obtained from wells; surface water is found in rivers, lakes and ponds. (b) Over-extraction by tubewells for irrigation and urban use, and reduced recharge due to concrete surfaces. (c) Rainwater harvesting.\n\n(d) (a) The alluvial soil is porous and the water table is high. (b) Over-use has lowered the water table. (c) The plateau is undulating with hard impervious rocks and has no perennial rivers.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.5",
+          "type": "open",
+          "q": "(a) State two advantages that natural gas has over coal. [2]\n(b) Where do workers in the iron ore mines of Odisha work? State two uses of copper. [2]\n(c) (a) The Bhakra Nangal project is a joint venture of which state governments? (b) Name the river. (c) Mention two benefits. [3]\n(d) Give one word: (a) renewable energy from the rise and fall of ocean water (b) an ore of aluminium (c) a mineral that makes steel strong and rust-resistant. [3]",
+          "answer": "(a) It is cleaner and does not produce ash or smoke, and it can be piped easily to users. It has a high calorific value.\n\n(b) In Keonjhar, Mayurbhanj and Sundargarh districts. Copper is used in electric wires and cables, and for making utensils and alloys.\n\n(c) (a) Punjab, Haryana, Rajasthan and Himachal Pradesh. (b) Sutlej. (c) Irrigation to large areas and hydroelectric power; flood control.\n\n(d) (a) Tidal energy. (b) Bauxite. (c) Manganese.",
+          "note": "Chapter 8.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.6",
+          "type": "open",
+          "q": "(a) Differentiate between subsistence farming and commercial farming. [2]\n(b) Name a state that leads in the production of jute. Mention a geographical factor. [2]\n(c) (a) Why are Silver Oak and Cardamom trees planted in coffee plantations? (b) State two climatic conditions that favour coffee. [3]\n(d) (a) Name the season for Bajra. (b) Why is wheat not cultivated extensively in West Bengal and the extreme south? (c) Why is soyabean gaining popularity? [3]",
+          "answer": "(a) Subsistence farming: small farm, the family consumes the produce. Commercial farming: large farm, crops grown for sale in markets.\n\n(b) West Bengal. Alluvial soil, high temperature and heavy rainfall and abundant water for retting.\n\n(c) (a) They provide shade, since coffee needs protection from the direct sun, and Cardamom is an additional crop. (b) A warm and humid climate of 15-28°C and rainfall of 150-250 cm.\n\n(d) (a) Kharif. (b) Wheat needs a cool growing season and moderate rainfall, but it is hot and humid there. (c) It is rich in protein, an oilseed with many uses, and improves soil fertility by fixing nitrogen.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.7",
+          "type": "open",
+          "q": "(a) Give two reasons why not all areas of India are suitable for large-scale industry. [2]\n(b) State two arguments in favour: 'The electronics industry is crucial for the Indian economy.' [2]\n(c) Give a reason: (a) Work in sugar mills is seasonal. (b) The cotton textile industry is widely distributed. (c) Visakhapatnam steel plant has a unique locational advantage. [3]\n(d) (a) Name the oldest iron and steel industry. (b) Where is it located? (c) Name a centre from which it gets coal. [3]",
+          "answer": "(a) Large industry needs raw materials, power, labour, transport and a market, which are not available everywhere; it also needs capital.\n\n(b) It provides employment to many people, earns foreign exchange through exports, and is the base for computers, telecommunications and other industries.\n\n(c) (a) Sugarcane is crushed only in the 4-6 months after harvest. (b) Cotton is a light, pure raw material and is grown in many regions; the demand is high. (c) It is on the coast with its own port, so it can import and export easily, and is linked with the Bailadila ore.\n\n(d) (a) TISCO (Tata Iron and Steel Company). (b) Jamshedpur (Jharkhand). (c) Jharia.",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.8",
+          "type": "open",
+          "q": "(a) Give two reasons why inland water transport is more popular in Northern India than in Peninsular India. [2]\n(b) What is the purpose of developing the Golden Quadrilateral? [2]\n(c) State the mode of transport likely to be chosen by: (a) the father travelling comfortably from Delhi to Patna for a week (b) the son attending a meeting in Ahmedabad the same evening (c) the daughter carrying fresh vegetables to a friend in the same city. [3]\n(d) Give a geographical reason: (a) The number of ports strengthened the transport sector. (b) The number of airports is rising. (c) Railways are ideal for bulky goods over long distances. [3]",
+          "answer": "(a) Northern rivers are perennial and wide, with a gentle gradient; the peninsular rivers are seasonal, with rapids and waterfalls.\n\n(b) To link the four metros by high-speed highways, reduce travel time and boost trade and economic growth.\n\n(c) (a) Railways. (b) Airways. (c) Roadways (a bicycle, scooter or bus).\n\n(d) (a) India has a long coastline and the ports handle most of the foreign trade. (b) Because of growing demand for fast travel, growth of the economy and tourism. (c) Railways carry heavy loads in large numbers economically.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "4.9",
+          "type": "open",
+          "q": "(a) What impact does waste accumulation have on our environment? [2]\n(b) A picture shows waste going into separate bins. (a) Name the practice. (b) State two benefits. [2]\n(c) Suggest three pieces of advice for a sister to help a cleaner, healthier environment. [3]\n(d) Give a reason: (a) Waste should be segregated before disposal. (b) Dumping could be harmful. (c) Radioactive waste is the most harmful waste. [3]",
+          "answer": "(a) It pollutes air, water and soil, causes diseases, creates foul smell and breeds pests and harms wildlife.\n\n(b) (a) Segregation of waste. (b) It makes recycling easier and reduces the amount going to landfills; it makes the disposal safer.\n\n(c) (1) Segregate waste at home into biodegradable and non-biodegradable. (2) Reduce the use of plastic, carry a cloth bag and reuse things. (3) Compost kitchen waste and recycle paper, glass and metal.\n\n(d) (a) It helps in recycling and safe treatment. (b) It pollutes the soil and the groundwater and spreads diseases. (c) It gives out harmful radiation for thousands of years and can cause cancer.",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

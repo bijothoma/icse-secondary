@@ -1,0 +1,375 @@
+{
+  "subject": "chemistry",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Chemistry",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In the 2nd period, neon has the maximum ionisation potential because —",
+          "options": [
+            "it has an unstable electronic configuration",
+            "it easily accepts electrons",
+            "it easily loses electrons",
+            "its outermost shell is completely filled"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A completely filled octet is very stable, so a great deal of energy is needed to remove an electron.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "In the molecule of water, the oxygen atom has —",
+          "options": [
+            "one shared pair of electrons",
+            "three shared pairs of electrons",
+            "two lone pairs of electrons",
+            "one lone pair of electrons"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Oxygen has 6 valence electrons: 2 are shared with the two H atoms (two shared pairs) and 4 remain as two lone pairs.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The metal hydroxide which reacts with both acids and alkalis to form salt and water is —",
+          "options": [
+            "calcium hydroxide",
+            "magnesium hydroxide",
+            "aluminium hydroxide",
+            "ferric hydroxide"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Al(OH)₃ is amphoteric: Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O; Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The salt solution which does not react with ammonium hydroxide is —",
+          "options": [
+            "calcium nitrate",
+            "zinc nitrate",
+            "lead nitrate",
+            "copper nitrate"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "Zn, Pb and Cu form hydroxide precipitates with NH₄OH. Ca(OH)₂ is fairly soluble, so calcium nitrate gives no precipitate.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Which of the following would occupy 22.4 litres at STP? 1. 32 g of oxygen gas, 2. 2 moles of hydrogen gas, 3. 6.022 × 10²³ molecules of ammonia. [O = 16, H = 1, N = 14]",
+          "options": [
+            "1 and 2",
+            "1 and 3",
+            "2 and 3",
+            "1, 2 and 3"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "1 mole of any gas occupies 22.4 L at STP. 32 g O₂ = 1 mole; 2 mol H₂ = 44.8 L; 6.022 × 10²³ molecules = 1 mole. So 1 and 3.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "In the electrolysis of molten aluminium oxide, the reaction that takes place at the negative electrode is —",
+          "options": [
+            "Al³⁺ + 3e⁻ → Al",
+            "2O²⁻ → O₂ + 4e⁻",
+            "C + O₂ → CO₂",
+            "2Al³⁺ + 3O²⁻ → Al₂O₃"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The negative electrode is the cathode, where cations gain electrons (reduction): Al³⁺ + 3e⁻ → Al.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "A mineral from which the metal can be extracted economically and conveniently is known as —",
+          "options": [
+            "matrix",
+            "ore",
+            "flux",
+            "alloy"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "That is the definition of an ore.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The nitrate which on thermal decomposition leaves a residue which is yellow when hot and white when cold is —",
+          "options": [
+            "lead nitrate",
+            "ammonium nitrate",
+            "copper nitrate",
+            "zinc nitrate"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Zinc oxide is yellow when hot and white when cold. PbO is yellow in both, CuO black, and NH₄NO₃ leaves no residue.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "In the reaction S + 2H₂SO₄ → 3SO₂ + 2H₂O, sulphuric acid acts as a —",
+          "options": [
+            "non-volatile acid",
+            "dibasic acid",
+            "oxidising agent",
+            "reducing agent"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "H₂SO₄ oxidises sulphur to SO₂ while itself being reduced to SO₂.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "An unsaturated hydrocarbon with three atoms of carbon and six atoms of hydrogen is —",
+          "options": [
+            "propyne",
+            "propane",
+            "propene",
+            "propanol"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "C₃H₆ has the formula CₙH₂ₙ of an alkene: propene (propyne is C₃H₄, propane C₃H₈).",
+          "note": "Chapter 11."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Complete with < or >: (i) The ionisation potential of potassium is ___ that of sodium. (ii) The electronegativity of iodine is ___ that of chlorine.",
+          "answer": "(i) < : the ionisation potential decreases down a group, so K < Na.\n(ii) < : electronegativity decreases down a group, so I < Cl.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Draw the electron dot structure of (a) the ammonium ion, (b) a molecule of nitrogen. [N = 7, H = 1]",
+          "answer": "(a) NH₃ has a lone pair on N. An H⁺ ion (no electrons) shares this lone pair, forming a co-ordinate bond: the four N–H bonds are identical and the ion carries a charge of +1.\n(b) :N ≡ N: (a triple bond, one lone pair on each N).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What is a basic salt? Give one example. What type of salt is formed when a polybasic acid is only partly neutralised?",
+          "answer": "A basic salt is formed by the partial replacement of the hydroxyl groups of a polyacidic base by an acid radical, e.g. Zn(OH)Cl or Pb(OH)Cl.\nPartial neutralisation of a polybasic acid gives an acid salt, e.g. NaHSO₄ from H₂SO₄ and NaOH.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2025"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Rohit took two salt solutions C (silver nitrate) and D (lead nitrate) and added dilute HCl to each. State (a) one common observation, (b) the observation on adding excess ammonium hydroxide to the products in C and D.",
+          "answer": "(a) A white precipitate (AgCl in C, PbCl₂ in D) forms in both.\n(b) The precipitate in C (AgCl) dissolves in excess NH₄OH; the precipitate in D (PbCl₂) does not dissolve.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Calculate the mass of calcium oxide obtained by heating 50 g of calcium carbonate. CaCO₃ → CaO + CO₂ (Ca = 40, C = 12, O = 16).",
+          "answer": "Balanced equation first: CaCO₃ → CaO + CO₂.\n100 g CaCO₃ gives 56 g CaO, so 50 g gives 56 × 50/100 = 28 g of CaO.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Complete: (a) Zinc blende is converted to zinc oxide by [calcination / roasting]. (b) The salt formed when ZnO reacts with hot concentrated NaOH is [sodium zincate / zinc hydroxide].",
+          "answer": "(a) Roasting: a sulphide ore is heated in excess air: 2ZnS + 3O₂ → 2ZnO + 2SO₂.\n(b) Sodium zincate: ZnO + 2NaOH → Na₂ZnO₂ + H₂O (zinc oxide is amphoteric).",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "State your observation when dilute hydrochloric acid is added to copper carbonate.",
+          "answer": "Brisk effervescence of colourless carbon dioxide gas (which turns lime water milky); the green solid dissolves, forming a blue-green solution of copper chloride.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Complete and balance: (a) NH₄Cl + Ca(OH)₂ → ; (b) Cu + conc. HNO₃ → .",
+          "answer": "(a) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃.\n(b) Cu + 4HNO₃ → Cu(NO₃)₂ + 2H₂O + 2NO₂.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "State one relevant observation for each: (i) action of dilute hydrochloric acid on iron(II) sulphide, (ii) action of concentrated sulphuric acid on hydrated copper sulphate.",
+          "answer": "(i) A colourless gas with the smell of rotten eggs (H₂S) is evolved.\n(ii) The blue crystals turn white (anhydrous copper sulphate), as the acid removes the water of crystallisation.",
+          "years": [
+            "ICSE 2017"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Give a balanced chemical equation for the following conversions with conditions: (a) ethene from ethanol, (b) ethyne from calcium carbide, (c) monochloromethane from methane.",
+          "answer": "(a) C₂H₅OH → C₂H₄ + H₂O (conc. H₂SO₄, 170°C).\n(b) CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.\n(c) CH₄ + Cl₂ → CH₃Cl + HCl (UV light).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 11."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Define electronegativity. How does it vary (i) across a period, (ii) down a group? Which element is the most electronegative? [4]\n(b) Arrange as instructed: (i) He, Ar, Ne (increasing number of electron shells); (ii) Na, Li, K (increasing ionisation energy); (iii) F, Cl, Br (increasing electronegativity); (iv) Na, K, Li (increasing atomic size). [3]\n(c) (a) If an element has a low ionisation energy, is it likely to be metallic or non-metallic? (b) If an element has seven electrons in its outermost shell, will it have the largest or the smallest atomic size among the elements of the same period? [3]",
+          "answer": "(a) Electronegativity is the tendency of an atom to attract the shared pair of electrons towards itself when combined in a compound.\n(i) It increases across a period (smaller atoms, greater nuclear pull).\n(ii) It decreases down a group (larger atoms).\nFluorine is the most electronegative element.\n\n(b) (i) He (1 shell) < Ne (2) < Ar (3).\n(ii) K < Na < Li.\n(iii) Br < Cl < F.\n(iv) Li < Na < K.\n\n(c) (a) Metallic: it loses electrons easily.\n(b) The smallest: an element with 7 valence electrons is in group 17, near the right end of the period.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2017",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Describe, with equations, how you will prepare in the laboratory (a) iron(III) chloride by direct combination, (b) sodium sulphate by neutralisation, (c) lead chloride by precipitation. [4]\n(b) Write balanced equations for the preparation of (i) copper carbonate, (ii) ammonium sulphate crystals. [3]\n(c) Define a normal salt. Arrange sulphuric acid, phosphoric acid and acetic acid in increasing order of the number of replaceable H atoms per molecule. [3]",
+          "answer": "(a) (a) Pass dry chlorine over heated iron: 2Fe + 3Cl₂ → 2FeCl₃ (the chloride sublimes and is collected).\n(b) Add dilute sulphuric acid to sodium hydroxide solution (using an indicator) and crystallise: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O.\n(c) Mix lead nitrate solution with dilute hydrochloric acid (or sodium chloride) and filter: Pb(NO₃)₂ + 2HCl → PbCl₂↓ + 2HNO₃.\n\n(b) (i) CuSO₄ + Na₂CO₃ → CuCO₃↓ + Na₂SO₄ (precipitation).\n(ii) 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O (neutralisation, then crystallise).\n\n(c) A normal salt is formed by the complete replacement of the ionisable hydrogen of an acid by a metal or ammonium ion (e.g. Na₂SO₄).\nAcetic acid (1) < sulphuric acid (2) < phosphoric acid (3).",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Ethane burns in oxygen: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. If 1250 cc of oxygen is burnt with 300 cc of ethane, calculate (i) the volume of CO₂ formed, (ii) the volume of unused O₂. [4]\n(b) If 150 cc of gas A contains X molecules, how many molecules of gas B will be present in 75 cc of B (same temperature and pressure)? Name the law on which this is based. [3]\n(c) A gas of mass 32 g has a volume of 20 litres at STP. Calculate the gram molecular weight of the gas. [3]",
+          "answer": "(a) 300 cc of ethane needs 300 × 7/2 = 1050 cc of oxygen. Oxygen available: 1250 cc, so ethane is the limiting reactant.\n(i) CO₂ formed = 300 × 4/2 = 600 cc.\n(ii) Unused O₂ = 1250 − 1050 = 200 cc.\n\n(b) 75 cc is half of 150 cc, so gas B contains X/2 molecules.\nThis is based on Avogadro's law.\n\n(c) 20 L has a mass of 32 g, so 22.4 L has a mass of 32 × 22.4/20 = 35.84 g.\nGram molecular weight = 35.84 g.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) The sketch shows the conversion of alumina to aluminium. (a) Name the constituent of the electrolyte mixture which has a divalent metal in it. (b) Name the powdered substance X sprinkled on the surface of the electrolyte mixture. (c) Name the process. (d) Write the reactions at the anode and the cathode. [4]\n(b) Copy and complete: Chloride ion to chlorine molecule — ionic equation? oxidation or reduction? Lead(II) ion to lead — ionic equation? oxidation or reduction? [3]\n(c) Select the ion that would get selectively discharged from the aqueous mixture of the ions: (i) SO₄²⁻, NO₃⁻ and OH⁻ (ii) Pb²⁺, Ag⁺ and Cu²⁺. [3]",
+          "answer": "(a) (a) Calcium fluoride (fluorspar), CaF₂ (Ca²⁺ is divalent).\n(b) Powdered coke (carbon), which reduces heat loss and prevents oxidation of the anode.\n(c) The Hall–Héroult process.\n(d) Anode (graphite): 2O²⁻ → O₂ + 4e⁻ (the O₂ burns the anode: C + O₂ → CO₂).\nCathode (graphite lining): Al³⁺ + 3e⁻ → Al.\n\n(b) 2Cl⁻ → Cl₂ + 2e⁻: oxidation (loss of electrons).\nPb²⁺ + 2e⁻ → Pb: reduction (gain of electrons).\n\n(c) (i) OH⁻ (it is lower in the electrochemical series, so it is discharged at the anode first).\n(ii) Ag⁺ (it is discharged at the cathode first).",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018",
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Describe the manufacture of sulphuric acid by the Contact process. Give the catalyst, the temperature, the equations, and explain why SO₃ is not absorbed directly in water. [4]\n(b) Write balanced chemical equations to show how SO₃ is converted to sulphuric acid in the Contact process. [3]\n(c) Which property of sulphuric acid is shown by the reaction of concentrated sulphuric acid with (i) ethanol, (ii) carbon? [3]",
+          "answer": "(a) 1. Sulphur or pyrites is burnt in air: S + O₂ → SO₂. The gas is purified and dried.\n2. SO₂ and excess O₂ are passed over V₂O₅ at about 450°C and 1–2 atm: 2SO₂ + O₂ ⇌ 2SO₃.\n3. SO₃ is absorbed in 98% conc. H₂SO₄ to give oleum: SO₃ + H₂SO₄ → H₂S₂O₇.\n4. The oleum is diluted with water: H₂S₂O₇ + H₂O → 2H₂SO₄.\nSO₃ is not dissolved directly in water because the reaction is violent and produces a mist of sulphuric acid droplets that is difficult to condense.\n\n(b) SO₃ + H₂SO₄ → H₂S₂O₇ (oleum).\nH₂S₂O₇ + H₂O → 2H₂SO₄.\n\n(c) (i) Dehydrating property: ethanol loses water to form ethene (C₂H₅OH → C₂H₄ + H₂O at 170°C).\n(ii) Oxidising property: carbon is oxidised to CO₂ while the acid is reduced to SO₂.",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Write the equations and conditions for the conversion of (a) ethene to ethane, (b) ethyne to ethane, (c) ethene to dibromoethane. State the type of reaction. [4]\n(b) Complete and balance: (a) C₂H₄Br₂ + KOH (alcoholic) →. (b) CH₃COONa + NaOH (CaO) →. [3]\n(c) Identify the compound from the list (ethene, ethanol, ethanoic acid, methanal): (a) which does not have a double bond; (b) which in its pure form turns into an ice-like solid on cooling; (c) which is used for artificial ripening of fruits. [3]",
+          "answer": "(a) (a) C₂H₄ + H₂ → C₂H₆ (Ni catalyst, 200°C): hydrogenation.\n(b) C₂H₂ + 2H₂ → C₂H₆ (Ni, 200°C): hydrogenation (an addition reaction).\n(c) C₂H₄ + Br₂ → C₂H₄Br₂ (bromine in CCl₄): addition. All are addition reactions of an unsaturated hydrocarbon.\n\n(b) (a) C₂H₄Br₂ + 2KOH (alc.) → C₂H₂ + 2KBr + 2H₂O.\n(b) CH₃COONa + NaOH → CH₄ + Na₂CO₃ (heated with soda lime).\n\n(c) (a) Ethanol (C₂H₅OH has only single bonds; ethanoic acid has a C=O group).\n(b) Ethanoic acid (glacial acetic acid, melting point 16.6°C).\n(c) Ethene.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

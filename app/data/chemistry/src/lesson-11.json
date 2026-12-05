@@ -1,0 +1,275 @@
+{
+  "lesson": 11,
+  "title": "Organic Chemistry",
+  "module": 8,
+  "summary": [
+    "## Introduction",
+    "Carbon forms millions of compounds because of catenation (the property of forming long chains, branched chains and rings) and tetravalency. A homologous series is a family of compounds with the same functional group and general formula, in which successive members differ by CH₂ (14 u). Alkanes CₙH₂ₙ₊₂ (saturated; methane, ethane, propane, butane), alkenes CₙH₂ₙ (one C=C), alkynes CₙH₂ₙ₋₂ (one C≡C), alcohols CₙH₂ₙ₊₁OH, aldehydes (–CHO), carboxylic acids (–COOH). Isomers have the same molecular formula but different structures: butane has two isomers (n-butane and 2-methylpropane). IUPAC naming: longest chain gives the root (meth, eth, prop, but, pent); suffix -ane, -ene, -yne, -ol, -al, -oic acid; number the carbons to give the lowest number to the functional group or branch; e.g. 2-methylpropane, but-2-yne, butan-2-ol, ethanal, ethanoic acid.",
+    "## Reactions",
+    "Alkanes: combustion (C₂H₆ burns completely: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O) and substitution with chlorine in sunlight: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. Alkenes and alkynes undergo addition: ethene + H₂ (Ni, 200°C) → ethane; ethene + Br₂ (in CCl₄) → 1,2-dibromoethane: the red-brown bromine colour disappears (test for unsaturation); ethyne + 2H₂ (Ni) → ethane. Preparation: ethene from ethanol by dehydration with conc. H₂SO₄ at 170°C: C₂H₅OH → C₂H₄ + H₂O; ethyne from calcium carbide: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂; methane from sodium ethanoate: CH₃COONa + NaOH (soda lime, CaO) → CH₄ + Na₂CO₃; ethane from sodium propanoate: C₂H₅COONa + NaOH → C₂H₆ + Na₂CO₃; dehydrohalogenation of C₂H₄Br₂ with alcoholic KOH: C₂H₄Br₂ + 2KOH → C₂H₂ + 2KBr + 2H₂O.",
+    "## Alcohols and acids",
+    "Ethanol C₂H₅OH: made by fermentation of sugars; a good solvent; with sodium gives H₂. Methanol is poisonous (denatured alcohol contains methanol). Ethanoic acid CH₃COOH: pure form freezes as ice-like crystals below 16.6°C (glacial acetic acid); weak acid; esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (conc. H₂SO₄ catalyst), the ester has a pleasant fruity smell. Ethene ripens fruits artificially."
+  ],
+  "mcq": [
+    [
+      "Identify the equation that shows the reaction of ethane with chlorine in the presence of ultraviolet light.",
+      [
+        "C₂H₆ + Cl₂ → C₂H₄Cl₂",
+        "C₂H₆ + Cl₂ → CH₄Cl₂ + H₂",
+        "C₂H₆ + Cl₂ → C₂H₅Cl + HCl",
+        "C₂H₆ + Cl₂ → 2CH₃Cl"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Ethane undergoes substitution: one H atom is replaced by Cl and HCl is also formed."
+      }
+    ],
+    [
+      "An unsaturated hydrocarbon with three atoms of carbon and six atoms of hydrogen is —",
+      [
+        "propyne",
+        "propane",
+        "propene",
+        "propanol"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "C₃H₆ has the formula CₙH₂ₙ of an alkene: propene (propyne is C₃H₄, propane C₃H₈)."
+      }
+    ],
+    [
+      "Which formula represents a saturated hydrocarbon?",
+      [
+        "C₄H₈",
+        "C₅H₁₂",
+        "C₄H₆",
+        "C₅H₁₀"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "A saturated hydrocarbon (alkane) has the formula CₙH₂ₙ₊₂: for n = 5, C₅H₁₂."
+      }
+    ],
+    [
+      "Which of the following options has all the compounds which are members of the same homologous series?",
+      [
+        "CH₄, C₂H₆, C₃H₈",
+        "CH₄, C₂H₆, C₃H₆",
+        "C₃H₄, C₃H₆, C₃H₈",
+        "C₂H₄, C₃H₆, C₄H₁₀"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "CH₄, C₂H₆ and C₃H₈ fit CₙH₂ₙ₊₂ (alkanes) and differ by CH₂."
+      }
+    ],
+    [
+      "Unsaturated hydrocarbons undergo —",
+      [
+        "addition reaction",
+        "substitution reaction",
+        "oxidation reaction only",
+        "redox reaction only"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The double or triple bond opens up and adds other atoms: addition reactions."
+      }
+    ],
+    [
+      "The reaction of an alcohol with a carboxylic acid in the presence of concentrated H₂SO₄ is termed —",
+      [
+        "halogenation",
+        "esterification",
+        "hydrogenation",
+        "dehydrohalogenation"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Alcohol + acid → ester + water is esterification."
+      }
+    ],
+    [
+      "The conversion of ethanol to ethene by the action of concentrated sulphuric acid involves —",
+      [
+        "dehydration",
+        "dehydrogenation",
+        "dehydrohalogenation",
+        "hydrolysis"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Conc. H₂SO₄ at 170°C removes a molecule of water from ethanol."
+      }
+    ],
+    [
+      "The general formula of hydrocarbons with single covalent bonds is —",
+      [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ₋₆"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Hydrocarbons with only single bonds are alkanes, CₙH₂ₙ₊₂."
+      }
+    ],
+    [
+      "The hydrocarbon formed when sodium propanoate and soda lime are heated together is —",
+      [
+        "methane",
+        "ethane",
+        "ethene",
+        "propane"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "C₂H₅COONa + NaOH → C₂H₆ + Na₂CO₃: the product has one carbon atom fewer."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Draw the structural diagram for each: (1) butanal, (2) pent-2-yne, (3) the isomer of n-butane.",
+      "(1) Butanal: CH₃–CH₂–CH₂–CHO (H–C(=O)– at one end of a four-carbon chain).\n(2) Pent-2-yne: CH₃–C≡C–CH₂–CH₃.\n(3) 2-methylpropane (isobutane): CH₃–CH(CH₃)–CH₃.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Draw the structural diagram for (a) 2-methylpropene, (b) butanal.",
+      "(a) 2-methylpropene: CH₂=C(CH₃)–CH₃.\n(b) Butanal: CH₃–CH₂–CH₂–CHO.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Draw the structural diagram for (a) 3-methylpentane, (b) propyne, (c) methanal.",
+      "(a) CH₃–CH₂–CH(CH₃)–CH₂–CH₃.\n(b) CH₃–C≡CH.\n(c) H–CHO (H₂C=O).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Give the structural formula of (1) 2-chlorobutane, (2) methanal, (3) but-2-yne.",
+      "(1) CH₃–CHCl–CH₂–CH₃.\n(2) H–CHO.\n(3) CH₃–C≡C–CH₃.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Give the structural formulae of (1) 2-methylpropane, (2) ethanoic acid, (3) butan-2-ol.",
+      "(1) CH₃–CH(CH₃)–CH₃.\n(2) CH₃–COOH.\n(3) CH₃–CH(OH)–CH₂–CH₃.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Complete and balance: (a) C₂H₄Br₂ + KOH (alcoholic) →. (b) CH₃COONa + NaOH (CaO) →.",
+      "(a) C₂H₄Br₂ + 2KOH (alc.) → C₂H₂ + 2KBr + 2H₂O.\n(b) CH₃COONa + NaOH → CH₄ + Na₂CO₃ (heated with soda lime).",
+      [
+        "ICSE 2026",
+        "ICSE 2024",
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Identify the compound from the list (ethene, ethanol, ethanoic acid, methanal): (a) which does not have a double bond; (b) which in its pure form turns into an ice-like solid on cooling; (c) which is used for artificial ripening of fruits.",
+      "(a) Ethanol (C₂H₅OH has only single bonds; ethanoic acid has a C=O group).\n(b) Ethanoic acid (glacial acetic acid, melting point 16.6°C).\n(c) Ethene.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Give a balanced chemical equation for the following conversions with conditions: (a) ethene from ethanol, (b) ethyne from calcium carbide, (c) monochloromethane from methane.",
+      "(a) C₂H₅OH → C₂H₄ + H₂O (conc. H₂SO₄, 170°C).\n(b) CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.\n(c) CH₄ + Cl₂ → CH₃Cl + HCl (UV light).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Write a balanced equation for (a) the burning of ethane in a plentiful supply of air, (b) the action of water on calcium carbide, (c) the heating of ethanol at 170°C with conc. sulphuric acid.",
+      "(a) 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.\n(b) CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.\n(c) C₂H₅OH → C₂H₄ + H₂O.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Write the two isomers of butane (structural formulae) and give their IUPAC names.",
+      "n-Butane (butane): CH₃–CH₂–CH₂–CH₃.\n2-Methylpropane: CH₃–CH(CH₃)–CH₃ (the branched isomer).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State the IUPAC rules for naming an organic compound and name: CH₃CH₂CH₂CH₃, CH₃CH=CH₂, CH₃CH₂OH, CH₃CHO, CH₃COOH.",
+      "The longest chain gives the root (meth, eth, prop, but, pent); the suffix shows the group: -ane, -ene, -yne, -ol, -al, -oic acid.\nButane; propene; ethanol; ethanal; ethanoic acid.",
+      null
+    ],
+    [
+      "Why is methanol dangerous? What is denatured alcohol?",
+      "Methanol is poisonous; it can cause blindness and death. Denatured alcohol is ethanol made unfit to drink by adding methanol.",
+      null
+    ],
+    [
+      "Why does carbon form millions of compounds? Define isomers and give the isomers of C₄H₁₀.",
+      "Because of catenation (forming long chains, branched chains and rings) and tetravalency.\nIsomers have the same molecular formula but different structures: n-butane CH₃CH₂CH₂CH₃ and 2-methylpropane (CH₃)₂CHCH₃.",
+      null
+    ],
+    [
+      "What type of reaction do alkenes undergo? How does bromine water distinguish ethene from ethane?",
+      "Addition reactions.\nEthene decolourises the red-brown bromine water (addition at the double bond; the test for unsaturation); ethane does not.",
+      null
+    ],
+    [
+      "What is a functional group? Name the functional groups of alcohols, aldehydes and carboxylic acids.",
+      "A functional group is an atom or group of atoms that determines the chemical properties of an organic compound. Alcohols: –OH (hydroxyl); aldehydes: –CHO; carboxylic acids: –COOH.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A compound X (having a vinegar-like smell) when treated with ethanol in the presence of the acid Z gives a compound Y which has a fruity smell: C₂H₅OH + X → Y + H₂O. (i) Identify Y and Z. (ii) Write the structural formula of X. (iii) Name the reaction.",
+      "(i) X is ethanoic acid. Y is ethyl ethanoate (an ester, CH₃COOC₂H₅). Z is concentrated sulphuric acid (the catalyst and dehydrating agent).\n(ii) X: CH₃–C(=O)–OH (CH₃COOH).\n(iii) Esterification.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Describe the preparation of ethene from ethanol in the laboratory with the equation and the conditions. Describe a test to distinguish ethene from ethane.",
+      "Ethanol is heated with excess concentrated sulphuric acid at 170°C: C₂H₅OH → C₂H₄ + H₂O (dehydration); the gas is collected over water. (Heating at 140°C gives diethyl ether instead.)\nTest: pass the gas through bromine in CCl₄ (or bromine water): ethene decolourises the reddish-brown solution (C₂H₄ + Br₂ → C₂H₄Br₂), ethane does not. Ethane is also unreactive with alkaline KMnO₄, which ethene decolourises."
+    ],
+    [
+      "Write the equations and conditions for the conversion of (a) ethene to ethane, (b) ethyne to ethane, (c) ethene to dibromoethane. State the type of reaction.",
+      "(a) C₂H₄ + H₂ → C₂H₆ (Ni catalyst, 200°C): hydrogenation.\n(b) C₂H₂ + 2H₂ → C₂H₆ (Ni, 200°C): hydrogenation (an addition reaction).\n(c) C₂H₄ + Br₂ → C₂H₄Br₂ (bromine in CCl₄): addition. All are addition reactions of an unsaturated hydrocarbon."
+    ]
+  ]
+}

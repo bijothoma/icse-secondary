@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 16,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 16: Circles — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Chord properties"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• A perpendicular from the centre to a chord bisects the chord; the line joining the centre to the mid-point of a chord is perpendicular to it.\n• Equal chords are equidistant from the centre, and chords equidistant from the centre are equal."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Angle properties"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "• The angle at the centre is twice the angle at the circumference on the same arc: ∠AOB = 2∠ACB.\n• Angles in the same segment are equal.\n• The angle in a semicircle is a right angle (AB a diameter ⇒ ∠ACB = 90°).\n• Equal arcs (or equal chords) subtend equal angles at the centre and at the circumference."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Cyclic quadrilateral"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A quadrilateral whose four vertices lie on a circle is cyclic.\n• Opposite angles are supplementary: ∠A + ∠C = 180° and ∠B + ∠D = 180°.\n• The exterior angle equals the interior opposite angle.\n• Converse: if a pair of opposite angles is supplementary, the quadrilateral is cyclic."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Give a reason beside every step ('angle in the same segment', 'opposite angles of a cyclic quadrilateral', 'angle in a semicircle', 'angle at the centre is twice…'). Mark the diagram as you go."
+        ]
+      ]
+    }
+  ]
+}

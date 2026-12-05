@@ -1,0 +1,223 @@
+{
+  "lesson": 7,
+  "title": "The Circulatory System",
+  "module": 4,
+  "summary": [
+    "## Blood",
+    "Blood is a fluid connective tissue: plasma (55%: water, proteins such as fibrinogen and prothrombin, salts) and cells. RBCs (erythrocytes: no nucleus, haemoglobin, carry O₂, life span about 120 days, made in red bone marrow). WBCs (leucocytes): neutrophils and monocytes show phagocytosis; lymphocytes produce antibodies; eosinophils and basophils (allergy). Platelets help clotting: injury → thromboplastin; prothrombin + Ca²⁺ → thrombin; fibrinogen → fibrin threads trap cells (clot). Functions of blood: transport of gases, food, hormones and wastes, defence, clotting, heat regulation. Diapedesis: the squeezing of WBCs through the capillary walls.",
+    "## Heart",
+    "A hollow muscular organ in the thoracic cavity between the lungs, enclosed in a double-layered pericardium. Four chambers: right and left atria (receive blood) and right and left ventricles (pump blood). Valves: tricuspid (right, between atrium and ventricle), bicuspid (mitral, left), semilunar valves at the origin of the aorta and pulmonary artery; the flaps are held by chordae tendinae and papillary muscles. Heart sounds: 'lub' when the AV valves close (start of ventricular systole), 'dup' when the semilunar valves close. Systole is contraction, diastole relaxation; heart rate about 72 per minute. Coronary arteries supply the heart muscle with oxygenated blood; the SA node is the natural pacemaker.",
+    "## Circulation",
+    "Double circulation: Pulmonary: right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium. Systemic: left ventricle → aorta → body → venae cavae → right atrium. Hepatic portal system: intestine → hepatic portal vein → liver → hepatic vein; the liver gets oxygenated blood from the hepatic artery. Arteries have thick elastic walls and carry blood away from the heart under pressure (the pulse is felt in the radial artery at the wrist); veins have thin walls, valves, and carry blood to the heart.",
+    "## Immunity and first aid",
+    "Active immunity: antibodies made after infection or vaccination; passive immunity: ready-made antibodies given (antisera, mother's milk). In a heart attack: loosen clothing, make the person lie down in an airy place and rush him or her to hospital; do not engage in conversation.",
+    "## Blood groups",
+    "The ABO system: groups A, B, AB and O depend on antigens on the red cells. Group O is the universal donor and AB the universal recipient. The Rh factor (Rh⁺ or Rh⁻) matters in transfusion and pregnancy. Matching of blood groups is necessary for transfusion."
+  ],
+  "mcq": [
+    [
+      "During ventricular systole the atrioventricular valves (P) and the semilunar valves (Q) —",
+      [
+        "P close and Q open",
+        "P close and Q close",
+        "P open and Q close",
+        "P open and Q open"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "When the ventricles contract the pressure closes the AV valves (preventing backflow into the atria) and opens the semilunar valves so blood enters the aorta and pulmonary artery."
+      }
+    ],
+    [
+      "Which is the correct sequence of blood flow in the pulmonary and systemic circulation?",
+      [
+        "right atrium → right ventricle → lungs → left atrium → left ventricle → body tissues",
+        "right ventricle → lungs → left atrium → body → right atrium",
+        "left ventricle → left atrium → lungs → right ventricle → right atrium → body",
+        "right atrium → right ventricle → body → left atrium → left ventricle → lungs"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Deoxygenated blood goes from the right side of the heart to the lungs; oxygenated blood returns to the left atrium and ventricle, which pump it to the body."
+      }
+    ],
+    [
+      "Assertion (A): Leukoderma is the biological term for blood cancer. Reason (R): An abnormal increase in the number of WBCs causes blood cancer.",
+      [
+        "A true, R false",
+        "A false, R true",
+        "both true and R explains A",
+        "both true but R does not explain A"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Blood cancer is leukaemia, not leukoderma (a skin condition), so (A) is false; (R) is correct."
+      }
+    ],
+    [
+      "If a person has a heart attack, what must be done immediately? P. loosen the clothing; Q. make him/her lie down in an airy room; R. rush him/her to the hospital; S. engage him/her in a conversation.",
+      [
+        "P and Q",
+        "P and S",
+        "R and S",
+        "P, Q and R"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Ease breathing, keep the patient at rest and get medical help at once; talking only tires the patient."
+      }
+    ],
+    [
+      "The heart sound 'dup' is produced when —",
+      [
+        "semilunar valves open",
+        "atrioventricular valves close",
+        "semilunar valves close",
+        "atrioventricular valves open"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "'Lub' is the closing of the AV valves; 'dup' is the closing of the semilunar valves at the start of diastole."
+      }
+    ],
+    [
+      "The life span of an RBC is —",
+      [
+        "120 days",
+        "220 days",
+        "20 days",
+        "2 weeks"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "RBCs last about 120 days and are destroyed in the spleen and liver."
+      }
+    ],
+    [
+      "Oxygenated blood is supplied to the liver by —",
+      [
+        "hepatic artery",
+        "hepatic vein",
+        "inferior vena cava",
+        "hepatic portal vein"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The hepatic artery brings oxygenated blood; the hepatic portal vein brings digested food from the intestine (deoxygenated)."
+      }
+    ],
+    [
+      "The mineral ion needed for the formation of a blood clot is —",
+      [
+        "potassium",
+        "sodium",
+        "calcium",
+        "iron"
+      ],
+      "C",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "Calcium ions are required to convert prothrombin to thrombin."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "The heart is enclosed by a membrane called (a) ___. The ventricles give rise to two large blood vessels called (b) ___ and ___. The flaps of the cuspid valves are kept in position by (c) ___. The (d) ___ arteries supply oxygenated blood to the walls of the heart.",
+      "(a) pericardium.\n(b) the aorta and the pulmonary artery.\n(c) chordae tendinae (tendinous cords) attached to papillary muscles.\n(d) coronary.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the white blood cells that (a) show phagocytosis, (b) produce antibodies.",
+      "(a) Neutrophils and monocytes.\n(b) Lymphocytes.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give the exact location of (a) the pericardium, (b) the bicuspid valve.",
+      "(a) It surrounds the heart (a double membrane around the heart).\n(b) Between the left atrium and the left ventricle.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Define the term diapedesis.",
+      "Diapedesis is the squeezing out of white blood cells (leucocytes) through the walls of the capillaries into the tissue spaces to attack microbes.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Mention two structural differences between an artery and a vein.",
+      "(1) An artery has a thick, elastic, muscular wall and a narrow lumen; a vein has a thin wall and a wide lumen.\n(2) Veins have valves to prevent backflow; arteries (except at the heart) have no valves.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Mention any two functions of blood. Distinguish between systole and diastole.",
+      "Functions: transport of oxygen, nutrients, hormones and wastes; defence against germs; clotting; regulation of body temperature.\nSystole is the contraction of the heart chambers (blood is pumped out); diastole is their relaxation (the chambers fill with blood).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "State the exact location of the chordae tendinae. Name the immunity acquired by providing ready-made antibodies from outside.",
+      "Chordae tendinae: they connect the flaps of the bicuspid and tricuspid valves to the papillary muscles in the ventricles.\nPassive immunity.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Why is blood called a fluid connective tissue? Name its parts and describe the red blood cells.",
+      "It is a fluid in which cells are suspended: plasma (water, proteins such as fibrinogen and prothrombin, salts) and cells (RBC, WBC, platelets).\nRBCs have no nucleus, contain haemoglobin, carry O₂, live about 120 days and are made in the red bone marrow.",
+      null
+    ],
+    [
+      "Where is the heart located? Describe the walls of an artery. Distinguish active and passive immunity.",
+      "A hollow muscular organ in the thoracic cavity between the lungs, enclosed in a double-layered pericardium.\nArteries have thick elastic walls and carry blood away from the heart under pressure (the pulse is felt in the radial artery).\nActive immunity: antibodies made after infection or vaccination. Passive immunity: ready-made antibodies given (antisera, mother's milk).",
+      null
+    ],
+    [
+      "Name the four ABO blood groups. Which is the universal donor and which the universal recipient?",
+      "A, B, AB and O. Group O is the universal donor and group AB the universal recipient.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe the mechanism of blood clotting. Name the vitamin and the mineral necessary for it. What is the importance of clotting?",
+      "When a blood vessel is injured, platelets release thromboplastin (thrombokinase). In the presence of calcium ions it converts the inactive prothrombin of the plasma into thrombin; thrombin changes the soluble fibrinogen into insoluble fibrin threads, which form a network that traps blood cells: the clot.\nVitamin K (needed for prothrombin) and calcium.\nClotting stops loss of blood and prevents entry of germs through wounds."
+    ],
+    [
+      "Draw a labelled diagram of a human heart in vertical section and name the four chambers, the valves and the blood vessels connected to each chamber.",
+      "Diagram labels: right atrium (receives deoxygenated blood from the superior and inferior venae cavae); right ventricle (sends blood to the lungs through the pulmonary artery); left atrium (receives oxygenated blood through four pulmonary veins); left ventricle (the thickest wall, pumps blood through the aorta); tricuspid valve (right), bicuspid valve (left), semilunar valves (at the pulmonary artery and the aorta); septum; chordae tendinae; papillary muscles."
+    ]
+  ]
+}

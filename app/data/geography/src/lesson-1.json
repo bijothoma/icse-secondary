@@ -1,0 +1,137 @@
+{
+  "lesson": 1,
+  "title": "Topographical Maps: Grid References, Scale, Direction and Symbols",
+  "module": 1,
+  "summary": [
+    "## Topographical maps",
+    "A topographical map (Survey of India sheet, e.g. 1:50,000) shows natural and man-made features of an area. The sheet number (for example G43S7) identifies the area. Conventional symbols and colours show features: blue for water, brown for contours, green for vegetation, black for man-made features, red for roads and settlements.",
+    "## Grid references",
+    "The map is divided into squares of 1 km by 1 km by eastings (vertical lines) and northings (horizontal lines). A four-figure grid reference gives the square (eastings first, then northings, for the lower left corner) and a six-figure reference divides the square into tenths to locate a point exactly: e.g. 362001 means easting 36 + 2 tenths and northing 00 + 1 tenth.",
+    "## Scale and distance",
+    "Representative Fraction (RF) = map distance / ground distance, e.g. 1:50,000 means 1 cm = 0.5 km. Statement scale: 2 cm to 1 km. Linear (graphical) scale: a line divided into km. Distance along a curved road is measured with a thread. Area = number of full squares + half the incomplete squares (each square 1 sq km at 1:50,000).",
+    "## Directions and heights",
+    "Eight cardinal points: N, NE, E, SE, S, SW, W, NW. North is at the top of the sheet. A spot height (marked with a dot and number), a bench mark (BM) with its height above mean sea level, a triangulated height (a triangle) and trigonometrical stations are other height indicators. Relative height is the difference in height between two places.",
+    "## The map index",
+    "The index (key) printed on a toposheet explains the conventional symbols and colour tints for roads, railways, settlements, water, vegetation and boundaries. It must be consulted to identify settlements, land use and communication routes."
+  ],
+  "mcq": [
+    [
+      "In a six-figure grid reference, the first two figures stand for —",
+      [
+        "northing",
+        "easting",
+        "latitude",
+        "contour"
+      ],
+      "B",
+      null,
+      {
+        "work": "Eastings are always written before northings."
+      }
+    ],
+    [
+      "The Representative Fraction 1:50,000 means 1 cm on the map represents —",
+      [
+        "50 m",
+        "500 m",
+        "5 km",
+        "50 km"
+      ],
+      "B",
+      null,
+      {
+        "work": "50,000 cm = 500 m."
+      }
+    ],
+    [
+      "A bench mark is marked by —",
+      [
+        "BM with a figure",
+        "a triangle",
+        "a cross",
+        "a circle"
+      ],
+      "A",
+      null,
+      {
+        "work": "BM shows a surveyed height above sea level."
+      }
+    ],
+    [
+      "Which colour is used for water bodies on a toposheet?",
+      [
+        "Red",
+        "Blue",
+        "Green",
+        "Black"
+      ],
+      "B",
+      null,
+      {
+        "work": "Rivers, tanks and streams are blue."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "What is a four-figure and a six-figure grid reference?",
+      "A four-figure reference locates a 1 km square (eastings then northings); a six-figure reference divides the square into tenths in each direction and locates a point to within 100 m.",
+      null
+    ],
+    [
+      "What does the Representative Fraction 1:50,000 mean? How many cm on the map represent 2.5 km?",
+      "1 cm on the map represents 50,000 cm = 0.5 km on the ground. 2.5 km is 5 cm on the map.",
+      null
+    ],
+    [
+      "Name the eight cardinal points.",
+      "North, north-east, east, south-east, south, south-west, west and north-west.",
+      null
+    ],
+    [
+      "What is a spot height? How is it different from a bench mark?",
+      "A spot height is a point on the map with its height marked by a dot and a figure. A bench mark is a point whose height has been surveyed accurately above mean sea level and is marked BM.",
+      null
+    ],
+    [
+      "How can the area of a part of a toposheet be calculated?",
+      "Count the full squares (each 1 sq km at 1:50,000), count the squares that are more than half as full squares and ignore the ones with less than half; or add up partly covered squares as halves.",
+      null
+    ],
+    [
+      "Which symbols or colours are used for the following on a Survey of India map: (a) cultivated land (b) a pucca road (c) a temple (d) a seasonal stream?",
+      "Cultivated land – a light yellow (or white) tint; a metalled road – a red double line (black for unmetalled); a temple – a conventional symbol such as a small flag on a building; a seasonal stream – a broken blue line.",
+      null
+    ],
+    [
+      "What does the black horizontal line between two northings at a causeway or a bridge show?",
+      "A causeway or bridge across a stream; a black line across the blue line shows where a road crosses a river or a dry stream.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "What is the use of the map index (key) on a toposheet?",
+      "It explains the conventional symbols and colours used for roads, settlements, water, vegetation and boundaries so the user can read the map.",
+      null
+    ],
+    [
+      "Define 'relative height' and give an example.",
+      "The difference in the height of two places. If one place is at 480 m and another at 360 m, the relative height is 120 m.",
+      null
+    ],
+    [
+      "What does the sheet number of a Survey of India map show? How is the length of a curved road measured on the map?",
+      "It identifies the area covered by the map sheet (e.g. G43S7). The length of a curved road is measured with a piece of thread laid along the road and then measured on the scale.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Explain how a place on a toposheet can be located using a six-figure grid reference, e.g. 362001.",
+      "The first three figures give the easting: 36 is the easting line and 2 means two-tenths of the way into the next square. The last three give the northing: 00 is the line and 1 is one-tenth along the square. So the point is 36.2 east, 00.1 north.",
+      null
+    ]
+  ],
+  "la": []
+}

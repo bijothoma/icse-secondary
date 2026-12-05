@@ -1,0 +1,105 @@
+{
+  "subject": "physics",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Radioactivity and Nuclear Energy — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The nucleus"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The nucleus contains protons and neutrons (nucleons). Atomic number Z = number of protons (= electrons in a neutral atom); mass number A = protons + neutrons. Isotopes: same Z, different A (C-12, C-14). Isobars: same A, different Z (Ar-40 and Ca-40). A nucleus with too many or too few neutrons (an unstable n/p ratio) tends to be radioactive."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Radioactive radiations"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Alpha (α): helium nucleus ₂He⁴, positively charged, highest ionising power, lowest penetration, deflected least in a magnetic or electric field (heavy). Beta (β): fast electron ₋₁e⁰, deflected more, moderate ionising and penetrating power. Gamma (γ): electromagnetic radiation, no charge, not deflected, lowest ionising power, highest penetration. Radioactivity is a nuclear phenomenon: it is not affected by temperature, pressure or chemical changes (oxidation, forming compounds), and the rate of decay is not changed by the surroundings."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Changes in the nucleus"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "α-emission: Z decreases by 2 and A by 4 (the daughter moves two groups to the left in the periodic table). β-emission: Z increases by 1, A unchanged (one group to the right). γ-emission: no change in Z or A. Example: ₉₂U²³⁸ → ₉₀Th²³⁴ + ₂He⁴. Uses: carbon dating (C-14), treating cancer (Co-60, γ), tracers, sterilisation."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Nuclear energy"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Fission: a heavy nucleus (U-235) splits after capturing a neutron into two lighter nuclei, 2–3 neutrons and energy: ₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ₃₆Kr⁹² + 3 ₀n¹ + energy. U-235 is more easily fissionable than U-238. A chain reaction in a reactor is controlled; in an atomic bomb it is uncontrolled. Fusion: light nuclei combine to form a heavier nucleus with release of energy (the source of the Sun's energy); it needs very high temperature (about 10⁷ K), so it is called a thermonuclear reaction. Fusion gives more energy per unit mass and produces no radioactive waste."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Half-life and safety"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The half-life of a radioactive element is the time in which half of the nuclei in a sample decay (it is constant for an isotope; e.g. radium-226 about 1,600 years). After n half-lives the fraction left is (1/2)ⁿ. Hazards of nuclear radiation: ionisation of body cells causes burns, cancer and genetic damage; safety needs lead and concrete shielding, protective suits, and safe storage and disposal of nuclear waste."
+        ]
+      ]
+    }
+  ]
+}

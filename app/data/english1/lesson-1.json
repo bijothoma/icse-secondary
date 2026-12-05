@@ -1,0 +1,265 @@
+{
+  "subject": "english1",
+  "lesson": 1,
+  "title": "Essay Writing",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "An argumentative essay should necessarily contain —",
+          "options": [
+            "only the writer's feelings",
+            "reasons for the writer's stand and an answer to the opposite view",
+            "a dialogue between two persons",
+            "a description of a place only"
+          ],
+          "answer": "B",
+          "work": "An argumentative essay states a stand, supports it with reasons and meets the counter-argument."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The ideal length of an ICSE composition is about —",
+          "options": [
+            "100 words",
+            "150 words",
+            "350 words",
+            "800 words"
+          ],
+          "answer": "C",
+          "work": "The paper asks for about 350 words."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A story based on a given outline should —",
+          "options": [
+            "ignore the outline",
+            "include every point of the outline in order",
+            "use only the first point",
+            "be written as a letter"
+          ],
+          "answer": "B",
+          "work": "All the points of the given outline must be covered in the story."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which linking word shows contrast?",
+          "options": [
+            "moreover",
+            "therefore",
+            "however",
+            "similarly"
+          ],
+          "answer": "C",
+          "work": "'However' introduces a contrasting idea."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "List the four parts of a good essay and say what each contains.",
+          "answer": "Introduction: opening and topic. Body: three or four paragraphs each with one idea and an example. Conclusion: closing thought. Title/planning: a clear plan on rough paper before writing."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Rewrite the opening to make it more effective: 'I am going to write about my school.'",
+          "answer": "The school bell rang across the empty playground and, for a moment, I felt as if the whole building had been waiting for me. (Any vivid opening that avoids announcing the topic.)"
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Write two sentences using a simile to describe a crowded railway station.",
+          "answer": "The station was like a beehive, humming with a thousand voices. Passengers pushed through the gates like water rushing through a broken dam."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State how marks are awarded for an essay and name two errors to avoid.",
+          "answer": "Marks are given for content (relevance and ideas) and for expression (grammar, vocabulary, spelling, punctuation). Avoid going off the topic and clichés such as 'since time immemorial'; also avoid mixing tenses."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "18 × 4 = 72",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Write an essay of about 350 words on: 'A day when everything went wrong.' (narrative)",
+          "answer": "Plan: (1) Waking late; (2) missing the bus, rain; (3) forgetting the project at home; (4) the test; (5) kindness of a friend turns the day; lesson learnt.\nModel outline answer: Begin with the alarm that did not ring. Narrate in the past tense, show feelings through action (running, panting, trembling hands), build to the climax at the test, and end with a reflective sentence such as 'I learnt that a bad day is only a day, not a life.'"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write an argumentative essay on: 'Homework should be abolished.'",
+          "answer": "Introduction: state your stand clearly. Body: for abolition - stress, no free time; against - practice and discipline; reply to the opposite view with an example. Conclusion: a balanced recommendation, e.g. less but more meaningful homework."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Write a composition (300-350 words): 'Write an original short story beginning with the words: It was midnight and the doorbell rang...'",
+          "answer": "Plan: set the scene (a quiet house, rain); who is at the door; the tension (fear, a mystery); the turning point; an ending that surprises. Begin with the given words exactly, use the past tense, show feelings through action and keep to about 330 words.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Write a composition: 'If you could change one period in your school timetable, which one would you choose and with which subject or activity would you replace it?'",
+          "answer": "Introduction naming the period; reasons it should be changed (boring, too long, a tired time of day); what you would replace it with (sports, art, a library hour) and the benefits; closing thought on learning with joy.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Write a composition: 'Homework is a necessary evil.' Express your views either for or against this statement.",
+          "answer": "State your stand. For: revises lessons, builds discipline. Against: stress, no free time. Answer the opposite view and conclude with a balanced recommendation.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Write a composition: 'Describe your favourite restaurant or food stall, the sights and smells that attract you.'",
+          "answer": "Describe the place with the five senses (aromas of spices, sizzling sounds, colours), the owner and customers, and explain why you love eating there.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Write an original short story in which a poor tailor wins an award that changes his/her life.",
+          "answer": "Plan: the tailor's poverty and skill; a competition or recognition; the award; how life changes; a closing thought on talent and hard work.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Write a composition: 'More collaboration, less competition is the need of the hour.' (for or against)",
+          "answer": "Point out that teamwork brings better results, reduces stress and builds trust; mention healthy competition's value to answer the other side.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.9",
+          "type": "open",
+          "q": "Describe what you see and hear in the corridors and compound during your school break. How does the scene change after the bell?",
+          "answer": "Descriptive: noise, running children, canteen queues, games; after the bell the rush to classes and sudden silence.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.10",
+          "type": "open",
+          "q": "Your friends once played a harmless prank on you. Give an account of what happened, your response and what you learnt.",
+          "answer": "Narrative: the prank, your reaction, how you reacted with humour, and a lesson on trust and good-natured fun.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.11",
+          "type": "open",
+          "q": "Write an original short story entitled 'A Strange Visitor'.",
+          "answer": "Introduce a quiet setting, the arrival of the visitor, what makes him/her strange, a twist and resolution.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.12",
+          "type": "open",
+          "q": "Express your views either for or against the statement 'Junk food should be banned.'",
+          "answer": "State your stand, give reasons (health, obesity, children), counter the opposite view, conclude.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.13",
+          "type": "open",
+          "q": "Narrate an incident in which your parents entrusted you with a difficult task: details, how you carried it out and your feelings at the end.",
+          "answer": "Narrative with a clear beginning (the task), middle (difficulties, how you solved them) and end (your feelings of pride and responsibility).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.14",
+          "type": "open",
+          "q": "Describe how you spend a holiday afternoon. Why are such times of quietness and solitude necessary?",
+          "answer": "Describe the calm setting and your activities (reading, listening to music); explain that solitude refreshes the mind.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.15",
+          "type": "open",
+          "q": "Write a story in which two children and their school teacher are the main characters.",
+          "answer": "A story with a clear plot: an incident at school, the teacher's wise handling, the children's change.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.16",
+          "type": "open",
+          "q": "'School examinations do not test intelligence.' Express your views for or against.",
+          "answer": "Discuss memory vs. understanding, stress, other talents; give a balanced conclusion.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.17",
+          "type": "open",
+          "q": "Describe your school library: familiar sights, the students who come in, and why it is important.",
+          "answer": "Describe shelves, silence, librarian, readers and the feelings it gives; show that it widens knowledge.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.18",
+          "type": "open",
+          "q": "Imagine you could change one thing in your school: what, why and how would you bring about the change?",
+          "answer": "Name the change, give reasons and explain the steps (request to the principal, student council, funds).",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

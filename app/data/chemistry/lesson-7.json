@@ -1,0 +1,209 @@
+{
+  "subject": "chemistry",
+  "lesson": 7,
+  "title": "Metallurgy",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The metal whose oxide can be reduced by common reducing agents is —",
+          "options": [
+            "copper",
+            "sodium",
+            "aluminium",
+            "potassium"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Sodium, potassium and aluminium form very stable oxides, so they are obtained by electrolysis. Copper lies low in the reactivity series, so CuO is reduced by carbon, CO or hydrogen."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The ore that can be concentrated by magnetic separation is —",
+          "options": [
+            "corundum",
+            "haematite",
+            "calamine",
+            "bauxite"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Haematite (Fe₂O₃) is magnetic; bauxite and corundum are aluminium ores and calamine is zinc carbonate."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A mineral from which the metal can be extracted economically and conveniently is known as —",
+          "options": [
+            "matrix",
+            "ore",
+            "flux",
+            "alloy"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "That is the definition of an ore."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The compound that is not an ore of aluminium is —",
+          "options": [
+            "cryolite",
+            "corundum",
+            "fluorspar",
+            "bauxite"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Fluorspar is CaF₂, a calcium compound. Bauxite, corundum and cryolite are aluminium ores."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The two main metals in bronze are —",
+          "options": [
+            "copper and zinc",
+            "copper and lead",
+            "copper and nickel",
+            "copper and tin"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "Bronze is an alloy of copper and tin (brass is copper and zinc)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "10 × 2 = 20",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the main metal used in making the alloys (a) duralumin, (b) stainless steel.",
+          "answer": "(a) Aluminium.\n(b) Iron.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name the main component of the following alloys: (i) brass, (ii) duralumin.",
+          "answer": "(i) Copper (with zinc).\n(ii) Aluminium (with magnesium, manganese and copper).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Identify the alloy in each case from the given composition: (a) aluminium, magnesium, manganese, copper; (b) iron, nickel, chromium, carbon.",
+          "answer": "(a) Duralumin.\n(b) Stainless steel.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Write one use of the following alloys: (a) bronze, (b) fuse metal.",
+          "answer": "(a) Bronze: making statues, coins, medals and ship propellers.\n(b) Fuse metal: used as fuse wire in electrical circuits (it melts when the current is too high).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Complete: (a) Zinc blende is converted to zinc oxide by [calcination / roasting]. (b) The salt formed when ZnO reacts with hot concentrated NaOH is [sodium zincate / zinc hydroxide].",
+          "answer": "(a) Roasting: a sulphide ore is heated in excess air: 2ZnS + 3O₂ → 2ZnO + 2SO₂.\n(b) Sodium zincate: ZnO + 2NaOH → Na₂ZnO₂ + H₂O (zinc oxide is amphoteric).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Identify the method used to separate the ore from the gangue by preferential wetting.",
+          "answer": "Froth flotation: the sulphide ore particles are wetted by oil and rise in the froth, while the gangue is wetted by water and sinks.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Complete: (a) The metallic oxide which can be reduced by common reducing agents is [Fe₂O₃ / Al₂O₃]. (b) The metal nitrate which on thermal decomposition forms a black residue is [zinc nitrate / copper nitrate].",
+          "answer": "(a) Fe₂O₃: iron is below aluminium in the reactivity series.\n(b) Copper nitrate: 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂ (CuO is black).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Distinguish between a mineral and an ore. Describe how pure alumina is obtained from bauxite.",
+          "answer": "A mineral is a natural substance containing a metal; an ore is a mineral from which the metal can be extracted profitably.\nBauxite is dissolved in hot concentrated NaOH (Baeyer's process) to form sodium aluminate; the solution is diluted and seeded to precipitate Al(OH)₃, which is heated to give pure alumina Al₂O₃."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Name the process for extracting aluminium from alumina. Define an alloy and give its advantages.",
+          "answer": "The Hall–Héroult process: electrolysis of alumina dissolved in molten cryolite.\nAn alloy is a homogeneous mixture of a metal with another metal or non-metal; alloys are harder, more resistant to corrosion and have different melting points."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Distinguish between calcination and roasting and between smelting and reduction. Give an example of each.",
+          "answer": "Calcination: heating the ore strongly in the absence (or limited supply) of air, e.g. ZnCO₃ → ZnO + CO₂. Roasting: heating a sulphide ore in excess air, e.g. 2ZnS + 3O₂ → 2ZnO + 2SO₂. Reduction: removal of oxygen from the metal oxide by carbon or CO, e.g. ZnO + C → Zn + CO; smelting is the reduction done at a high temperature in a furnace with a flux to remove the impurities as slag (e.g. iron oxide with coke and limestone)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(i) Name the most common ore of aluminium and write its formula. (ii) Name the process by which the impure ore is purified using a concentrated solution of an alkali. (iii) Write the equation for the formation of aluminium at the cathode during the electrolysis of alumina.",
+          "answer": "(i) Bauxite, Al₂O₃·2H₂O.\n(ii) Baeyer's process: the ore is heated with concentrated NaOH, the aluminate formed dissolves leaving the iron oxide impurities behind; Al(OH)₃ is then precipitated and heated to give pure alumina.\n(iii) Al³⁺ + 3e⁻ → Al.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe briefly how aluminium is extracted from pure alumina, naming the electrolyte, the electrodes, the role of cryolite and the reactions at both electrodes.",
+          "answer": "Electrolyte: alumina dissolved in molten cryolite with a little fluorspar. Cryolite lowers the fusion temperature (to about 950°C) and makes the mixture a better conductor.\nElectrodes: graphite anodes; the steel tank lined with graphite is the cathode.\nCathode: Al³⁺ + 3e⁻ → Al (molten aluminium collects at the bottom).\nAnode: 2O²⁻ → O₂ + 4e⁻; the oxygen burns the carbon anode: C + O₂ → CO₂, so the anodes must be replaced from time to time."
+        }
+      ]
+    }
+  ]
+}

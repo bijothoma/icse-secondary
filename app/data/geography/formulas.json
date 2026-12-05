@@ -1,0 +1,35 @@
+{
+ "items": [
+  {
+   "lesson": 1,
+   "q": "Representative fraction (R.F.)",
+   "a": "R.F. = Map distance ÷ Ground distance",
+   "n": "1 : 50,000 means 1 cm on the map = 500 m on the ground"
+  },
+  {
+   "lesson": 1,
+   "q": "Real distance from a map",
+   "a": "Ground distance = Map distance × scale denominator"
+  },
+  {
+   "lesson": 2,
+   "q": "Relative height between two points",
+   "a": "Relative height = Height of the higher point − Height of the lower point"
+  },
+  {
+   "lesson": 2,
+   "q": "Area on a 1 : 50,000 toposheet",
+   "a": "Each grid square = 1 km × 1 km = 1 sq km"
+  },
+  {
+   "lesson": 4,
+   "q": "Annual range of temperature",
+   "a": "Annual range = Highest monthly mean − Lowest monthly mean temperature"
+  },
+  {
+   "lesson": 4,
+   "q": "Total rainfall of the rainy season",
+   "a": "Add the monthly rainfall from June to September"
+  }
+ ]
+}

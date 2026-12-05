@@ -1,0 +1,105 @@
+{
+  "subject": "chemistry",
+  "lesson": 9,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 9: Ammonia and Nitric Acid — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Ammonia"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Laboratory preparation: heat ammonium chloride with calcium hydroxide (slaked lime): 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. The gas is dried by passing it over quicklime (CaO); conc. H₂SO₄, P₂O₅ and CaCl₂ cannot be used because they react with ammonia (2NH₃ + H₂SO₄ → (NH₄)₂SO₄). It is collected by downward displacement of air (it is lighter than air), not over water because it is extremely soluble. Other preparations: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃ (seldom used: the nitride is not readily available); AlN + 3H₂O → Al(OH)₃ + NH₃ (warm water)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Properties and tests"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Colourless, pungent gas, alkaline (turns moist red litmus blue; phenolphthalein pink), very soluble (the fountain experiment shows solubility and alkaline nature). Test: dense white fumes with HCl. It burns in oxygen with a yellowish-green flame: 4NH₃ + 3O₂ → 2N₂ + 6H₂O. Catalytic oxidation (Ostwald): 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, 800°C). Reducing agent: 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O (black copper oxide changes to reddish-brown copper); with excess chlorine 8NH₃ + 3Cl₂ → N₂ + 6NH₄Cl. With acids it forms ammonium salts: NH₃ + HNO₃ → NH₄NO₃."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Industrial manufacture (Haber's process)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "N₂ + 3H₂ ⇌ 2NH₃ (exothermic), catalyst finely divided iron with molybdenum as promoter, about 450–500°C and 200 atm. The ammonia is liquefied by cooling and removed; the unreacted gases are recycled by a compressor."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Nitric acid"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Laboratory preparation: NaNO₃ (or KNO₃) + conc. H₂SO₄ → NaHSO₄ + HNO₃ below 200°C (above 200°C Na₂SO₄ forms and HNO₃ decomposes). Concentrated H₂SO₄ is used as a non-volatile acid; the apparatus is all glass because the vapour attacks rubber and cork. Properties: dilute HNO₃ + Cu → 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O; conc. HNO₃ + Cu → Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O; oxidises non-metals: S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O. Thermal decomposition of nitrates: Zn(NO₃)₂ → ZnO (yellow when hot, white when cold) + NO₂ + O₂; Pb(NO₃)₂ → PbO (yellow) + NO₂ + O₂; Cu(NO₃)₂ → CuO (black); KNO₃ → KNO₂ + O₂. Brown ring test for nitrates."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Nitric acid as an oxidising agent; fertilisers"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Concentrated nitric acid is a strong oxidising agent: C + 4HNO₃ → CO₂ + 4NO₂ + 2H₂O; S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O. Copper reacts with dilute HNO₃ to give NO and with concentrated HNO₃ to give NO₂. Ammonia is used to make fertilisers such as urea, ammonium sulphate and ammonium nitrate, which supply nitrogen to the soil."
+        ]
+      ]
+    }
+  ]
+}

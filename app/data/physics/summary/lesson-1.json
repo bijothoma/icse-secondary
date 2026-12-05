@@ -1,0 +1,105 @@
+{
+  "subject": "physics",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Force: Moments, Couples and Centre of Gravity — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Moment of a force"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The turning effect of a force about a point (fulcrum) is its moment: moment = force × perpendicular distance from the fulcrum. SI unit: newton-metre (N m). By convention an anticlockwise moment is positive and a clockwise moment is negative. Principle of moments: for a body in equilibrium, the sum of clockwise moments = the sum of anticlockwise moments about any point (and the resultant force is zero)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Couple"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Two equal, opposite, parallel forces that do not act along the same line form a couple. A couple produces only rotation (no translation). Moment of a couple = one force × perpendicular distance between the forces. It is a vector; SI unit N m. Examples: turning a steering wheel, a tap, a key in a lock."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Equilibrium"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A body is in equilibrium when the resultant force and the resultant moment on it are zero. In static equilibrium it is at rest; in dynamic equilibrium it moves with constant velocity (acceleration is zero). Stable, unstable and neutral equilibrium depend on how the centre of gravity moves when the body is disturbed."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Centre of gravity (C.G.)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The C.G. is the point through which the whole weight of the body acts. It depends on the shape and the distribution of mass, not on where the body is placed. C.G. of a uniform rod: its middle point; circular lamina: centre; triangular lamina: centroid (where the medians meet); hollow cone (shell): h/3 from the base; solid cone: h/4 from the base. If a body is suspended from any point, the C.G. lies vertically below that point, so the moment of the weight about the point of suspension is zero."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Uniform circular motion"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A body moving in a circle at constant speed has a changing velocity (its direction changes), so it is accelerated. The acceleration and the force that causes it (centripetal force) act towards the centre; the force provided is tension, friction or gravity. The centripetal force does no work because it is perpendicular to the displacement. The reaction (centrifugal force) acts away from the centre, on the agent supplying the force."
+        ]
+      ]
+    }
+  ]
+}

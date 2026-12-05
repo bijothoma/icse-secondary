@@ -1,0 +1,105 @@
+{
+  "lesson": 20,
+  "title": "Agencies of the United Nations: UNICEF, WHO and UNESCO",
+  "module": 3,
+  "summary": [
+    "## UNICEF",
+    "The United Nations Children's Fund (originally the International Children's Emergency Fund). Functions: provides food, medicines and vaccines to children; helps children in emergencies and war; promotes child health, nutrition, education and protection of children from abuse and exploitation; supports mothers' welfare.",
+    "## WHO",
+    "The World Health Organisation, headquarters at Geneva. Functions: coordinates international health work; fights epidemics and diseases (smallpox eradicated, polio, malaria, AIDS, tuberculosis); sets standards for medicines; promotes research, immunisation and clean water; provides help in health emergencies.",
+    "## UNESCO",
+    "The United Nations Educational, Scientific and Cultural Organisation (headquarters at Paris). Functions: promotes literacy and education; promotes scientific cooperation; protects the world's cultural and natural heritage (World Heritage Sites) and great cultural institutions, monuments and traditions; promotes freedom of the press and international understanding."
+  ],
+  "mcq": [
+    [
+      "Which agency of the UN is associated with a picture of a child being vaccinated?",
+      [
+        "UNESCO",
+        "UNICEF",
+        "WHO",
+        "ILO"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "UNICEF cares for the welfare of children."
+      }
+    ],
+    [
+      "UNESCO's headquarters is at —",
+      [
+        "Geneva",
+        "Paris",
+        "New York",
+        "Rome"
+      ],
+      "B",
+      null,
+      {
+        "work": "UNESCO is at Paris; WHO is at Geneva."
+      }
+    ],
+    [
+      "The agency which works to eradicate diseases like polio is —",
+      [
+        "WHO",
+        "UNESCO",
+        "FAO",
+        "UNICEF"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "WHO coordinates the global health campaigns."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "UNESCO provides protection for great cultural institutions. Mention any two ways in which it works for preserving cultural heritage.",
+      "It declares and protects World Heritage Sites (monuments and natural sites), and helps countries conserve and restore cultural institutions and traditions; it promotes awareness of cultural heritage.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "State two functions of UNESCO relating to the press and international understanding.",
+      "It promotes the freedom of the press and the free flow of ideas; it promotes understanding among nations through education, science and culture.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Give the full form of UNICEF. Mention any three of its functions.",
+      "United Nations Children's Fund (International Children's Emergency Fund). Functions: (1) provides food, medicine and vaccines to children; (2) works for child health, nutrition, education and protection against abuse; (3) helps children in disasters and wars.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mention any three functions of the World Health Organisation.",
+      "(1) It coordinates health work worldwide and sets standards for medicines. (2) It fights diseases like malaria, polio, TB and AIDS and leads immunisation programmes. (3) It gives help in epidemics and emergencies; supports research and clean drinking water.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Give the full form of UNESCO. Mention any three of its functions.",
+      "United Nations Educational, Scientific and Cultural Organisation. Functions: (1) promotes literacy and education; (2) encourages scientific research and cooperation; (3) protects the cultural and natural heritage of the world.",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ],
+  "la": [
+    [
+      "Write a note on the work of the specialised agencies of the UN for the development of the world.",
+      "UNICEF cares for children; the WHO improves world health; the UNESCO promotes education, science and culture; other agencies such as FAO (food and agriculture), ILO (labour) and the World Bank (development finance) help nations. Together, they improve health, literacy, food supply and living conditions.",
+      null
+    ]
+  ]
+}

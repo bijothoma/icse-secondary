@@ -1,0 +1,69 @@
+{
+  "subject": "history",
+  "lesson": 20,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 20: Agencies of the United Nations: UNICEF, WHO and UNESCO — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "UNICEF"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The United Nations Children's Fund (originally the International Children's Emergency Fund). Functions: provides food, medicines and vaccines to children; helps children in emergencies and war; promotes child health, nutrition, education and protection of children from abuse and exploitation; supports mothers' welfare."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "WHO"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The World Health Organisation, headquarters at Geneva. Functions: coordinates international health work; fights epidemics and diseases (smallpox eradicated, polio, malaria, AIDS, tuberculosis); sets standards for medicines; promotes research, immunisation and clean water; provides help in health emergencies."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "UNESCO"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The United Nations Educational, Scientific and Cultural Organisation (headquarters at Paris). Functions: promotes literacy and education; promotes scientific cooperation; protects the world's cultural and natural heritage (World Heritage Sites) and great cultural institutions, monuments and traditions; promotes freedom of the press and international understanding."
+        ]
+      ]
+    }
+  ]
+}

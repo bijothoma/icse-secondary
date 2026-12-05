@@ -1,0 +1,178 @@
+{
+  "subject": "history",
+  "lesson": 10,
+  "title": "The Second Phase of the National Movement (1905–1916)",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Establishment of the Muslim League : ____ :: Formation of Congress : 1885",
+          "options": [
+            "1905",
+            "1906",
+            "1916",
+            "1919"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The Muslim League was founded in 1906."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The plan of partition of Bengal was proposed by —",
+          "options": [
+            "Lord Curzon",
+            "Lord Lytton",
+            "Lord Ripon",
+            "Lord Minto"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Lord Curzon partitioned Bengal in 1905."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Correct chronology: 1. Lucknow Pact 2. Surat Split 3. Muslim League",
+          "options": [
+            "1-2-3",
+            "1-3-2",
+            "3-2-1",
+            "2-1-3"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Muslim League 1906, Surat Split 1907, Lucknow Pact 1916."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The main objective of the Assertive Nationalists was —",
+          "options": [
+            "administrative reform",
+            "Swaraj",
+            "dominion status",
+            "separate electorates"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "They demanded Swaraj (self-rule)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "In which year did the Surat Split happen? What was its result?",
+          "answer": "In 1907. The Congress broke into two groups, the Moderates and the Extremists, which weakened it and gave the British a chance to repress the Extremists.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention any two factors that led to the formation of the Muslim League.",
+          "answer": "The British policy of divide and rule, and the Partition of Bengal; the fear that Muslim interests would not be safe in a Congress dominated by Hindus.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Mention any two objectives of the Muslim League.",
+          "answer": "To promote the loyalty of Muslims to the British government; to protect the political rights and interests of the Muslims; to prevent the growth of hostility towards the Congress.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Name the three Assertive Nationalists known as Lal-Bal-Pal. Where and under whose leadership was the Muslim League formed?",
+          "answer": "Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal. The Muslim League was formed in 1906 at Dhaka under the leadership of the Aga Khan and Nawab Salimullah."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Who partitioned Bengal? Mention any two points to explain the perspective of the Nationalists regarding the actual motive.",
+          "answer": "Lord Curzon. The Nationalists felt that (1) the real motive was to divide the Hindus and Muslims and thus weaken the growing nationalism, (2) it was to break up the Bengali-speaking people and the centre of the nationalist movement.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What was the objective of the Assertive Nationalists? Mention any two contributions of Bal Gangadhar Tilak.",
+          "answer": "Their aim was Swaraj. Tilak gave the slogan 'Swaraj is my birthright', started the Kesari and Mahratta, organised the Ganapati and Shivaji festivals and formed the Home Rule League (1916).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "In which year was the Muslim League formed? Mention any three of its objectives.",
+          "answer": "In 1906. Objectives: (1) to promote loyalty of Muslims to the British; (2) to protect the political and other rights of Muslims; (3) to put their needs and aspirations before the government and to prevent hostility towards other communities.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "What was the Lucknow Pact? Mention its main terms.",
+          "answer": "A pact (1916) between the Congress and the Muslim League. The Congress accepted separate electorates for Muslims; both demanded self-government and joint action against the British."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Mention any four objectives and methods of the Assertive Nationalists.",
+          "answer": "Objective: Swaraj, or full self-government. Methods: (1) boycott of foreign goods and institutions, (2) Swadeshi, use of Indian goods, (3) national education through national colleges, (4) passive resistance and non-payment of taxes."
+        }
+      ]
+    }
+  ]
+}

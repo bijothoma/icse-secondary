@@ -1,0 +1,168 @@
+{
+  "lesson": 12,
+  "title": "Vocabulary, Idioms and Punctuation",
+  "module": 2,
+  "summary": [
+    "## Idioms",
+    "Common idioms: a blessing in disguise (a good thing that seemed bad), once in a blue moon (rarely), break the ice (start a conversation), beat about the bush (avoid the point), let the cat out of the bag (reveal a secret), piece of cake (very easy), spill the beans, under the weather (unwell), the last straw, a red-letter day, cry over spilt milk, hit the nail on the head.",
+    "## Word formation",
+    "Prefixes: un-, dis-, im-, in-, mis-, re-. Suffixes: -ness, -ment, -ion, -ity, -ful, -less, -able. Noun/adjective/verb forms: beauty - beautiful - beautify; success - successful - succeed.",
+    "## Punctuation and sentence correction",
+    "Capital letters for the start of sentences and proper nouns; full stop, question mark, exclamation mark; comma to separate items and clauses; apostrophe for possession (the boy's book) and contractions; inverted commas for direct speech. In error-spotting look for agreement, tense, preposition, article and word-order mistakes.",
+    "## Synonyms and antonyms",
+    "Learn pairs such as brave/courageous, ancient/modern, generous/stingy, vacant/occupied, scarce/abundant."
+  ],
+  "mcq": [
+    [
+      "'A blessing in disguise' means —",
+      [
+        "a hidden advantage",
+        "a hidden danger",
+        "a public gift",
+        "a priest's prayer"
+      ],
+      "A",
+      null,
+      {
+        "work": "It looks bad but turns out good."
+      }
+    ],
+    [
+      "'Once in a blue moon' means —",
+      [
+        "very often",
+        "never",
+        "very rarely",
+        "every month"
+      ],
+      "C",
+      null,
+      {
+        "work": "Rare."
+      }
+    ],
+    [
+      "The noun form of 'succeed' is —",
+      [
+        "successful",
+        "success",
+        "succeeding",
+        "successively"
+      ],
+      "B",
+      null,
+      {
+        "work": "succeed - success"
+      }
+    ],
+    [
+      "The opposite of 'generous' is —",
+      [
+        "kind",
+        "stingy",
+        "brave",
+        "rich"
+      ],
+      "B",
+      null,
+      {
+        "work": "Stingy = unwilling to give."
+      }
+    ],
+    [
+      "Which is correctly punctuated?",
+      [
+        "Its a nice day.",
+        "It's a nice day.",
+        "Its' a nice day.",
+        "It's a nice, day"
+      ],
+      "B",
+      null,
+      {
+        "work": "Apostrophe in 'It's' (it is)."
+      }
+    ],
+    [
+      "The noun with the suffix -ness from 'kind' is —",
+      [
+        "kindly",
+        "kindness",
+        "kinder",
+        "unkind"
+      ],
+      "B",
+      null,
+      {
+        "work": "kind + ness"
+      }
+    ],
+    [
+      "Choose the word opposite in meaning to 'scarce':",
+      [
+        "rare",
+        "abundant",
+        "few",
+        "vacant"
+      ],
+      "B",
+      null,
+      {
+        "work": "abundant"
+      }
+    ],
+    [
+      "Which sentence is correctly punctuated?",
+      [
+        "Where are you going, he asked.",
+        "'Where are you going?' he asked.",
+        "Where are you going he asked",
+        "where are you going? He asked."
+      ],
+      "B",
+      null,
+      {
+        "work": "inverted commas and a question mark"
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Explain the idiom 'to let the cat out of the bag' and use it in a sentence.",
+      "To reveal a secret by mistake. Rita let the cat out of the bag about the surprise party.",
+      null
+    ],
+    [
+      "Form adjectives from: (a) beauty (b) child (c) danger.",
+      "(a) beautiful (b) childish/childlike (c) dangerous",
+      null
+    ],
+    [
+      "Punctuate: where are you going asked rina",
+      "\"Where are you going?\" asked Rina.",
+      null
+    ],
+    [
+      "Form nouns/adjectives with suffixes: (a) govern (b) grace (c) hope (d) comfort (e) able — and give synonyms for brave and vacant, antonyms for ancient and generous.",
+      "(a) government (b) graceful (c) hopeless/hopeful (d) comfortable (e) ability. Synonyms: courageous; empty. Antonyms: modern; stingy.",
+      null
+    ],
+    [
+      "Give one word for: (a) a person who loves books (b) fear of heights (c) a place where birds are kept (d) a person who walks in sleep.",
+      "(a) bibliophile (b) acrophobia (c) aviary (d) somnambulist",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Spot and correct the errors: (a) He is more taller than his brother. (b) She gave me an advice. (c) I look forward to meet you.",
+      "(a) He is taller than his brother. (b) She gave me advice. (c) I look forward to meeting you.",
+      null
+    ],
+    [
+      "Use each in a sentence to bring out the meaning: (a) a piece of cake (b) under the weather (c) break the ice.",
+      "(a) The test was a piece of cake. (b) I am under the weather today. (c) The host told a joke to break the ice.",
+      null
+    ]
+  ]
+}

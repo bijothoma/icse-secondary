@@ -1,0 +1,384 @@
+{
+  "subject": "maths",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2½ hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of seven (40) · Mathematics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the seven questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Every paper covers all 22 chapters; Section B takes one chapter from each unit (Commercial Mathematics, Algebra, Coordinate Geometry, Geometry, Mensuration, Trigonometry, Statistics and Probability).",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The marked price of a refrigerator is ₹12,000 and the GST paid by the customer is ₹2,160. The rate of GST is —",
+          "options": [
+            "5%",
+            "12%",
+            "18%",
+            "28%"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Rate = GST ÷ marked price × 100 = 2,160 ÷ 12,000 × 100 = 18%.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Mr. Anuj deposits ₹500 per month for 18 months in a recurring deposit account at a certain rate. If he earns ₹570 as interest at the time of maturity, his matured amount is —",
+          "options": [
+            "₹(500 × 18 + 570)",
+            "₹(500 × 19 + 570)",
+            "₹(500 × 18 × 19 + 570)",
+            "₹(500 × 9 × 19 + 570)"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Maturity value = total deposits + interest.\nTotal deposits = 500 × 18, so maturity value = 500 × 18 + 570.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A man invests in a company paying 12% dividend on its share. If the percentage return on his investment is 10%, then the shares are —",
+          "options": [
+            "at par",
+            "below par",
+            "above par",
+            "cannot be determined"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Return % = (dividend % × FV) ÷ MV.\n10 = (12 × FV) ÷ MV, so MV = 1.2 × FV.\nMV is greater than FV, so the shares are bought above par (at a premium of 20%).",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The solution set of the inequation 2x + 4 ≤ 14, x ∈ W is —",
+          "options": [
+            "{1, 2, 3, 4, 5}",
+            "{0, 1, 2, 3, 4, 5}",
+            "{1, 2, 3, 4}",
+            "{0, 1, 2, 3, 4}"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "2x ≤ 14 − 4 = 10, so x ≤ 5.\nFor x ∈ W (0, 1, 2, …): {0, 1, 2, 3, 4, 5}.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The nature of the roots of the quadratic equation 3x² − 6x − 3 = 0 is —",
+          "options": [
+            "real and equal",
+            "real, distinct and rational",
+            "real, distinct and irrational",
+            "no real roots"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "D = b² − 4ac = (−6)² − 4(3)(−3) = 36 + 36 = 72.\n72 > 0 and is not a perfect square, so the roots are real, distinct and irrational.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The circumcentre of a triangle is the point which is —",
+          "options": [
+            "at equal distance from the three sides of the triangle",
+            "at equal distance from the three vertices of the triangle",
+            "the point of intersection of the three medians",
+            "the point of intersection of the three altitudes"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The circumcentre lies on the perpendicular bisectors of the sides, so it is equidistant from the three vertices (it is the centre of the circle through them).",
+          "note": "Chapter 15."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "In a cyclic quadrilateral ABCD, if ∠A = 80°, then ∠C is —",
+          "options": [
+            "100°",
+            "80°",
+            "10°",
+            "280°"
+          ],
+          "answer": "A",
+          "work": "Opposite angles of a cyclic quadrilateral add up to 180°: ∠C = 180° − 80° = 100°.",
+          "note": "Chapter 16."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "In the diagram PS and PT are tangents to the circle and SQ ∥ PT. If ∠SPT = 80°, the value of ∠QST is —",
+          "options": [
+            "140°",
+            "90°",
+            "80°",
+            "50°"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "PS = PT (tangents from P), so ∠PST = ∠PTS = (180° − 80°)/2 = 50°.\nSQ ∥ PT, so ∠QST = ∠STP = 50° (alternate angles).",
+          "note": "Chapter 17."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The angle of elevation of the top of a tower from a point 20 m from its base is 45°. The height of the tower is —",
+          "options": [
+            "20 m",
+            "10 m",
+            "20√3 m",
+            "40 m"
+          ],
+          "answer": "A",
+          "work": "tan 45° = h/20 = 1, so h = 20 m.",
+          "note": "Chapter 20."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "A letter is chosen at random from all the letters of the English alphabet. The probability that the letter chosen is a vowel is —",
+          "options": [
+            "5/26",
+            "21/26",
+            "1/26",
+            "4/26"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "There are 5 vowels out of 26 letters, so P = 5/26.",
+          "note": "Chapter 22."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mrs. Rao deposited ₹250 per month in a recurring deposit account for 3 years and received ₹10,110 at the time of maturity. Find the rate of interest.",
+          "answer": "n = 36 months; deposits = 250 × 36 = ₹9,000.\nInterest = 10,110 − 9,000 = ₹1,110.\nI = 250 × (36 × 37)/24 × r/100 = 250 × 55.5 × r/100 = 138.75 r.\n138.75 r = 1,110, so r = 8% per annum.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Ashok invested ₹26,400 in 12%, ₹25 shares of a company. If he receives a dividend of ₹2,475, find the (i) number of shares he bought, (ii) market value of each share.",
+          "answer": "Dividend on one share = 12% of ₹25 = ₹3.\n(i) Number of shares = total dividend ÷ dividend on one share = 2,475 ÷ 3 = 825.\n(ii) MV of each share = total investment ÷ number of shares = 26,400 ÷ 825 = ₹32.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Solve the quadratic equation (x − 2)² − 5x − 3 = 0 and give your answer correct to 3 significant figures.",
+          "answer": "(x − 2)² − 5x − 3 = 0 gives x² − 4x + 4 − 5x − 3 = 0, i.e. x² − 9x + 1 = 0.\nx = [9 ± √(81 − 4)] ÷ 2 = (9 ± √77) ÷ 2 = (9 ± 8.775) ÷ 2.\nx = 17.775 ÷ 2 = 8.887 ≈ 8.89 or x = 0.225 ÷ 2 = 0.1125 ≈ 0.113.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Given (a + b)³/(a − b)³ = 64/27, use the properties of proportion to find a : b.",
+          "answer": "Taking the cube root: (a + b)/(a − b) = 4/3.\nApply componendo and dividendo: [(a + b) + (a − b)] / [(a + b) − (a − b)] = (4 + 3)/(4 − 3).\n2a / 2b = 7/1, so a : b = 7 : 1.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "The polynomial kx³ + 3x² − 11x − 6, when divided by (x + 1), leaves a remainder of 6. (a) Find the value of k. (b) Using this value of k, factorise the polynomial completely.",
+          "answer": "(a) f(−1) = −k + 3 + 11 − 6 = 6, so 8 − k = 6 and k = 2.\n(b) f(x) = 2x³ + 3x² − 11x − 6. f(2) = 16 + 12 − 22 − 6 = 0, so (x − 2) is a factor.\nDividing: 2x³ + 3x² − 11x − 6 = (x − 2)(2x² + 7x + 3).\n2x² + 7x + 3 = (2x + 1)(x + 3).\nSo f(x) = (x − 2)(2x + 1)(x + 3).",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Given A = [1 2; 3 4], B = [2 1; 4 2] and C = [−5 1; 7 −4], find (a) A + C, (b) B(A + C), (c) 5B, (d) B(A + C) − 5B.",
+          "answer": "(a) A + C = [1 − 5, 2 + 1; 3 + 7, 4 − 4] = [−4 3; 10 0].\n(b) B(A + C) = [2(−4) + 1(10), 2(3) + 1(0); 4(−4) + 2(10), 4(3) + 2(0)] = [2 6; 4 12].\n(c) 5B = [10 5; 20 10].\n(d) B(A + C) − 5B = [2 − 10, 6 − 5; 4 − 20, 12 − 10] = [−8 1; −16 2].",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "The fourth and seventh terms of an A.P. are 60 and 114 respectively. Find (a) the first term and common difference, (b) the sum of its first 10 terms.",
+          "answer": "T₄ = a + 3d = 60 and T₇ = a + 6d = 114.\nSubtract: 3d = 54, so d = 18.\n(a) a = 60 − 54 = 6.\n(b) S₁₀ = 10/2 [2(6) + 9(18)] = 5(12 + 162) = 5 × 174 = 870.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "The fourth term of a G.P. is 16 and its seventh term is 128. Find (a) the common ratio, (b) the first term.",
+          "answer": "T₄ = ar³ = 16 and T₇ = ar⁶ = 128.\nDivide: r³ = 128 ÷ 16 = 8, so r = 2.\n(a) Common ratio = 2.\n(b) a × 8 = 16, so a = 2.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2018"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "A(−10, −2) and B(2, 10) are two end points of a line segment. If AB intersects the x-axis at P, find (a) the ratio in which P divides AB, (b) the coordinates of P.",
+          "answer": "Let P divide AB in the ratio k : 1. P is on the x-axis, so its y-coordinate is 0:\n(k × 10 + 1 × (−2))/(k + 1) = 0, so 10k = 2 and k = 1/5.\n(a) Ratio AP : PB = 1 : 5.\n(b) x = (1 × 2 + 5 × (−10))/6 = −48/6 = −8.\nP = (−8, 0).",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 12."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "If the straight lines 3x − 5y = 7 and 4x + ay + 9 = 0 are perpendicular to one another, find the value of a.",
+          "answer": "Slope of 3x − 5y = 7: m₁ = 3/5.\nSlope of 4x + ay + 9 = 0: m₂ = −4/a.\nPerpendicular: m₁ m₂ = −1, so (3/5)(−4/a) = −1.\n12/(5a) = 1, so a = 12/5.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 13."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four of the seven questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) A dealer in Delhi sells a laptop marked ₹56,000 to a dealer in Kerala at a discount of 10%. The rate of GST is 18%. Find (a) the tax charged and its name, (b) the amount the buyer pays, (c) the tax the Kerala dealer must pay if he sells it at ₹58,000 at the same rate after claiming credit. [4]\n(b) The cost price of a TV set is ₹20,000. The shopkeeper marked it for ₹24,000. He sells it to a customer at a discount of 10% on the marked price. If the sale is intra-state and the rate of GST is 12%, find (a) the discounted price of the TV set, (b) the amount paid by the customer to clear the bill. [3]\n(c) Rohan bought the following eatables for his friends from Soham Sweet Mart: Laddu ₹500 per kg, 2 kg, GST 5%; Pastries ₹100 per piece, 12 pieces, GST 18%. Calculate (a) the total GST paid, (b) the total bill amount including GST. [3]",
+          "answer": "(a) (a) Discounted price = 56,000 − 5,600 = ₹50,400.\nThe sale is inter-state, so the tax is IGST = 18% of 50,400 = ₹9,072.\n(b) Amount paid = 50,400 + 9,072 = ₹59,472.\n(c) Output tax = 18% of 58,000 = ₹10,440. Input tax = ₹9,072.\nTax payable = 10,440 − 9,072 = ₹1,368.\n\n(b) (a) Discount = 10% of 24,000 = ₹2,400.\nDiscounted price = 24,000 − 2,400 = ₹21,600.\n(b) GST = 12% of 21,600 = ₹2,592 (CGST ₹1,296 + SGST ₹1,296).\nAmount paid = 21,600 + 2,592 = ₹24,192.\n\n(c) Laddu: price = 500 × 2 = ₹1,000; GST = 5% of 1,000 = ₹50.\nPastries: price = 100 × 12 = ₹1,200; GST = 18% of 1,200 = ₹216.\n(a) Total GST = 50 + 216 = ₹266.\n(b) Total bill = (1,000 + 1,200) + 266 = ₹2,466.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Solve 4x − 19 < 3x/5 − 2 ≤ −3/5 + 2x, x ∈ R. Write the solution set and represent it on the number line. [4]\n(b) Solve the inequation −5(x − 9) ≥ 17 − 9x > x + 2, x ∈ R. Write down the solution set and represent it on the real number line. [3]\n(c) Solve −2 + 10x ≤ 13x + 10 < 24 + 10x, x ∈ Z. Write the solution set and represent it on a number line. [3]",
+          "answer": "(a) Multiply all parts by 5: 20x − 95 < 3x − 10 ≤ −3 + 10x.\nPart 1: 20x − 95 < 3x − 10 gives 17x < 85, so x < 5.\nPart 2: 3x − 10 ≤ −3 + 10x gives −7 ≤ 7x, so x ≥ −1.\nSolution set = {x : −1 ≤ x < 5, x ∈ R}. Filled circle at −1, hollow circle at 5.\n\n(b) Part 1: −5(x − 9) ≥ 17 − 9x gives −5x + 45 ≥ 17 − 9x, so 4x ≥ −28 and x ≥ −7.\nPart 2: 17 − 9x > x + 2 gives 15 > 10x, so x < 1.5.\nSolution set = {x : −7 ≤ x < 1.5, x ∈ R}.\nNumber line: filled circle at −7, hollow circle at 1.5, thick line between them.\n\n(c) Part 1: −2 + 10x ≤ 13x + 10 gives −12 ≤ 3x, so x ≥ −4.\nPart 2: 13x + 10 < 24 + 10x gives 3x < 14, so x < 4⅔.\nx is an integer, so the solution set = {−4, −3, −2, −1, 0, 1, 2, 3, 4}.\nNumber line: dots at each of these integers.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Use a graph sheet (2 cm = 1 unit on both axes). Plot A(0, 5), B(3, 0), C(1, 0) and D(1, −5). Reflect B, C and D in the y-axis as B′, C′ and D′. Write the coordinates of B′, C′, D′ and name the closed figure ABCDD′C′B′. [4]\n(b) Points A(1, 3), B(1, 2) and C(3, 0) are plotted. (a) Reflect A and B through the origin and name the images F and G. (b) Reflect A, B and C in the y-axis and name the images J, I and H. Write down the coordinates of all the images. [3]\n(c) A(0, 3), B(2, 1) and C(4, −1) are plotted. Reflect B and C in the y-axis as B′ and C′. Reflect A in the line BB′ and name the image A′. Write the coordinates of B′, C′ and A′ and give the geometrical name of the figure ABA′B′. [3]",
+          "answer": "(a) B(3, 0) → B′(−3, 0); C(1, 0) → C′(−1, 0); D(1, −5) → D′(−1, −5).\nJoining A, B, C, D, D′, C′, B′ and back to A gives a figure symmetrical about the y-axis: the shape of an arrow (arrowhead) pointing upwards, with A as the tip.\n\n(b) (a) Reflection in the origin: A(1, 3) → F(−1, −3); B(1, 2) → G(−1, −2).\n(b) Reflection in the y-axis: A(1, 3) → J(−1, 3); B(1, 2) → I(−1, 2); C(3, 0) → H(−3, 0).\nC lies on the x-axis, but not on the y-axis, so it moves.\n\n(c) B′(−2, 1) and C′(−4, −1).\nBB′ is the line y = 1. Reflect A(0, 3): y → 2(1) − 3 = −1, so A′(0, −1).\nFigure ABA′B′: A(0, 3), B(2, 1), A′(0, −1), B′(−2, 1). All four sides = √8 and the diagonals AA′ = BB′ = 4 and cross at right angles. It is a square.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) In △ABC, ∠ABC = 90°, AB = 20 cm and AC = 25 cm. DE is perpendicular to AC such that ∠DEA = 90° and DE = 3 cm, with D on AB. (a) Prove that △ABC ~ △AED. (b) Find the lengths of BC, AD and AE. (c) If BCED represents a plot of land on a map whose actual area on the ground is 576 m², find the scale factor of the map. [4]\n(b) In the figure DE ∥ BC and AD : DB = 2 : 3. (a) Prove that △ADE ~ △ABC and hence find DE : BC. (b) Prove △DFE ~ △CFB, where F is the point where DC and BE intersect. (c) If the area of △DFE = 16 square units, find the area of △CFB. [3]\n(c) In △PQR, MN is parallel to QR and PM/MQ = 2/3. (i) Find MN/QR. (ii) Prove that △OMN and △ORQ are similar, where O is the intersection of MR and NQ. (iii) Find area of △OMN : area of △ORQ. [3]",
+          "answer": "(a) (a) ∠B = ∠E = 90° and ∠A is common, so △ABC ~ △AED (AA).\n(b) BC = √(25² − 20²) = 15 cm.\nAE/AB = DE/BC = AD/AC: AE = 20 × 3/15 = 4 cm; AD = 25 × 3/15 = 5 cm.\n(c) Area of BCED = area(ABC) − area(AED) = ½ × 20 × 15 − ½ × 4 × 3 = 150 − 6 = 144 cm².\nActual area = 576 m² = 57,60,000 cm². Area ratio = 144 : 57,60,000 = 1 : 40,000.\nLinear scale factor = √(1/40,000) = 1/200, i.e. the scale is 1 : 200.\n\n(b) (a) ∠A is common and ∠ADE = ∠ABC (corresponding angles, DE ∥ BC), so △ADE ~ △ABC (AA).\nDE : BC = AD : AB = 2 : 5.\n(b) ∠DFE = ∠CFB (vertically opposite) and ∠EDF = ∠BCF (alternate angles, DE ∥ BC), so △DFE ~ △CFB (AA).\n(c) DE : CB = 2 : 5, so area(DFE) : area(CFB) = 4 : 25.\n16 : area = 4 : 25, so area of △CFB = 100 square units.\n\n(c) (i) PM/PQ = 2/5, and △PMN ~ △PQR, so MN/QR = 2/5.\n(ii) ∠MON = ∠ROQ (vertically opposite) and ∠OMN = ∠ORQ (alternate angles, MN ∥ QR), so △OMN ~ △ORQ (AA).\n(iii) Area(OMN) : area(ORQ) = (MN/QR)² = 4 : 25.",
+          "note": "Chapter 14.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2026",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Oil is stored in a spherical vessel occupying 3/4 of its full capacity. The radius of the vessel is 28 cm. This oil is then poured into a cylindrical vessel of radius 21 cm. Find the height of the oil in the cylindrical vessel, correct to the nearest cm. [4]\n(b) A solid metallic cylinder of diameter 7 cm and height 10 cm is cut into two identical halves along its height. Find the total surface area of both the halves. (π = 22/7) [3]\n(c) A solid wooden capsule consists of a cylindrical block of length 14 cm and two hemispheres, each of radius 3.5 cm. Find the sum of the total surface areas of the three separate parts. (π = 22/7) [3]",
+          "answer": "(a) Volume of oil = ¾ × (4/3)π(28)³ = π × 28³ = 21,952π cm³.\nCylinder: π(21)² h = 21,952π, so h = 21,952/441 = 49.78 cm.\nHeight of oil ≈ 50 cm.\n\n(b) r = 3.5 cm, h = 10 cm.\nTSA of the whole cylinder = 2πr(h + r) = 2 × (22/7) × 3.5 × 13.5 = 22 × 13.5 = 297 cm².\nThe cut along the height through the axis gives each half one new rectangular face of 7 × 10 = 70 cm², so the two halves have 2 × 70 = 140 cm² of new surface.\nTotal surface area of the two halves = 297 + 140 = 437 cm².\n\n(c) Cylinder: TSA = 2πr(h + r) = 2 × (22/7) × 3.5 × 17.5 = 22 × 17.5 = 385 cm².\nEach solid hemisphere: TSA = 3πr² = 3 × (22/7) × 12.25 = 115.5 cm²; two of them = 231 cm².\nSum = 385 + 231 = 616 cm².",
+          "note": "Chapter 18.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Factorise sin³θ + cos³θ. Hence prove that (sin³θ + cos³θ)/(sin θ + cos θ) + sin θ cos θ = 1. [4]\n(b) Prove that (sec θ − cos θ)(cosec θ − sin θ) = sin θ cos θ. [3]\n(c) Prove the identity (sin²θ − 1)(tan²θ + 1) + 1 = 0. [3]",
+          "answer": "(a) sin³θ + cos³θ = (sin θ + cos θ)(sin²θ − sin θ cos θ + cos²θ) = (sin θ + cos θ)(1 − sin θ cos θ).\nLHS = (sin θ + cos θ)(1 − sin θ cos θ)/(sin θ + cos θ) + sin θ cos θ\n= 1 − sin θ cos θ + sin θ cos θ = 1 = RHS. Hence proved.\n\n(b) LHS = (1/cos θ − cos θ)(1/sin θ − sin θ) = [(1 − cos²θ)/cos θ] × [(1 − sin²θ)/sin θ]\n= (sin²θ/cos θ)(cos²θ/sin θ) = sin θ cos θ = RHS. Hence proved.\n\n(c) LHS = (−cos²θ)(sec²θ) + 1 (since sin²θ − 1 = −cos²θ and tan²θ + 1 = sec²θ)\n= −cos²θ × (1/cos²θ) + 1 = −1 + 1 = 0 = RHS. Hence proved.",
+          "note": "Chapter 19.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "(a) A life insurance agent found the following data for distribution of ages of 100 policy holders: 20–25: 2, 25–30: 4, 30–35: 12, 35–40: 20, 40–45: 28, 45–50: 22, 50–55: 8, 55–60: 4 (cumulative frequencies 2, 6, 18, 38, 66, 88, 96, 100). Draw an ogive (2 cm = 5 years, 2 cm = 10 policy holders). Use your graph to find (a) the median age, (b) the number of policy holders whose age is above 52 years. [4]\n(b) Find the mean of the following frequency distribution using the step-deviation method. Take the assumed mean = 28. Class interval: 0–8, 8–16, 16–24, 24–32, 32–40, 40–48; frequency: 10, 20, 14, 16, 18, 22. [3]\n(c) For the frequency distribution x: 10, 11, 12, 13, 14, 15, 16 and f: 3, 2, 2, 6, 3, 5, 3, find (a) the mean, to the nearest whole number, (b) the median. [3]",
+          "answer": "(a) Plot the points (25, 2), (30, 6), (35, 18), (40, 38), (45, 66), (50, 88), (55, 96), (60, 100) and join them smoothly.\n(a) N/2 = 50: reading across from 50 on the cumulative axis gives an age of about 42 years. (Check: 40 + (50 − 38)/28 × 5 = 42.1.)\n(b) At age 52 the cumulative frequency is about 91, so the number above 52 = 100 − 91 ≈ 9.\n\n(b) Class marks x: 4, 12, 20, 28, 36, 44; h = 8.\nt = (x − 28)/8: −3, −2, −1, 0, 1, 2.\nft: −30, −40, −14, 0, 18, 44; Σft = −22; Σf = 100.\nMean = A + h × Σft/Σf = 28 + 8 × (−22/100) = 28 − 1.76 = 26.24.\n\n(c) Σf = 24; Σfx = 30 + 22 + 24 + 78 + 42 + 75 + 48 = 319.\n(a) Mean = 319/24 = 13.29 ≈ 13.\n(b) Cumulative frequencies: 3, 5, 7, 13, … The 12th and 13th items both lie at x = 13, so the median = 13.",
+          "note": "Chapter 21.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

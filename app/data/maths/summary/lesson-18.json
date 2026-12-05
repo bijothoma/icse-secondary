@@ -1,0 +1,87 @@
+{
+  "subject": "maths",
+  "lesson": 18,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 18: Mensuration (Cylinder, Cone, Sphere) — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Cylinder (r, h): CSA = 2πrh; TSA = 2πr(h + r); V = πr²h.\nCone (r, h, slant height l = √(r² + h²)): CSA = πrl; TSA = πr(l + r); V = ⅓πr²h.\nSphere (r): surface area = 4πr²; V = (4/3)πr³.\nHemisphere (r): CSA = 2πr²; TSA = 3πr²; V = (2/3)πr³.\nHollow sphere or hollow cylinder: volume of material = outer volume − inner volume."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Combined solids"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "For a solid made of several parts, add the volumes. For the surface area, add only the surfaces that are visible (curved surfaces plus any exposed flat faces); hidden faces where parts join are left out. Use π = 22/7 unless told otherwise."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Melting and recasting"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "When a solid is melted and recast into another shape, the volume does not change. Number of small solids = volume of the big solid ÷ volume of one small solid. Water displaced by a solid completely immersed = volume of the solid = (base area of vessel) × (rise in level)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Write the formula first, convert all dimensions to the same unit, and round only at the end. Keep π as a symbol while simplifying; it often cancels."
+        ]
+      ]
+    }
+  ]
+}

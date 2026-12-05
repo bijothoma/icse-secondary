@@ -1,0 +1,1007 @@
+{
+  "levels": [
+    {
+      "id": "secondary",
+      "name": "ICSE",
+      "label": "Class 10"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "maths",
+      "name": "Mathematics",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Goods and Services Tax (GST)",
+          "file": "data/maths/lesson-1.json",
+          "summary": "data/maths/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Banking (Recurring Deposit)",
+          "file": "data/maths/lesson-2.json",
+          "summary": "data/maths/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "Shares and Dividends",
+          "file": "data/maths/lesson-3.json",
+          "summary": "data/maths/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Linear Inequations",
+          "file": "data/maths/lesson-4.json",
+          "summary": "data/maths/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Quadratic Equations in One Variable",
+          "file": "data/maths/lesson-5.json",
+          "summary": "data/maths/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Ratio and Proportion",
+          "file": "data/maths/lesson-6.json",
+          "summary": "data/maths/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "Remainder and Factor Theorems",
+          "file": "data/maths/lesson-7.json",
+          "summary": "data/maths/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Matrices",
+          "file": "data/maths/lesson-8.json",
+          "summary": "data/maths/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "Arithmetic Progression",
+          "file": "data/maths/lesson-9.json",
+          "summary": "data/maths/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "Geometric Progression",
+          "file": "data/maths/lesson-10.json",
+          "summary": "data/maths/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Reflection",
+          "file": "data/maths/lesson-11.json",
+          "summary": "data/maths/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Section and Mid-point Formula",
+          "file": "data/maths/lesson-12.json",
+          "summary": "data/maths/summary/lesson-12.json"
+        },
+        {
+          "no": 13,
+          "title": "Equation of a Straight Line",
+          "file": "data/maths/lesson-13.json",
+          "summary": "data/maths/summary/lesson-13.json"
+        },
+        {
+          "no": 14,
+          "title": "Similarity",
+          "file": "data/maths/lesson-14.json",
+          "summary": "data/maths/summary/lesson-14.json"
+        },
+        {
+          "no": 15,
+          "title": "Loci and Constructions",
+          "file": "data/maths/lesson-15.json",
+          "summary": "data/maths/summary/lesson-15.json"
+        },
+        {
+          "no": 16,
+          "title": "Circles",
+          "file": "data/maths/lesson-16.json",
+          "summary": "data/maths/summary/lesson-16.json"
+        },
+        {
+          "no": 17,
+          "title": "Tangents and Intersecting Chords",
+          "file": "data/maths/lesson-17.json",
+          "summary": "data/maths/summary/lesson-17.json"
+        },
+        {
+          "no": 18,
+          "title": "Mensuration (Cylinder, Cone, Sphere)",
+          "file": "data/maths/lesson-18.json",
+          "summary": "data/maths/summary/lesson-18.json"
+        },
+        {
+          "no": 19,
+          "title": "Trigonometric Identities",
+          "file": "data/maths/lesson-19.json",
+          "summary": "data/maths/summary/lesson-19.json"
+        },
+        {
+          "no": 20,
+          "title": "Heights and Distances",
+          "file": "data/maths/lesson-20.json",
+          "summary": "data/maths/summary/lesson-20.json"
+        },
+        {
+          "no": 21,
+          "title": "Statistics",
+          "file": "data/maths/lesson-21.json",
+          "summary": "data/maths/summary/lesson-21.json"
+        },
+        {
+          "no": 22,
+          "title": "Probability",
+          "file": "data/maths/lesson-22.json",
+          "summary": "data/maths/summary/lesson-22.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/maths/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/maths/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/maths/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Force: Moments, Couples and Centre of Gravity",
+          "file": "data/physics/lesson-1.json",
+          "summary": "data/physics/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Work, Energy and Power",
+          "file": "data/physics/lesson-2.json",
+          "summary": "data/physics/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "Machines",
+          "file": "data/physics/lesson-3.json",
+          "summary": "data/physics/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Refraction of Light at Plane Surfaces",
+          "file": "data/physics/lesson-4.json",
+          "summary": "data/physics/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Refraction through Lenses",
+          "file": "data/physics/lesson-5.json",
+          "summary": "data/physics/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Spectrum and Electromagnetic Waves",
+          "file": "data/physics/lesson-6.json",
+          "summary": "data/physics/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "Sound",
+          "file": "data/physics/lesson-7.json",
+          "summary": "data/physics/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Current Electricity",
+          "file": "data/physics/lesson-8.json",
+          "summary": "data/physics/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "Household Circuits",
+          "file": "data/physics/lesson-9.json",
+          "summary": "data/physics/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "Electromagnetism",
+          "file": "data/physics/lesson-10.json",
+          "summary": "data/physics/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Calorimetry",
+          "file": "data/physics/lesson-11.json",
+          "summary": "data/physics/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Radioactivity and Nuclear Energy",
+          "file": "data/physics/lesson-12.json",
+          "summary": "data/physics/summary/lesson-12.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/physics/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/physics/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/physics/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Periodic Properties and Variations",
+          "file": "data/chemistry/lesson-1.json",
+          "summary": "data/chemistry/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Chemical Bonding",
+          "file": "data/chemistry/lesson-2.json",
+          "summary": "data/chemistry/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "Acids, Bases and Salts",
+          "file": "data/chemistry/lesson-3.json",
+          "summary": "data/chemistry/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Analytical Chemistry",
+          "file": "data/chemistry/lesson-4.json",
+          "summary": "data/chemistry/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Mole Concept and Stoichiometry",
+          "file": "data/chemistry/lesson-5.json",
+          "summary": "data/chemistry/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Electrolysis",
+          "file": "data/chemistry/lesson-6.json",
+          "summary": "data/chemistry/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "Metallurgy",
+          "file": "data/chemistry/lesson-7.json",
+          "summary": "data/chemistry/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Hydrogen Chloride and Hydrochloric Acid",
+          "file": "data/chemistry/lesson-8.json",
+          "summary": "data/chemistry/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "Ammonia and Nitric Acid",
+          "file": "data/chemistry/lesson-9.json",
+          "summary": "data/chemistry/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "Sulphuric Acid",
+          "file": "data/chemistry/lesson-10.json",
+          "summary": "data/chemistry/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Organic Chemistry",
+          "file": "data/chemistry/lesson-11.json",
+          "summary": "data/chemistry/summary/lesson-11.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/chemistry/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/chemistry/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/chemistry/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Cell Cycle, Structure of Chromosomes and Cell Division",
+          "file": "data/biology/lesson-1.json",
+          "summary": "data/biology/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Genetics",
+          "file": "data/biology/lesson-2.json",
+          "summary": "data/biology/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "Absorption by Roots",
+          "file": "data/biology/lesson-3.json",
+          "summary": "data/biology/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Transpiration",
+          "file": "data/biology/lesson-4.json",
+          "summary": "data/biology/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Photosynthesis",
+          "file": "data/biology/lesson-5.json",
+          "summary": "data/biology/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Chemical Coordination in Plants",
+          "file": "data/biology/lesson-6.json",
+          "summary": "data/biology/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "The Circulatory System",
+          "file": "data/biology/lesson-7.json",
+          "summary": "data/biology/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "The Excretory System",
+          "file": "data/biology/lesson-8.json",
+          "summary": "data/biology/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "The Nervous System and Sense Organs",
+          "file": "data/biology/lesson-9.json",
+          "summary": "data/biology/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "The Endocrine System",
+          "file": "data/biology/lesson-10.json",
+          "summary": "data/biology/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "The Reproductive System",
+          "file": "data/biology/lesson-11.json",
+          "summary": "data/biology/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Human Population",
+          "file": "data/biology/lesson-12.json",
+          "summary": "data/biology/summary/lesson-12.json"
+        },
+        {
+          "no": 13,
+          "title": "Human Evolution",
+          "file": "data/biology/lesson-13.json",
+          "summary": "data/biology/summary/lesson-13.json"
+        },
+        {
+          "no": 14,
+          "title": "Pollution",
+          "file": "data/biology/lesson-14.json",
+          "summary": "data/biology/summary/lesson-14.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/biology/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/biology/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/biology/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "english1",
+      "name": "English 1 (Language)",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Essay Writing",
+          "file": "data/english1/lesson-1.json",
+          "summary": "data/english1/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Letter Writing",
+          "file": "data/english1/lesson-2.json",
+          "summary": "data/english1/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "Notice and Email Writing",
+          "file": "data/english1/lesson-3.json",
+          "summary": "data/english1/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Comprehension",
+          "file": "data/english1/lesson-4.json",
+          "summary": "data/english1/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Prepositions and Phrasal Verbs",
+          "file": "data/english1/lesson-5.json",
+          "summary": "data/english1/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Tenses and Verb Forms",
+          "file": "data/english1/lesson-6.json",
+          "summary": "data/english1/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "Modals, Auxiliaries and Subject-Verb Agreement",
+          "file": "data/english1/lesson-7.json",
+          "summary": "data/english1/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Active and Passive Voice",
+          "file": "data/english1/lesson-8.json",
+          "summary": "data/english1/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "Direct and Indirect Speech",
+          "file": "data/english1/lesson-9.json",
+          "summary": "data/english1/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "Transformation and Synthesis of Sentences",
+          "file": "data/english1/lesson-10.json",
+          "summary": "data/english1/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Articles, Determiners and Conjunctions",
+          "file": "data/english1/lesson-11.json",
+          "summary": "data/english1/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Vocabulary, Idioms and Punctuation",
+          "file": "data/english1/lesson-12.json",
+          "summary": "data/english1/summary/lesson-12.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/english1/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/english1/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/english1/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "english2",
+      "name": "English 2 (Literature)",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Haunted Houses (H.W. Longfellow)",
+          "file": "data/english2/lesson-1.json",
+          "summary": "data/english2/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "The Glove and the Lions (Leigh Hunt)",
+          "file": "data/english2/lesson-2.json",
+          "summary": "data/english2/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "When Great Trees Fall (Maya Angelou)",
+          "file": "data/english2/lesson-3.json",
+          "summary": "data/english2/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "A Considerable Speck (Robert Frost)",
+          "file": "data/english2/lesson-4.json",
+          "summary": "data/english2/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "The Power of Music (Sukumar Ray)",
+          "file": "data/english2/lesson-5.json",
+          "summary": "data/english2/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "With the Photographer (Stephen Leacock)",
+          "file": "data/english2/lesson-6.json",
+          "summary": "data/english2/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "The Elevator (William Sleator)",
+          "file": "data/english2/lesson-7.json",
+          "summary": "data/english2/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "The Girl Who Can (Ama Ata Aidoo)",
+          "file": "data/english2/lesson-8.json",
+          "summary": "data/english2/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "The Pedestrian (Ray Bradbury)",
+          "file": "data/english2/lesson-9.json",
+          "summary": "data/english2/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "The Last Lesson (Alphonse Daudet)",
+          "file": "data/english2/lesson-10.json",
+          "summary": "data/english2/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Julius Caesar, Act III",
+          "file": "data/english2/lesson-11.json",
+          "summary": "data/english2/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Julius Caesar, Act IV",
+          "file": "data/english2/lesson-12.json",
+          "summary": "data/english2/summary/lesson-12.json"
+        },
+        {
+          "no": 13,
+          "title": "Julius Caesar, Act V",
+          "file": "data/english2/lesson-13.json",
+          "summary": "data/english2/summary/lesson-13.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/english2/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/english2/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/english2/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History and Civics",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "The Union Parliament: Lok Sabha and Rajya Sabha",
+          "file": "data/history/lesson-1.json",
+          "summary": "data/history/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Powers of Parliament and Control over the Executive",
+          "file": "data/history/lesson-2.json",
+          "summary": "data/history/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "The President and the Vice-President",
+          "file": "data/history/lesson-3.json",
+          "summary": "data/history/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "The Prime Minister and the Council of Ministers",
+          "file": "data/history/lesson-4.json",
+          "summary": "data/history/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "The Supreme Court",
+          "file": "data/history/lesson-5.json",
+          "summary": "data/history/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "The High Courts and Subordinate Courts",
+          "file": "data/history/lesson-6.json",
+          "summary": "data/history/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "The First War of Independence, 1857",
+          "file": "data/history/lesson-7.json",
+          "summary": "data/history/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Growth of Nationalism and the Indian National Congress",
+          "file": "data/history/lesson-8.json",
+          "summary": "data/history/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "The First Phase of the National Movement (1885–1907)",
+          "file": "data/history/lesson-9.json",
+          "summary": "data/history/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "The Second Phase of the National Movement (1905–1916)",
+          "file": "data/history/lesson-10.json",
+          "summary": "data/history/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "The Non-Cooperation Movement (1920–22)",
+          "file": "data/history/lesson-11.json",
+          "summary": "data/history/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "The Civil Disobedience Movement (1930–34)",
+          "file": "data/history/lesson-12.json",
+          "summary": "data/history/summary/lesson-12.json"
+        },
+        {
+          "no": 13,
+          "title": "The Quit India Movement (1942)",
+          "file": "data/history/lesson-13.json",
+          "summary": "data/history/summary/lesson-13.json"
+        },
+        {
+          "no": 14,
+          "title": "The Forward Bloc and the Indian National Army",
+          "file": "data/history/lesson-14.json",
+          "summary": "data/history/summary/lesson-14.json"
+        },
+        {
+          "no": 15,
+          "title": "Independence and the Partition of India",
+          "file": "data/history/lesson-15.json",
+          "summary": "data/history/summary/lesson-15.json"
+        },
+        {
+          "no": 16,
+          "title": "The First World War and the League of Nations",
+          "file": "data/history/lesson-16.json",
+          "summary": "data/history/summary/lesson-16.json"
+        },
+        {
+          "no": 17,
+          "title": "Rise of Dictatorships: Fascism and Nazism",
+          "file": "data/history/lesson-17.json",
+          "summary": "data/history/summary/lesson-17.json"
+        },
+        {
+          "no": 18,
+          "title": "The Second World War (1939-45)",
+          "file": "data/history/lesson-18.json",
+          "summary": "data/history/summary/lesson-18.json"
+        },
+        {
+          "no": 19,
+          "title": "The United Nations: Aims and Organs",
+          "file": "data/history/lesson-19.json",
+          "summary": "data/history/summary/lesson-19.json"
+        },
+        {
+          "no": 20,
+          "title": "Agencies of the United Nations: UNICEF, WHO and UNESCO",
+          "file": "data/history/lesson-20.json",
+          "summary": "data/history/summary/lesson-20.json"
+        },
+        {
+          "no": 21,
+          "title": "The Non-Aligned Movement",
+          "file": "data/history/lesson-21.json",
+          "summary": "data/history/summary/lesson-21.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/history/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/history/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/history/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "Topographical Maps: Grid References, Scale, Direction and Symbols",
+          "file": "data/geography/lesson-1.json",
+          "summary": "data/geography/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "Interpretation of Relief, Drainage and Settlements on a Toposheet",
+          "file": "data/geography/lesson-2.json",
+          "summary": "data/geography/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "The Map of India: Locating Physical and Economic Features",
+          "file": "data/geography/lesson-3.json",
+          "summary": "data/geography/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "Climate of India",
+          "file": "data/geography/lesson-4.json",
+          "summary": "data/geography/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "Soil Resources of India",
+          "file": "data/geography/lesson-5.json",
+          "summary": "data/geography/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "Natural Vegetation of India",
+          "file": "data/geography/lesson-6.json",
+          "summary": "data/geography/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "Water Resources of India",
+          "file": "data/geography/lesson-7.json",
+          "summary": "data/geography/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "Mineral and Energy Resources",
+          "file": "data/geography/lesson-8.json",
+          "summary": "data/geography/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "Agriculture in India",
+          "file": "data/geography/lesson-9.json",
+          "summary": "data/geography/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "Manufacturing Industries",
+          "file": "data/geography/lesson-10.json",
+          "summary": "data/geography/summary/lesson-10.json"
+        },
+        {
+          "no": 11,
+          "title": "Transport and Communication",
+          "file": "data/geography/lesson-11.json",
+          "summary": "data/geography/summary/lesson-11.json"
+        },
+        {
+          "no": 12,
+          "title": "Waste Management",
+          "file": "data/geography/lesson-12.json",
+          "summary": "data/geography/summary/lesson-12.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/geography/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/geography/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/geography/paper-3.json"
+        }
+      ]
+    },
+    {
+      "id": "malayalam",
+      "name": "Malayalam",
+      "label": "",
+      "level": "secondary",
+      "lessons": [
+        {
+          "no": 1,
+          "title": "ഉപന്യാസ രചന (Essay Writing)",
+          "file": "data/malayalam/lesson-1.json",
+          "summary": "data/malayalam/summary/lesson-1.json"
+        },
+        {
+          "no": 2,
+          "title": "കത്തെഴുത്ത് (Letter Writing)",
+          "file": "data/malayalam/lesson-2.json",
+          "summary": "data/malayalam/summary/lesson-2.json"
+        },
+        {
+          "no": 3,
+          "title": "അപഠിത ഗദ്യാസ്വാദനം (Comprehension)",
+          "file": "data/malayalam/lesson-3.json",
+          "summary": "data/malayalam/summary/lesson-3.json"
+        },
+        {
+          "no": 4,
+          "title": "ലിംഗവും വചനവും (Gender and Number)",
+          "file": "data/malayalam/lesson-4.json",
+          "summary": "data/malayalam/summary/lesson-4.json"
+        },
+        {
+          "no": 5,
+          "title": "വിഭക്തി (Case)",
+          "file": "data/malayalam/lesson-5.json",
+          "summary": "data/malayalam/summary/lesson-5.json"
+        },
+        {
+          "no": 6,
+          "title": "സന്ധി (Sandhi)",
+          "file": "data/malayalam/lesson-6.json",
+          "summary": "data/malayalam/summary/lesson-6.json"
+        },
+        {
+          "no": 7,
+          "title": "സമാസം (Compounds)",
+          "file": "data/malayalam/lesson-7.json",
+          "summary": "data/malayalam/summary/lesson-7.json"
+        },
+        {
+          "no": 8,
+          "title": "പര്യായവും വിപരീതവും (Synonyms and Antonyms)",
+          "file": "data/malayalam/lesson-8.json",
+          "summary": "data/malayalam/summary/lesson-8.json"
+        },
+        {
+          "no": 9,
+          "title": "ഒറ്റപ്പദം, ശൈലി, പഴഞ്ചൊല്ല് (One-word Substitutes, Idioms, Proverbs)",
+          "file": "data/malayalam/lesson-9.json",
+          "summary": "data/malayalam/summary/lesson-9.json"
+        },
+        {
+          "no": 10,
+          "title": "വാക്യശുദ്ധിയും അക്ഷരശുദ്ധിയും (Correct Usage and Spelling)",
+          "file": "data/malayalam/lesson-10.json",
+          "summary": "data/malayalam/summary/lesson-10.json"
+        },
+        {
+          "no": 901,
+          "tag": "Full paper",
+          "title": "Model Question Paper 1",
+          "file": "data/malayalam/paper-1.json"
+        },
+        {
+          "no": 902,
+          "tag": "Full paper",
+          "title": "Model Question Paper 2",
+          "file": "data/malayalam/paper-2.json"
+        },
+        {
+          "no": 903,
+          "tag": "Full paper",
+          "title": "Model Question Paper 3",
+          "file": "data/malayalam/paper-3.json"
+        }
+      ]
+    }
+  ]
+}

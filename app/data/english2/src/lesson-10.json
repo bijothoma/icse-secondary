@@ -1,0 +1,158 @@
+{
+  "lesson": 10,
+  "title": "The Last Lesson (Alphonse Daudet)",
+  "module": 2,
+  "summary": [
+    "## Plot",
+    "Franz, a schoolboy in a village in Alsace, is late for school and tempted to skip it because the day is warm and bright. On the way he sees a crowd at the town hall notice board; the blacksmith Wachter tells him not to hurry. At school everything is strangely quiet, and M. Hamel, in his best clothes, announces that an order has come from Berlin: only German will be taught in Alsace and Lorraine; this is the last French lesson. Franz is shocked and regrets neglecting his lessons. Old villagers, including Hauser, have come to sit at the back. M. Hamel says French is the clearest and most logical language and urges them to guard it, since 'when a people are enslaved, as long as they hold fast to their language it is as if they had the key to their prison'. At noon the Prussian soldiers' trumpets sound; M. Hamel, pale, writes 'Vive la France!' on the board and dismisses the class with a gesture.",
+    "## Theme",
+    "Love for one's mother tongue and country; regret at wasted opportunities; the importance of education; the sorrow of a conquered people.",
+    "## Characters",
+    "Franz: careless but changes quickly; M. Hamel: dedicated, patriotic and dignified; the villagers: show regret and loyalty.",
+    "## The author",
+    "Alphonse Daudet (1840–1897) was a French novelist and short-story writer; the story is set in Alsace after the Franco-Prussian War."
+  ],
+  "mcq": [
+    [
+      "The last lesson was in —",
+      [
+        "German",
+        "French",
+        "English",
+        "Latin"
+      ],
+      "B",
+      null,
+      {
+        "work": "The order from Berlin ended French teaching."
+      }
+    ],
+    [
+      "M. Hamel wrote on the board —",
+      [
+        "'Vive la France!'",
+        "'God Save the King'",
+        "'Goodbye'",
+        "'Bonne chance'"
+      ],
+      "A",
+      null,
+      {
+        "work": "He wrote it as his farewell."
+      }
+    ],
+    [
+      "Franz was late because —",
+      [
+        "he was ill",
+        "he was tempted to play truant",
+        "he lost his way",
+        "his mother stopped him"
+      ],
+      "B",
+      null,
+      {
+        "work": "The day was bright and warm."
+      }
+    ],
+    [
+      "According to M. Hamel, a people can hold on to freedom if they —",
+      [
+        "hold fast to their language",
+        "run away",
+        "fight a war",
+        "forget the past"
+      ],
+      "A",
+      null,
+      {
+        "work": "He says the language is the key to their prison."
+      }
+    ],
+    [
+      "In 'The Last Lesson', Franz says that 'all our bad news had come from there.' What does 'there' refer to?",
+      [
+        "The school building",
+        "The bulletin board",
+        "The clock tower",
+        "The town hall"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Bad news was displayed on the board outside the town hall."
+      }
+    ],
+    [
+      "Why did M. Hamel have to leave the school after forty years of service?",
+      [
+        "He was not allowed to teach French any longer",
+        "He had grown tired of his job",
+        "He was thought to be too strict",
+        "He wanted to retire and take up farming"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "An order from Berlin allowed only German to be taught in Alsace and Lorraine."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Why did Franz feel guilty during the last lesson?",
+      "He had neglected his lessons and thought he would never learn French properly again.",
+      null
+    ],
+    [
+      "Why had the villagers come to the class?",
+      "To thank M. Hamel for forty years of service and to show respect for their language and country.",
+      null
+    ],
+    [
+      "What is the significance of the trumpets at noon?",
+      "They announce the Prussian soldiers and the end of French rule in the school, bringing the lesson to an emotional close.",
+      null
+    ],
+    [
+      "Who is Wachter and who are the old villagers who sit at the back of the class? Why is the classroom strangely quiet?",
+      "Wachter is the blacksmith who tells Franz not to hurry. Old villagers, including Hauser, sit at the back to thank M. Hamel and to learn French while they can. The class is quiet like a Sunday morning because it is the last French lesson and M. Hamel wears his best clothes.",
+      null
+    ],
+    [
+      "Who wrote 'The Last Lesson'? In which region is it set?",
+      "Alphonse Daudet. It is set in Alsace (in France, taken over by Prussia after the Franco-Prussian War).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe the change in Franz's attitude during the day.",
+      "At first he hates lessons and plays truant. When he learns that it is the last lesson in French he feels sad, ashamed and eager, understands that his teacher and books are dear, and listens with great attention.",
+      null
+    ],
+    [
+      "What does the story say about the importance of one's mother tongue?",
+      "It shows that language is a symbol of identity and freedom. M. Hamel urges that holding fast to French keeps the key to their prison, so a language should be loved and protected.",
+      null
+    ],
+    [
+      "What does 'that' refer to in 'that was what they had put up at the town-hall'? What other bad news had the villagers received from the bulletin board?",
+      "It refers to the order from Berlin to teach only German in Alsace and Lorraine. Earlier the board had announced lost battles, the draft and the commanding officer's orders.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "What does M. Hamel urge his listeners never to forget? What does he write on the board at the end and what does he hope to inspire?",
+      "He urges them to guard their language among themselves and never forget it, since it is the key to their prison. He writes 'Vive la France!', hoping to inspire love of country and its language.",
+      [
+        "ICSE 2025"
+      ]
+    ]
+  ]
+}

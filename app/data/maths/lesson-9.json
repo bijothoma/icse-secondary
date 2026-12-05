@@ -1,0 +1,194 @@
+{
+  "subject": "maths",
+  "lesson": 9,
+  "title": "Arithmetic Progression",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The nth term of an A.P. is 2n + 5. The 10th term is —",
+          "options": [
+            "15",
+            "25",
+            "45",
+            "30"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "T₁₀ = 2(10) + 5 = 25."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The common difference of the A.P. 7, 3, −1, −5, … is —",
+          "options": [
+            "−4",
+            "4",
+            "−3",
+            "10"
+          ],
+          "answer": "A",
+          "work": "d = 3 − 7 = −4."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The 15th term of the A.P. 3, 7, 11, … is —",
+          "options": [
+            "59",
+            "63",
+            "55",
+            "60"
+          ],
+          "answer": "A",
+          "work": "a = 3, d = 4: T₁₅ = 3 + 14 × 4 = 59."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The sum of the first 10 natural numbers is —",
+          "options": [
+            "55",
+            "50",
+            "45",
+            "100"
+          ],
+          "answer": "A",
+          "work": "S₁₀ = 10/2 (1 + 10) = 55."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "If k, 2k − 1 and 2k + 1 are three consecutive terms of an A.P., k equals —",
+          "options": [
+            "3",
+            "2",
+            "−3",
+            "−2"
+          ],
+          "answer": "A",
+          "work": "2(2k − 1) = k + (2k + 1), so 4k − 2 = 3k + 1 and k = 3."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "7 × 3 = 21",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "The fourth and seventh terms of an A.P. are 60 and 114 respectively. Find (a) the first term and common difference, (b) the sum of its first 10 terms.",
+          "answer": "T₄ = a + 3d = 60 and T₇ = a + 6d = 114.\nSubtract: 3d = 54, so d = 18.\n(a) a = 60 − 54 = 6.\n(b) S₁₀ = 10/2 [2(6) + 9(18)] = 5(12 + 162) = 5 × 174 = 870.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "The first term of an A.P. is 5, the last term is 50 and the sum of the terms is 440. Find (a) the number of terms, (b) the common difference.",
+          "answer": "S = n/2 (a + l): 440 = n/2 (5 + 50) = 55n/2, so n = 16.\nl = a + (n − 1)d: 50 = 5 + 15d, so d = 3.\n(a) n = 16; (b) d = 3.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "The nth term of an A.P. is Tₙ = 6(7 − n). Find (a) its first term and common difference, (b) the sum of its first 25 terms.",
+          "answer": "T₁ = 6(6) = 36; T₂ = 6(5) = 30.\n(a) a = 36 and d = 30 − 36 = −6.\n(b) S₂₅ = 25/2 [2(36) + 24(−6)] = 25/2 (72 − 144) = 25/2 × (−72) = −900.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The 5th and 9th terms of an A.P. are 4 and −12 respectively. Find (a) the first term, (b) the common difference, (c) the sum of 16 terms.",
+          "answer": "a + 4d = 4 and a + 8d = −12; subtract: 4d = −16, so d = −4.\n(a) a = 4 + 16 = 20.\n(b) d = −4.\n(c) S₁₆ = 16/2 [2(20) + 15(−4)] = 8(40 − 60) = −160.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "The fourth and sixth terms of an A.P. are 8 and 14. Find (i) the first term, (ii) the common difference, (iii) the sum of the first 20 terms.",
+          "answer": "a + 3d = 8 and a + 5d = 14; subtract: 2d = 6, so d = 3.\n(i) a = 8 − 9 = −1.\n(ii) d = 3.\n(iii) S₂₀ = 20/2 [2(−1) + 19(3)] = 10(55) = 550.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "If (k − 3), (2k + 1) and (4k + 3) are three consecutive terms of an A.P., find the value of k.",
+          "answer": "For three terms in A.P., 2 × middle = sum of the others.\n2(2k + 1) = (k − 3) + (4k + 3).\n4k + 2 = 5k, so k = 2.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Define an A.P. Show that 5, 11, 17, 23, … is an A.P. and find its 12th term.",
+          "answer": "An A.P. is a sequence in which each term is obtained by adding a fixed number d (the common difference) to the previous term.\n11 − 5 = 17 − 11 = 23 − 17 = 6, so it is an A.P. with a = 5, d = 6.\naₙ = a + (n − 1)d ⇒ a₁₂ = 5 + 11 × 6 = 71. Check: the 11th term 65 + 6 = 71. ✓"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "The 4th term of an A.P. is 22 and the 15th term is 66. Find the first term and the common difference. Hence find the sum of the series to 8 terms.",
+          "answer": "a + 3d = 22 and a + 14d = 66; subtract: 11d = 44, so d = 4.\na = 22 − 12 = 10.\nS₈ = 8/2 [2(10) + 7(4)] = 4(20 + 28) = 4 × 48 = 192.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Which term of the A.P. 15, 30, 45, 60, … is 300? Hence find the sum of all the terms of the A.P. up to 300.",
+          "answer": "a = 15, d = 15. Tₙ = 15 + (n − 1)15 = 15n.\n15n = 300, so n = 20: the 20th term is 300.\nS₂₀ = 20/2 (15 + 300) = 10 × 315 = 3,150.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "The sum of the first three terms of an A.P. is 42 and the product of the first and third term is 52. Find the first term and the common difference.",
+          "answer": "Let the terms be a − d, a, a + d. Sum = 3a = 42, so a = 14.\n(14 − d)(14 + d) = 52 gives 196 − d² = 52, so d² = 144 and d = ±12.\nIf d = 12 the terms are 2, 14, 26: first term 2, d = 12.\nIf d = −12 the terms are 26, 14, 2: first term 26, d = −12.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "How many terms of the A.P. 9, 17, 25, … must be taken to give a sum of 636?",
+          "answer": "a = 9, d = 8; Sₙ = n/2 [18 + (n − 1)8] = n/2 (8n + 10) = n(4n + 5).\nn(4n + 5) = 636 gives 4n² + 5n − 636 = 0.\n(4n + 53)(n − 12) = 0, so n = 12 (n = −53/4 rejected).\n12 terms are needed."
+        }
+      ]
+    }
+  ]
+}

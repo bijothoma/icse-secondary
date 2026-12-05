@@ -1,0 +1,176 @@
+{
+  "subject": "english1",
+  "lesson": 6,
+  "title": "Tenses and Verb Forms",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "He ___ here since 2015.",
+          "options": [
+            "lives",
+            "is living",
+            "has lived",
+            "lived"
+          ],
+          "answer": "C",
+          "work": "'Since' with a continuing state needs the present perfect."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "When I reached the station, the train ___.",
+          "options": [
+            "left",
+            "had left",
+            "has left",
+            "leaves"
+          ],
+          "answer": "B",
+          "work": "The earlier action takes the past perfect."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "If I ___ you, I would ask for help.",
+          "options": [
+            "am",
+            "was",
+            "were",
+            "will be"
+          ],
+          "answer": "C",
+          "work": "Unreal conditional uses 'were'."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "She has been ill ___ three days.",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "by"
+          ],
+          "answer": "B",
+          "work": "'For' + period of time."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The past participle of 'choose' is —",
+          "options": [
+            "chose",
+            "choosed",
+            "chosen",
+            "choosing"
+          ],
+          "answer": "C",
+          "work": "choose-chose-chosen"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Correct the sentence: I am knowing him since childhood.",
+          "answer": "I have known him since childhood."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Put the verb in the correct tense: As soon as he (arrive), we will begin.",
+          "answer": "arrives"
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Fill in: By the time we reached, the film (begin).",
+          "answer": "had begun"
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Fill in the correct form of the verbs: It (1) ___ (glide) slowly over the ruts. It was seven feet long and (2) ___ (hold) its head six inches up. I (3) ___ (stop) the car so as not (4) ___ (run) over it. I was so (5) ___ (frighten), I (6) ___ (go) into reverse and (7) ___ (keep) backing. The thing (8) ___ (disappear).",
+          "answer": "(1) glided (2) held (3) stopped (4) to run (5) frightened (6) went (7) kept (8) disappeared",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Fill in the correct form: We (1) ___ (find) a dead mouse (2) ___ (lie) among our treasures. It (3) ___ (be) an exciting discovery. A boy (4) ___ (wave) it. 'What shall we do?' he (5) ___ (cry). Someone (6) ___ (shout). He (7) ___ (hesitate). They all (8) ___ (look) at me.",
+          "answer": "(1) found (2) lying (3) was (4) waved (5) cried (6) shouted (7) hesitated (8) looked",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Fill in the correct form: He (1) ___ (select) clothes, my aunt (2) ___ (give) my face a scrub and (3) ___ (groom) me. My uncle (4) ___ (follow) me about (5) ___ (utter) advice before (6) ___ (let) me out. 'Even if the sun (7) ___ (hit) you in the eyes, try (8) ___ (look) pleasant.'",
+          "answer": "(1) selected (2) gave (3) groomed (4) followed (5) uttering (6) letting (7) hits (8) to look",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Fill in the correct form: In the morning they (1) ___ (think) of a plan. They (2) ___ (make) themselves look dirty. They (3) ___ (go) to the Dean and (4) ___ (say) they (5) ___ (go) out to a wedding. They (6) ___ (thank) him. They agreed as they (7) ___ (prepare) well. But they (8) ___ (get) a rude shock!",
+          "answer": "(1) thought (2) made (3) went (4) said (5) had gone (6) thanked (7) had prepared (8) got",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Name the three simple tenses and the continuous form of the present, with one example each.",
+          "answer": "Present simple: He plays. Past simple: He played. Future simple: He will play. Present continuous: He is playing.\nPresent perfect: He has played; present perfect continuous: He has been playing."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Use the past continuous and the simple past in one sentence, and the present perfect with 'for'.",
+          "answer": "I was reading when the phone rang. He has lived here for ten years."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Rewrite the passage using the correct tense of the verbs in brackets: Rita (live) in Mumbai since 2010. Last year she (shift) to Delhi, but she (not like) it. She (decide) to return when her exams (be) over.",
+          "answer": "has lived; shifted; did not like; has decided/decided; are"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write three sentences, one each on the present perfect, past perfect and future perfect tense.",
+          "answer": "I have finished my homework. She had left before I came. By next year they will have completed the building."
+        }
+      ]
+    }
+  ]
+}

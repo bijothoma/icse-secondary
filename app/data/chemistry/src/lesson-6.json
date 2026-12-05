@@ -1,0 +1,193 @@
+{
+  "lesson": 6,
+  "title": "Electrolysis",
+  "module": 4,
+  "summary": [
+    "## Terms",
+    "An electrolyte conducts electricity in the molten state or in solution through the movement of ions and is chemically decomposed (acids, alkalis, salts). Strong electrolytes (dilute HCl, H₂SO₄, NaOH, NaCl) are almost completely ionised and contain mainly ions; weak electrolytes (acetic acid, ammonium hydroxide, water) are partly ionised. Non-electrolytes (sugar, kerosene, alcohol, distilled water) contain only molecules. Metallic conductors conduct through free electrons without decomposition. Ionisation: a covalent compound forms ions in solution (HCl → H⁺ + Cl⁻); electrolytic dissociation: an ionic compound splits into ions in solution or when molten (PbBr₂ → Pb²⁺ + 2Br⁻).",
+    "## Electrodes and discharge",
+    "Anode (positive): anions are discharged by losing electrons: oxidation (2Cl⁻ → Cl₂ + 2e⁻). Cathode (negative): cations gain electrons: reduction (Cu²⁺ + 2e⁻ → Cu). The ion lower in the electrochemical series is discharged first: cations Ag⁺ > Cu²⁺ > H⁺ > Pb²⁺ > Na⁺; anions OH⁻ > NO₃⁻ > SO₄²⁻ (Cl⁻ is discharged in a concentrated solution). Inert electrodes: platinum, graphite; active: copper, nickel, silver.",
+    "## Examples",
+    "• Molten PbBr₂ (graphite electrodes): cathode: grey/silvery lead; anode: reddish-brown bromine vapour.\n• CuSO₄ solution with platinum/graphite electrodes: copper deposited at cathode, O₂ at anode, solution turns colourless (H₂SO₄ forms). With copper electrodes: cathode gains copper, anode dissolves, the blue colour does not fade (Cu → Cu²⁺ + 2e⁻).\n• Acidified water: H₂ at cathode, O₂ at anode in the ratio 2 : 1 by volume.\n• Electroplating: the article is the cathode, the plating metal the anode, and the electrolyte contains ions of the plating metal (for silver: sodium argentocyanide). The anode reaction is Ag → Ag⁺ + e⁻.\n• Electro-refining of copper: pure copper cathode, impure copper anode, CuSO₄ + dilute H₂SO₄ electrolyte.\n• Aluminium: Hall–Héroult process, electrolysis of alumina in molten cryolite with CaF₂ using graphite electrodes: cathode Al³⁺ + 3e⁻ → Al; anode 2O²⁻ → O₂ + 4e⁻ and C + O₂ → CO₂ (the anode burns away)."
+  ],
+  "mcq": [
+    [
+      "With respect to the electrolysis of copper(II) sulphate solution using copper electrodes, which statement is correct?",
+      [
+        "copper metal is deposited at the negative electrode",
+        "oxygen gas is produced at the positive electrode",
+        "the positive electrode increases in mass",
+        "the negative electrode decreases in mass"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Cu²⁺ ions gain electrons at the cathode (negative) and deposit as copper. The copper anode dissolves, so it loses mass; no oxygen is evolved."
+      }
+    ],
+    [
+      "Assertion (A): Dilute sulphuric acid is a stronger electrolyte than concentrated sulphuric acid. Reason (R): Dilute sulphuric acid has a higher concentration of mobile ions.",
+      [
+        "A true, R false",
+        "A false, R true",
+        "both true and R explains A",
+        "both true but R does not explain A"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Water is needed for ionisation, so dilute acid is more ionised and contains more mobile ions; this is exactly why it is the better electrolyte."
+      }
+    ],
+    [
+      "In the electrolysis of molten aluminium oxide, the reaction that takes place at the negative electrode is —",
+      [
+        "Al³⁺ + 3e⁻ → Al",
+        "2O²⁻ → O₂ + 4e⁻",
+        "C + O₂ → CO₂",
+        "2Al³⁺ + 3O²⁻ → Al₂O₃"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The negative electrode is the cathode, where cations gain electrons (reduction): Al³⁺ + 3e⁻ → Al."
+      }
+    ],
+    [
+      "Which statement about electrolysis is NOT correct (copper electrodes in copper(II) sulphate)?",
+      [
+        "an oxidation reaction occurs at the positive electrode",
+        "the current is carried through the electrolyte by ions",
+        "the positive electrode loses mass",
+        "the number of copper(II) ions in the electrolyte decreases"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Copper dissolves at the anode (Cu → Cu²⁺ + 2e⁻) as fast as Cu²⁺ is deposited at the cathode, so the number of Cu²⁺ ions in the solution stays constant."
+      }
+    ],
+    [
+      "During electroplating of an article with silver, the reaction at the anode is —",
+      [
+        "Ag − 1e⁻ → Ag⁺",
+        "Ag⁺ + 1e⁻ → Ag",
+        "Ag − 1e → Ag",
+        "none of these"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The silver anode dissolves as Ag⁺ ions (oxidation): Ag → Ag⁺ + e⁻."
+      }
+    ],
+    [
+      "The particles present in strong electrolytes are —",
+      [
+        "only molecules",
+        "mainly ions",
+        "ions and molecules",
+        "only atoms"
+      ],
+      "B",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "A strong electrolyte is almost completely ionised, so it contains mainly ions."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "(a) Name the reaction at the anode in the electrolysis of molten lead bromide. (b) Justify: the anode is known as the oxidising electrode. (c) Why are graphite electrodes preferred in the electrolysis of molten lead bromide?",
+      "(a) 2Br⁻ → Br₂ + 2e⁻ (oxidation); reddish-brown bromine vapour is evolved.\n(b) Anions lose electrons at the anode, so oxidation takes place there.\n(c) Graphite is inert (does not react with bromine or the electrolyte), conducts electricity and withstands the high temperature.",
+      [
+        "ICSE 2026",
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "The sketch shows the electroplating of an iron cup with nickel. (a) Why is the iron cup placed at the cathode? (b) Name the ion that must be present in the electrolyte. (c) Write the reaction at the cathode. (d) What change would you observe at the anode?",
+      "(a) Cations are reduced (gain electrons) at the cathode, so the metal is deposited on the article there.\n(b) Nickel ions, Ni²⁺ (the electrolyte is nickel sulphate).\n(c) Ni²⁺ + 2e⁻ → Ni.\n(d) The nickel anode dissolves (becomes thinner): Ni → Ni²⁺ + 2e⁻.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "X: HCl ⇌ H⁺ + Cl⁻ (in solution); Y: PbBr₂ ⇌ Pb²⁺ + 2Br⁻ (molten). Identify the reaction which exhibits (a) electrolytic dissociation, (b) ionization.",
+      "(a) Y: PbBr₂ is an ionic compound; its ions are already present and separate in the molten state.\n(b) X: HCl is a covalent compound that forms ions only on dissolving in water.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "For the electro-refining of copper: (i) what is the cathode made up of? (ii) Write the reaction that takes place at the anode.",
+      "(i) The cathode is a thin sheet of pure copper.\n(ii) Cu → Cu²⁺ + 2e⁻ (the impure copper anode dissolves).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Copy and complete: Chloride ion to chlorine molecule — ionic equation? oxidation or reduction? Lead(II) ion to lead — ionic equation? oxidation or reduction?",
+      "2Cl⁻ → Cl₂ + 2e⁻: oxidation (loss of electrons).\nPb²⁺ + 2e⁻ → Pb: reduction (gain of electrons).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Select the ion that would get selectively discharged from the aqueous mixture of the ions: (i) SO₄²⁻, NO₃⁻ and OH⁻ (ii) Pb²⁺, Ag⁺ and Cu²⁺.",
+      "(i) OH⁻ (it is lower in the electrochemical series, so it is discharged at the anode first).\n(ii) Ag⁺ (it is discharged at the cathode first).",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Fill in the blanks: (a) During electrolysis, the compound ___ in its molten state liberates reddish-brown fumes at the anode. [NaCl / PbBr₂] (b) The ion which could be discharged most readily during electrolysis is ___. [Fe²⁺ / Cu²⁺]",
+      "(a) PbBr₂ (bromine vapour).\n(b) Cu²⁺ (lower in the electrochemical series than Fe²⁺).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Differentiate between metallic and electrolytic conduction.",
+      "Metallic conduction is by free electrons and the metal is not decomposed. Electrolytic conduction is by movement of ions in a molten or dissolved electrolyte, and the electrolyte is decomposed at the electrodes.",
+      null
+    ],
+    [
+      "Distinguish between strong electrolytes, weak electrolytes and non-electrolytes with an example each.",
+      "Strong electrolytes are completely ionised (NaCl, HCl). Weak electrolytes are partly ionised (acetic acid, ammonium hydroxide, water). Non-electrolytes contain only molecules (sugar, kerosene, alcohol, distilled water).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "State the observations at the anode and the cathode during the electrolysis of (i) fused lead bromide using graphite electrodes, (ii) copper sulphate solution using copper electrodes.",
+      "(i) Anode: reddish-brown fumes of bromine. Cathode: a grey/silvery bead of molten lead.\n(ii) Anode: the copper anode dissolves (loses mass). Cathode: a reddish-brown deposit of copper. The blue colour of the solution remains unchanged.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "The sketch shows the conversion of alumina to aluminium. (a) Name the constituent of the electrolyte mixture which has a divalent metal in it. (b) Name the powdered substance X sprinkled on the surface of the electrolyte mixture. (c) Name the process. (d) Write the reactions at the anode and the cathode.",
+      "(a) Calcium fluoride (fluorspar), CaF₂ (Ca²⁺ is divalent).\n(b) Powdered coke (carbon), which reduces heat loss and prevents oxidation of the anode.\n(c) The Hall–Héroult process.\n(d) Anode (graphite): 2O²⁻ → O₂ + 4e⁻ (the O₂ burns the anode: C + O₂ → CO₂).\nCathode (graphite lining): Al³⁺ + 3e⁻ → Al.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Describe the electrolysis of copper(II) sulphate solution using (a) platinum electrodes, (b) copper electrodes. Give the reactions at both electrodes and the effect on the colour of the solution.",
+      "(a) Cathode: Cu²⁺ + 2e⁻ → Cu. Anode: 4OH⁻ → 2H₂O + O₂ + 4e⁻ (OH⁻ is discharged in preference to SO₄²⁻). The blue colour fades because Cu²⁺ is removed and dilute H₂SO₄ forms.\n(b) Cathode: Cu²⁺ + 2e⁻ → Cu. Anode: Cu → Cu²⁺ + 2e⁻ (the anode dissolves). The blue colour remains unchanged since Cu²⁺ ions are replaced as fast as they are removed."
+    ]
+  ]
+}

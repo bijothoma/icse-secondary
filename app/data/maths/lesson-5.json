@@ -1,0 +1,267 @@
+{
+  "subject": "maths",
+  "lesson": 5,
+  "title": "Quadratic Equations in One Variable",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The nature of the roots of the quadratic equation 3x² − 6x − 3 = 0 is —",
+          "options": [
+            "real and equal",
+            "real, distinct and rational",
+            "real, distinct and irrational",
+            "no real roots"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "D = b² − 4ac = (−6)² − 4(3)(−3) = 36 + 36 = 72.\n72 > 0 and is not a perfect square, so the roots are real, distinct and irrational."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The quadratic equation 3x² + √7 x + 2 = 0 has —",
+          "options": [
+            "two equal real roots",
+            "two distinct real roots",
+            "more than two real roots",
+            "no real roots"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "D = (√7)² − 4(3)(2) = 7 − 24 = −17 < 0.\nSo there are no real roots."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The roots of the quadratic equation px² − qx + r = 0 are real and equal if —",
+          "options": [
+            "p² = 4qr",
+            "q² = 4pr",
+            "−q² = 4pr",
+            "p² > 4qr"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Equal roots need D = 0: (−q)² − 4pr = 0, so q² = 4pr."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "If 3 is a root of the quadratic equation x² − px + 3 = 0, then p is equal to —",
+          "options": [
+            "4",
+            "−4",
+            "3",
+            "2"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Put x = 3: 9 − 3p + 3 = 0, so 3p = 12 and p = 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The roots of x² − 5x + 6 = 0 are —",
+          "options": [
+            "2 and 3",
+            "−2 and −3",
+            "1 and 6",
+            "−1 and −6"
+          ],
+          "answer": "A",
+          "work": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or 3."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "For which value of k does x² − 6x + k = 0 have equal roots?",
+          "options": [
+            "9",
+            "6",
+            "3",
+            "36"
+          ],
+          "answer": "A",
+          "work": "D = 36 − 4k = 0, so k = 9."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "11 × 3 = 33",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Solve the quadratic equation (x − 2)² − 5x − 3 = 0 and give your answer correct to 3 significant figures.",
+          "answer": "(x − 2)² − 5x − 3 = 0 gives x² − 4x + 4 − 5x − 3 = 0, i.e. x² − 9x + 1 = 0.\nx = [9 ± √(81 − 4)] ÷ 2 = (9 ± √77) ÷ 2 = (9 ± 8.775) ÷ 2.\nx = 17.775 ÷ 2 = 8.887 ≈ 8.89 or x = 0.225 ÷ 2 = 0.1125 ≈ 0.113.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Solve 2x² − 5x − 4 = 0, giving your answer correct to three significant figures.",
+          "answer": "a = 2, b = −5, c = −4; D = 25 + 32 = 57; √57 = 7.550.\nx = (5 ± 7.550) ÷ 4.\nx = 12.550 ÷ 4 = 3.1375 ≈ 3.14 or x = −2.550 ÷ 4 = −0.6375 ≈ −0.637.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Solve the quadratic equation 2x² − 10x + 5 = 0 and give your answer correct to three significant figures.",
+          "answer": "D = 100 − 40 = 60; √60 = 7.746.\nx = (10 ± 7.746) ÷ 4.\nx = 17.746 ÷ 4 = 4.4365 ≈ 4.44 or x = 2.254 ÷ 4 = 0.5635 ≈ 0.564.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Solve the quadratic equation x² + 4x − 8 = 0. Give your answer correct to one decimal place.",
+          "answer": "D = 16 + 32 = 48; √48 = 6.928.\nx = (−4 ± 6.928) ÷ 2.\nx = 2.928 ÷ 2 = 1.464 ≈ 1.5 or x = −10.928 ÷ 2 = −5.464 ≈ −5.5.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Solve x² + 7x = 7 and give your answer correct to two decimal places.",
+          "answer": "x² + 7x − 7 = 0; D = 49 + 28 = 77; √77 = 8.775.\nx = (−7 ± 8.775) ÷ 2.\nx = 1.775 ÷ 2 = 0.8875 ≈ 0.89 or x = −15.775 ÷ 2 = −7.8875 ≈ −7.89.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Solve for x the quadratic equation x² − 4x − 8 = 0. Give your answer correct to three significant figures.",
+          "answer": "D = 16 + 32 = 48; √48 = 6.928.\nx = (4 ± 6.928) ÷ 2.\nx = 5.464 ≈ 5.46 or x = −1.464 ≈ −1.46.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Find the value of k for which the equation x² + 4kx + (k² − k + 2) = 0 has equal roots.",
+          "answer": "D = 0: (4k)² − 4(1)(k² − k + 2) = 0.\n16k² − 4k² + 4k − 8 = 0, so 12k² + 4k − 8 = 0, i.e. 3k² + k − 2 = 0.\n(3k − 2)(k + 1) = 0, so k = 2/3 or k = −1.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Solve the quadratic equation x² − 3(x + 3) = 0 and give your answer correct to two significant figures.",
+          "answer": "x² − 3x − 9 = 0; D = 9 + 36 = 45; √45 = 6.708.\nx = (3 ± 6.708) ÷ 2.\nx = 4.854 ≈ 4.9 or x = −1.854 ≈ −1.9.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Solve by factorisation: 3x² − 5x − 2 = 0.",
+          "answer": "Split the middle term: 3x² − 6x + x − 2 = 0 (3 × (−2) = −6; −6 + 1 = −5).\n3x(x − 2) + 1(x − 2) = 0 ⇒ (3x + 1)(x − 2) = 0.\nx = −1/3 or x = 2."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Solve x² − 7x + 3 = 0 correct to two decimal places.",
+          "answer": "a = 1, b = −7, c = 3. D = 49 − 12 = 37, √37 = 6.083.\nx = (7 ± 6.083)/2 ⇒ x = 6.54 or x = 0.46 (to 2 decimal places)."
+        },
+        {
+          "id": "2.11",
+          "type": "open",
+          "q": "Use the quadratic formula to solve 2x² − 7x + 3 = 0.",
+          "answer": "a = 2, b = −7, c = 3. D = 49 − 24 = 25. x = (7 ± 5)/4, so x = 3 or x = 1/2."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "6 × 4 = 24",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "The difference of two natural numbers is 5 and the sum of their reciprocals is 3/10. Find the two numbers.",
+          "answer": "Let the numbers be x and x + 5.\n1/x + 1/(x + 5) = 3/10 gives 10(2x + 5) = 3x(x + 5).\n20x + 50 = 3x² + 15x, so 3x² − 5x − 50 = 0.\n(3x + 10)(x − 5) = 0, so x = 5 (x = −10/3 is not natural).\nThe numbers are 5 and 10.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mr. and Mrs. Das travel 350 km by car from Delhi to Kasauli. Because of heavy rain the average speed of the car was reduced by 20 km/h and the time of the journey increased by 2 hours. Find (a) the original speed of the car, (b) the number of hours they took at the reduced speed.",
+          "answer": "Let the original speed be x km/h.\n350/(x − 20) − 350/x = 2 gives 350 × 20 = 2x(x − 20).\n3,500 = x² − 20x, so x² − 20x − 3,500 = 0.\n(x − 70)(x + 50) = 0, so x = 70 (speed cannot be negative).\n(a) Original speed = 70 km/h.\n(b) Reduced speed = 50 km/h; time = 350 ÷ 50 = 7 hours.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A man covers 100 km travelling at a uniform speed of x km/h. Had the speed been 5 km/h more, it would have taken 1 hour less. Find x.",
+          "answer": "100/x − 100/(x + 5) = 1 gives 100 × 5 = x(x + 5).\nx² + 5x − 500 = 0, so (x − 20)(x + 25) = 0.\nx = 20 (x = −25 rejected). The original speed is 20 km/h.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "A bus covers 240 km at a uniform speed. Due to heavy rain its speed is reduced by 10 km/h and it takes two hours longer. Taking the uniform speed as x km/h, form an equation and solve it to find x.",
+          "answer": "240/(x − 10) − 240/x = 2 gives 240 × 10 = 2x(x − 10).\nx² − 10x − 1,200 = 0, so (x − 40)(x + 30) = 0.\nx = 40 km/h (x = −30 rejected).",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "₹7,500 was divided equally among a certain number of children. Had there been 20 fewer children, each would have received ₹100 more. Find the original number of children.",
+          "answer": "Let there be n children: 7,500/(n − 20) − 7,500/n = 100.\n7,500 × 20 = 100n(n − 20), so n² − 20n − 1,500 = 0.\n(n − 50)(n + 30) = 0, so n = 50 children.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "The product of two consecutive natural numbers which are multiples of 3 is 810. Find the two numbers.",
+          "answer": "Let the numbers be 3n and 3n + 3.\n3n(3n + 3) = 810 gives 9n² + 9n − 810 = 0, so n² + n − 90 = 0.\n(n + 10)(n − 9) = 0, so n = 9.\nThe numbers are 27 and 30.",
+          "years": [
+            "ICSE 2019"
+          ]
+        }
+      ]
+    }
+  ]
+}

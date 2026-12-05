@@ -1,0 +1,153 @@
+{
+  "lesson": 8,
+  "title": "Active and Passive Voice",
+  "module": 2,
+  "summary": [
+    "## Rule",
+    "In the active voice the subject does the action; in the passive voice the subject receives it. Passive = object of the active becomes subject + to be (in the tense of the active verb) + past participle + (by + agent).",
+    "## Changes by tense",
+    "Simple present: is/are + V3. Present continuous: is/are being + V3. Present perfect: has/have been + V3. Simple past: was/were + V3. Past continuous: was/were being + V3. Past perfect: had been + V3. Simple future: will be + V3. Modals: modal + be + V3 (can be done, must be done).",
+    "## Special cases",
+    "Questions: Who wrote this? - By whom was this written? Imperatives: Open the door - Let the door be opened / You are requested to open the door. Verbs with two objects: He gave me a book - I was given a book (or A book was given to me). Drop the agent when it is unknown or unimportant."
+  ],
+  "mcq": [
+    [
+      "The passive of 'She writes a letter' is —",
+      [
+        "A letter is written by her",
+        "A letter was written by her",
+        "A letter is being written by her",
+        "A letter has been written by her"
+      ],
+      "A",
+      null,
+      {
+        "work": "Simple present - is + V3."
+      }
+    ],
+    [
+      "The passive of 'They are building a bridge' is —",
+      [
+        "A bridge is built",
+        "A bridge is being built by them",
+        "A bridge was being built",
+        "A bridge has been built"
+      ],
+      "B",
+      null,
+      {
+        "work": "Present continuous - is being + V3."
+      }
+    ],
+    [
+      "'The work must be completed' is the passive of —",
+      [
+        "They must complete the work",
+        "They can complete the work",
+        "They will complete the work",
+        "They completed the work"
+      ],
+      "A",
+      null,
+      {
+        "work": "Modal + be + V3."
+      }
+    ],
+    [
+      "The passive of 'Who broke the window?' is —",
+      [
+        "By whom the window was broken?",
+        "By whom was the window broken?",
+        "Who was the window broken?",
+        "Who has broken the window?"
+      ],
+      "B",
+      null,
+      {
+        "work": "Question passive with 'By whom was ... ?'"
+      }
+    ],
+    [
+      "Begin: The window pane ... (The children have broken the window pane.)",
+      [
+        "The window pane had been broken by the children.",
+        "The window pane has been broken by the children.",
+        "The window pane has not been broken by the children.",
+        "The window pane had not been broken by the children."
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Present perfect passive: has been + V3."
+      }
+    ],
+    [
+      "Begin: The wounded ... (Some boys were helping the wounded man.)",
+      [
+        "The wounded man was helping some boys.",
+        "The wounded man were helping some boys.",
+        "The wounded man was being helped by some boys.",
+        "The wounded boys were helping the man."
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Past continuous passive: was being + V3."
+      }
+    ],
+    [
+      "Begin: Promises ... (One should keep one's promises.)",
+      [
+        "Promises should keep one.",
+        "One's promises are not meant to be kept.",
+        "Promises should be kept.",
+        "Promises are one's to keep."
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Modal passive: should be kept."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Change into the passive: The teacher praised the boy.",
+      "The boy was praised by the teacher.",
+      null
+    ],
+    [
+      "Change into the active: The thief was caught by the police.",
+      "The police caught the thief.",
+      null
+    ],
+    [
+      "Change into the passive: Please shut the door.",
+      "You are requested to shut the door. / Let the door be shut.",
+      null
+    ],
+    [
+      "State the rule for changing active voice to passive voice. When may the agent be dropped?",
+      "The object of the active becomes the subject; use 'to be' in the tense of the active verb + past participle + (by + agent). The agent is dropped when it is unknown or unimportant, e.g. 'My bag was stolen.'",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Change into the passive voice: (a) The farmers have sown the seeds. (b) Someone is calling you. (c) Do you know him?",
+      "(a) The seeds have been sown by the farmers. (b) You are being called (by someone). (c) Is he known to you?",
+      null
+    ],
+    [
+      "Rewrite in the active voice: (a) The letter will be posted by Meena. (b) The chair was being repaired.",
+      "(a) Meena will post the letter. (b) Someone was repairing the chair.",
+      null
+    ]
+  ]
+}

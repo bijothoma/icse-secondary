@@ -1,0 +1,87 @@
+{
+  "subject": "english2",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: Julius Caesar, Act III — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scene 1: The Capitol"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Caesar ignores the soothsayer ('The ides of March are come' - 'but not gone') and Artemidorus's warning. Metellus Cimber kneels and petitions for his banished brother; Caesar refuses, declaring himself 'constant as the northern star'. The conspirators stab him: Casca first, then others, and finally Brutus. Caesar says 'Et tu, Brute? Then fall, Caesar.' Brutus tells the people they have not killed a tyrant out of hate but to save Rome. Antony sends a servant to ask if he may come, and then, left alone, speaks to the body: 'O pardon me, thou bleeding piece of earth', and prophesies civil strife: 'Cry havoc, and let slip the dogs of war.' Brutus allows Antony to speak at the funeral, against Cassius's warning."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scene 2: The Forum"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Brutus speaks in plain prose ('Not that I loved Caesar less, but that I loved Rome more') and the crowd cheers him. Antony then speaks in verse: 'Friends, Romans, countrymen, lend me your ears.' By repeating 'Brutus is an honourable man' ironically, showing Caesar's wounds and mantle, reading the will (a gift of seventy-five drachmas to every citizen and his gardens) he turns the mob against the conspirators. The mob rushes off to burn their houses."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scene 3"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Cinna the poet is mistaken for Cinna the conspirator and torn apart by the mob, though he cries 'I am Cinna the poet.'"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Key points"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Rhetoric and persuasion; the fickleness of the mob; Brutus's idealism and misjudgment; Antony's cunning."
+        ]
+      ]
+    }
+  ]
+}

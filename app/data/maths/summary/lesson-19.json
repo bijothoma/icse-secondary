@@ -1,0 +1,69 @@
+{
+  "subject": "maths",
+  "lesson": 19,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 19: Trigonometric Identities — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Basic identities"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "sin²θ + cos²θ = 1 ⇒ sin²θ = 1 − cos²θ, cos²θ = 1 − sin²θ\n1 + tan²θ = sec²θ ⇒ sec²θ − tan²θ = 1\n1 + cot²θ = cosec²θ ⇒ cosec²θ − cot²θ = 1\ntan θ = sin θ/cos θ; cot θ = cos θ/sin θ; sec θ = 1/cos θ; cosec θ = 1/sin θ\nsin³θ + cos³θ = (sin θ + cos θ)(1 − sin θ cos θ); sin³θ − cos³θ = (sin θ − cos θ)(1 + sin θ cos θ)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Complementary angles"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "sin(90° − θ) = cos θ, cos(90° − θ) = sin θ, tan(90° − θ) = cot θ. Hence sin 57° = cos 33°, tan 33° = cot 57°, etc. Values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, tan 60° = √3, tan 30° = 1/√3."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Proving identities"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. Start with the more complicated side (usually the left) and reduce it to the other side.\n2. Convert everything into sin and cos.\n3. Use (a + b)(a − b) = a² − b² and the cube factorisations above.\n4. Multiply numerator and denominator by the conjugate to clear a sum or difference in the denominator.\n5. Write 'LHS = RHS. Hence proved.'"
+        ]
+      ]
+    }
+  ]
+}

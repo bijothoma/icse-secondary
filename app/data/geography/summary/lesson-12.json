@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Waste Management — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Waste and its effects"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Waste is any unwanted material discarded by households, industries, agriculture and hospitals. Accumulation of waste pollutes air, water and soil, spreads diseases, spoils the environment and breeds pests. E-waste has risen with rapid obsolescence of electronic goods and a growing use of gadgets. Radioactive waste is the most harmful, because it emits radiation for a long time, causing cancer and genetic damage."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Methods of waste disposal"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Segregation (separating biodegradable and non-biodegradable waste, which helps recycling and safe disposal). Dumping (waste thrown on open land or landfills, which pollutes, and landfills are placed far from cities to avoid odour, disease and groundwater pollution). Composting (decomposition of organic waste into manure; reduces waste and gives manure). Reduce, Reuse, Recycle (the 3Rs): recycling means turning used material into new products e.g. paper and plastic. Waste in households can be made into compost; industry waste (fly ash for bricks); agriculture (crop residue for biogas)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Initiatives"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The government's Swachh Bharat Abhiyan and Solid Waste Management Rules; schools can have segregation bins and composting pits."
+        ]
+      ]
+    }
+  ]
+}

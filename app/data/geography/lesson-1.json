@@ -1,0 +1,154 @@
+{
+  "subject": "geography",
+  "lesson": 1,
+  "title": "Topographical Maps: Grid References, Scale, Direction and Symbols",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In a six-figure grid reference, the first two figures stand for —",
+          "options": [
+            "northing",
+            "easting",
+            "latitude",
+            "contour"
+          ],
+          "answer": "B",
+          "work": "Eastings are always written before northings."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Representative Fraction 1:50,000 means 1 cm on the map represents —",
+          "options": [
+            "50 m",
+            "500 m",
+            "5 km",
+            "50 km"
+          ],
+          "answer": "B",
+          "work": "50,000 cm = 500 m."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A bench mark is marked by —",
+          "options": [
+            "BM with a figure",
+            "a triangle",
+            "a cross",
+            "a circle"
+          ],
+          "answer": "A",
+          "work": "BM shows a surveyed height above sea level."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which colour is used for water bodies on a toposheet?",
+          "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Black"
+          ],
+          "answer": "B",
+          "work": "Rivers, tanks and streams are blue."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "10 × 2 = 20",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What is a four-figure and a six-figure grid reference?",
+          "answer": "A four-figure reference locates a 1 km square (eastings then northings); a six-figure reference divides the square into tenths in each direction and locates a point to within 100 m."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What does the Representative Fraction 1:50,000 mean? How many cm on the map represent 2.5 km?",
+          "answer": "1 cm on the map represents 50,000 cm = 0.5 km on the ground. 2.5 km is 5 cm on the map."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Name the eight cardinal points.",
+          "answer": "North, north-east, east, south-east, south, south-west, west and north-west."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What is a spot height? How is it different from a bench mark?",
+          "answer": "A spot height is a point on the map with its height marked by a dot and a figure. A bench mark is a point whose height has been surveyed accurately above mean sea level and is marked BM."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "How can the area of a part of a toposheet be calculated?",
+          "answer": "Count the full squares (each 1 sq km at 1:50,000), count the squares that are more than half as full squares and ignore the ones with less than half; or add up partly covered squares as halves."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Which symbols or colours are used for the following on a Survey of India map: (a) cultivated land (b) a pucca road (c) a temple (d) a seasonal stream?",
+          "answer": "Cultivated land – a light yellow (or white) tint; a metalled road – a red double line (black for unmetalled); a temple – a conventional symbol such as a small flag on a building; a seasonal stream – a broken blue line."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "What does the black horizontal line between two northings at a causeway or a bridge show?",
+          "answer": "A causeway or bridge across a stream; a black line across the blue line shows where a road crosses a river or a dry stream.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "What is the use of the map index (key) on a toposheet?",
+          "answer": "It explains the conventional symbols and colours used for roads, settlements, water, vegetation and boundaries so the user can read the map."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Define 'relative height' and give an example.",
+          "answer": "The difference in the height of two places. If one place is at 480 m and another at 360 m, the relative height is 120 m."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "What does the sheet number of a Survey of India map show? How is the length of a curved road measured on the map?",
+          "answer": "It identifies the area covered by the map sheet (e.g. G43S7). The length of a curved road is measured with a piece of thread laid along the road and then measured on the scale."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "1 × 3 = 3",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Explain how a place on a toposheet can be located using a six-figure grid reference, e.g. 362001.",
+          "answer": "The first three figures give the easting: 36 is the easting line and 2 means two-tenths of the way into the next square. The last three give the northing: 00 is the line and 1 is one-tenth along the square. So the point is 36.2 east, 00.1 north."
+        }
+      ]
+    }
+  ]
+}

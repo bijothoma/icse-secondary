@@ -1,0 +1,166 @@
+{
+  "subject": "english2",
+  "lesson": 3,
+  "title": "When Great Trees Fall (Maya Angelou)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "'Great trees' in the poem stand for —",
+          "options": [
+            "forests",
+            "great and noble people",
+            "tall buildings",
+            "ancient gods"
+          ],
+          "answer": "B",
+          "work": "They are a metaphor for great souls."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "When great trees fall, the rocks on distant hills —",
+          "options": [
+            "laugh",
+            "shudder",
+            "dance",
+            "crumble"
+          ],
+          "answer": "B",
+          "work": "The earth responds with fear."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The poem ends on a note of —",
+          "options": [
+            "despair",
+            "hope and healing",
+            "anger",
+            "humour"
+          ],
+          "answer": "B",
+          "work": "Our senses are restored and we can 'be better'."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The form of the poem is —",
+          "options": [
+            "sonnet",
+            "free verse",
+            "ballad",
+            "limerick"
+          ],
+          "answer": "B",
+          "work": "It has no regular rhyme or metre."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The mood in the poem 'When Great Trees Fall' moves from ____.",
+          "options": [
+            "hurt to wonder",
+            "calm to distress",
+            "hope to despair",
+            "fear to hope"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The poem begins with fear and shock and ends with hope and the courage to be better."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Statement 1: When great trees fall, the world is left permanently unstable. Statement 2: The natural world reacts with fear and uncertainty when great trees fall.",
+          "options": [
+            "(1) is false, but (2) is true.",
+            "Both (1) and (2) are false.",
+            "(1) is true, but (2) is false.",
+            "Both (1) and (2) are true."
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Statement 1 is false because the poem ends in restored senses and hope; statement 2 is true."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "3 × 2 = 6",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What is the effect of the fall of great trees on the animals?",
+          "answer": "Lions hunker down in tall grasses and elephants lose their grace; nature responds with fear and awe."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Explain 'Great souls die and our reality, bound to them, takes leave of us.'",
+          "answer": "When great people die, part of our own lives and sense of what is real leaves with them, since our world was shaped by their presence."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What message does the repeated line 'They existed' give?",
+          "answer": "That the great ones lived and left an example; their memory gives us courage to live better."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "How does the poem move from grief to hope?",
+          "answer": "It begins with earthquakes in nature and a moan of grief, then the poet describes shock and silence. Slowly, 'our senses, restored', whisper that the great ones existed. Their example teaches us to be loved, bold and better; thus grief turns into inspiration."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Comment on the use of nature imagery in the poem.",
+          "answer": "Trees, rocks, lions and elephants show that the death of the great shakes the entire world, creating a feeling of vastness. Imagery makes an abstract grief concrete and universal."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "What three images from the natural world does Angelou use to describe the effect of great trees falling? What mood do these lines create?",
+          "answer": "Rocks on distant hills shudder, lions hunker down in the tall grasses and elephants lumber after safety. The mood is one of fear, shock and unease.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "What words describe the air when great souls die? What feeling is expressed in 'We breathe, briefly'? What are the two things we remember and regret?",
+          "answer": "The air becomes 'light, rare, sterile'. 'We breathe, briefly' expresses grief and breathlessness, as if life itself were hard to take. Our memory dwells on kind words unsaid and promised walks never taken, and our souls shrink, dependent on their nurture.",
+          "years": [
+            "ICSE 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

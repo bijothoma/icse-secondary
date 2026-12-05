@@ -1,0 +1,465 @@
+{
+  "subject": "history",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE History and Civics (H.C.G. Paper 1) layout · Part I (30), Part II (50)",
+  "instructions": [
+    "Part I is compulsory: Question 1 has sixteen MCQs and Question 2 seven answers of 2 marks.",
+    "Part II: attempt two questions from Section A (Civics) and three from Section B (History); each is 10 marks, split (a) 3, (b) 3 and (c) 4.",
+    "Every paper covers all three Civics themes (Parliament, Executive, Judiciary) and the five History themes (1857, nationalism, the mass movements and independence, the world wars, the UN and NAM).",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Part I (compulsory): choose the correct answers.",
+      "marks": "16 × 1 = 16",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "If an adjournment motion is passed in the Lok Sabha —",
+          "options": [
+            "the Lok Sabha will be dissolved",
+            "the House will discuss a matter of urgent public importance",
+            "the President ends the session",
+            "the Government will fall"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Its purpose is to draw attention to a matter of urgent public importance.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "President's Rule in a state is proclaimed on the recommendation of —",
+          "options": [
+            "the Chief Justice",
+            "the Governor",
+            "the Vice-President",
+            "the Speaker"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Governor reports to the President about the breakdown of the constitutional machinery.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Advisory Jurisdiction : Advice to the President :: Judicial Review : —",
+          "options": [
+            "Review its own judgements",
+            "Review the judgements of the High Court",
+            "Review the laws passed by the Parliament",
+            "Review the administration of the Government"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Judicial review tests the validity of laws and executive orders.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The immediate cause of the Revolt of 1857 was —",
+          "options": [
+            "the Doctrine of Lapse",
+            "the Enfield rifle cartridges",
+            "the Vernacular Press Act",
+            "the annexation of Awadh"
+          ],
+          "answer": "B",
+          "work": "The cartridges greased with cow and pig fat hurt the religious feelings of sepoys.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The ______ aimed to introduce equality between British and Indian judges.",
+          "options": [
+            "Arms Act",
+            "Ilbert Bill",
+            "Vernacular Press Act",
+            "Rowlatt Act"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The Ilbert Bill (Lord Ripon, 1883) was opposed by the Europeans.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Tina follows the methods of the Early Nationalists to get a damaged road repaired. She is MOST LIKELY to —",
+          "options": [
+            "organise a violent protest",
+            "write a petition to the authorities",
+            "boycott school",
+            "refuse to pay taxes"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Early Nationalists used petitions and constitutional methods.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The plan of partition of Bengal was proposed by —",
+          "options": [
+            "Lord Curzon",
+            "Lord Lytton",
+            "Lord Ripon",
+            "Lord Minto"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Lord Curzon partitioned Bengal in 1905.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The Rowlatt Act was called the Black Act because Indians —",
+          "options": [
+            "were banned from schools",
+            "could be arrested and imprisoned without trial",
+            "were taxed heavily",
+            "were forced to serve in the army"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "It denied basic civil liberties.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The Dandi March launched the —",
+          "options": [
+            "Non-Cooperation Movement",
+            "Civil Disobedience Movement",
+            "Quit India Movement",
+            "Khilafat Movement"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Gandhi broke the salt law at Dandi on 6 April 1930.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "______ was one of the causes of the Quit India Movement.",
+          "options": [
+            "The Rowlatt Act",
+            "The failure of the Cripps Mission",
+            "The Partition of Bengal",
+            "The Simon Commission"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The Cripps proposals failed to satisfy Indians.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "Forward Bloc aimed to abolish the —",
+          "options": [
+            "Subsidiary Alliance",
+            "Zamindari system",
+            "Doctrine of Lapse",
+            "Dyarchy"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Bose wanted a socialist state.",
+          "note": "Chapter 14."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "The Cabinet Mission came to India in —",
+          "options": [
+            "1942",
+            "1946",
+            "1947",
+            "1930"
+          ],
+          "answer": "B",
+          "work": "It reached India in March 1946.",
+          "note": "Chapter 15."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "Identify the odd one out among the signatories of the Triple Entente:",
+          "options": [
+            "France",
+            "Russia",
+            "Japan",
+            "England"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The Entente comprised Britain, France and Russia.",
+          "note": "Chapter 16."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "The Second World War began with Hitler's attack on —",
+          "options": [
+            "France",
+            "Poland",
+            "Russia",
+            "Austria"
+          ],
+          "answer": "B",
+          "work": "On 1 September 1939.",
+          "note": "Chapter 18."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "The International Court of Justice has ______ judges.",
+          "options": [
+            "15",
+            "10",
+            "9",
+            "5"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ],
+          "work": "Fifteen judges are elected for nine years.",
+          "note": "Chapter 19."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "Identify the principle of Panchsheel:",
+          "options": [
+            "Armed neutrality",
+            "Peaceful coexistence",
+            "Military alliance",
+            "Nuclear deterrence"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "One of the five principles is peaceful coexistence.",
+          "note": "Chapter 21."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Part I (compulsory): short answers (2 marks each).",
+      "marks": "7 × 2 = 14",
+      "type": "open",
+      "fixed": false,
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two repressive policies of Lord Lytton.",
+          "answer": "The Vernacular Press Act 1878 (to curb the Indian-language press), and the Arms Act 1878 (Indians needed a licence to carry arms); also the reduction of the age limit for the ICS examination.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention any two factors that led to the formation of the Muslim League.",
+          "answer": "The British policy of divide and rule, and the Partition of Bengal; the fear that Muslim interests would not be safe in a Congress dominated by Hindus.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Who launched the Khilafat Movement in India? Mention two other causes of the Non-Cooperation Movement.",
+          "answer": "The Ali Brothers (Muhammad Ali and Shaukat Ali). Other causes: the Rowlatt Act, and the Jallianwala Bagh massacre.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 11."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Name two leaders of the Quit India Movement and two forms of the people's protest.",
+          "answer": "Aruna Asaf Ali, Jayaprakash Narayan and Ram Manohar Lohia. People held hartals and strikes and cut communication lines (telegraph, railway); parallel governments were set up at Ballia, Tamluk and Satara.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Imagine you were part of the Indian National Army. Mention any two objectives of the army.",
+          "answer": "To liberate India from British rule through armed struggle; to unite Indians of all religions and regions in the freedom struggle.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 14."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "In which year did the Partition of India happen? Who was responsible for the Partition?",
+          "answer": "In 1947. The two-nation theory and the demands of the Muslim League under Jinnah, together with the British 'divide and rule' policy, led to the Partition.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 15."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Name the two alliances formed in Europe before the beginning of the First World War.",
+          "answer": "The Triple Alliance (Germany, Austria-Hungary and Italy) and the Triple Entente (Britain, France and Russia).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 16."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Part II, Section A (Civics): attempt any two questions (10 marks each).",
+      "marks": "2 × 10 = 20",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Mention any three circumstances in which Parliament can make laws on subjects in the State List. [3]\n(b) Explain the composition of the Rajya Sabha. [3]\n(c) The Parliament controls the functioning of the Executive. Mention any four ways in which it exercises control. [4]",
+          "answer": "(a) (1) When the Rajya Sabha passes a resolution by a two-thirds majority that it is in the national interest. (2) During a National Emergency. (3) When two or more states request Parliament to legislate (also: to implement international treaties; during President's Rule).\n\n(b) It has a maximum of 250 members. 238 represent the states and Union Territories and are indirectly elected by the elected members of the state legislative assemblies; 12 are nominated by the President for their contribution to literature, science, art and social service.\n\n(c) (1) Question Hour: members ask ministers questions and supplementaries, making them accountable. (2) Adjournment and calling-attention motions draw attention to urgent matters. (3) A no-confidence motion can force the Council of Ministers to resign. (4) Budget: Parliament approves the demands for grants and can pass cut motions; committees (e.g. Public Accounts Committee) examine the spending. (5) Debates and resolutions on policy.",
+          "note": "Chapter 2.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2024",
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) What is meant by collective responsibility of the Council of Ministers? [3]\n(b) Mention any three legislative powers of the President. [3]\n(c) The Prime Minister is central to the life of the Cabinet. Justify the statement by mentioning any four powers of the Prime Minister with reference to the Cabinet. [4]",
+          "answer": "(a) The Council of Ministers is jointly responsible to the Lok Sabha for the policies and acts of the government. If the Lok Sabha passes a vote of no confidence against the ministry or defeats an important bill, all the ministers must resign together; all ministers must defend a Cabinet decision.\n\n(b) (1) He summons and prorogues the Houses and dissolves the Lok Sabha. (2) He addresses Parliament and nominates 12 members to the Rajya Sabha. (3) He gives assent to bills and can issue ordinances when Parliament is not in session.\n\n(c) (1) The Cabinet comes into being with the PM's appointment; he/she selects the ministers. (2) He/she distributes and changes the portfolios. (3) He/she presides over its meetings and sets the agenda. (4) He/she can ask a minister to resign or have him dismissed; if the PM resigns, the whole Cabinet ceases to exist. (5) He/she coordinates the work of all departments.",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Mention any three cases that come under the Original Jurisdiction of the High Court. [3]\n(b) Mention any three ways in which the Constitution ensures the independence of the Judiciary. [3]\n(c) What are Lok Adalats? Mention any three advantages of Lok Adalats. [4]",
+          "answer": "(a) Cases of marriage and divorce, wills and probate, admiralty, company law, contempt of court, revenue matters and election petitions; enforcement of Fundamental Rights (any three).\n\n(b) (1) Judges are appointed by the President on the collegium's recommendation. (2) Security of tenure: removal only by impeachment. (3) Salaries and allowances are charged on the Consolidated Fund and cannot be reduced; a retired judge cannot practise before any court.\n\n(c) Lok Adalats are people's courts set up to settle disputes through conciliation and compromise outside the regular courts.\nAdvantages: (1) justice is quick and the dispute is settled in one sitting; (2) there is no court fee and the expense is low; (3) the decision is final and binding with no appeal; (4) it reduces the burden of pending cases in courts.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Part II, Section B (History): attempt any three questions (10 marks each).",
+      "marks": "3 × 10 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(a) Mention any three changes made in the administration with the end of the Company's rule. [3]\n(b) Mention any three objectives of the Congress at the time of its foundation. [3]\n(c) Mention any four changes made in the army after the Revolt. [4]",
+          "answer": "(a) (1) The Company's rule ended and the British Crown took over. (2) A Secretary of State for India with a Council of fifteen was appointed. (3) The Governor-General became the Viceroy; the Court of Directors and the Board of Control were abolished.\n\n(b) (1) To promote friendly relations among the nationalist workers from all over India. (2) To develop and consolidate the feeling of national unity. (3) To form public opinion on political and social problems and present demands to the government.\n\n(c) (1) The proportion of European soldiers to Indian soldiers was increased (about 1:2 in the Bengal army). (2) Artillery and key military posts were kept in European hands. (3) Regiments were reorganised on the basis of caste, religion and region so that they would not unite. (4) The Indian soldiers were recruited from 'martial races' like Sikhs, Gurkhas and Punjabis; strict discipline and separate barracks.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2025",
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(a) Mention the contributions of Dadabhai Naoroji and G.K. Gokhale to the national movement. [3]\n(b) Mention any three economic causes of the growth of nationalism. Name two precursors of the Indian National Congress. [3]\n(c) Explain the aims and methods of the Early Nationalists. Why is their role important? [4]",
+          "answer": "(a) Dadabhai Naoroji: gave the theory of the economic drain, was the first Indian in the House of Commons and president of the Congress three times. G.K. Gokhale: a leading moderate in the Imperial Council; founded the Servants of India Society (1905) for service and mentored Gandhi.\n\n(b) The drain of wealth to England, the decline of Indian handicrafts and heavy taxation, and the exploitation of peasants. The railways, post and telegraph also united the country. Precursors: the East India Association (Dadabhai Naoroji, London, 1866) and the Indian Association (Surendranath Banerjee, 1876).\n\n(c) Aims: reform of the councils, Indianisation of services, economic reforms, civil rights. Methods: 'prayer and protest', petitions, meetings, deputations, the press. Importance: they made the Indians aware of British exploitation (drain theory), spread political education, created a national platform in the Congress and prepared the ground for the later phases of the struggle.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(a) Mention any four clauses of the Gandhi-Irwin Pact. [3]\n(b) Mention any three points to analyse the impact of the Non-Cooperation Movement. [3]\n(c) Describe the Dandi March and mention its importance. [4]",
+          "answer": "(a) (1) The Congress agreed to suspend the Civil Disobedience Movement. (2) It agreed to attend the Second Round Table Conference. (3) The government agreed to release all political prisoners not convicted of violence. (4) It agreed to allow people to make salt for domestic use, to withdraw ordinances and to lift the ban on the Congress.\n\n(b) (1) It made the Congress a mass movement, bringing in peasants, workers, women and students. (2) It created Hindu-Muslim unity for a time. (3) It spread the use of khadi and boycott of foreign cloth; fear of British power diminished.\n\n(c) On 12 March 1930 Gandhi began a march of about 240 miles from Sabarmati to Dandi with 78 volunteers, and on 6 April broke the salt law by picking up salt. This was the start of the Civil Disobedience Movement. It was a symbolic attack on an unjust tax, and made people of all classes, including women, join the struggle. It attracted worldwide attention and showed the strength of non-violence.",
+          "note": "Chapter 12.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(a) Mention any three similarities between the ideologies of Fascism and Nazism. [3]\n(b) According to the Treaty of Versailles, mention: (a) the war reparation to be paid by Germany (b) two ways in which France benefited. [3]\n(c) Explain the causes for the rise of Fascism in Italy and Nazism in Germany. [4]",
+          "answer": "(a) (1) Both were extreme nationalist and totalitarian. (2) Both believed in militarism and expansion, and the cult of a single leader. (3) Both opposed democracy, communism and liberalism, and controlled the press.\n\n(b) (a) £6,600 million. (b) France got back Alsace-Lorraine and received the coal mines of the Saar valley for fifteen years.\n\n(c) Italy: dissatisfaction with the Treaty of Versailles (Italy did not receive the lands promised), economic crisis, unemployment, fear of the Communists, weak government; Mussolini promised glory. Germany: humiliation and reparations of Versailles, the Great Depression, unemployment and inflation, the weakness of the Weimar Republic, fear of communism and Hitler's powerful propaganda promising revival and revenge.",
+          "note": "Chapter 17.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "4.5",
+          "type": "open",
+          "q": "(a) Mention any three functions of the World Health Organisation. [3]\n(b) The General Assembly is the deliberative organ. Mention any three functions of the General Assembly. [3]\n(c) Write a note on the work of the specialised agencies of the UN for the development of the world. [4]",
+          "answer": "(a) (1) It coordinates health work worldwide and sets standards for medicines. (2) It fights diseases like malaria, polio, TB and AIDS and leads immunisation programmes. (3) It gives help in epidemics and emergencies; supports research and clean drinking water.\n\n(b) (1) It discusses and makes recommendations on international questions. (2) It approves the UN budget. (3) It elects the non-permanent members of the Security Council and, with it, the judges of the ICJ; it admits new members.\n\n(c) UNICEF cares for children; the WHO improves world health; the UNESCO promotes education, science and culture; other agencies such as FAO (food and agriculture), ILO (labour) and the World Bank (development finance) help nations. Together, they improve health, literacy, food supply and living conditions.",
+          "note": "Chapter 20.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

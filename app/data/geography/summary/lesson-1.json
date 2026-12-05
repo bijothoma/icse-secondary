@@ -1,0 +1,105 @@
+{
+  "subject": "geography",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Topographical Maps: Grid References, Scale, Direction and Symbols — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Topographical maps"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A topographical map (Survey of India sheet, e.g. 1:50,000) shows natural and man-made features of an area. The sheet number (for example G43S7) identifies the area. Conventional symbols and colours show features: blue for water, brown for contours, green for vegetation, black for man-made features, red for roads and settlements."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Grid references"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The map is divided into squares of 1 km by 1 km by eastings (vertical lines) and northings (horizontal lines). A four-figure grid reference gives the square (eastings first, then northings, for the lower left corner) and a six-figure reference divides the square into tenths to locate a point exactly: e.g. 362001 means easting 36 + 2 tenths and northing 00 + 1 tenth."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scale and distance"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Representative Fraction (RF) = map distance / ground distance, e.g. 1:50,000 means 1 cm = 0.5 km. Statement scale: 2 cm to 1 km. Linear (graphical) scale: a line divided into km. Distance along a curved road is measured with a thread. Area = number of full squares + half the incomplete squares (each square 1 sq km at 1:50,000)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Directions and heights"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Eight cardinal points: N, NE, E, SE, S, SW, W, NW. North is at the top of the sheet. A spot height (marked with a dot and number), a bench mark (BM) with its height above mean sea level, a triangulated height (a triangle) and trigonometrical stations are other height indicators. Relative height is the difference in height between two places."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The map index"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The index (key) printed on a toposheet explains the conventional symbols and colour tints for roads, railways, settlements, water, vegetation and boundaries. It must be consulted to identify settlements, land use and communication routes."
+        ]
+      ]
+    }
+  ]
+}

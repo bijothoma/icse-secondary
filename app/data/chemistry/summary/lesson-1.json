@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Periodic Properties and Variations — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Modern periodic table"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Elements are arranged in order of increasing atomic number in 7 periods (rows) and 18 groups (columns). Elements of a group have the same number of valence electrons and similar properties; across a period the number of valence electrons rises by 1 each time and the number of shells stays the same. The valency of an element in groups 1–2 equals its group number, in groups 13–18 equals 18 − group number (8 − valence electrons). Group 1: alkali metals; group 17: halogens; group 18: noble gases. Hydrogen can be placed in group 1 (loses 1 electron) and also in group 17 (needs 1 electron)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Trends across a period (left to right) and down a group"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Atomic size: decreases across a period (nuclear charge grows, same shells) and increases down a group (more shells). Metallic character: decreases across a period, increases down a group. Ionisation potential (energy to remove an electron from an isolated gaseous atom): increases across a period (the noble gas has the highest), decreases down a group. Electron affinity (energy released when an atom gains an electron): increases across a period (zero for the noble gases), generally decreases down a group. Electronegativity (tendency of an atom to attract the shared pair of electrons in a compound): increases across a period and decreases down a group; fluorine is the most electronegative element. Non-metallic character follows electronegativity; reducing power increases down a group in metals."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Metals form positive ions, are good reducing agents (electron donors) and have low ionisation potential. Non-metals gain electrons, are oxidising agents and have high electronegativity. Ions with the same electronic configuration are isoelectronic (Cl⁻ and K⁺ are both 2, 8, 8). A noble gas atom has a completely filled outer shell, so it has the highest ionisation potential in its period and zero electron affinity."
+        ]
+      ]
+    }
+  ]
+}

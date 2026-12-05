@@ -1,0 +1,137 @@
+{
+  "lesson": 12,
+  "title": "Human Population",
+  "module": 7,
+  "summary": [
+    "## Terms",
+    "Population is the number of individuals of a species in a given area. Demography is the statistical study of human populations. Population density: the number of individuals per unit area. Natality (birth rate): the number of live births per thousand persons per year; mortality (death rate): the number of deaths per thousand per year; growth rate = natality − mortality (plus migration). The population of India is over 140 crore (about 17% of the world's population).",
+    "## Population explosion",
+    "Rapid increase of population, mainly because of falling death rate (better medical care, vaccines, sanitation, food supplies) while the birth rate remains high. Reasons for the high birth rate in India: illiteracy and poverty; early marriage; desire for a male child; lack of family planning awareness; religious and social beliefs; a high proportion of the population in the reproductive age. Effects: pressure on resources (food, water, land, housing, energy, healthcare, education), unemployment, pollution, deforestation and global warming.",
+    "## Control of population",
+    "Education (especially of women), raising the age of marriage, incentives for small families, mass media: posters, film shows, street plays, radio and TV for rural audiences; contraceptive methods: surgical (vasectomy in males, tubectomy in females), barrier (condoms, diaphragm), intra-uterine devices (copper-T) and oral pills. The 'Hum Do, Hamare Do' slogan and the National Population Policy encourage small families."
+  ],
+  "mcq": [
+    [
+      "The number of live births per thousand people per year is called —",
+      [
+        "mortality",
+        "population density",
+        "population growth rate",
+        "natality"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Natality is the birth rate: live births per 1000 of the population in one year."
+      }
+    ],
+    [
+      "Birth rate is the number of live births per thousand persons in —",
+      [
+        "1 year",
+        "2 years",
+        "10 years",
+        "20 years"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Birth rate is expressed per thousand persons per year."
+      }
+    ],
+    [
+      "The statistical study of the human population is called —",
+      [
+        "mortality",
+        "demography",
+        "natality",
+        "equality"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Demography is the statistical study of populations (birth rate, death rate, density)."
+      }
+    ],
+    [
+      "A health organisation wants to educate the rural audience about population control using visually engaging methods. Which would be effective? P. posters; Q. loudspeakers; R. film shows; S. street plays.",
+      [
+        "P, R and S",
+        "Q, R and S",
+        "P, Q and R",
+        "P, Q and S"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Posters, film shows and street plays are visual; loudspeakers are only audio."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Name the number of individuals inhabiting a unit area.",
+      "Population density.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Differentiate between demography and population density (definition).",
+      "Demography is the statistical study of the size, distribution and changes of the human population. Population density is the number of individuals living per unit area (e.g. per square kilometre).",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "'The birth rate in India is very high.' Give two reasons in support of the statement.",
+      "(1) Illiteracy and poverty, and lack of awareness of family planning.\n(2) Early marriages and the preference for male children (also religious or social beliefs).",
+      [
+        "ICSE 2024",
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Explain the term population density. Name the two surgical methods of population control.",
+      "Population density is the number of persons per unit area (per sq. km).\nVasectomy (males) and tubectomy (females).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention two factors responsible for the population explosion in India. Name any two resources which come under pressure due to a rising population.",
+      "Factors: fall in the death rate (better medical facilities) while the birth rate stays high; illiteracy and poverty.\nResources: food and water (also land, energy, housing, forests).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the barrier methods of contraception and state the aim of the slogan 'Hum Do, Hamare Do'.",
+      "Condoms and the diaphragm; (also copper-T and oral pills are other methods).\nThe slogan and the National Population Policy encourage small families of two children.",
+      null
+    ],
+    [
+      "What share of the world's population lives in India? What is the main cause of the population explosion?",
+      "Over 140 crore, about 17% of the world's population.\nThe death rate has fallen (better medical care, vaccines, sanitation, food supplies) while the birth rate remains high.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe the effects of the population explosion on the environment and on the quality of life. Suggest four measures to control it.",
+      "Effects: shortage of food, water and housing; unemployment; strain on health care and education; deforestation to get land and fuel; more pollution and waste; global warming; poor quality of life.\nMeasures: education of people (especially women); raising the legal age at marriage; incentives for small families and family-planning services (contraceptives, vasectomy, tubectomy); mass media (posters, TV, street plays) to spread awareness."
+    ],
+    [
+      "Differentiate between natality and mortality, and explain how they decide the growth rate of a population.",
+      "Natality is the number of live births per thousand of the population per year; mortality is the number of deaths per thousand per year.\nPopulation growth rate = natality − mortality (adjusted for migration). If natality exceeds mortality the population grows; when they are equal it is stable. In India mortality fell faster than natality, which led to the population explosion."
+    ]
+  ]
+}

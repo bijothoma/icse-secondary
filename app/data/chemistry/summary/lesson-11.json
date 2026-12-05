@@ -1,0 +1,69 @@
+{
+  "subject": "chemistry",
+  "lesson": 11,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 11: Organic Chemistry — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Introduction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Carbon forms millions of compounds because of catenation (the property of forming long chains, branched chains and rings) and tetravalency. A homologous series is a family of compounds with the same functional group and general formula, in which successive members differ by CH₂ (14 u). Alkanes CₙH₂ₙ₊₂ (saturated; methane, ethane, propane, butane), alkenes CₙH₂ₙ (one C=C), alkynes CₙH₂ₙ₋₂ (one C≡C), alcohols CₙH₂ₙ₊₁OH, aldehydes (–CHO), carboxylic acids (–COOH). Isomers have the same molecular formula but different structures: butane has two isomers (n-butane and 2-methylpropane). IUPAC naming: longest chain gives the root (meth, eth, prop, but, pent); suffix -ane, -ene, -yne, -ol, -al, -oic acid; number the carbons to give the lowest number to the functional group or branch; e.g. 2-methylpropane, but-2-yne, butan-2-ol, ethanal, ethanoic acid."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Reactions"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Alkanes: combustion (C₂H₆ burns completely: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O) and substitution with chlorine in sunlight: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. Alkenes and alkynes undergo addition: ethene + H₂ (Ni, 200°C) → ethane; ethene + Br₂ (in CCl₄) → 1,2-dibromoethane: the red-brown bromine colour disappears (test for unsaturation); ethyne + 2H₂ (Ni) → ethane. Preparation: ethene from ethanol by dehydration with conc. H₂SO₄ at 170°C: C₂H₅OH → C₂H₄ + H₂O; ethyne from calcium carbide: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂; methane from sodium ethanoate: CH₃COONa + NaOH (soda lime, CaO) → CH₄ + Na₂CO₃; ethane from sodium propanoate: C₂H₅COONa + NaOH → C₂H₆ + Na₂CO₃; dehydrohalogenation of C₂H₄Br₂ with alcoholic KOH: C₂H₄Br₂ + 2KOH → C₂H₂ + 2KBr + 2H₂O."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Alcohols and acids"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Ethanol C₂H₅OH: made by fermentation of sugars; a good solvent; with sodium gives H₂. Methanol is poisonous (denatured alcohol contains methanol). Ethanoic acid CH₃COOH: pure form freezes as ice-like crystals below 16.6°C (glacial acetic acid); weak acid; esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (conc. H₂SO₄ catalyst), the ester has a pleasant fruity smell. Ethene ripens fruits artificially."
+        ]
+      ]
+    }
+  ]
+}

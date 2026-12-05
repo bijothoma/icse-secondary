@@ -1,0 +1,121 @@
+{
+  "lesson": 13,
+  "title": "Human Evolution",
+  "module": 8,
+  "summary": [
+    "## Evolution",
+    "Evolution is the gradual change of living organisms over many generations, giving rise to new species. Lamarck's theory (inheritance of acquired characters) was disproved; Darwin's theory of natural selection says that individuals with favourable variations survive and reproduce (survival of the fittest) and pass those variations to offspring. Speciation is the evolutionary process by which new species arise from existing ones.",
+    "## Evidence",
+    "Fossils (study: palaeontology), homologous organs (the forelimbs of human, whale, bat and horse: the same structure with different functions; evidence of common ancestry), analogous organs (wings of a bird and an insect), vestigial organs (reduced, functionless structures: appendix, wisdom teeth/third molars in the human mouth, ear muscles) and connecting links (Archaeopteryx). Industrial melanism: in England the peppered moth Biston betularia was light-coloured before the Industrial Revolution; as soot darkened the tree trunks, the dark (melanic) forms escaped predation by birds and increased in number, a classic example of natural selection.",
+    "## Human evolution",
+    "Ancestors in the order of appearance: Dryopithecus → Ramapithecus → Australopithecus (about 4 million years ago; walked upright, thick body hair, small brain) → Homo habilis → Homo erectus (used fire and tools) → Neanderthal man (Homo neanderthalensis) → Cro-Magnon man → modern man (Homo sapiens, large brain, little body hair). Trends: increase in brain size, upright posture, reduction in body hair and jaw size, development of speech and culture."
+  ],
+  "mcq": [
+    [
+      "Industrial melanism was observed in —",
+      [
+        "mice",
+        "peppered moth",
+        "house flies",
+        "crow"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The dark form of the peppered moth (Biston betularia) increased in sooty industrial areas because it was camouflaged on dark trees."
+      }
+    ],
+    [
+      "The forelimbs of a human, a whale and a bat are examples of —",
+      [
+        "homologous organs",
+        "analogous organs",
+        "vestigial organs",
+        "connecting links"
+      ],
+      "A",
+      null,
+      {
+        "work": "They have the same basic structure (common ancestry) but are adapted to different functions: homologous organs."
+      }
+    ],
+    [
+      "The theory of natural selection was proposed by —",
+      [
+        "Charles Darwin",
+        "Lamarck",
+        "Mendel",
+        "Watson and Crick"
+      ],
+      "A",
+      null,
+      {
+        "work": "Darwin (and Wallace) proposed natural selection; Lamarck proposed inheritance of acquired characters."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Name the evolutionary process by which new species arise from existing ones.",
+      "Speciation.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Name an insect which is a classic example of natural selection due to industrial melanism.",
+      "The peppered moth (Biston betularia).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "What are vestigial organs? Give one example of a vestigial structure in the human mouth.",
+      "Vestigial organs are organs which are reduced in size and have lost their function in an organism, although they were functional in its ancestors.\nExample in the mouth: the wisdom teeth (third molars).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Arrange in the correct order of evolution: Australopithecus, Cro-Magnon man, Homo erectus, Neanderthal man.",
+      "Australopithecus → Homo erectus → Neanderthal man → Cro-Magnon man.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Differentiate between Australopithecus and modern man on the basis of body hair.",
+      "Australopithecus had thick body hair all over the body; modern man (Homo sapiens) has very little body hair.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Arrange in order of appearance: Homo erectus, Dryopithecus, Australopithecus, Ramapithecus, Homo habilis. State two trends in human evolution.",
+      "Dryopithecus → Ramapithecus → Australopithecus → Homo habilis → Homo erectus.\nTrends: increase in brain size, upright posture, reduction in body hair and jaw size, development of speech and culture (any two).",
+      null
+    ],
+    [
+      "Define evolution. When did Australopithecus live?",
+      "Evolution is the gradual change of living organisms over many generations, giving rise to new species.\nAustralopithecus lived about 4 million years ago.",
+      null
+    ],
+    [
+      "What are fossils? Name the branch of science that studies them and give one example of a connecting link.",
+      "Fossils are preserved remains or impressions of organisms of the past. The study is palaeontology. Archaeopteryx is a connecting link between reptiles and birds.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "State Darwin's theory of natural selection. Explain with the example of the peppered moth.",
+      "Darwin's theory: all organisms produce more offspring than survive (struggle for existence); individuals show variations; those with favourable variations survive and reproduce (survival of the fittest) and pass on the variations, so the population gradually changes.\nPeppered moth: before industrialisation the light moths were camouflaged on lichen-covered trees and the dark ones were eaten by birds. When soot blackened the trees, the dark moths became camouflaged and survived, so their number increased; the light ones were eaten. This shows natural selection acting on a variation (colour)."
+    ],
+    [
+      "Write the main differences between homologous and analogous organs with one example each.",
+      "Homologous organs: same structure and origin, different functions (forelimb of a man and the wing of a bat); they show common ancestry.\nAnalogous organs: different structure and origin, similar function (wings of a bird and of an insect); they show similar adaptation, not common ancestry."
+    ]
+  ]
+}

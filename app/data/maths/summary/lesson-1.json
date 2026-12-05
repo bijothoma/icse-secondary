@@ -1,0 +1,105 @@
+{
+  "subject": "maths",
+  "lesson": 1,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 1: Goods and Services Tax (GST) — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "What is GST?"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "GST is a single tax on the supply of goods and services. The price on which tax is charged is the taxable value. For a sale inside one state (intra-state) the tax is split equally: CGST goes to the Central Government and SGST (or UTGST) to the State Government. For a sale between two states (inter-state) the whole tax is collected as IGST by the Centre."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Taxable value = marked price − discount\nGST = taxable value × rate ÷ 100\nIntra-state: CGST = SGST = ½ of GST (at a 12% rate: 6% + 6%)\nInter-state: IGST = full rate (12%)\nBill amount = taxable value + GST\nIf the price already includes GST: basic price = price × 100 ÷ (100 + rate)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Input Tax Credit (ITC)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A dealer pays GST on what he buys (input tax) and collects GST on what he sells (output tax). He may subtract the input tax from the output tax; this is the input tax credit.\nTax payable to the government = output tax − input tax\nThe consumer finally bears the whole tax; the dealer only passes it on."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. Subtract any discount first; GST is charged on the discounted price.\n2. Read whether the sale is intra-state (CGST + SGST) or inter-state (IGST).\n3. In bills with several items, calculate GST item by item at each item's own rate, then add.\n4. Work out the tax at one rate, e.g. 12% = 6% CGST + 6% SGST, and double-check by adding."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "GST rate slabs"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Goods and services are taxed at slab rates of 5%, 12%, 18% and 28% (some essentials are exempt). The tax payable on a bill = marked price (after discount) × rate of GST; the bill amount = price + GST. For an intra-state sale the rate is split equally between CGST and SGST; for an inter-state sale the full rate is charged as IGST."
+        ]
+      ]
+    }
+  ]
+}

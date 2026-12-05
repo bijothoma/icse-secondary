@@ -1,0 +1,137 @@
+{
+  "subject": "history",
+  "lesson": 13,
+  "title": "The Quit India Movement (1942)",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "______ was one of the causes of the Quit India Movement.",
+          "options": [
+            "The Rowlatt Act",
+            "The failure of the Cripps Mission",
+            "The Partition of Bengal",
+            "The Simon Commission"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The Cripps proposals failed to satisfy Indians."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The slogan of the Quit India Movement was —",
+          "options": [
+            "Swaraj is my birthright",
+            "Do or Die",
+            "Delhi Chalo",
+            "Vande Mataram"
+          ],
+          "answer": "B",
+          "work": "Gandhi's call at Bombay on 8 August 1942."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The Quit India resolution was passed at —",
+          "options": [
+            "Lahore",
+            "Bombay",
+            "Calcutta",
+            "Allahabad"
+          ],
+          "answer": "B",
+          "work": "At the Gowalia Tank maidan, Bombay."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Who hoisted the Congress flag at Gowalia Tank in 1942?",
+          "options": [
+            "Aruna Asaf Ali",
+            "Sarojini Naidu",
+            "Kasturba",
+            "Annie Besant"
+          ],
+          "answer": "A",
+          "work": "She did so after the leaders were arrested."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two causes of the Quit India Movement.",
+          "answer": "The failure of the Cripps Mission, and the threat of a Japanese invasion of India with the British failing to defend Burma and Malaya; also rising prices due to the war.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name two leaders of the Quit India Movement and two forms of the people's protest.",
+          "answer": "Aruna Asaf Ali, Jayaprakash Narayan and Ram Manohar Lohia. People held hartals and strikes and cut communication lines (telegraph, railway); parallel governments were set up at Ballia, Tamluk and Satara."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "3 × 3 = 9",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Mention any two causes of the Quit India Movement and any two of the Civil Disobedience Movement.",
+          "answer": "Quit India: failure of the Cripps Mission; Japanese threat and wartime hardship. Civil Disobedience: the Simon Commission; the Lahore resolution for Poorna Swaraj and the rejection of Gandhi's eleven demands.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Why was the Cripps Mission a failure?",
+          "answer": "It offered only dominion status after the war and allowed the provinces to opt out of the Indian Union, which meant partition. It did not give real power at once, so the Congress and the Muslim League both rejected it."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "State the significance of the Quit India Movement.",
+          "answer": "It was a mass movement, mostly leaderless, which showed India's determination to be free, shook British authority and led to the realisation that British rule could not continue."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Describe the course of the Quit India Movement.",
+          "answer": "The resolution was passed at Bombay on 8 August 1942 and Gandhi gave the call 'Do or Die'. The next morning the leaders were arrested. People revolted: hartals, strikes, attacks on railway stations and post offices. Parallel governments were formed at Ballia, Tamluk and Satara. Aruna Asaf Ali and Jayaprakash Narayan led the underground movement. It was ruthlessly suppressed but made independence inevitable."
+        }
+      ]
+    }
+  ]
+}

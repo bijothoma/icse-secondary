@@ -1,0 +1,142 @@
+{
+  "subject": "english1",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE English Language (Paper 1) layout: Composition 20, Letter 10, Notice and email 10, Comprehension 20, Grammar 20",
+  "instructions": [
+    "Attempt all questions. Question 1: choose one topic; Question 2: choose one letter.",
+    "You are advised to spend not more than 30 minutes on Question 1 and 20 minutes on Question 2.",
+    "Each paper covers every chapter of the course: essay, letter, notice and email, comprehension and summary, and the grammar topics.",
+    "Model answers for the writing tasks are guides; any well-organised answer in correct English earns marks."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Composition (do not spend more than 30 minutes).",
+      "marks": "20",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "Write a composition (300-350 words) on any one of the following:\n(i) Write an original short story that ends with the words: '... and that was the last time I trusted a stranger.'\n(ii) Describe a festival you enjoy: the sights, sounds and smells, and why it is special to you.\n(iii) 'Mobile phones have made students lazy.' Express your views either for or against this statement.\n(iv) Narrate an incident when you helped someone in need. What did you learn from the experience?\n(v) Picture-based task: a crowded railway platform at dawn. Write a story, a description or an account that arises from it.",
+          "answer": "(i) Plan: set the scene (a railway platform or market); the stranger's friendly offer; the trick and its discovery; the narrator's reaction; close with the given last line.\n(ii) Plan: introduction (name the festival); lights, colours and decorations; sounds of music and crackers; food and smells; people gathered; closing thought on why it matters.\n(iii) State your stand. For: copying answers, less reading, distraction. Against: instant information, apps for learning. Answer the opposite view and conclude.\n(iv) Plan: the situation; why you decided to help; what you did; the person's reaction; what you learnt about kindness.\n(v) Describe porters, travellers with luggage, tea vendors, an announcement and a train arriving; or tell a story of someone who is waiting for a loved one. Keep a clear connection to the picture.",
+          "note": "Essay Writing"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Letter writing (do not spend more than 20 minutes).",
+      "marks": "10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Select any one of the following [10]:\n(i) Write a letter to a friend describing your first week in a new school and how you are settling in.\n(ii) Write a letter to the Principal requesting permission to organise a science exhibition in the school. Give details of the plan.",
+          "answer": "(i) Informal: address, date, 'Dear Karan'; ask about his health; describe teachers, classmates, the new routine and a difficulty you faced and how you overcame it; end warmly: 'Yours affectionately, ...'.\n\n(ii) Formal: sender's address and date; Principal, name of school; subject: Permission to hold a Science Exhibition; Respected Madam/Sir; date, venue, models and exhibitors, help needed from teachers, how it will help students; request; 'Yours obediently, ...'.",
+          "note": "Letter Writing"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Notice and email.",
+      "marks": "5 + 5 = 10",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(i) Your school is organising its Annual Sports Day. Write a notice for the notice board. [5]",
+          "answer": "ST. JOHN'S SCHOOL\nNOTICE\n10 January 20XX\nANNUAL SPORTS DAY\nThe Annual Sports Day will be held on 25 January at 8 a.m. in the school ground. Students interested in track and field events should give their names to Mr. Sinha by 15 January. Participants must wear the sports uniform. Parents are invited.\nRohan Das, Sports Captain",
+          "note": "Notice and Email Writing"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(ii) Write an email to a former sports champion inviting him/her to be the Chief Guest on Sports Day. [5]",
+          "answer": "To: champion@mail.com\nSubject: Invitation to be Chief Guest at our Annual Sports Day\nDear Ms. Rao,\nOur school will hold its Annual Sports Day on 25 January at 8 a.m. As an inspiration to the young, we would be honoured if you could be our Chief Guest and distribute the prizes. The programme will end by noon.\nWe look forward to your kind acceptance.\nYours sincerely,\nRohan Das, Sports Captain",
+          "note": "Notice and Email Writing"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Read the passage and answer the questions that follow.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "passage": "Every evening, old Mr. Menon climbed the one hundred and twelve steps of the lighthouse at the edge of the village. He had kept its lamp burning for thirty years, and in all that time the sea had never taken a single boat that trusted his light. Fishermen waved from their decks as they passed; children brought him sweets from the festival; and the village postman, who disliked heights, shouted his news up the stairwell rather than climb.\nOne stormy night the electric lamp failed. Mr. Menon, whose knees were stiff and whose eyes were failing, did not panic. He remembered the old oil lamp stored in a dusty cupboard. With trembling fingers he filled it, lit it and carried it to the top. The wind howled around the glass and the whole tower shook, but he stayed beside the flame, shielding it with his coat. Out at sea, six fishing boats were struggling home. Seeing the small, steady glow, they turned their bows towards it and, one by one, reached the harbour safely.\nAt dawn, the villagers gathered at the foot of the tower. Mr. Menon came down slowly, grey with tiredness. 'I only did my duty,' he said, smiling. But the village gave him a new lamp and carved the words 'Keeper of the Light' above the door.",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(i) Choose the correct meaning (as used in the passage): 1. shielding (a) protecting (b) pointing at (c) lighting up (d) waving over   2. glow (a) a loud noise (b) a soft steady light (c) a strong wind (d) a thick fog [2]",
+          "answer": "1. (a) protecting  2. (b) a soft steady light",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(ii) Which word in the passage is the opposite of 'emptied'? (a) lit (b) filled (c) shouted (d) carved [1]",
+          "answer": "(b) filled",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(iii) Answer the following briefly in your own words:\n(a) How many steps did Mr. Menon climb every evening? What had he achieved in thirty years? [2]\n(b) Why did the postman shout his news up the stairwell? [2]\n(c) Why was Mr. Menon able to act calmly when the lamp failed? [2]\n(d) How did the old lamp save the fishing boats? [2]\n(e) What words did the villagers carve above the door? [1]",
+          "answer": "(a) 112 steps. In thirty years the sea had never taken a boat that trusted his light.\n(b) He disliked heights, so he would not climb.\n(c) He remembered the old oil lamp kept in the cupboard and knew what to do.\n(d) Its small steady glow guided the six boats safely to the harbour.\n(e) 'Keeper of the Light'.",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(iv) In not more than 50 words, give an account of what Mr. Menon did on the stormy night and how the village rewarded him. [8]",
+          "answer": "When the lighthouse lamp failed in a storm, Mr. Menon calmly lit an old oil lamp, carried it to the top and shielded it from the wind. Its glow guided six fishing boats home. The next morning the villagers gave him a new lamp and carved 'Keeper of the Light' above the door.",
+          "note": "Comprehension"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "Grammar.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "5.1",
+          "type": "open",
+          "q": "(i) Fill in each blank with the correct form of the word in brackets [4]:\nLast summer we (1) ___ (visit) my uncle's farm. Early one morning my cousin (2) ___ (wake) me and we (3) ___ (walk) to the river. A fisherman (4) ___ (sit) quietly on the bank. As soon as he (5) ___ (see) us, he (6) ___ (raise) a finger to his lips. We (7) ___ (wait) silently, and after a few minutes a silver fish (8) ___ (jump) out of the water.",
+          "answer": "(1) visited (2) woke (3) walked (4) was sitting (5) saw (6) raised (7) waited (8) jumped",
+          "note": "Tenses and Verb Forms"
+        },
+        {
+          "id": "5.2",
+          "type": "open",
+          "q": "(ii) Fill in the blanks with suitable words [4]:\n(a) She is afraid ___ the dark. (b) He was born ___ 5 March. (c) Divide the sweets ___ the three children. (d) I have been waiting ___ morning. (e) The cat jumped ___ the wall. (f) He is good ___ chess. (g) They arrived ___ Delhi yesterday. (h) She died ___ cancer.",
+          "answer": "(a) of (b) on (c) among (d) since (e) over (f) at (g) in (h) of",
+          "note": "Prepositions and Phrasal Verbs"
+        },
+        {
+          "id": "5.3",
+          "type": "open",
+          "q": "(iii) Join each pair into one sentence without using 'and', 'but' or 'so': (1) He was tired. He kept working. (2) The boy ran fast. He caught the bus. (3) She is rich. She is not proud. (4) I saw a man. He was carrying a heavy bag. [4]",
+          "answer": "(1) Although he was tired, he kept working. (2) Running fast, the boy caught the bus. (3) Though rich, she is not proud. (4) I saw a man who was carrying a heavy bag.",
+          "note": "Transformation and Synthesis of Sentences"
+        },
+        {
+          "id": "5.4",
+          "type": "open",
+          "q": "(iv) Rewrite as directed: (1) The cook prepared the meal. (Begin: The meal ...) (2) He said, 'I am busy.' (Begin: He said that ...) (3) Ravi is the tallest boy in the class. (Begin: No other ...) (4) If you do not hurry, you will miss the train. (Begin: Unless ...) (5) She was too tired to walk. (Use: so ... that) (6) They have finished the work. (Add a question tag) (7) As soon as he sat down, the phone rang. (Begin: No sooner ...) (8) She asked, 'Where do you live?' (Begin: She asked ...) [8]",
+          "answer": "(1) The meal was prepared by the cook. (2) He said that he was busy. (3) No other boy in the class is as tall as Ravi. (4) Unless you hurry, you will miss the train. (5) She was so tired that she could not walk. (6) They have finished the work, haven't they? (7) No sooner had he sat down than the phone rang. (8) She asked where I lived.",
+          "note": "Active and Passive, Reported Speech, Transformation"
+        }
+      ]
+    }
+  ]
+}

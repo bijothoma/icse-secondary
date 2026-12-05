@@ -1,0 +1,232 @@
+{
+  "subject": "geography",
+  "lesson": 7,
+  "title": "Water Resources of India",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which irrigation method gives uniform distribution of water and saves it?",
+          "options": [
+            "Canal",
+            "Sprinkler / drip irrigation",
+            "Inundation canal",
+            "Tank"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Spraying or dripping reduces evaporation and wastage."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Tank irrigation is most popular in —",
+          "options": [
+            "Punjab",
+            "Peninsular India (Tamil Nadu, Karnataka)",
+            "Bihar",
+            "Assam"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ],
+          "work": "The rocky plateau has no perennial rivers."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Groundwater is replenished by —",
+          "options": [
+            "rainwater harvesting",
+            "more tubewells",
+            "deforestation",
+            "mining"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Harvesting recharges the water table."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Which canals get water throughout the year?",
+          "options": [
+            "Inundation canals",
+            "Perennial canals",
+            "Dry canals",
+            "Seasonal canals"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ],
+          "work": "They draw water from rivers with dams or barrages."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Raghu wants uniform water distribution with water conservation. Name the method and how it conserves water.",
+          "answer": "Sprinkler irrigation. It sprays water in the form of rain, so there is little wastage, runoff or evaporation.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What is the difference between Inundation canals and Perennial canals?",
+          "answer": "Inundation canals are cut from rivers without a dam or barrage and carry water only in the flood season. Perennial canals are taken from rivers with dams or barrages and carry water throughout the year.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Mention one advantage and one disadvantage of well irrigation.",
+          "answer": "Advantage: cheap and a farmer can control the supply. Disadvantage: the water table may fall; it cannot irrigate large areas.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Suggest two measures to overcome the scarcity of water in metropolitan cities.",
+          "answer": "Rainwater harvesting in buildings; recycling of waste water and checking leakages in pipes.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Mention one advantage and one disadvantage of tank irrigation.",
+          "answer": "Advantage: suits the uneven peninsular plateau and stores rainwater. Disadvantage: tanks dry up in dry years and silt up.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "What is the advantage of drip irrigation? Why is it not practised on a large scale in India?",
+          "answer": "It supplies water directly to the roots so that very little is wasted. It is expensive to install and maintain, and the farms are small.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Where in India is tank irrigation widely used? Why is Rainwater Harvesting important?",
+          "answer": "In Peninsular India, especially Tamil Nadu, Andhra Pradesh, Karnataka. Rainwater harvesting recharges groundwater and checks water scarcity and floods.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Why does Indian agriculture need irrigation?",
+          "answer": "Rainfall is uncertain and seasonal and unevenly distributed, and many crops need water in the dry months."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "7 × 3 = 21",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) How is groundwater different from surface water? (b) Why is the groundwater level declining? (c) Name one conservation measure.",
+          "answer": "(a) Groundwater is stored beneath the surface in rocks and is obtained from wells; surface water is found in rivers, lakes and ponds. (b) Over-extraction by tubewells for irrigation and urban use, and reduced recharge due to concrete surfaces. (c) Rainwater harvesting.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Give a reason: (a) Wells are common in Northern India. (b) Many state governments have restricted tubewells. (c) Tank irrigation is popular in Karnataka.",
+          "answer": "(a) The alluvial soil is porous and the water table is high. (b) Over-use has lowered the water table. (c) The plateau is undulating with hard impervious rocks and has no perennial rivers.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Give a reason: (a) Tank irrigation is not common in Northern India. (b) Canal irrigation is important in Punjab. (c) All farmers do not use tubewell irrigation even if conditions are favourable.",
+          "answer": "(a) The north is flat with perennial rivers and canals; the soil is porous, so tanks cannot hold water. (b) Perennial rivers and a level plain make canal digging easy. (c) The cost of installing a tubewell and the electricity for pumping is high.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "State any three objectives of rainwater harvesting.",
+          "answer": "(1) To meet the scarcity of water. (2) To recharge the groundwater. (3) To reduce flooding and soil erosion; to improve the quality of water.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Give a reason: (a) Sprinkler irrigation is gaining popularity. (b) Tubewell irrigation is used in Punjab. (c) North India has more area under canal irrigation.",
+          "answer": "(a) It saves water and suits undulating land. (b) Alluvial soil with plentiful groundwater and money for pumps. (c) The perennial rivers and the level plains.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Name the water conservation practice shown in a picture of rooftop collection. How does it reduce floods? Why is conservation necessary?",
+          "answer": "Rainwater harvesting. It stores the rain instead of letting it run off and cause flooding. Conservation is necessary because of the scarcity of fresh water, growing demand and falling groundwater.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Give a reason: (a) Agriculture needs the support of irrigation. (b) Well irrigation is popular in Northern India.",
+          "answer": "(a) The rainfall is uncertain, seasonal and uneven. (b) The high water table and the porous alluvial soil.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

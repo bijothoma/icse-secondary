@@ -1,0 +1,205 @@
+{
+  "subject": "biology",
+  "lesson": 11,
+  "title": "The Reproductive System",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "During which phase of the menstrual cycle does the endometrium shed?",
+          "options": [
+            "follicular phase",
+            "ovulatory phase",
+            "menstrual phase",
+            "luteal phase"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In the menstrual phase (days 1–5), when no fertilisation has occurred, the thickened endometrium breaks down and is shed with blood."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The hormone that induces vigorous contractions of the uterus in a pregnant mother is —",
+          "options": [
+            "oestrogen",
+            "prolactin",
+            "oxytocin",
+            "progesterone"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Oxytocin from the posterior pituitary causes the uterine contractions of labour."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The Graafian follicle after ovulation turns into a hormone-producing tissue called —",
+          "options": [
+            "corpus luteum",
+            "corpus callosum",
+            "placenta",
+            "corpus striatum"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "The empty follicle becomes the corpus luteum, which secretes progesterone (corpus callosum is a part of the brain)."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The cells of the testes that secrete testosterone are the —",
+          "options": [
+            "Leydig cells",
+            "Sertoli cells",
+            "Graafian follicles",
+            "alpha cells"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2019"
+          ],
+          "work": "Leydig (interstitial) cells between the seminiferous tubules secrete the male hormone testosterone."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "11 × 2 = 22",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Complete the paragraph on the human sperm: the head has a cap-like organelle called (a) ___ (lysosome/acrosome) which produces the enzyme (b) ___ (hyaluronidase/amylase) that dissolves the outer layer of the ovum. The nucleus has (c) ___ (23/46) chromosomes. The middle piece has (d) ___ (chloroplast/mitochondria). (e) ___ (semen/hymen) is a mixture of sperms and fluids from the accessory glands.",
+          "answer": "(a) Acrosome.\n(b) Hyaluronidase.\n(c) 23.\n(d) Mitochondria.\n(e) Semen.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name the surgical technique for females that can be used to prevent pregnancy.",
+          "answer": "Tubectomy: the fallopian tubes are cut and tied so that the ova cannot reach the uterus.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Name (a) the fully developed part of the ovary containing a mature ovum, (b) the canal through which the testes descend into the scrotum.",
+          "answer": "(a) The Graafian follicle.\n(b) The inguinal canal.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Arrange in order, starting with the underlined term: sperm duct, seminiferous tubule, epididymis, efferent ducts.",
+          "answer": "Seminiferous tubule → efferent ducts → epididymis → sperm duct.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Name the permanent stoppage of menstruation in human females around the age of 45 years. Arrange: testis, urethra, sperm duct, epididymis.",
+          "answer": "Menopause.\nTestis → epididymis → sperm duct → urethra.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Mention any two functions of the human foetal placenta. What is the significance of the human testes being located in scrotal sacs outside the abdomen?",
+          "answer": "Placenta: (1) the foetus gets oxygen and nutrients from the mother's blood and excretes CO₂ and wastes through it; (2) it secretes hormones (progesterone, oestrogen) and acts as a barrier against many harmful germs.\nThe scrotal sacs keep the testes about 2–3°C below body temperature, which is needed for the production of healthy sperms.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "(i) Where does fertilisation normally take place? What is implantation? (ii) Give the chromosome number of the egg and the zygote in humans. (iii) Explain gestation and its length in humans.",
+          "answer": "(i) In the fallopian tube (oviduct). Implantation is the embedding of the blastocyst (early embryo) in the uterine wall.\n(ii) Egg: 23 (haploid); zygote: 46 (diploid).\n(iii) Gestation is the period from fertilisation to birth during which the foetus develops in the uterus: about 9 months (280 days).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "State the main function of (i) Leydig cells, (ii) the corpus luteum.",
+          "answer": "(i) Leydig cells secrete testosterone.\n(ii) The corpus luteum secretes progesterone, which maintains the uterine lining during pregnancy.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Name three accessory glands of the male reproductive system and state their function. What is the function of amniotic fluid?",
+          "answer": "Seminal vesicles, prostate gland and Cowper's glands add an alkaline fluid to the sperms to form semen.\nAmniotic fluid acts as a shock absorber for the foetus."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Name two female and two male contraceptive methods.",
+          "answer": "Female: tubectomy, copper-T, pills. Male: vasectomy, condoms (any two of each)."
+        },
+        {
+          "id": "2.11",
+          "type": "open",
+          "q": "Trace the path of sperms. Where does fertilisation take place? Define menarche and menopause.",
+          "answer": "Seminiferous tubules → efferent ducts → epididymis → sperm duct (vas deferens) → ejaculatory duct → urethra.\nFertilisation takes place in the upper part of the fallopian tube (ampulla); the endometrium of the uterus receives the embryo.\nMenarche is the start of menstruation at puberty; menopause is its permanent stopping at about 45–50 years."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Draw a neat, labelled diagram of a mature human sperm and state the function of each part.",
+          "answer": "Diagram: head (with nucleus and a cap-like acrosome), neck, middle piece (with spirally arranged mitochondria), tail (flagellum).\nHead: carries the haploid nucleus (23 chromosomes); the acrosome contains hyaluronidase to penetrate the ovum. Middle piece: mitochondria supply energy. Tail: lashing movement that moves the sperm.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe the phases of the menstrual cycle, naming the hormones involved in each phase.",
+          "answer": "Menstrual phase (days 1–5): the endometrium is shed because oestrogen and progesterone levels fall.\nFollicular phase (days 6–13): FSH makes a follicle mature; the follicle secretes oestrogen, which rebuilds the endometrium.\nOvulation (about day 14): a surge of LH releases the ovum from the Graafian follicle.\nLuteal phase (days 15–28): the corpus luteum secretes progesterone, which prepares the uterus for implantation; if fertilisation does not occur, the corpus luteum degenerates and the cycle begins again."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+/* Each var() colour is preceded by a plain fallback for older browsers (e.g. Kindle)
+   that don't support CSS custom properties. */
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1d2433;
+  --muted: #667085;
+  --border: #dde1ea;
+  --accent: #3b5bdb;
+  --accent-soft: #e7ecff;
+  --good: #1e8e3e;
+  --good-soft: #e3f6e8;
+  --bad: #c92a2a;
+  --bad-soft: #fde8e8;
+  --year: #9c5b00;
+  --year-soft: #fff1d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12151c;
+    --card: #1b2029;
+    --text: #e7eaf0;
+    --muted: #98a2b3;
+    --border: #2d3442;
+    --accent: #8ea6ff;
+    --accent-soft: #24304f;
+    --good: #5fd27e;
+    --good-soft: #17331f;
+    --bad: #ff8a8a;
+    --bad-soft: #3a1d1d;
+    --year: #f5c26b;
+    --year-soft: #3a2e15;
+  }
+}
+
+* { -webkit-box-sizing: border-box; box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f6f7fb; background: var(--bg);
+  color: #1d2433; color: var(--text);
+  font-family: "Noto Sans Malayalam", "Noto Sans", "Nirmala UI", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+a { color: #3b5bdb; color: var(--accent); }
+.muted { color: #667085; color: var(--muted); }
+
+.topbar {
+  position: -webkit-sticky; position: sticky; top: 0; z-index: 5;
+  display: -webkit-box; display: -webkit-flex; display: flex;
+  -webkit-box-pack: justify; -webkit-justify-content: space-between; justify-content: space-between;
+  -webkit-box-align: center; -webkit-align-items: center; align-items: center;
+  padding: 10px 16px;
+  background: #ffffff; background: var(--card);
+  border-bottom: 1px solid #dde1ea; border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; text-decoration: none; color: #1d2433; color: var(--text); margin-right: 12px; }
+.score { font-weight: 600; color: #1e8e3e; color: var(--good); white-space: nowrap; }
+
+.main, main { display: block; max-width: 820px; margin: 0 auto; padding: 16px 16px 80px; }
+
+/* Home + lesson lists: stacked with margins, a grid where supported */
+.tile {
+  display: block; padding: 18px; border-radius: 14px; margin-bottom: 12px;
+  background: #ffffff; background: var(--card);
+  border: 1px solid #dde1ea; border: 1px solid var(--border);
+  text-decoration: none; color: #1d2433; color: var(--text);
+}
+@supports (display: grid) {
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .tile { margin-bottom: 0; }
+}
+.tile:hover { border-color: #3b5bdb; border-color: var(--accent); }
+.tile strong { display: block; font-size: 1.15em; }
+.tile span { color: #667085; color: var(--muted); font-size: .9em; }
+
+.crumbs { margin-bottom: 8px; font-size: .95em; }
+.crumbs .sep { color: #888; }
+.crumbs .here { font-weight: 600; }
+
+/* Lesson text */
+.lesson-text {
+  background: #ffffff; background: var(--card);
+  border: 1px solid #dde1ea; border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px 20px; line-height: 1.8;
+}
+.lesson-text span { display: block; white-space: pre-line; }
+.lesson-text .en { color: #667085; color: var(--muted); font-style: italic; font-size: .92em; margin: 2px 0 8px; }
+.lesson-text .ml + .ml { margin-top: 6px; }
+.lesson-text .text-author { font-weight: 600; }
+.lesson-text h2 { font-size: 1.1em; margin: 22px 0 6px; }
+.lesson-text .text-page { color: #667085; color: var(--muted); font-size: .85em; text-align: right; margin: 4px 0; }
+.lesson-text p { margin: 0 0 14px; }
+.with-en p { padding-bottom: 6px; border-bottom: 1px dotted #dde1ea; border-bottom: 1px dotted var(--border); }
+a.btn { display: inline-block; text-decoration: none; }
+
+/* Paper */
+.paper-head {
+  background: #ffffff; background: var(--card);
+  border: 1px solid #dde1ea; border: 1px solid var(--border);
+  border-radius: 14px; padding: 16px 18px; margin-bottom: 18px;
+}
+.paper-head h1 { margin: 0 0 4px; font-size: 1.5em; line-height: 1.4; }
+.paper-head ul { margin: 8px 0 0; padding-left: 20px; color: #667085; color: var(--muted); font-size: .95em; }
+.actions { margin-top: 12px; }
+
+.section { margin: 28px 0 8px; }
+.section h2 { font-size: 1.15em; margin: 0 0 10px; line-height: 1.5; }
+.marks { display: inline-block; margin-left: 12px; font-size: .8em; font-weight: 600; color: #667085; color: var(--muted); }
+
+.q {
+  background: #ffffff; background: var(--card);
+  border: 1px solid #dde1ea; border: 1px solid var(--border);
+  border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+}
+.q-text { margin: 0 0 10px; font-weight: 600; white-space: pre-line; }
+.q-img { display: block; max-width: 100%; height: auto; margin: 0 0 12px; border: 1px solid #d0d5dd; border-radius: 6px; }
+.passage { white-space: pre-line; margin: 0 0 14px; padding: 12px 14px; border-left: 4px solid #d0d5dd; background: #f2f4f7; background: rgba(127,127,127,.08); border-radius: 6px; line-height: 1.6; }
+.or { margin: 6px 0; font-weight: 700; text-align: center; letter-spacing: .1em; }
+.q-num { color: #3b5bdb; color: var(--accent); margin-right: 6px; }
+.year {
+  display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: 999px;
+  font-size: .72em; font-weight: 600; vertical-align: middle;
+  background: #fff1d6; background: var(--year-soft);
+  color: #9c5b00; color: var(--year);
+}
+
+.opt {
+  display: block; width: 100%; margin-bottom: 8px;
+  text-align: left; font: inherit; color: #1d2433; color: var(--text);
+  padding: 10px 14px; border-radius: 10px; cursor: pointer;
+  background: #f6f7fb; background: var(--bg);
+  border: 2px solid #dde1ea; border: 2px solid var(--border);
+}
+.opt:hover:not(:disabled) { border-color: #3b5bdb; border-color: var(--accent); }
+.opt:disabled { cursor: default; }
+.opt .letter { display: inline-block; font-weight: 700; color: #667085; color: var(--muted); min-width: 1.6em; margin-right: 10px; }
+.opt .mark { display: inline-block; margin-left: 10px; font-weight: 700; }
+
+/* Right and wrong differ in border style, weight and symbol, not just colour,
+   so they stay distinguishable on greyscale e-ink screens. */
+.opt.correct {
+  border: 3px solid #1e8e3e; border-color: var(--good);
+  background: #e3f6e8; background: var(--good-soft);
+  font-weight: 700;
+}
+.opt.wrong {
+  border: 2px dashed #c92a2a; border-color: var(--bad);
+  background: #fde8e8; background: var(--bad-soft);
+  opacity: .85;
+}
+.opt.wrong .opt-text { text-decoration: line-through; }
+.opt.correct .letter, .opt.correct .mark { color: #1e8e3e; color: var(--good); }
+.opt.wrong .letter, .opt.wrong .mark { color: #c92a2a; color: var(--bad); }
+
+.feedback { margin: 8px 0 0; font-weight: 600; }
+.feedback.good { color: #1e8e3e; color: var(--good); }
+.feedback.bad { color: #c92a2a; color: var(--bad); }
+
+.btn {
+  font: inherit; font-size: .9em; font-weight: 600; cursor: pointer;
+  padding: 8px 16px; border-radius: 10px;
+  border: 2px solid #3b5bdb; border-color: var(--accent);
+  background: #e7ecff; background: var(--accent-soft);
+  color: #3b5bdb; color: var(--accent);
+}
+.btn:hover { background: #3b5bdb; background: var(--accent); color: #ffffff; color: var(--card); }
+.btn.primary { background: #3b5bdb; background: var(--accent); color: #ffffff; color: var(--card); }
+.q .btn { margin-top: 10px; }
+
+.answer {
+  margin-top: 10px; padding: 12px 14px; border-radius: 10px;
+  background: #e3f6e8; background: var(--good-soft);
+  border-left: 4px solid #1e8e3e; border-left-color: var(--good);
+}
+.answer p { margin: 0 0 8px; }
+.answer p:last-child { margin-bottom: 0; }
+.note { font-size: .82em; color: #667085; color: var(--muted); }
+/* The lesson lines that hold the answer, and an explanation, shown with the answer. */
+.quote { margin: 10px 0 8px; padding: 10px 12px; border-left: 4px solid #d0d5dd; background: #f2f4f7; background: rgba(127,127,127,.08); border-radius: 6px; line-height: 1.6; }
+.quote p { margin: 0; }
+.quote .quote-head { font-size: .78em; font-weight: 700; color: #667085; color: var(--muted); margin-bottom: 4px; }
+.explain { margin: 8px 0; }
+
+.summary {
+  margin-top: 28px; padding: 18px; text-align: center;
+  background: #ffffff; background: var(--card);
+  border: 1px solid #dde1ea; border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  .marks { display: block; margin-left: 0; }
+}
+
+/* Greyscale screens (e-ink): pure black on white for best contrast. */
+@media (monochrome) {
+  body, .topbar, .tile, .paper-head, .q, .summary, .opt, .answer, .year { background: #fff; color: #000; }
+  .muted, .note, .marks, .tile span, .paper-head ul, .q-num, .opt .letter, .lesson-text .en, .text-page { color: #333; }
+  .lesson-text { background: #fff; color: #000; border-color: #000; }
+  .tile, .paper-head, .q, .summary, .opt { border-color: #000; }
+  .opt.correct { border: 4px solid #000; }
+  .opt.wrong { border: 2px dashed #000; opacity: 1; }
+  .opt.correct .letter, .opt.correct .mark, .opt.wrong .letter, .opt.wrong .mark,
+  .feedback.good, .feedback.bad, .score, a { color: #000; }
+  .answer { border-left: 4px solid #000; }
+  .quote { background: #fff; border-left: 4px solid #000; }
+  .quote .quote-head { color: #000; }
+  .btn, .btn.primary { background: #fff; color: #000; border: 2px solid #000; }
+}
+
+.keywords { margin: 10px 0 0; padding: 8px 10px; border-left: 4px solid #3b5bdb; border-left-color: var(--accent); background: #e7ecff; background: var(--accent-soft); border-radius: 6px; }
+.answers-off .show-btn { display: none; }

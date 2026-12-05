@@ -1,0 +1,167 @@
+{
+  "subject": "biology",
+  "lesson": 12,
+  "title": "Human Population",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The number of live births per thousand people per year is called —",
+          "options": [
+            "mortality",
+            "population density",
+            "population growth rate",
+            "natality"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Natality is the birth rate: live births per 1000 of the population in one year."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Birth rate is the number of live births per thousand persons in —",
+          "options": [
+            "1 year",
+            "2 years",
+            "10 years",
+            "20 years"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Birth rate is expressed per thousand persons per year."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The statistical study of the human population is called —",
+          "options": [
+            "mortality",
+            "demography",
+            "natality",
+            "equality"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Demography is the statistical study of populations (birth rate, death rate, density)."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A health organisation wants to educate the rural audience about population control using visually engaging methods. Which would be effective? P. posters; Q. loudspeakers; R. film shows; S. street plays.",
+          "options": [
+            "P, R and S",
+            "Q, R and S",
+            "P, Q and R",
+            "P, Q and S"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Posters, film shows and street plays are visual; loudspeakers are only audio."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "7 × 2 = 14",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the number of individuals inhabiting a unit area.",
+          "answer": "Population density.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Differentiate between demography and population density (definition).",
+          "answer": "Demography is the statistical study of the size, distribution and changes of the human population. Population density is the number of individuals living per unit area (e.g. per square kilometre).",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "'The birth rate in India is very high.' Give two reasons in support of the statement.",
+          "answer": "(1) Illiteracy and poverty, and lack of awareness of family planning.\n(2) Early marriages and the preference for male children (also religious or social beliefs).",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Explain the term population density. Name the two surgical methods of population control.",
+          "answer": "Population density is the number of persons per unit area (per sq. km).\nVasectomy (males) and tubectomy (females).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Mention two factors responsible for the population explosion in India. Name any two resources which come under pressure due to a rising population.",
+          "answer": "Factors: fall in the death rate (better medical facilities) while the birth rate stays high; illiteracy and poverty.\nResources: food and water (also land, energy, housing, forests).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Name the barrier methods of contraception and state the aim of the slogan 'Hum Do, Hamare Do'.",
+          "answer": "Condoms and the diaphragm; (also copper-T and oral pills are other methods).\nThe slogan and the National Population Policy encourage small families of two children."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "What share of the world's population lives in India? What is the main cause of the population explosion?",
+          "answer": "Over 140 crore, about 17% of the world's population.\nThe death rate has fallen (better medical care, vaccines, sanitation, food supplies) while the birth rate remains high."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Describe the effects of the population explosion on the environment and on the quality of life. Suggest four measures to control it.",
+          "answer": "Effects: shortage of food, water and housing; unemployment; strain on health care and education; deforestation to get land and fuel; more pollution and waste; global warming; poor quality of life.\nMeasures: education of people (especially women); raising the legal age at marriage; incentives for small families and family-planning services (contraceptives, vasectomy, tubectomy); mass media (posters, TV, street plays) to spread awareness."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Differentiate between natality and mortality, and explain how they decide the growth rate of a population.",
+          "answer": "Natality is the number of live births per thousand of the population per year; mortality is the number of deaths per thousand per year.\nPopulation growth rate = natality − mortality (adjusted for migration). If natality exceeds mortality the population grows; when they are equal it is stable. In India mortality fell faster than natality, which led to the population explosion."
+        }
+      ]
+    }
+  ]
+}

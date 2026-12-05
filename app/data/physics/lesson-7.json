@@ -1,0 +1,250 @@
+{
+  "subject": "physics",
+  "lesson": 7,
+  "title": "Sound",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Equal volumes of water are added to three cylindrical jars A, B and C of the same height and radii r_A, r_B and r_C respectively, with r_B < r_A < r_C. If you blow air across the mouth of the jars, which jar will produce the shrillest note?",
+          "options": [
+            "jar A",
+            "jar B",
+            "jar C",
+            "all will produce notes of the same shrillness"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "For equal volumes, the jar with the smallest radius has the highest water level, so the shortest air column.\nFrequency ∝ 1/length of the air column, so the jar B (smallest radius) gives the highest frequency, i.e. the shrillest note."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Assertion (A): As the level of water in a tall measuring cylinder under a running tap rises, the pitch of the sound gradually increases. Reason (R): The frequency of sound is inversely proportional to the length of the air column.",
+          "options": [
+            "both true and R is the correct explanation of A",
+            "both true and R is not the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "As the water rises, the air column becomes shorter, and f ∝ 1/L, so the frequency (pitch) rises. R correctly explains A."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "When the stem of a vibrating tuning fork is pressed on a table, the tabletop starts vibrating. These vibrations are definitely an example of —",
+          "options": [
+            "resonance",
+            "natural vibrations",
+            "forced vibrations",
+            "damped vibrations"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The table is made to vibrate by an external periodic force (the fork), at the fork's frequency: forced vibrations (not necessarily resonance)."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "When a body vibrates under a periodic force, the vibrations of the body are always —",
+          "options": [
+            "natural vibrations",
+            "damped vibrations",
+            "forced vibrations",
+            "resonant vibrations"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Vibrations caused by an external periodic force are forced vibrations; they become resonant only if the frequencies match."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Two notes produced by two different instruments have the same loudness and the same pitch. They differ in their —",
+          "options": [
+            "waveform",
+            "frequency",
+            "wavelength",
+            "speed"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Same loudness means the same amplitude and the same pitch means the same frequency. The quality (timbre) depends on the waveform."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The quality of sound depends on its —",
+          "options": [
+            "waveform",
+            "amplitude",
+            "frequency",
+            "speed"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Quality (timbre) is determined by the waveform, i.e. the number and strength of the overtones."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "11 × 2 = 22",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Two waves of the same pitch have amplitudes in the ratio 1 : 3. What will be the ratio of their (i) intensities, (ii) frequencies?",
+          "answer": "(i) Intensity ∝ amplitude², so I₁ : I₂ = 1² : 3² = 1 : 9.\n(ii) The same pitch means the same frequency: 1 : 1.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "The ratio of the amplitudes of two waves is 3 : 4. What is the ratio of their (i) loudness, (ii) frequencies?",
+          "answer": "(i) Loudness ∝ amplitude²: 9 : 16.\n(ii) A change in amplitude does not affect the frequency: 1 : 1.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "(i) Define resonant vibrations. (ii) Which characteristic of sound makes it possible to recognise a person by his voice without seeing him?",
+          "answer": "(i) When the frequency of an externally applied periodic force is equal to the natural frequency of the body, the body vibrates with a large amplitude: these are resonant vibrations.\n(ii) The quality (timbre) of the voice.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "A man playing a flute closes the holes near his mouth. Will the pitch of the note produced increase or decrease? Give a reason.",
+          "answer": "Closing the holes near the mouth makes the vibrating air column longer. Since the frequency of an air column is inversely proportional to its length, the frequency falls: the pitch decreases.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "A pendulum has a frequency of 4 vibrations per second. An observer starts the pendulum and fires a gun simultaneously. He hears the echo from the cliff after 6 vibrations of the pendulum. If the velocity of sound in air is 340 m/s, find the distance between the cliff and the observer.",
+          "answer": "Time for 6 vibrations = 6/4 = 1.5 s (the echo time).\nDistance = v t/2 = 340 × 1.5/2 = 255 m.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Lata stands between two cliffs, one 170 m away and the other 160 m away, and claps her hands. Determine the time taken by her to hear the first echo. (Speed of sound in air = 320 m/s)",
+          "answer": "The first echo comes from the nearer cliff (160 m).\nt = 2d/v = 2 × 160/320 = 1 s.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Calculate the distance covered by an ultrasonic wave of velocity 1.5 km/s in 14 s when it is received after reflection by the receiver of the SONAR. How far is the reflector?",
+          "answer": "Total distance travelled by the wave = 1,500 × 14 = 21,000 m.\nThe reflector is at half of that: 10,500 m (the wave goes and comes back).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Rohan finds that a minimum distance of x metres is required for an echo to be heard in oxygen and y metres in benzene. Compare x and y. (Speed of sound in oxygen = 340 m/s, in benzene = 200 m/s)",
+          "answer": "The minimum time gap for an echo is 0.1 s, so the minimum distance = v × 0.1/2.\nx = 340 × 0.05 = 17 m; y = 200 × 0.05 = 10 m.\nSo x > y (x is 1.7 times y).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "A metal foot ruler is held at the edge of a table, pressed at its free end and released. (a) Name the vibrations produced. (b) State one way to increase the frequency of these vibrations.",
+          "answer": "(a) Free (natural) vibrations, which die out slowly (damped).\n(b) Shorten the length of the ruler that projects beyond the table: the shorter the vibrating portion, the higher the frequency.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "What is noise pollution? State two harmful effects and two ways of reducing it.",
+          "answer": "Unwanted, loud sound that disturbs and harms people.\nEffects: damage to hearing, stress and high blood pressure.\nReduction: silencers on machines and vehicles, sound-absorbing walls, planting trees."
+        },
+        {
+          "id": "2.11",
+          "type": "open",
+          "q": "What are damped vibrations? Give an example.",
+          "answer": "Vibrations whose amplitude gradually decreases because energy is lost to friction or air resistance, e.g. a swinging pendulum or a plucked string coming to rest."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A person is standing at the sea shore. An observer on a ship anchored between a vertical cliff and the person fires a gun. The person hears two sounds, 2 s and 3 s after seeing the smoke. If the speed of sound in air is 320 m/s, calculate (i) the distance between the observer on the ship and the person, (ii) the distance between the cliff and the observer on the ship.",
+          "answer": "(i) The first sound travels directly: d = 320 × 2 = 640 m.\n(ii) The second sound is the echo from the cliff, so it travels ship → cliff → ship → person.\nTotal path = 320 × 3 = 960 m = 2x + 640 (x = ship–cliff distance), so 2x = 320 and x = 160 m.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(i) Name the waves used for echo depth sounding. (ii) Give one reason for their use. (iii) Why are these waves not audible to us? (iv) State two conditions for an echo to take place.",
+          "answer": "(i) Ultrasonic waves.\n(ii) They have a very short wavelength and travel as a narrow, undeviated beam with little spreading, so they can be directed at the sea bed and reflected back.\n(iii) Their frequency is above 20,000 Hz, beyond the audible range of the human ear.\n(iv) The reflecting surface must be large and at least 17 m away (the echo must reach the ear at least 0.1 s after the original sound).",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Two pendulums C and D are suspended from a stretched string. C is displaced and released, and D also starts oscillating. (i) Name the type of oscillation C executes. (ii) Name the type of oscillation D executes. (iii) What difference will you notice in D if its length is made equal to that of C? (iv) Name this phenomenon.",
+          "answer": "(i) C executes free (natural) oscillations.\n(ii) D executes forced oscillations (driven through the string).\n(iii) D then oscillates with a large amplitude, finally equal to that of C initially, as energy passes from C to D.\n(iv) Resonance.",
+          "years": [
+            "ICSE 2019"
+          ]
+        }
+      ]
+    }
+  ]
+}

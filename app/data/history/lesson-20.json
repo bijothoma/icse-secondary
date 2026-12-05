@@ -1,0 +1,133 @@
+{
+  "subject": "history",
+  "lesson": 20,
+  "title": "Agencies of the United Nations: UNICEF, WHO and UNESCO",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "3 × 1 = 3",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which agency of the UN is associated with a picture of a child being vaccinated?",
+          "options": [
+            "UNESCO",
+            "UNICEF",
+            "WHO",
+            "ILO"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "UNICEF cares for the welfare of children."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "UNESCO's headquarters is at —",
+          "options": [
+            "Geneva",
+            "Paris",
+            "New York",
+            "Rome"
+          ],
+          "answer": "B",
+          "work": "UNESCO is at Paris; WHO is at Geneva."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The agency which works to eradicate diseases like polio is —",
+          "options": [
+            "WHO",
+            "UNESCO",
+            "FAO",
+            "UNICEF"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "WHO coordinates the global health campaigns."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "UNESCO provides protection for great cultural institutions. Mention any two ways in which it works for preserving cultural heritage.",
+          "answer": "It declares and protects World Heritage Sites (monuments and natural sites), and helps countries conserve and restore cultural institutions and traditions; it promotes awareness of cultural heritage.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "State two functions of UNESCO relating to the press and international understanding.",
+          "answer": "It promotes the freedom of the press and the free flow of ideas; it promotes understanding among nations through education, science and culture."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "3 × 3 = 9",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Give the full form of UNICEF. Mention any three of its functions.",
+          "answer": "United Nations Children's Fund (International Children's Emergency Fund). Functions: (1) provides food, medicine and vaccines to children; (2) works for child health, nutrition, education and protection against abuse; (3) helps children in disasters and wars.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three functions of the World Health Organisation.",
+          "answer": "(1) It coordinates health work worldwide and sets standards for medicines. (2) It fights diseases like malaria, polio, TB and AIDS and leads immunisation programmes. (3) It gives help in epidemics and emergencies; supports research and clean drinking water.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Give the full form of UNESCO. Mention any three of its functions.",
+          "answer": "United Nations Educational, Scientific and Cultural Organisation. Functions: (1) promotes literacy and education; (2) encourages scientific research and cooperation; (3) protects the cultural and natural heritage of the world.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Write a note on the work of the specialised agencies of the UN for the development of the world.",
+          "answer": "UNICEF cares for children; the WHO improves world health; the UNESCO promotes education, science and culture; other agencies such as FAO (food and agriculture), ILO (labour) and the World Bank (development finance) help nations. Together, they improve health, literacy, food supply and living conditions."
+        }
+      ]
+    }
+  ]
+}

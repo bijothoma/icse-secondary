@@ -1,0 +1,168 @@
+{
+  "lesson": 14,
+  "title": "Similarity",
+  "module": 6,
+  "summary": [
+    "## Similar triangles",
+    "Two triangles are similar if their corresponding angles are equal (and so the corresponding sides are in the same ratio). Tests: AA (two angles equal), SAS (one angle equal and the sides including it proportional), SSS (three sides proportional). Basic proportionality (Thales) theorem: a line parallel to one side of a triangle divides the other two sides in the same ratio.",
+    "## Areas",
+    "For similar triangles: Area₁ : Area₂ = (side₁)² : (side₂)² = (corresponding altitudes)² = (corresponding medians)². So ratio of sides = √(ratio of areas).",
+    "## Scale factor (maps and models)",
+    "If the scale is 1 : k, then actual length = k × model length; actual area = k² × model area; actual volume = k³ × model volume. Always convert units (1 km = 1,00,000 cm = 1,000 m).",
+    "## Exam tips",
+    "1. State which test proves the similarity (AA is most common: vertically opposite angles, common angle, alternate angles of parallel lines, right angles).\n2. Write the ratio of corresponding sides in the order of the similarity statement.\n3. For area questions, square the ratio of sides."
+  ],
+  "mcq": [
+    [
+      "If the areas of two similar triangles are in the ratio 9 : 64, then the ratio of their corresponding altitudes is —",
+      [
+        "3 : 8",
+        "2 : 1",
+        "9 : 64",
+        "8 : 3"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Ratio of areas = (ratio of altitudes)².\nRatio of altitudes = √(9/64) = 3/8, i.e. 3 : 8."
+      }
+    ],
+    [
+      "In the diagram △ABC ~ △PQR. If AD and PS are the bisectors of ∠BAC and ∠QPR respectively, then —",
+      [
+        "△ABC ~ △PQS",
+        "△ABD ~ △PQS",
+        "△ABD ~ △PSR",
+        "△ABC ~ △PSR"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "∠B = ∠Q (given), and ∠BAD = ½∠BAC = ½∠QPR = ∠QPS.\nBy AA, △ABD ~ △PQS."
+      }
+    ],
+    [
+      "A model of a ship is made to the scale 1 : 300. If the model is 2 m long, the actual ship is —",
+      [
+        "600 m",
+        "150 m",
+        "6 m",
+        "60 m"
+      ],
+      "A",
+      null,
+      {
+        "work": "Actual length = 300 × 2 = 600 m."
+      }
+    ],
+    [
+      "The areas of two similar triangles are 16 cm² and 25 cm². If a side of the first is 4 cm, the corresponding side of the second is —",
+      [
+        "5 cm",
+        "4.5 cm",
+        "6.25 cm",
+        "3.2 cm"
+      ],
+      "A",
+      null,
+      {
+        "work": "Ratio of sides = √(16/25) = 4/5, so the side = 4 × 5/4 = 5 cm."
+      }
+    ],
+    [
+      "If the scale of a map is 1 : 50,000, an area of 1 cm² on the map represents —",
+      [
+        "25,00,00,000 cm²",
+        "50,000 cm²",
+        "5 km²",
+        "2.5 cm²"
+      ],
+      "A",
+      null,
+      {
+        "work": "Area scale = 50,000² = 2.5 × 10⁹ cm² (= 0.25 km²)."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "In the figure DE ∥ BC and AD : DB = 2 : 3. (a) Prove that △ADE ~ △ABC and hence find DE : BC. (b) Prove △DFE ~ △CFB, where F is the point where DC and BE intersect. (c) If the area of △DFE = 16 square units, find the area of △CFB.",
+      "(a) ∠A is common and ∠ADE = ∠ABC (corresponding angles, DE ∥ BC), so △ADE ~ △ABC (AA).\nDE : BC = AD : AB = 2 : 5.\n(b) ∠DFE = ∠CFB (vertically opposite) and ∠EDF = ∠BCF (alternate angles, DE ∥ BC), so △DFE ~ △CFB (AA).\n(c) DE : CB = 2 : 5, so area(DFE) : area(CFB) = 4 : 25.\n16 : area = 4 : 25, so area of △CFB = 100 square units.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "In △PQR, MN is parallel to QR and PM/MQ = 2/3. (i) Find MN/QR. (ii) Prove that △OMN and △ORQ are similar, where O is the intersection of MR and NQ. (iii) Find area of △OMN : area of △ORQ.",
+      "(i) PM/PQ = 2/5, and △PMN ~ △PQR, so MN/QR = 2/5.\n(ii) ∠MON = ∠ROQ (vertically opposite) and ∠OMN = ∠ORQ (alternate angles, MN ∥ QR), so △OMN ~ △ORQ (AA).\n(iii) Area(OMN) : area(ORQ) = (MN/QR)² = 4 : 25.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "On a map drawn to a scale of 1 : 50,000, a rectangular plot ABCD has AB = 6 cm and BC = 8 cm. Find (i) the actual length of the diagonal AC in km, (ii) the actual area of the plot in sq. km.",
+      "(i) On the map AC = √(36 + 64) = 10 cm. Actual AC = 10 × 50,000 = 5,00,000 cm = 5 km.\n(ii) Map area = 6 × 8 = 48 cm². Actual area = 48 × (50,000)² = 1.2 × 10¹¹ cm² = 12 km² (1 km² = 10¹⁰ cm²).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "The model of a building is constructed with scale factor 1 : 30. (i) If the height of the model is 80 cm, find the actual height of the building in metres. (ii) If the actual volume of a tank at the top of the building is 27 m³, find the volume of the tank on the top of the model.",
+      "(i) Actual height = 80 × 30 = 2,400 cm = 24 m.\n(ii) Volume scale = 1 : 30³ = 1 : 27,000.\nModel volume = 27 ÷ 27,000 = 0.001 m³ = 1,000 cm³.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A model of a ship is made to a scale of 1 : 300. (i) The length of the model is 2 m; find the length of the ship. (ii) The area of the deck of the ship is 1,80,000 m²; find the deck area of the model. (iii) The volume of the model is 6.5 m³; find the volume of the ship.",
+      "(i) Ship length = 2 × 300 = 600 m.\n(ii) Area scale = 300² = 90,000. Model deck area = 1,80,000 ÷ 90,000 = 2 m².\n(iii) Volume scale = 300³ = 2.7 × 10⁷. Ship volume = 6.5 × 2.7 × 10⁷ = 1.755 × 10⁸ m³.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "State the basic proportionality (Thales) theorem. In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 4 cm, DB = 6 cm and AE = 3 cm, find EC.",
+      "A line parallel to one side of a triangle divides the other two sides in the same ratio.\nAD/DB = AE/EC ⇒ 4/6 = 3/EC ⇒ EC = 4.5 cm.",
+      null
+    ],
+    [
+      "In △ABC and △PQR, ∠A = ∠P and ∠B = ∠Q. Name the test of similarity and write the ratio of the corresponding sides.",
+      "The AA (angle-angle) test proves △ABC ~ △PQR.\nAB/PQ = BC/QR = AC/PR.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "In △ABC, ∠ABC = 90°, AB = 20 cm and AC = 25 cm. DE is perpendicular to AC such that ∠DEA = 90° and DE = 3 cm, with D on AB. (a) Prove that △ABC ~ △AED. (b) Find the lengths of BC, AD and AE. (c) If BCED represents a plot of land on a map whose actual area on the ground is 576 m², find the scale factor of the map.",
+      "(a) ∠B = ∠E = 90° and ∠A is common, so △ABC ~ △AED (AA).\n(b) BC = √(25² − 20²) = 15 cm.\nAE/AB = DE/BC = AD/AC: AE = 20 × 3/15 = 4 cm; AD = 25 × 3/15 = 5 cm.\n(c) Area of BCED = area(ABC) − area(AED) = ½ × 20 × 15 − ½ × 4 × 3 = 150 − 6 = 144 cm².\nActual area = 576 m² = 57,60,000 cm². Area ratio = 144 : 57,60,000 = 1 : 40,000.\nLinear scale factor = √(1/40,000) = 1/200, i.e. the scale is 1 : 200.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "△ADB and △ACB are right-angled triangles with ∠ADB = ∠BCA = 90°. AB = 10 cm, AD = 6 cm, BC = 2.4 cm and DP = 4.5 cm, where AC and BD meet at P. (a) Prove △APD ~ △BPC. (b) Find BD and PB. (c) Find PA. (d) Find area △APD : area △BPC.",
+      "(a) ∠ADP = ∠BCP = 90° and ∠APD = ∠BPC (vertically opposite), so △APD ~ △BPC (AA).\n(b) BD = √(10² − 6²) = 8 cm. PB = BD − DP = 8 − 4.5 = 3.5 cm.\n(c) AD/BC = 6/2.4 = 2.5, so PA = 2.5 × PB = 2.5 × 3.5 = 8.75 cm.\n(d) Ratio of areas = (AD/BC)² = 2.5² = 6.25, i.e. 25 : 4.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "In △GED and △GBF, AC ∥ DE ∥ BF with EG = 8 cm, GB = 16 cm, BF = 30 cm. Prove △GED ~ △GBF and find DE.",
+      "DE ∥ BF, so ∠GED = ∠GBF and ∠GDE = ∠GFB (alternate angles). Hence △GED ~ △GBF (AA).\nDE/BF = EG/GB = 8/16 = 1/2.\nDE = ½ × 30 = 15 cm.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "In the figure PQRS is a cyclic quadrilateral. PQ and SR produced meet at T. (i) Prove △TPS ~ △TRQ. (ii) Find SP if TP = 18 cm, RQ = 4 cm and TR = 6 cm. (iii) Find the area of quadrilateral PQRS if the area of △PTS = 27 cm².",
+      "(i) ∠TPS = ∠TRQ (exterior angle of a cyclic quadrilateral equals the interior opposite angle) and ∠T is common, so △TPS ~ △TRQ (AA).\n(ii) TP/TR = SP/RQ, so SP = 18 × 4/6 = 12 cm.\n(iii) Area(TPS) : area(TRQ) = (TP/TR)² = (18/6)² = 9, so area(TRQ) = 27/9 = 3 cm².\nArea of PQRS = 27 − 3 = 24 cm².",
+      [
+        "ICSE 2016"
+      ]
+    ]
+  ]
+}

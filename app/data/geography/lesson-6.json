@@ -1,0 +1,238 @@
+{
+  "subject": "geography",
+  "lesson": 6,
+  "title": "Natural Vegetation of India",
+  "meta": "Chapter practice set · ICSE Class 10 Geography",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which forest has trees with stilt roots?",
+          "options": [
+            "Tropical Evergreen",
+            "Littoral",
+            "Montane",
+            "Deciduous"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Mangroves grow in marshy tidal areas."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Sundari tree is found in —",
+          "options": [
+            "the Sundarbans (littoral forests)",
+            "Rajasthan",
+            "the Western Ghats",
+            "the Himalayas"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "It gives the name to the Sundarbans."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Tropical Monsoon forests are also called —",
+          "options": [
+            "Tropical Evergreen forests",
+            "Tropical Deciduous forests",
+            "Montane forests",
+            "Mangroves"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "They shed their leaves in the dry season."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Trees at high altitudes are conical to —",
+          "options": [
+            "shed snow",
+            "get more light",
+            "retain water",
+            "attract birds"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Snow slides off."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Why are forests important for the Indian economy?",
+          "answer": "They provide timber, fuel, raw materials for industries (paper, matches, furniture), medicinal plants and employment.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Identify the forest conservation methods: (a) combining agricultural crops, forest crops and animal rearing on the same land (b) planting trees along roads, railway lines and hill slopes.",
+          "answer": "(a) Agroforestry. (b) Linear plantation (a form of social forestry).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Mention the climatic condition suitable for tropical evergreen forests.",
+          "answer": "A hot and humid climate: rainfall over 200 cm and temperature of about 25-27°C.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "How is a tropical monsoon forest useful to the Indian economy? (Any two points)",
+          "answer": "It provides valuable timber such as teak and sal; also gives fuel, bamboo, lac, gum and tendu leaves for industries.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "State two ways in which forests protect the environment.",
+          "answer": "They prevent soil erosion and floods, and absorb carbon dioxide while giving out oxygen, so they purify the air.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Mention two ways in which Tropical Desert vegetation has adapted.",
+          "answer": "Long roots go deep for water; thick stems store water; small spiny leaves reduce transpiration.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "How do forests help maintain air quality? Give two reasons for the diversity of vegetation in India.",
+          "answer": "They absorb CO₂ and dust and release oxygen. Diversity is due to the variety of climate (temperature and rainfall), relief and soil.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Name three trees of the tropical evergreen forest and a use of the timber.",
+          "answer": "Rosewood, ebony and mahogany; used for making furniture."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "8 × 3 = 24",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Name the vegetation of marshy areas. Give an adaptive feature and a region where it is found.",
+          "answer": "Mangrove (littoral) vegetation. Adaptation: stilt or aerial roots (pneumatophores) for breathing and support in the soft ground. Found in the Sundarbans (also Mahanadi and Godavari deltas).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Give a reason: (a) Desert vegetation has long roots. (b) Trees at higher altitudes are conical. (c) Tropical Monsoon forests are called Tropical Deciduous forests.",
+          "answer": "(a) To reach the water table far below. (b) To allow snow to slide off easily. (c) They shed their leaves in the dry season to reduce loss of water.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "State any three differences between tropical deciduous and tropical desert vegetation.",
+          "answer": "Deciduous: rainfall 70-200 cm, tall trees such as teak and sal, shed leaves in the dry season, valuable timber. Desert: rainfall below 50 cm, thorny bushes and cacti, evergreen with spines, no timber, long roots.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Mention two causes of the decrease in the forest cover of India and a conservation method.",
+          "answer": "Causes: expansion of agriculture and settlements, mining and industries, forest fires and overgrazing. Conservation: afforestation or agroforestry.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Give a reason: (a) Mountains have varied vegetation. (b) Stilt-like roots are a feature of littoral forest. (c) Tropical evergreen forests do not look bare at any time of the year.",
+          "answer": "(a) Temperature falls with altitude, so vegetation changes in zones. (b) They support the trees in soft, muddy tidal soil. (c) Different trees shed leaves at different times so the forest always has leaves.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Mention how rising population led to the loss of forests and two forest conservation methods.",
+          "answer": "More land is cleared for farming, houses and industries. Methods: afforestation; controlled grazing; use of substitute for fuel; protection through sanctuaries.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Why is the Tropical Deciduous Forest commercially the most exploited? In which belt is Sundari tree found?",
+          "answer": "It gives valuable timber (teak, sal) and is found in accessible, densely populated regions. The Sundari tree is found in the littoral (mangrove) forests.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Name a region of Tropical Evergreen forests and the temperature and rainfall for its growth.",
+          "answer": "Western Ghats (also the North-east and Andamans). Temperature over 25°C and rainfall above 200 cm.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

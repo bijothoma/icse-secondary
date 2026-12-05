@@ -1,0 +1,382 @@
+{
+  "subject": "chemistry",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Chemistry",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In period 3, the element whose electron affinity is zero is —",
+          "options": [
+            "neon",
+            "sulphur",
+            "sodium",
+            "argon"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Noble gases have a completely filled outer shell and gain no electron, so their electron affinity is zero. Neon is in period 2; argon is the period 3 noble gas.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Which of the following element pairs will form an ionic bond?",
+          "options": [
+            "elements of group 1 and group 2",
+            "elements of group 14 and group 16",
+            "elements of group 2 and group 17",
+            "elements of group 15 and group 18"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A metal of group 2 (loses 2 electrons) combines with a non-metal of group 17 (gains 1 electron) by electron transfer, e.g. MgCl₂.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Rita added dilute hydrochloric acid to four metals and recorded: 1. copper — a gas was given off; 2. iron — a gas was given off; 3. magnesium — no gas was given off; 4. zinc — a gas was given off. Which observations are correct?",
+          "options": [
+            "1 only",
+            "3 only",
+            "both 1 and 4",
+            "both 2 and 4"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Iron and zinc are above hydrogen in the reactivity series and release hydrogen. Copper is below hydrogen (no gas). Magnesium reacts vigorously (so '3 — no gas' is wrong). Correct observations: 2 and 4.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A chloride which forms a precipitate that is soluble in excess of ammonium hydroxide is —",
+          "options": [
+            "calcium chloride",
+            "ferrous chloride",
+            "ferric chloride",
+            "copper chloride"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "Copper(II) hydroxide dissolves in excess NH₄OH to give a deep blue solution. Fe(OH)₂ and Fe(OH)₃ are insoluble and Ca(OH)₂ does not form with NH₄OH.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "What volume of carbon dioxide is produced at STP when 5 litres of propane is burnt completely? C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+          "options": [
+            "10 litres",
+            "15 litres",
+            "20 litres",
+            "25 litres"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "1 volume of propane gives 3 volumes of CO₂, so 5 litres give 15 litres of CO₂.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "With respect to the electrolysis of copper(II) sulphate solution using copper electrodes, which statement is correct?",
+          "options": [
+            "copper metal is deposited at the negative electrode",
+            "oxygen gas is produced at the positive electrode",
+            "the positive electrode increases in mass",
+            "the negative electrode decreases in mass"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Cu²⁺ ions gain electrons at the cathode (negative) and deposit as copper. The copper anode dissolves, so it loses mass; no oxygen is evolved.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The metal whose oxide can be reduced by common reducing agents is —",
+          "options": [
+            "copper",
+            "sodium",
+            "aluminium",
+            "potassium"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Sodium, potassium and aluminium form very stable oxides, so they are obtained by electrolysis. Copper lies low in the reactivity series, so CuO is reduced by carbon, CO or hydrogen.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "In the laboratory preparation, HCl gas is dried by passing it through —",
+          "options": [
+            "dilute nitric acid",
+            "concentrated sulphuric acid",
+            "dilute sulphuric acid",
+            "acidified water"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Concentrated sulphuric acid is a drying agent and does not react with HCl.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "On passing ammonia gas over heated copper oxide for some time, a reddish-brown residue is formed. This shows the —",
+          "options": [
+            "basic property of ammonia",
+            "oxidising property of ammonia",
+            "reducing property of ammonia",
+            "acidic property of ammonia"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "NH₃ reduces black CuO to reddish-brown copper (itself being oxidised to N₂): reducing property.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "A non-metal which reacts with concentrated sulphuric acid to form two gases that turn lime water milky is —",
+          "options": [
+            "sulphur",
+            "carbon",
+            "oxygen",
+            "nitrogen"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O; both CO₂ and SO₂ turn lime water milky. Sulphur gives only SO₂.",
+          "note": "Chapter 10."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Arrange as instructed: (a) Al, K, Mg, Ca (decreasing reactivity); (b) N, Be, O, C (increasing non-metallic character); (c) P, Si, F, Be (decreasing number of valence electrons).",
+          "answer": "(a) K > Ca > Mg > Al.\n(b) Be < C < N < O.\n(c) F (7) > P (5) > Si (4) > Be (2).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Fill in the blanks: (a) Metals are good [oxidising agents / reducing agents] because they are electron [acceptors / donors]. (b) Electrovalent compounds have [high / low] melting points.",
+          "answer": "(a) Reducing agents; donors.\n(b) High: strong electrostatic forces hold the ions together in a crystal lattice.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2023"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Three solutions P, Q and R have pH values 3.5, 5.2 and 12.2 respectively. Which one of these is a (i) weak acid? (ii) strong alkali?",
+          "answer": "(i) Q (pH 5.2): of the two acidic solutions, P (pH 3.5) is the stronger acid and Q the weaker one (nearer to 7).\n(ii) R (pH 12.2): a high pH shows a strongly alkaline solution.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Alex was given a solution of an unknown salt Y. He added silver nitrate solution and got a white precipitate soluble in ammonium hydroxide. He added a few drops of sodium hydroxide solution to the remaining solution and got a pale blue precipitate. Identify (a) the anion, (b) the cation in salt Y.",
+          "answer": "(a) Chloride ion (Cl⁻): AgCl is white and soluble in NH₄OH.\n(b) Copper(II) ion (Cu²⁺): pale blue Cu(OH)₂ with NaOH.\nSalt Y is copper(II) chloride.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "A gas cylinder can hold 150 g of hydrogen under certain conditions of temperature and pressure. An identical cylinder can hold 450 g of gas G under the same conditions. Find (a) the vapour density of G, (b) the molecular weight of G.",
+          "answer": "150 g of H₂ = 75 moles. Under the same conditions the other cylinder also holds 75 moles of gas G (Avogadro's law).\n(b) Molecular weight of G = 450/75 = 6.\n(a) Vapour density = 6/2 = 3.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "X: HCl ⇌ H⁺ + Cl⁻ (in solution); Y: PbBr₂ ⇌ Pb²⁺ + 2Br⁻ (molten). Identify the reaction which exhibits (a) electrolytic dissociation, (b) ionization.",
+          "answer": "(a) Y: PbBr₂ is an ionic compound; its ions are already present and separate in the molten state.\n(b) X: HCl is a covalent compound that forms ions only on dissolving in water.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Name the main metal used in making the alloys (a) duralumin, (b) stainless steel.",
+          "answer": "(a) Aluminium.\n(b) Iron.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "For the preparation of hydrochloric acid in the laboratory: (i) Why is direct absorption of hydrogen chloride gas in water not feasible? (ii) What arrangement is made to dissolve HCl gas in water?",
+          "answer": "(i) HCl is extremely soluble in water; if the delivery tube dipped in water, the water would rush back into the hot generating flask (suck-back) because of the sudden fall in pressure.\n(ii) An inverted funnel is used with its rim just touching the water surface: the large area dissolves the gas, and as water rises in the funnel the level in the trough drops and breaks the contact, preventing suck-back.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Study the process for the manufacture of ammonia: (a) Name the process. (b) Which catalyst is used? (c) How is ammonia separated from the unreacted gases to obtain liquid ammonia? (d) Which two properties of ammonia are demonstrated by the fountain experiment?",
+          "answer": "(a) The Haber process.\n(b) Finely divided iron (promoter molybdenum).\n(c) The gas mixture is cooled; ammonia liquefies and is drawn off while the unreacted nitrogen and hydrogen are recycled by the compressor.\n(d) Its high solubility in water and its alkaline (basic) nature.",
+          "years": [
+            "ICSE 2026"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Complete and balance: C₁₂H₂₂O₁₁ with concentrated H₂SO₄. State your observation.",
+          "answer": "C₁₂H₂₂O₁₁ → 12C + 11H₂O (conc. H₂SO₄ removes water).\nThe white sugar crystals turn into a black, spongy mass of sugar charcoal; steam and fumes are evolved.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2016"
+          ],
+          "note": "Chapter 10."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Element A belongs to group 15 and period 2 of the periodic table. (a) Identify the element A. (b) Write the formula of the compound formed when A combines with hydrogen. (c) Draw the dot-and-cross structure of the compound in (b). [4]\n(b) Name the element with the highest ionisation potential in each of the following sets: (a) Al, Cl, Mg; (b) Ne, O, F. [3]\n(c) Arrange the following as instructed: (a) carbon, fluorine, beryllium (decreasing order of atomic size); (c) potassium, lithium, sodium (increasing order of ionisation potential). [3]",
+          "answer": "(a) (a) Period 2 and group 15: 5 valence electrons (2, 5), so A is nitrogen.\n(b) Valency 3, so the compound is NH₃ (ammonia).\n(c) The N atom (5 outer electrons, shown as ×) shares one pair with each of the three H atoms (one electron each, shown as •), leaving one lone pair on N: H • × N × • H with a lone pair on N and the third H bonded below.\n\n(b) (a) Chlorine: ionisation potential increases across a period, so Cl (group 17) is higher than Mg and Al.\n(b) Neon: a noble gas with a completely filled outer shell.\n\n(c) (a) Be > C > F (atomic size decreases from left to right in period 2).\n(c) K < Na < Li (ionisation potential decreases down group 1).",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Define a salt. Name the methods for the preparation of (a) a soluble salt from a metal, (b) a soluble salt from an insoluble base, (c) an insoluble salt. Give one equation for each. [4]\n(b) Higher the pH value of a solution, the more [acidic / alkaline] it is. Which has the higher concentration of H⁺ ions, a solution of pH 2 or pH 5? [3]\n(c) Mohan has three solutions P, Q and R having pH 13, 5 and 2 respectively. Which of these (a) will react with magnesium to liberate hydrogen? (b) will liberate ammonia when it reacts with ammonium chloride? (c) will contain molecules as well as ions? [3]",
+          "answer": "(a) A salt is a compound formed when the replaceable hydrogen of an acid is wholly or partly replaced by a metal or ammonium ion.\n(a) Displacement (action of dilute acid on a metal): Zn + H₂SO₄ → ZnSO₄ + H₂.\n(b) Neutralisation of an insoluble base with a dilute acid (then filter and crystallise): CuO + H₂SO₄ → CuSO₄ + H₂O.\n(c) Precipitation (double decomposition): AgNO₃ + NaCl → AgCl↓ + NaNO₃.\n\n(b) Alkaline.\nThe solution of pH 2: the lower the pH, the higher the H⁺ concentration (pH 2 has 1000 times more H⁺ than pH 5).\n\n(c) (a) Q and R (pH 5 and 2 are acidic).\n(b) P (pH 13 is a strong alkali; NH₄Cl + NaOH → NaCl + H₂O + NH₃).\n(c) Q: a weak acid (pH 5) is only partially ionised, so it contains molecules as well as ions.",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2023",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) In the reaction Mg + 2H₂SO₄ → MgSO₄ + 2H₂O + SO₂, 60 g of magnesium is used. Calculate (a) the mass of sulphuric acid needed, (b) the volume of sulphur dioxide liberated at STP. [Mg = 24, H = 1, S = 32, O = 16] [4]\n(b) Equal volumes of ammonia gas and chlorine gas are kept in two containers under the same conditions of temperature and pressure. Find the number of molecules in the chlorine gas when the mass of ammonia is 34 g. [Cl = 35.5, H = 1, N = 14] [3]\n(c) Complete: the volume occupied by 8 grams of oxygen gas at STP is ___ litres. [5.6 / 8.96] (Atomic weight of O = 16) [3]",
+          "answer": "(a) Moles of Mg = 60/24 = 2.5.\n(a) 1 mole of Mg needs 2 moles H₂SO₄: 5 moles = 5 × 98 = 490 g.\n(b) 1 mole of Mg gives 1 mole of SO₂: 2.5 × 22.4 = 56 litres.\n\n(b) 34 g of NH₃ (molar mass 17) = 2 moles = 2 × 6.022 × 10²³ molecules.\nBy Avogadro's law equal volumes contain equal numbers of molecules, so chlorine also contains 2 × 6.022 × 10²³ = 1.2044 × 10²⁴ molecules.\n\n(c) 8 g of O₂ = 8/32 = 0.25 mole.\nVolume = 0.25 × 22.4 = 5.6 litres.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) State the observations at the anode and the cathode during the electrolysis of (i) fused lead bromide using graphite electrodes, (ii) copper sulphate solution using copper electrodes. [4]\n(b) (a) Name the reaction at the anode in the electrolysis of molten lead bromide. (b) Justify: the anode is known as the oxidising electrode. (c) Why are graphite electrodes preferred in the electrolysis of molten lead bromide? [3]\n(c) The sketch shows the electroplating of an iron cup with nickel. (a) Why is the iron cup placed at the cathode? (b) Name the ion that must be present in the electrolyte. (c) Write the reaction at the cathode. (d) What change would you observe at the anode? [3]",
+          "answer": "(a) (i) Anode: reddish-brown fumes of bromine. Cathode: a grey/silvery bead of molten lead.\n(ii) Anode: the copper anode dissolves (loses mass). Cathode: a reddish-brown deposit of copper. The blue colour of the solution remains unchanged.\n\n(b) (a) 2Br⁻ → Br₂ + 2e⁻ (oxidation); reddish-brown bromine vapour is evolved.\n(b) Anions lose electrons at the anode, so oxidation takes place there.\n(c) Graphite is inert (does not react with bromine or the electrolyte), conducts electricity and withstands the high temperature.\n\n(c) (a) Cations are reduced (gain electrons) at the cathode, so the metal is deposited on the article there.\n(b) Nickel ions, Ni²⁺ (the electrolyte is nickel sulphate).\n(c) Ni²⁺ + 2e⁻ → Ni.\n(d) The nickel anode dissolves (becomes thinner): Ni → Ni²⁺ + 2e⁻.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2026",
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Describe with a labelled diagram the laboratory preparation of dry hydrogen chloride gas. Give the equations, the drying agent and the method of collection. [4]\n(b) Write a balanced equation for the action of hydrochloric acid on sodium bicarbonate. [3]\n(c) (i) Name the acid used for the preparation of hydrogen chloride gas in the laboratory. Why is this particular acid preferred to other acids? (ii) Write the balanced chemical equation for the laboratory preparation of hydrogen chloride gas. [3]",
+          "answer": "(a) Apparatus: a flask containing sodium chloride, with a thistle funnel for conc. H₂SO₄, a delivery tube, a wash bottle of conc. H₂SO₄ (drying), and a gas jar for upward displacement of air.\nReaction: NaCl + H₂SO₄ → NaHSO₄ + HCl (low temperature, below 200°C).\nAt higher temperature: NaHSO₄ + NaCl → Na₂SO₄ + HCl.\nThe gas is dried by passing it through conc. H₂SO₄ and collected by upward displacement of air (it is heavier than air).\n\n(b) NaHCO₃ + HCl → NaCl + H₂O + CO₂.\n\n(c) (i) Concentrated sulphuric acid. It is non-volatile (high boiling point), it is not oxidised by or does not react with HCl, and it can dry the gas, whereas conc. HNO₃ is volatile and oxidises HCl.\n(ii) NaCl + H₂SO₄ (conc.) → NaHSO₄ + HCl (below 200°C).",
+          "note": "Chapter 8.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) A compound X (having a vinegar-like smell) when treated with ethanol in the presence of the acid Z gives a compound Y which has a fruity smell: C₂H₅OH + X → Y + H₂O. (i) Identify Y and Z. (ii) Write the structural formula of X. (iii) Name the reaction. [4]\n(b) Draw the structural diagram for each: (1) butanal, (2) pent-2-yne, (3) the isomer of n-butane. [3]\n(c) Draw the structural diagram for (a) 2-methylpropene, (b) butanal. [3]",
+          "answer": "(a) (i) X is ethanoic acid. Y is ethyl ethanoate (an ester, CH₃COOC₂H₅). Z is concentrated sulphuric acid (the catalyst and dehydrating agent).\n(ii) X: CH₃–C(=O)–OH (CH₃COOH).\n(iii) Esterification.\n\n(b) (1) Butanal: CH₃–CH₂–CH₂–CHO (H–C(=O)– at one end of a four-carbon chain).\n(2) Pent-2-yne: CH₃–C≡C–CH₂–CH₃.\n(3) 2-methylpropane (isobutane): CH₃–CH(CH₃)–CH₃.\n\n(c) (a) 2-methylpropene: CH₂=C(CH₃)–CH₃.\n(b) Butanal: CH₃–CH₂–CH₂–CHO.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

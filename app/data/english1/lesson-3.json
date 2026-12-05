@@ -1,0 +1,193 @@
+{
+  "subject": "english1",
+  "lesson": 3,
+  "title": "Notice and Email Writing",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A notice is usually written in about —",
+          "options": [
+            "50 words",
+            "250 words",
+            "400 words",
+            "1000 words"
+          ],
+          "answer": "A",
+          "work": "Notices are brief."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Which is NOT part of a notice?",
+          "options": [
+            "heading",
+            "date",
+            "salutation 'Dear Sir'",
+            "name and designation of issuer"
+          ],
+          "answer": "C",
+          "work": "A notice has no salutation."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The subject line of an email should be —",
+          "options": [
+            "empty",
+            "specific and short",
+            "a full paragraph",
+            "the sender's name"
+          ],
+          "answer": "B",
+          "work": "It tells the reader the purpose at a glance."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "'Cc' in an email means —",
+          "options": [
+            "carbon copy sent to others",
+            "compose carefully",
+            "close contact",
+            "confidential"
+          ],
+          "answer": "A",
+          "work": "Cc sends a copy to additional recipients."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What details must a notice about an event contain?",
+          "answer": "Event, date, time, venue, who may take part, last date to register, contact person, name and designation of the issuer."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Write a heading for a notice about a blood donation camp.",
+          "answer": "Blood Donation Camp"
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Write a suitable subject for an email applying for leave for two days.",
+          "answer": "Application for two days' leave (5-6 May)"
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What style should a notice use? Say how a formal email is like a formal letter and what the examiner looks for.",
+          "answer": "A notice is brief and impersonal (passive voice), with no 'I'. A formal email is as polite as a formal letter. Marks are for content (all points), format (all parts) and language (accurate, brief)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "10 × 4 = 40",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "As Secretary of the Eco Club, write a notice for your school notice board announcing a tree-plantation drive on 5 June.",
+          "answer": "ST. MARY'S SCHOOL, DELHI\nNOTICE\n20 May 20XX\nTREE PLANTATION DRIVE\nThe Eco Club will organise a tree-plantation drive on 5 June (World Environment Day) at 8 a.m. in the school garden. Interested students of Classes 8-10 should give their names to Mr. Rao by 1 June. Bring gloves and a water bottle.\nRohit Sen\nSecretary, Eco Club"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write an email to your teacher asking for the notes of a lesson you missed because of illness.",
+          "answer": "To: teacher@school.edu\nSubject: Request for notes - Chapter 5\nDear Ma'am,\nI was absent from 3 to 6 May owing to fever and could not attend the lessons on Chapter 5. I request you to allow me to copy the notes or share them, and I shall submit the exercises by Monday. Thank you.\nYours sincerely,\nRiya Mehta, Class X-B"
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Your school is organising an Inter House Non-Flame Cooking Competition. Write a notice informing the students.",
+          "answer": "Notice: school name; NOTICE; date; heading; details: date, time, venue, rules (no fire, ingredients, team of 3), last date for names, contact teacher; name and designation of issuer.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Write an email to a famous chef inviting him/her to judge the cooking event.",
+          "answer": "To/Subject (Invitation to judge Inter House Non-Flame Cooking Competition); salutation; introduce the school and event, date, time, venue; request; thanks.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Your school is hosting an Inter School Story Writing Competition. Write a notice informing the students.",
+          "answer": "Notice with heading, date, time, venue, themes, word limit, registration deadline, contact.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "Write an email to a famous person inviting him/her to be the judge on the occasion.",
+          "answer": "Formal email: subject, salutation, details of the competition, why the person is chosen, request for confirmation.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "Your school is hosting an Inter School Dance Competition. Write a notice for the notice board.",
+          "answer": "Notice: heading, date, venue, categories, registration, contact; issuer's name.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.8",
+          "type": "open",
+          "q": "Write an email to the Principal of a neighbouring school requesting him/her to send their dance teacher to judge the competition.",
+          "answer": "Formal email: subject, request, date and time, reason (expertise), thanks.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.9",
+          "type": "open",
+          "q": "Write a notice informing Classes IX and X about the remedial classes to be held after school and asking them to register.",
+          "answer": "Notice: heading 'Remedial Classes', subjects, timings, venue, last date to register, name of the coordinator.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.10",
+          "type": "open",
+          "q": "Write an email to the Principal of a neighbouring school inviting their pupils to attend the remedial classes. Give all details.",
+          "answer": "Formal email: subject, class details (subjects, timing, venue), how to register, thanks.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

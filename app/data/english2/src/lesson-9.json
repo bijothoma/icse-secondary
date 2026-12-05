@@ -1,0 +1,153 @@
+{
+  "lesson": 9,
+  "title": "The Pedestrian (Ray Bradbury)",
+  "module": 2,
+  "summary": [
+    "## Plot",
+    "In the year 2053 Leonard Mead takes a walk at night through the empty streets of his city, as he has done for years. Everyone else stays indoors in front of television screens that cast a grey light on the windows. Mead notes the silence 'like a graveyard'. A lone robotic police car, the only one in the city, stops him. Its mechanical voice asks his name, profession and why he is walking; he says he is a writer but there are no jobs for writers, and that he walks to take the air. The car asks if he has a viewing screen and whether he has a wife; the answers show he is out of step. The car declares him eccentric, opens its back door and takes him to the Psychiatric Center for Research on Regressive Tendencies. As the car drives away, his own house, the only house with lights, remains bright in the dark street.",
+    "## Theme",
+    "A dystopian warning: technology (television) cuts people off from nature and from one another; individuality is punished; conformity is enforced by machines.",
+    "## Style",
+    "Vivid sensory images (graveyard, winter); personification of the car; irony in the closing lines; simple but poetic prose.",
+    "## The author",
+    "Ray Bradbury (1920–2012) was an American science-fiction writer; 'The Pedestrian' (1951) is a short dystopian story."
+  ],
+  "mcq": [
+    [
+      "Leonard Mead is a —",
+      [
+        "policeman",
+        "writer",
+        "doctor",
+        "teacher"
+      ],
+      "B",
+      null,
+      {
+        "work": "He tells the car he is a writer."
+      }
+    ],
+    [
+      "The story is set in the year —",
+      [
+        "1953",
+        "2003",
+        "2053",
+        "2153"
+      ],
+      "C",
+      null,
+      {
+        "work": "The story is set in A.D. 2053."
+      }
+    ],
+    [
+      "Mead is taken to the —",
+      [
+        "Hospital",
+        "Psychiatric Center for Research on Regressive Tendencies",
+        "Police station",
+        "Courthouse"
+      ],
+      "B",
+      null,
+      {
+        "work": "He is declared eccentric and taken for treatment."
+      }
+    ],
+    [
+      "The robot police car symbolises —",
+      [
+        "freedom",
+        "state control and technology",
+        "friendship",
+        "nature"
+      ],
+      "B",
+      null,
+      {
+        "work": "It stands for mechanical authority."
+      }
+    ],
+    [
+      "What were the people in Mead's neighbourhood doing when he was out walking at night?",
+      [
+        "Watching television",
+        "Reading magazines",
+        "Driving to the gas station",
+        "Staring out of their windows"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "They sat inside watching television."
+      }
+    ],
+    [
+      "Choose the sequence of events in 'The Pedestrian': 1. One night, as he was nearing home, he was stopped by a police car. 2. Since his answers were considered odd, he was forced into the car. 3. Leonard Mead loved to walk through the empty streets at night. 4. A metallic voice asked him a series of questions.",
+      [
+        "2, 1, 3, 4",
+        "1, 3, 4, 2",
+        "3, 1, 4, 2",
+        "4, 1, 2, 3"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "He loved to walk (3), was stopped (1), questioned (4), and taken away (2)."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Why is Mead's behaviour considered strange?",
+      "In 2053 people stay indoors watching television; walking outdoors at night is unusual and suspicious.",
+      null
+    ],
+    [
+      "Why does the police car say there are no writers?",
+      "Because books and magazines are no longer produced or read; television has replaced them.",
+      null
+    ],
+    [
+      "What is ironic in the ending?",
+      "Mead is treated as the mad one, while the real madness is a world cut off from nature; his house, the only one with lights, stays bright.",
+      null
+    ],
+    [
+      "What answers of Mead make the police car suspicious?",
+      "He says he is a writer but there are no jobs for writers, that he is walking to take the air, that he has no viewing screen (television) and that he has no wife.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "What warning does Bradbury give in 'The Pedestrian'?",
+      "He warns that excessive dependence on technology can make people passive, isolate them from nature and punish individuality. A society that forbids walking and thinking becomes lifeless.",
+      null
+    ],
+    [
+      "Describe the setting of the story and its effect.",
+      "The silent, dark, empty street, the grey light of television in the houses and the lonely walker create a sense of a dead city, emphasising loneliness and the dehumanising effect of technology.",
+      null
+    ],
+    [
+      "In which year is the story set? What did Mead 'most dearly love to do'? To what does Bradbury compare Mead's walk through the city at night, and why is it suitable?",
+      "It is set in 2053. Mead most loved walking alone at night. The walk is compared to walking through a graveyard: the houses are dark and silent like tombs and only ghostly flickers of television light show behind the windows.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Where is Mead taken at the end? What does the author observe about Mead's house as the car drives away? Name two dangers the author warns against.",
+      "To the Psychiatric Center for Research on Regressive Tendencies. His house, the only one with lights on in the dark street, stands bright and warm. The warnings are against excessive dependence on technology and against the loss of individuality and human contact.",
+      [
+        "ICSE 2026"
+      ]
+    ]
+  ]
+}

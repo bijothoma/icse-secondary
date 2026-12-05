@@ -1,0 +1,69 @@
+{
+  "subject": "history",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: The High Courts and Subordinate Courts — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The High Court"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Each state (or group of states) has a High Court, the highest court in the state. It has a Chief Justice and other judges. The President appoints the judges after consulting the Chief Justice of India, the Governor of the state and the Chief Justice of the High Court. Qualifications: a citizen of India; has held a judicial office for ten years or been a High Court advocate for ten years. Retirement at 62."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Jurisdiction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Original: matters such as cases of admiralty, marriage, divorce, wills, company law, contempt of court, revenue and disputes concerning election to Parliament and the state legislature; enforcement of Fundamental Rights by writs. Appellate: appeals in civil cases from District Courts and in criminal cases from Sessions Courts. Revisory: it can call for the records of a case in a subordinate court and revise the decision. Court of Record: records are permanent; it can punish for contempt. Judicial review and supervision over all subordinate courts. It issues writs (habeas corpus, mandamus, prohibition, certiorari, quo warranto)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Subordinate courts and Lok Adalats"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The District Judge's Court is the highest court in a district for civil cases; the Sessions Court (same judge in his criminal capacity) tries criminal cases. Below them are courts of Civil Judges and Magistrates. Lok Adalats are people's courts which settle disputes by compromise: no court fee, speedy and cheap justice, decisions are final and binding, and the burden on regular courts is reduced."
+        ]
+      ]
+    }
+  ]
+}

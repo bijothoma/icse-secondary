@@ -1,0 +1,105 @@
+{
+  "subject": "biology",
+  "lesson": 7,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 7: The Circulatory System — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Blood"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Blood is a fluid connective tissue: plasma (55%: water, proteins such as fibrinogen and prothrombin, salts) and cells. RBCs (erythrocytes: no nucleus, haemoglobin, carry O₂, life span about 120 days, made in red bone marrow). WBCs (leucocytes): neutrophils and monocytes show phagocytosis; lymphocytes produce antibodies; eosinophils and basophils (allergy). Platelets help clotting: injury → thromboplastin; prothrombin + Ca²⁺ → thrombin; fibrinogen → fibrin threads trap cells (clot). Functions of blood: transport of gases, food, hormones and wastes, defence, clotting, heat regulation. Diapedesis: the squeezing of WBCs through the capillary walls."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Heart"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A hollow muscular organ in the thoracic cavity between the lungs, enclosed in a double-layered pericardium. Four chambers: right and left atria (receive blood) and right and left ventricles (pump blood). Valves: tricuspid (right, between atrium and ventricle), bicuspid (mitral, left), semilunar valves at the origin of the aorta and pulmonary artery; the flaps are held by chordae tendinae and papillary muscles. Heart sounds: 'lub' when the AV valves close (start of ventricular systole), 'dup' when the semilunar valves close. Systole is contraction, diastole relaxation; heart rate about 72 per minute. Coronary arteries supply the heart muscle with oxygenated blood; the SA node is the natural pacemaker."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Circulation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Double circulation: Pulmonary: right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium. Systemic: left ventricle → aorta → body → venae cavae → right atrium. Hepatic portal system: intestine → hepatic portal vein → liver → hepatic vein; the liver gets oxygenated blood from the hepatic artery. Arteries have thick elastic walls and carry blood away from the heart under pressure (the pulse is felt in the radial artery at the wrist); veins have thin walls, valves, and carry blood to the heart."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Immunity and first aid"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Active immunity: antibodies made after infection or vaccination; passive immunity: ready-made antibodies given (antisera, mother's milk). In a heart attack: loosen clothing, make the person lie down in an airy place and rush him or her to hospital; do not engage in conversation."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Blood groups"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The ABO system: groups A, B, AB and O depend on antigens on the red cells. Group O is the universal donor and AB the universal recipient. The Rh factor (Rh⁺ or Rh⁻) matters in transfusion and pregnancy. Matching of blood groups is necessary for transfusion."
+        ]
+      ]
+    }
+  ]
+}

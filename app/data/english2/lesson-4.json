@@ -1,0 +1,171 @@
+{
+  "subject": "english2",
+  "lesson": 4,
+  "title": "A Considerable Speck (Robert Frost)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The speck on the paper was actually —",
+          "options": [
+            "a drop of ink",
+            "a tiny insect (mite)",
+            "a dust particle",
+            "a hair"
+          ],
+          "answer": "B",
+          "work": "It was a tiny mite."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The poet decided not to kill the speck because —",
+          "options": [
+            "he feared it",
+            "he saw that it showed signs of a mind",
+            "it ran away",
+            "he had no pen"
+          ],
+          "answer": "B",
+          "work": "It stopped and turned, as if with mind."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The word 'considerable' in the title is —",
+          "options": [
+            "literal and serious",
+            "ironic and humorous",
+            "an insult",
+            "a technical term"
+          ],
+          "answer": "B",
+          "work": "A tiny speck is called considerable for humorous effect."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The poem's central message is —",
+          "options": [
+            "respect all life",
+            "cleanliness is next to godliness",
+            "writing is difficult",
+            "ink is precious"
+          ],
+          "answer": "A",
+          "work": "Even small creatures deserve mercy."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "'A Considerable Speck' expresses Frost's ____.",
+          "options": [
+            "love for the little organism",
+            "respect for intelligent life",
+            "indifference to the tiny creature",
+            "anger at the mite's escape"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "He spares the mite after seeing that it has a mind."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Statement 1: The mite on the paper ran, crept, faltered, hesitated and cowered. Statement 2: The poet-narrator realised that it was an intelligent living creature.",
+          "options": [
+            "Statement 1 is true and Statement 2 is false.",
+            "Statement 1 is false and Statement 2 is true.",
+            "Statement 1 is the reason for Statement 2.",
+            "Statement 2 is a contradiction of Statement 1."
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The mite's behaviour made the poet realise that it was intelligent."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "What was the poet doing when he saw the speck?",
+          "answer": "He was writing on a sheet of paper at his desk."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "How did the speck show that it had a mind?",
+          "answer": "It stopped and turned back from the poet's pen and moved away, as if aware of danger."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Why is the poem humorous?",
+          "answer": "A great poet gives long, serious thought to a tiny mite and calls it 'considerable'; the contrast is gently funny."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State the theme of 'A Considerable Speck' and the poet's attitude to the mite.",
+          "answer": "Intelligence and sensitivity are found even in the smallest creature, and the strong should show mercy to the weak. The poet respects the mite as having a mind of its own and does not kill it."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "What does the poem tell us about the poet's attitude to living things?",
+          "answer": "Frost shows kindness and respect: he stops to think when he is about to kill a mite and, recognising a mind in it, spares it. The poem shows that every creature has a right to live, and that humans should show mercy."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Write a short note on the tone of the poem.",
+          "answer": "The tone is lightly humorous and thoughtful. Frost treats a small incident seriously, but with a smile, and ends with a quiet moral about respecting other minds."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "What did the narrator first imagine the 'speck' to be? What made him realise he was dealing with 'an intelligence'?",
+          "answer": "He first thought it was a speck of dust blown by his breath. When it ran, crept, hesitated and cowered as his pen came near, he realised it was a living mite with 'inclinations it could call its own'.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Describe the narrator's initial response to the speck, what he decided to do and why. What does this decision reveal of his character?",
+          "answer": "At first he was inclined to crush it. Seeing it hesitate and avoid danger, he understood that it had a mind and spared it. This shows his kindness, respect for life and humility.",
+          "years": [
+            "ICSE 2025"
+          ]
+        }
+      ]
+    }
+  ]
+}

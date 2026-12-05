@@ -1,0 +1,87 @@
+{
+  "subject": "chemistry",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: Sulphuric Acid — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Manufacture: the Contact process"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Raw material: sulphur or iron pyrites burnt in air: S + O₂ → SO₂ (4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂). The purified, dry SO₂ and excess air are passed over vanadium pentoxide (V₂O₅) catalyst at 450°C and 1–2 atm: 2SO₂ + O₂ ⇌ 2SO₃ (exothermic). SO₃ is not absorbed directly in water because the reaction is so violent that a dense mist (fog) of sulphuric acid droplets forms, which is difficult to condense; instead it is dissolved in 98% H₂SO₄ to form oleum, which is then diluted: SO₃ + H₂SO₄ → H₂S₂O₇; H₂S₂O₇ + H₂O → 2H₂SO₄."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Properties of dilute and concentrated acid"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Dilute H₂SO₄ shows typical acid properties: Mg + H₂SO₄ → MgSO₄ + H₂; ZnO + H₂SO₄ → ZnSO₄ + H₂O; Na₂SO₃ + H₂SO₄ → Na₂SO₄ + H₂O + SO₂; FeS + H₂SO₄ → FeSO₄ + H₂S (rotten-egg smell); it is a dibasic acid giving both HSO₄⁻ and SO₄²⁻, and so forms two series of salts. Concentrated H₂SO₄: (1) non-volatile acid (prepares HCl and HNO₃); (2) oxidising agent: C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O; S + 2H₂SO₄ → 3SO₂ + 2H₂O; Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O; (3) dehydrating agent: it removes the elements of water from sugar (C₁₂H₂₂O₁₁ → 12C + 11H₂O: black spongy mass of sugar charcoal), from ethanol (C₂H₅OH → C₂H₄ + H₂O at 170°C), from hydrated CuSO₄·5H₂O (blue to white); (4) drying agent (dries gases other than NH₃ and H₂S)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Conc. H₂SO₄ on dilution: always add acid to water slowly, with stirring (the dilution is highly exothermic). Test for sulphate: BaCl₂ gives a white precipitate insoluble in dilute HCl. To distinguish H₂SO₄ and HNO₃ with barium chloride: only H₂SO₄ gives a white precipitate."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Reaction with metals"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Dilute sulphuric acid reacts with active metals to give hydrogen: Zn + H₂SO₄ → ZnSO₄ + H₂. Concentrated sulphuric acid, when hot, oxidises copper: Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O. It does not dissolve noble metals like gold."
+        ]
+      ]
+    }
+  ]
+}

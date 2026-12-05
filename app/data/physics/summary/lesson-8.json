@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 8,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 8: Current Electricity — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Ohm's law and resistance"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "At constant temperature V = I R. Resistance R = ρ l/A, where the specific resistance (resistivity) ρ depends on the material (and temperature) but not on the length or area. Unit of resistance: ohm (Ω); of ρ: Ω m. For a metal ρ increases with temperature; for semiconductors it decreases. A superconductor has almost zero resistance near absolute zero. Doubling the length of a wire doubles R but leaves ρ unchanged."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Combination of resistors"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Series: R = R₁ + R₂ + …; the same current flows through all, voltages add. Parallel: 1/R = 1/R₁ + 1/R₂ + …; for two resistors R = R₁R₂/(R₁ + R₂); the voltage is the same across each and the equivalent resistance is less than the smallest. In a V–I graph the slope gives R; the combination with the smaller slope has the smaller resistance."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "E.m.f., terminal voltage, internal resistance"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "E.m.f. ε is the potential difference across a cell when no current flows (open circuit). Terminal voltage V = ε − I r when the current I flows (r = internal resistance), so V < ε when the cell is in use; V = ε in an open circuit. With a rheostat, increasing the current lowers the terminal voltage."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Electrical energy and power"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Energy (heat) H = V I t = I² R t = V² t/R joules. Power P = V I = I² R = V²/R (W). A lamp rated 240 W–220 V takes 240 J every second when connected to 220 V. Commercial unit: 1 kW h = 3.6 × 10⁶ J."
+        ]
+      ]
+    }
+  ]
+}

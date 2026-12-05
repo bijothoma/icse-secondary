@@ -1,0 +1,167 @@
+{
+  "lesson": 3,
+  "title": "Machines",
+  "module": 1,
+  "summary": [
+    "## Levers",
+    "A lever is a rigid bar that turns about a fixed point, the fulcrum (F), with a load (L) and an effort (E). Class I: fulcrum between load and effort (scissors, pliers, see-saw, crowbar); M.A. can be more than, equal to or less than 1. Class II: load between fulcrum and effort (wheelbarrow, nutcracker, bottle opener); M.A. is always > 1. Class III: effort between fulcrum and load (forearm, tongs, fishing rod); M.A. is always < 1.",
+    "## Terms",
+    "Mechanical advantage (M.A.) = load ÷ effort. Velocity ratio (V.R.) = distance moved by effort ÷ distance moved by load; it depends only on the design (it does not change for a given machine). Efficiency η = (M.A./V.R.) × 100% = (work output ÷ work input) × 100%. For an ideal machine M.A. = V.R. and η = 100%. For a lever, M.A. = effort arm ÷ load arm = V.R.",
+    "## Pulleys",
+    "Single fixed pulley: V.R. = 1; it only changes the direction of the effort. Single movable pulley: V.R. = 2 (M.A. = 2 in the ideal case); effort acts upward. Block and tackle: V.R. = number of strands supporting the movable block (= number of pulleys in the tackle if the effort is pulled upward). Putting more pulleys in the upper fixed block lets the effort be applied downward, which is convenient.",
+    "## Gears",
+    "A gear train transmits motion; if the driving wheel has more teeth than the driven wheel, the driven wheel turns faster (speed gain) and the torque falls. Gear ratio = teeth on driven ÷ teeth on driving.",
+    "## Hints",
+    "If the load is moved closer to the fulcrum of a lever, the load arm decreases and M.A. increases. A machine whose M.A. < V.R. is not ideal because some work is lost to friction.",
+    "## Inclined plane",
+    "An inclined plane is a slope used to raise a load by a smaller effort over a longer distance. V.R. = length of the plane ÷ height (l/h); M.A. = load ÷ effort. A longer, gentler slope gives a larger M.A. but needs more distance; friction lowers the efficiency."
+  ],
+  "mcq": [
+    [
+      "Which of the following is a class III lever?",
+      [
+        "pair of scissors",
+        "wheelbarrow",
+        "crowbar",
+        "human forearm"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "In the human forearm the effort (biceps) is applied between the fulcrum (elbow) and the load (hand): class III."
+      }
+    ],
+    [
+      "The velocity ratio of a machine of a given design —",
+      [
+        "does not change",
+        "depends on the load",
+        "depends on friction",
+        "decreases with use"
+      ],
+      "A",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "V.R. depends only on the design of the machine (e.g. number of supporting strands, arm lengths). M.A. and efficiency change with load and friction."
+      }
+    ],
+    [
+      "A single movable pulley has a velocity ratio of —",
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "B",
+      null,
+      {
+        "work": "Two strands support the load, so the effort moves twice as far as the load: V.R. = 2."
+      }
+    ],
+    [
+      "A nutcracker is a lever of the —",
+      [
+        "first class",
+        "second class",
+        "third class",
+        "none of these"
+      ],
+      "B",
+      null,
+      {
+        "work": "The nut (load) lies between the fulcrum (hinge) and the effort (hand): class II."
+      }
+    ],
+    [
+      "A machine has M.A. = 3 and V.R. = 4. Its efficiency is —",
+      [
+        "75%",
+        "133%",
+        "12%",
+        "25%"
+      ],
+      "A",
+      null,
+      {
+        "work": "η = M.A./V.R. × 100 = 3/4 × 100 = 75%."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Without changing the dimensions of a lever, if the load is shifted towards the fulcrum, what happens to the mechanical advantage of the lever?",
+      "M.A. = effort arm ÷ load arm. Shifting the load towards the fulcrum decreases the load arm while the effort arm is unchanged, so the mechanical advantage increases.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "A block and tackle pulley system of velocity ratio 3 lifts a load of 150 N when an effort of 60 N is applied. Find (i) its mechanical advantage, (ii) whether it is an ideal machine.",
+      "(i) M.A. = load ÷ effort = 150/60 = 2.5.\n(ii) V.R. = 3 and M.A. = 2.5 < V.R., so the efficiency is 2.5/3 × 100 = 83.3% < 100%. It is not an ideal machine (some work is lost against friction and the weight of the pulleys).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "A pulley system has three pulleys. A load of 120 N is overcome by an effort of 50 N. Calculate the mechanical advantage and the efficiency of the system.",
+      "M.A. = 120/50 = 2.4.\nV.R. = number of pulleys supporting the load = 3.\nEfficiency = M.A./V.R. × 100 = 2.4/3 × 100 = 80%.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Meera chose a block and tackle system of 'n' pulleys instead of a single movable pulley to lift a heavy load. (a) What is the advantage of a block and tackle system over a single movable pulley? (b) Why should she connect more pulleys in the upper fixed block?",
+      "(a) The block and tackle gives a much larger mechanical advantage (equal to the number of supporting strands), so a heavy load is lifted with a smaller effort.\n(b) With the extra pulleys in the upper fixed block the effort is applied downward, which is a convenient direction (and the number of strands increases).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Name a single pulley in which the displacement of the load and of the effort are not the same. State one advantage of this pulley.",
+      "The single movable pulley (V.R. = 2): the effort moves twice as far as the load.\nAdvantage: a load can be lifted with an effort of about half its weight (M.A. = 2 for an ideal pulley).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "In a gear train the driving wheel has 40 teeth and the driven wheel 20 teeth. Find the gear ratio and state its effect on speed and torque.",
+      "Gear ratio = teeth on driven ÷ teeth on driving = 20/40 = 1/2.\nThe driven wheel turns twice as fast (speed gain) but the torque (turning effect) is halved.",
+      null
+    ],
+    [
+      "Define efficiency of a machine and give two examples of a class III lever.",
+      "Efficiency η = (work output ÷ work input) × 100% = (M.A./V.R.) × 100%.\nIn a class III lever the effort lies between the fulcrum and the load: the forearm, tongs, a fishing rod.",
+      null
+    ],
+    [
+      "A load of 600 N is pulled up a smooth inclined plane 5 m long and 1 m high. Find the V.R. and the effort needed.",
+      "V.R. = l/h = 5/1 = 5. For an ideal (smooth) plane M.A. = V.R. = 5, so effort = load/5 = 600/5 = 120 N.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Two pulleys are given. Draw a block and tackle arrangement with velocity ratio 2 and mark the load, effort and tension. If the load is 48 kgf and the efficiency is 80%, calculate (a) the mechanical advantage, (b) the effort needed to lift the load.",
+      "Diagram: one fixed pulley at the top and one movable pulley carrying the load; the string is fixed to the hook of the fixed pulley, goes round the movable pulley, then over the fixed pulley; the effort E acts downward on the free end; the tension T is the same in every strand; two strands support the load, so V.R. = 2.\n(a) η = M.A./V.R., so M.A. = 0.80 × 2 = 1.6.\n(b) Effort = load/M.A. = 48/1.6 = 30 kgf.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A block and tackle system of pulleys has velocity ratio 4. (a) Draw a labelled diagram of the system showing the direction of the load and the effort. (b) What is the mechanical advantage if it is an ideal system?",
+      "(a) Diagram: two pulleys in the fixed block and two in the movable block; four strands support the movable block; load L acts downward from the movable block, effort E acts at the free end of the string, and the tension T is the same in all strands.\n(b) For an ideal machine M.A. = V.R. = 4.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "A lever of length 2 m is used as a crowbar to lift a load of 600 N with the fulcrum 40 cm from the load. Find (i) the effort required, (ii) the mechanical advantage, (iii) the class of the lever.",
+      "Load arm = 0.4 m; effort arm = 2 − 0.4 = 1.6 m.\n(ii) M.A. = effort arm/load arm = 1.6/0.4 = 4.\n(i) Effort = 600/4 = 150 N.\n(iii) The fulcrum is between the load and the effort: a class I lever."
+    ]
+  ]
+}

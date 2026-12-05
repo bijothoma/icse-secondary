@@ -1,0 +1,478 @@
+{
+ "items": [
+  {
+   "lesson": 1,
+   "q": "GST amount on a price",
+   "a": "GST = Price × Rate of GST ÷ 100",
+   "n": "Price after discount, if any"
+  },
+  {
+   "lesson": 1,
+   "q": "Price including GST",
+   "a": "Price with GST = Price × (1 + Rate ÷ 100)"
+  },
+  {
+   "lesson": 1,
+   "q": "CGST and SGST in an intra-state sale",
+   "a": "CGST = SGST = ½ × GST",
+   "n": "In an inter-state sale the whole GST is IGST"
+  },
+  {
+   "lesson": 1,
+   "q": "GST payable to the government (input tax credit)",
+   "a": "GST payable = Output tax − Input tax credit"
+  },
+  {
+   "lesson": 2,
+   "q": "Interest on a recurring deposit",
+   "a": "I = P × n(n + 1) ÷ (2 × 12) × r ÷ 100",
+   "n": "P = monthly instalment, n = number of months, r = rate % per year"
+  },
+  {
+   "lesson": 2,
+   "q": "Maturity value of a recurring deposit",
+   "a": "M.V. = P × n + I",
+   "n": "P × n is the total money deposited"
+  },
+  {
+   "lesson": 3,
+   "q": "Dividend on shares",
+   "a": "Dividend = (Rate of dividend ÷ 100) × Face value × Number of shares",
+   "n": "Dividend is always on the face value"
+  },
+  {
+   "lesson": 3,
+   "q": "Number of shares bought",
+   "a": "Number of shares = Total investment ÷ Market value of one share"
+  },
+  {
+   "lesson": 3,
+   "q": "Market value of a share at a premium / at a discount",
+   "a": "M.V. = F.V. + Premium;  M.V. = F.V. − Discount"
+  },
+  {
+   "lesson": 3,
+   "q": "Rate of return on an investment",
+   "a": "Return % = (Annual income ÷ Investment) × 100 = (Rate × F.V. ÷ M.V.)"
+  },
+  {
+   "lesson": 5,
+   "q": "Quadratic formula",
+   "a": "x = [−b ± √(b² − 4ac)] ÷ 2a",
+   "n": "For ax² + bx + c = 0"
+  },
+  {
+   "lesson": 5,
+   "q": "Discriminant of a quadratic equation",
+   "a": "D = b² − 4ac",
+   "n": "D > 0: two real roots; D = 0: equal roots; D < 0: no real roots"
+  },
+  {
+   "lesson": 6,
+   "q": "Componendo",
+   "a": "If a/b = c/d, then (a + b)/b = (c + d)/d"
+  },
+  {
+   "lesson": 6,
+   "q": "Dividendo",
+   "a": "If a/b = c/d, then (a − b)/b = (c − d)/d"
+  },
+  {
+   "lesson": 6,
+   "q": "Componendo and dividendo",
+   "a": "If a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d)"
+  },
+  {
+   "lesson": 6,
+   "q": "Mean proportional between a and c",
+   "a": "b = √(ac)"
+  },
+  {
+   "lesson": 6,
+   "q": "Third proportional to a and b",
+   "a": "c = b² ÷ a",
+   "n": "a : b = b : c"
+  },
+  {
+   "lesson": 7,
+   "q": "Remainder theorem",
+   "a": "Remainder when f(x) is divided by (x − a) = f(a)"
+  },
+  {
+   "lesson": 7,
+   "q": "Remainder when divided by (ax + b)",
+   "a": "Remainder = f(−b/a)"
+  },
+  {
+   "lesson": 7,
+   "q": "Factor theorem",
+   "a": "(x − a) is a factor of f(x) if and only if f(a) = 0"
+  },
+  {
+   "lesson": 8,
+   "q": "Condition for multiplying two matrices",
+   "a": "A × B exists only if the number of columns of A = the number of rows of B"
+  },
+  {
+   "lesson": 8,
+   "q": "Order of the product matrix",
+   "a": "If A is m × n and B is n × p, then AB is m × p"
+  },
+  {
+   "lesson": 8,
+   "q": "Identity matrix property",
+   "a": "AI = IA = A"
+  },
+  {
+   "lesson": 9,
+   "q": "nth term of an A.P.",
+   "a": "aₙ = a + (n − 1)d"
+  },
+  {
+   "lesson": 9,
+   "q": "Sum of n terms of an A.P.",
+   "a": "Sₙ = (n/2)[2a + (n − 1)d]"
+  },
+  {
+   "lesson": 9,
+   "q": "Sum of an A.P. using the last term",
+   "a": "Sₙ = (n/2)(a + l)"
+  },
+  {
+   "lesson": 9,
+   "q": "Common difference of an A.P.",
+   "a": "d = aₙ − aₙ₋₁"
+  },
+  {
+   "lesson": 10,
+   "q": "nth term of a G.P.",
+   "a": "aₙ = a rⁿ⁻¹"
+  },
+  {
+   "lesson": 10,
+   "q": "Sum of n terms of a G.P. (r > 1)",
+   "a": "Sₙ = a(rⁿ − 1) ÷ (r − 1)"
+  },
+  {
+   "lesson": 10,
+   "q": "Sum of n terms of a G.P. (r < 1)",
+   "a": "Sₙ = a(1 − rⁿ) ÷ (1 − r)"
+  },
+  {
+   "lesson": 10,
+   "q": "Common ratio of a G.P.",
+   "a": "r = aₙ ÷ aₙ₋₁"
+  },
+  {
+   "lesson": 10,
+   "q": "Geometric mean of a and c",
+   "a": "b = √(ac)"
+  },
+  {
+   "lesson": 11,
+   "q": "Reflection of (x, y) in the x-axis",
+   "a": "(x, y) → (x, −y)"
+  },
+  {
+   "lesson": 11,
+   "q": "Reflection of (x, y) in the y-axis",
+   "a": "(x, y) → (−x, y)"
+  },
+  {
+   "lesson": 11,
+   "q": "Reflection of (x, y) in the origin",
+   "a": "(x, y) → (−x, −y)"
+  },
+  {
+   "lesson": 11,
+   "q": "Reflection of (x, y) in the line x = a",
+   "a": "(x, y) → (2a − x, y)"
+  },
+  {
+   "lesson": 11,
+   "q": "Reflection of (x, y) in the line y = a",
+   "a": "(x, y) → (x, 2a − y)"
+  },
+  {
+   "lesson": 12,
+   "q": "Section formula (internal division in the ratio m₁ : m₂)",
+   "a": "P = ((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂))"
+  },
+  {
+   "lesson": 12,
+   "q": "Mid-point of the line joining (x₁, y₁) and (x₂, y₂)",
+   "a": "((x₁ + x₂)/2, (y₁ + y₂)/2)"
+  },
+  {
+   "lesson": 12,
+   "q": "Centroid of a triangle",
+   "a": "((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)"
+  },
+  {
+   "lesson": 12,
+   "q": "Distance between two points",
+   "a": "d = √[(x₂ − x₁)² + (y₂ − y₁)²]"
+  },
+  {
+   "lesson": 13,
+   "q": "Slope of a line through two points",
+   "a": "m = (y₂ − y₁)/(x₂ − x₁) = tan θ"
+  },
+  {
+   "lesson": 13,
+   "q": "Slope–intercept form of a line",
+   "a": "y = mx + c",
+   "n": "m = slope, c = y-intercept"
+  },
+  {
+   "lesson": 13,
+   "q": "Point–slope form of a line",
+   "a": "y − y₁ = m(x − x₁)"
+  },
+  {
+   "lesson": 13,
+   "q": "Condition for parallel lines",
+   "a": "m₁ = m₂"
+  },
+  {
+   "lesson": 13,
+   "q": "Condition for perpendicular lines",
+   "a": "m₁ × m₂ = −1"
+  },
+  {
+   "lesson": 14,
+   "q": "Ratio of the areas of similar triangles",
+   "a": "Area₁ ÷ Area₂ = (corresponding side₁ ÷ side₂)²"
+  },
+  {
+   "lesson": 14,
+   "q": "Basic proportionality (Thales) theorem",
+   "a": "If DE ∥ BC, then AD/DB = AE/EC"
+  },
+  {
+   "lesson": 14,
+   "q": "Scale factor k: lengths, areas and volumes",
+   "a": "Lengths × k;  areas × k²;  volumes × k³"
+  },
+  {
+   "lesson": 16,
+   "q": "Angle at the centre and at the circumference",
+   "a": "Angle at the centre = 2 × angle at the circumference"
+  },
+  {
+   "lesson": 16,
+   "q": "Angle in a semicircle",
+   "a": "Angle in a semicircle = 90°"
+  },
+  {
+   "lesson": 16,
+   "q": "Opposite angles of a cyclic quadrilateral",
+   "a": "∠A + ∠C = 180° and ∠B + ∠D = 180°"
+  },
+  {
+   "lesson": 16,
+   "q": "Exterior angle of a cyclic quadrilateral",
+   "a": "Exterior angle = interior opposite angle"
+  },
+  {
+   "lesson": 17,
+   "q": "Tangent and radius",
+   "a": "The tangent at a point is perpendicular to the radius through that point"
+  },
+  {
+   "lesson": 17,
+   "q": "Tangents from an external point",
+   "a": "The two tangents drawn from a point are equal in length"
+  },
+  {
+   "lesson": 17,
+   "q": "Intersecting chords theorem",
+   "a": "PA × PB = PC × PD"
+  },
+  {
+   "lesson": 17,
+   "q": "Tangent–secant theorem",
+   "a": "PT² = PA × PB"
+  },
+  {
+   "lesson": 18,
+   "q": "Area of a circle",
+   "a": "A = πr²",
+   "n": "r = radius"
+  },
+  {
+   "lesson": 18,
+   "q": "Circumference of a circle",
+   "a": "C = 2πr"
+  },
+  {
+   "lesson": 18,
+   "q": "Volume of a cylinder",
+   "a": "V = πr²h"
+  },
+  {
+   "lesson": 18,
+   "q": "Curved surface area of a cylinder",
+   "a": "CSA = 2πrh"
+  },
+  {
+   "lesson": 18,
+   "q": "Total surface area of a cylinder",
+   "a": "TSA = 2πr(r + h)"
+  },
+  {
+   "lesson": 18,
+   "q": "Slant height of a cone",
+   "a": "l = √(r² + h²)"
+  },
+  {
+   "lesson": 18,
+   "q": "Curved surface area of a cone",
+   "a": "CSA = πrl"
+  },
+  {
+   "lesson": 18,
+   "q": "Total surface area of a cone",
+   "a": "TSA = πr(r + l)"
+  },
+  {
+   "lesson": 18,
+   "q": "Volume of a cone",
+   "a": "V = ⅓πr²h"
+  },
+  {
+   "lesson": 18,
+   "q": "Surface area of a sphere",
+   "a": "S = 4πr²"
+  },
+  {
+   "lesson": 18,
+   "q": "Volume of a sphere",
+   "a": "V = (4/3)πr³"
+  },
+  {
+   "lesson": 18,
+   "q": "Curved surface area of a hemisphere",
+   "a": "CSA = 2πr²"
+  },
+  {
+   "lesson": 18,
+   "q": "Total surface area of a hemisphere",
+   "a": "TSA = 3πr²"
+  },
+  {
+   "lesson": 18,
+   "q": "Volume of a hemisphere",
+   "a": "V = (2/3)πr³"
+  },
+  {
+   "lesson": 18,
+   "q": "Volume of a hollow cylinder (material)",
+   "a": "V = πh(R² − r²)",
+   "n": "R = outer radius, r = inner radius"
+  },
+  {
+   "lesson": 19,
+   "q": "Fundamental identity",
+   "a": "sin²θ + cos²θ = 1"
+  },
+  {
+   "lesson": 19,
+   "q": "Identity with tan and sec",
+   "a": "1 + tan²θ = sec²θ"
+  },
+  {
+   "lesson": 19,
+   "q": "Identity with cot and cosec",
+   "a": "1 + cot²θ = cosec²θ"
+  },
+  {
+   "lesson": 19,
+   "q": "tan θ in terms of sin and cos",
+   "a": "tan θ = sin θ ÷ cos θ"
+  },
+  {
+   "lesson": 19,
+   "q": "cot θ in terms of sin and cos",
+   "a": "cot θ = cos θ ÷ sin θ"
+  },
+  {
+   "lesson": 19,
+   "q": "Complementary angles: sin and cos",
+   "a": "sin(90° − θ) = cos θ;  cos(90° − θ) = sin θ"
+  },
+  {
+   "lesson": 19,
+   "q": "Complementary angles: tan and cot",
+   "a": "tan(90° − θ) = cot θ;  cot(90° − θ) = tan θ"
+  },
+  {
+   "lesson": 19,
+   "q": "Values of sin 30°, sin 45°, sin 60°",
+   "a": "1/2, 1/√2, √3/2"
+  },
+  {
+   "lesson": 19,
+   "q": "Values of cos 30°, cos 45°, cos 60°",
+   "a": "√3/2, 1/√2, 1/2"
+  },
+  {
+   "lesson": 19,
+   "q": "Values of tan 30°, tan 45°, tan 60°",
+   "a": "1/√3, 1, √3"
+  },
+  {
+   "lesson": 20,
+   "q": "Height of an object from the angle of elevation",
+   "a": "h = d × tan θ",
+   "n": "d = horizontal distance from the foot"
+  },
+  {
+   "lesson": 20,
+   "q": "Angle of depression and angle of elevation",
+   "a": "Angle of depression from A = angle of elevation from B (alternate angles)"
+  },
+  {
+   "lesson": 21,
+   "q": "Mean of grouped data",
+   "a": "x̄ = Σfx ÷ Σf"
+  },
+  {
+   "lesson": 21,
+   "q": "Mean by the assumed mean method",
+   "a": "x̄ = A + Σfd ÷ Σf",
+   "n": "d = x − A"
+  },
+  {
+   "lesson": 21,
+   "q": "Mean by the step-deviation method",
+   "a": "x̄ = A + (Σfu ÷ Σf) × h",
+   "n": "u = (x − A)/h"
+  },
+  {
+   "lesson": 21,
+   "q": "Class mark of a class interval",
+   "a": "Class mark = (Lower limit + Upper limit) ÷ 2"
+  },
+  {
+   "lesson": 21,
+   "q": "Median of n observations",
+   "a": "n odd: the ((n + 1)/2)th value;  n even: the mean of the (n/2)th and (n/2 + 1)th values"
+  },
+  {
+   "lesson": 22,
+   "q": "Probability of an event",
+   "a": "P(E) = Number of favourable outcomes ÷ Total number of outcomes"
+  },
+  {
+   "lesson": 22,
+   "q": "Probability of the event not happening",
+   "a": "P(not E) = 1 − P(E)"
+  },
+  {
+   "lesson": 22,
+   "q": "Range of a probability",
+   "a": "0 ≤ P(E) ≤ 1"
+  }
+ ]
+}

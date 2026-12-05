@@ -1,0 +1,380 @@
+{
+  "subject": "maths",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2½ hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of seven (40) · Mathematics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the seven questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Every paper covers all 22 chapters; Section B takes one chapter from each unit (Commercial Mathematics, Algebra, Coordinate Geometry, Geometry, Mensuration, Trigonometry, Statistics and Probability).",
+    "The chapter of each question is shown for revision. Year tags show the CISCE papers in which the question appeared."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The marked price of an article is ₹1,375. If CGST is charged at a rate of 4%, the price of the article including GST is —",
+          "options": [
+            "₹1,155",
+            "₹1,210",
+            "₹1,430",
+            "₹1,485"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "CGST 4% means SGST 4% too, so the total GST rate is 8%.\nPrice including GST = 1,375 × 108 ÷ 100 = ₹1,485.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A and B opened recurring deposit accounts at 9% simple interest. A deposited ₹1,500 for one year and B deposited ₹1,200 for 15 months. The amount invested by —",
+          "options": [
+            "A is ₹27 more than B",
+            "A is ₹300 more than B",
+            "A is ₹300 less than B",
+            "A and B are the same (₹18,000)"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A: 1,500 × 12 = ₹18,000.\nB: 1,200 × 15 = ₹18,000.\nBoth have invested the same amount, ₹18,000.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "If x ∈ N, the solution set of 3x − 2 < 7 is —",
+          "options": [
+            "{1, 2}",
+            "{1, 2, 3}",
+            "{0, 1, 2}",
+            "{1, 2, 3, 4}"
+          ],
+          "answer": "A",
+          "work": "3x < 9, so x < 3.\nNatural numbers less than 3: {1, 2}.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The nth term of an A.P. is 2n + 5. The 10th term is —",
+          "options": [
+            "15",
+            "25",
+            "45",
+            "30"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "T₁₀ = 2(10) + 5 = 25.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Assertion (A): The 9th term of the G.P. 6, −12, 24, −48, … is a positive term. Reason (R): The value of (−2)⁸ is always positive. Which is correct?",
+          "options": [
+            "(A) is true and (R) is false",
+            "(A) is false and (R) is true",
+            "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+            "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
+          ],
+          "answer": "C",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "r = −12 ÷ 6 = −2.\nT₉ = 6(−2)⁸ = 6 × 256 = 1,536, which is positive, so (A) is true.\n(−2)⁸ is positive because the power is even, so (R) is true and it is exactly why T₉ is positive.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The image of the point (3, −2) in the x-axis is —",
+          "options": [
+            "(3, 2)",
+            "(−3, −2)",
+            "(−3, 2)",
+            "(2, 3)"
+          ],
+          "answer": "A",
+          "work": "In the x-axis (x, y) → (x, −y), so (3, −2) → (3, 2).",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "In the right triangle AOB with A(0, 2y), O(0, 0) and B(2x, 0), the point equidistant from the three vertices is —",
+          "options": [
+            "(x, y)",
+            "(y, x)",
+            "(2x, 0)",
+            "(0, 2y)"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "In a right triangle the circumcentre is the mid-point of the hypotenuse AB.\nMid-point of A(0, 2y) and B(2x, 0) = (x, y).",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "The equation of a line whose y-intercept is 6 and which is parallel to the x-axis is —",
+          "options": [
+            "y = 6",
+            "x = 6",
+            "x + y = 6",
+            "y − x = 6"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "A line parallel to the x-axis has the form y = k. Its y-intercept is 6, so y = 6.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The angle of depression of a boat from the top of a 10 m high cliff is 30°. The distance of the boat from the foot of the cliff is —",
+          "options": [
+            "10√3 m",
+            "10/√3 m",
+            "20 m",
+            "5 m"
+          ],
+          "answer": "A",
+          "work": "tan 30° = 10/d, so d = 10/tan 30° = 10√3 m.",
+          "note": "Chapter 20."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "A die is thrown once. The probability of getting a number greater than 4 is —",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/2",
+            "2/3"
+          ],
+          "answer": "A",
+          "work": "Favourable: 5, 6 (2 outcomes) out of 6, so P = 2/6 = 1/3.",
+          "note": "Chapter 22."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Solve 2x² − 5x − 4 = 0, giving your answer correct to three significant figures.",
+          "answer": "a = 2, b = −5, c = −4; D = 25 + 32 = 57; √57 = 7.550.\nx = (5 ± 7.550) ÷ 4.\nx = 12.550 ÷ 4 = 3.1375 ≈ 3.14 or x = −2.550 ÷ 4 = −0.6375 ≈ −0.637.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "It is given that (x − 2) is a factor of the polynomial 2x³ − 7x² + kx − 2. (a) Find the value of k. (b) Hence factorise the resulting polynomial completely.",
+          "answer": "(a) f(2) = 16 − 28 + 2k − 2 = 0, so 2k = 14 and k = 7.\n(b) f(x) = 2x³ − 7x² + 7x − 2 = (x − 2)(2x² − 3x + 1).\n2x² − 3x + 1 = (2x − 1)(x − 1).\nSo f(x) = (x − 2)(2x − 1)(x − 1).",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A = [x 0; 1 1], B = [4 0; y 1] and C = [4 0; x 1]. Find the values of x and y if AB = C.",
+          "answer": "AB = [x·4 + 0·y, x·0 + 0·1; 1·4 + 1·y, 1·0 + 1·1] = [4x 0; 4 + y 1].\nAB = C gives 4x = 4 and 4 + y = x.\nSo x = 1 and y = 1 − 4 = −3.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The first term of an A.P. is 5, the last term is 50 and the sum of the terms is 440. Find (a) the number of terms, (b) the common difference.",
+          "answer": "S = n/2 (a + l): 440 = n/2 (5 + 50) = 55n/2, so n = 16.\nl = a + (n − 1)d: 50 = 5 + 15d, so d = 3.\n(a) n = 16; (b) d = 3.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "15, 30, 60, 120, … are in G.P. (a) Find the nth term of this G.P. in terms of n. (b) How many terms of the G.P. will give the sum 945?",
+          "answer": "a = 15, r = 2.\n(a) Tₙ = 15 × 2^(n−1).\n(b) Sₙ = 15(2ⁿ − 1)/(2 − 1) = 945, so 2ⁿ − 1 = 63 and 2ⁿ = 64 = 2⁶.\nn = 6 terms.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "A(0, 4), B(1, 1) and C(4, 0) are plotted. Reflect A and B in the x-axis as E and D; reflect B in the origin as F; reflect B and C in the y-axis as H and G. Write the coordinates of F and name the closed figure formed by joining A, B, C, D, E, F, G, H in order.",
+          "answer": "A(0, 4) → E(0, −4); B(1, 1) → D(1, −1).\nB in the origin: F(−1, −1).\nB(1, 1) → H(−1, 1); C(4, 0) → G(−4, 0).\nCoordinates of F = (−1, −1).\nThe figure is symmetrical about both axes, a closed 8-sided star-like polygon (an octagon with its points on the axes).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 11."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "M and N are two points on the x-axis and y-axis respectively. P(3, 2) divides the line segment MN in the ratio 2 : 3. Find (i) the coordinates of M and N, (ii) the slope of the line MN.",
+          "answer": "Let M = (a, 0) and N = (0, b).\nx-coordinate of P: (2 × 0 + 3 × a)/5 = 3, so a = 5.\ny-coordinate of P: (2 × b + 3 × 0)/5 = 2, so b = 5.\n(i) M = (5, 0), N = (0, 5).\n(ii) Slope of MN = (5 − 0)/(0 − 5) = −1.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 12."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "On a map drawn to a scale of 1 : 50,000, a rectangular plot ABCD has AB = 6 cm and BC = 8 cm. Find (i) the actual length of the diagonal AC in km, (ii) the actual area of the plot in sq. km.",
+          "answer": "(i) On the map AC = √(36 + 64) = 10 cm. Actual AC = 10 × 50,000 = 5,00,000 cm = 5 km.\n(ii) Map area = 6 × 8 = 48 cm². Actual area = 48 × (50,000)² = 1.2 × 10¹¹ cm² = 12 km² (1 km² = 10¹⁰ cm²).",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 14."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Construct a △ABC in which AB = 6 cm, AC = 4.5 cm and ∠BAC = 120°. Construct a circle circumscribing △ABC. Measure and write down the length of the radius of the circle.",
+          "answer": "Steps: (1) Draw AB = 6 cm. (2) At A draw ∠BAX = 120° and cut AC = 4.5 cm. (3) Join BC. (4) Draw the perpendicular bisectors of AB and AC; they meet at O. (5) With centre O and radius OA, draw the circle through A, B, C.\nBC² = 6² + 4.5² − 2(6)(4.5) cos 120° = 83.25, so BC ≈ 9.1 cm and the radius R = BC/(2 sin 120°) ≈ 5.3 cm.\nThe measured radius ≈ 5.3 cm.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 15."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "In the figure, O is the centre of the circle and PQ is a tangent to the circle at T. The chord AB, produced, meets the tangent at P. If AB = 9 cm and BP = 16 cm, find the length of PT.",
+          "answer": "PA = AB + BP = 9 + 16 = 25 cm.\nBy the tangent–secant theorem, PT² = PA × PB = 25 × 16 = 400.\nPT = 20 cm.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 17."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four of the seven questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Sachin invests ₹8,500 in 10%, ₹100 shares at ₹170. He sells the shares when the price of each share rises by ₹30. He invests the proceeds in 12%, ₹100 shares at ₹125. Find (i) the sale proceeds, (ii) the number of ₹125 shares he buys, (iii) the change in his annual income. [4]\n(b) A man invests ₹22,500 in ₹50 shares available at 10% discount. If the dividend paid by the company is 12%, calculate (i) the number of shares purchased, (ii) the annual dividend received, (iii) the rate of return he gets on his investment, correct to the nearest whole number. [3]\n(c) A man invests ₹4,500 in shares of a company which is paying 7.5% dividend. If ₹100 shares are available at a discount of 10%, find (i) the number of shares he purchases, (ii) his annual income. [3]",
+          "answer": "(a) Number of shares bought first = 8,500 ÷ 170 = 50.\n(i) Selling price = 170 + 30 = ₹200 each.\nSale proceeds = 50 × 200 = ₹10,000.\n(ii) Number of ₹125 shares = 10,000 ÷ 125 = 80.\n(iii) Old income = 50 × 10 = ₹500 (10% of 100 = ₹10 a share).\nNew income = 80 × 12 = ₹960 (12% of 100 = ₹12 a share).\nChange in income = 960 − 500 = ₹460 (an increase).\n\n(b) MV = 50 − 10% of 50 = 50 − 5 = ₹45.\n(i) Number of shares = 22,500 ÷ 45 = 500.\n(ii) Dividend = 500 × (12% of 50) = 500 × 6 = ₹3,000.\n(iii) Return % = 3,000 ÷ 22,500 × 100 = 13.33% ≈ 13%.\n\n(c) MV = 100 − 10% of 100 = ₹90.\n(i) Number of shares = 4,500 ÷ 90 = 50.\n(ii) Dividend on one share = 7.5% of 100 = ₹7.50.\nAnnual income = 50 × 7.50 = ₹375.",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Using properties of proportion, solve for x: (√(x + 5) + √(x − 16)) / (√(x + 5) − √(x − 16)) = 7/3. [4]\n(b) What number must be added to each of the numbers 4, 6, 8, 11 in order to get four numbers in proportion? [3]\n(c) The numbers K + 3, K + 2, 3K − 7 and 2K − 3 are in proportion. Find K. [3]",
+          "answer": "(a) Componendo and dividendo: [2√(x + 5)] / [2√(x − 16)] = (7 + 3)/(7 − 3) = 10/4 = 5/2.\n√(x + 5)/√(x − 16) = 5/2. Squaring: (x + 5)/(x − 16) = 25/4.\n4x + 20 = 25x − 400, so 21x = 420 and x = 20.\n\n(b) Let x be added: (4 + x) : (6 + x) = (8 + x) : (11 + x).\n(4 + x)(11 + x) = (6 + x)(8 + x).\n44 + 15x + x² = 48 + 14x + x², so x = 4.\n\n(c) (K + 3)(2K − 3) = (K + 2)(3K − 7).\n2K² + 3K − 9 = 3K² − K − 14, so K² − 4K − 5 = 0.\n(K − 5)(K + 1) = 0, so K = 5 or K = −1.",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) A(2, 5), B(−1, 2) and C(5, 8) are the vertices of a triangle ABC. M is a point on AB such that AM : MB = 1 : 2. Find the coordinates of M. Hence find the equation of the line passing through C and M. [4]\n(b) The vertices of △ABC are A(3, 8), B(−1, 2) and C(6, −6). Find (i) the slope of BC, (ii) the equation of the line perpendicular to BC and passing through A. [3]\n(c) ABC is a triangle with A(1, −1), B(0, 4) and C(−6, 4). D is the mid-point of BC. Find the coordinates of D and the equation of the median AD. [3]",
+          "answer": "(a) M = ((1 × (−1) + 2 × 2)/3, (1 × 2 + 2 × 5)/3) = (1, 4).\nSlope of CM = (8 − 4)/(5 − 1) = 1.\ny − 4 = 1(x − 1), so the line is y = x + 3 (x − y + 3 = 0).\n\n(b) (i) Slope of BC = (−6 − 2)/(6 + 1) = −8/7.\n(ii) Perpendicular slope = 7/8.\nEquation through A(3, 8): y − 8 = (7/8)(x − 3).\n8y − 64 = 7x − 21, i.e. 7x − 8y + 43 = 0.\n\n(c) D = (−3, 4).\nSlope of AD = (4 + 1)/(−3 − 1) = −5/4.\nEquation: y + 1 = (−5/4)(x − 1), so 4y + 4 = −5x + 5, i.e. 5x + 4y = 1.",
+          "note": "Chapter 13.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2019",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) In the figure, ABCDE is a pentagon inscribed in a circle such that AC is a diameter and the side BC ∥ AE. If ∠BAC = 50°, find, giving reasons, (i) ∠ACB, (ii) ∠EDC, (iii) ∠BEC. Hence prove that BE is also a diameter. [4]\n(b) PQRS is a cyclic quadrilateral. Given ∠QPS = 73°, ∠PQS = 55° and ∠PSR = 82°, calculate (i) ∠QRS, (ii) ∠RQS, (iii) ∠PRQ. [3]\n(c) In the figure AD is a diameter and O is the centre of the circle. AD is parallel to BC and ∠CBD = 32°. Find (i) ∠OBD, (ii) ∠AOB. [3]",
+          "answer": "(a) (i) AC is a diameter, so ∠ABC = 90° (angle in a semicircle). ∠ACB = 180° − 90° − 50° = 40°.\n(ii) BC ∥ AE, so ∠EAC = ∠ACB = 40° (alternate angles).\nACDE is cyclic, so ∠EDC = 180° − ∠EAC = 140°.\n(iii) ∠BEC = ∠BAC = 50° (angles in the same segment).\nAlso ∠AEC = 90° (semicircle), so ∠ACE = 90° − 40° = 50°.\n∠BCE = ∠ACB + ∠ACE = 40° + 50° = 90°.\nAn angle of 90° at C on the circle means BE subtends a right angle there, so BE is a diameter.\n\n(b) (i) ∠QRS = 180° − ∠QPS = 180° − 73° = 107° (opposite angles of a cyclic quadrilateral).\n(ii) In △PQS: ∠PSQ = 180° − 73° − 55° = 52°.\n∠QSR = ∠PSR − ∠PSQ = 82° − 52° = 30°.\nIn △QRS: ∠RQS = 180° − 107° − 30° = 43°.\n(iii) ∠PRQ = ∠PSQ = 52° (angles in the same segment).\n\n(c) (i) AD ∥ BC, so ∠ADB = ∠CBD = 32° (alternate angles).\nOB = OD (radii), so ∠OBD = ∠ODB = 32°.\n(ii) ∠AOB is the exterior angle of △OBD: ∠AOB = ∠OBD + ∠ODB = 32° + 32° = 64°.",
+          "note": "Chapter 16.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2018",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) A solid is in the shape of a hemisphere of radius 7 cm surmounted by a cone of height 4 cm. The solid is immersed completely in a cylindrical container filled with water to a certain height. If the radius of the cylinder is 14 cm, find the rise in the water level. [4]\n(b) A solid sphere of radius 6 cm is melted and made into a solid cylinder of height 32 cm. Find (i) the radius of the cylinder, (ii) the curved surface area of the cylinder. (Take π = 3.1) [3]\n(c) The circumference of the base of a cylindrical vessel is 132 cm and its height is 25 cm. Find (i) the radius of the cylinder, (ii) the volume of the cylinder. (π = 22/7) [3]",
+          "answer": "(a) Volume of solid = hemisphere + cone = (2/3)π(7)³ + ⅓π(7)²(4) = π(686/3 + 196/3) = 294π cm³.\nRise h: π(14)² h = 294π, so h = 294/196 = 1.5 cm.\nThe water level rises by 1.5 cm.\n\n(b) Volume of sphere = (4/3)π(6)³ = 288π.\n(i) πr² × 32 = 288π, so r² = 9 and r = 3 cm.\n(ii) CSA = 2πrh = 2 × 3.1 × 3 × 32 = 595.2 cm².\n\n(c) (i) 2πr = 132, so r = 132 × 7/(2 × 22) = 21 cm.\n(ii) V = πr²h = (22/7) × 21 × 21 × 25 = 22 × 3 × 21 × 25 = 34,650 cm³.",
+          "note": "Chapter 18.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2019",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Prove that (1 + cot θ − cosec θ)(1 + tan θ + sec θ) = 2. [4]\n(b) Prove that (cosec θ − sin θ)(sec θ − cos θ)(tan θ + cot θ) = 1. [3]\n(c) Prove that cos A/(1 − sin A) = sec A + tan A. [3]",
+          "answer": "(a) LHS = (1 + cos θ/sin θ − 1/sin θ)(1 + sin θ/cos θ + 1/cos θ)\n= [(sin θ + cos θ − 1)/sin θ] × [(cos θ + sin θ + 1)/cos θ]\n= [(sin θ + cos θ)² − 1]/(sin θ cos θ) = (sin²θ + cos²θ + 2 sin θ cos θ − 1)/(sin θ cos θ)\n= 2 sin θ cos θ/(sin θ cos θ) = 2 = RHS. Hence proved.\n\n(b) cosec θ − sin θ = (1 − sin²θ)/sin θ = cos²θ/sin θ.\nsec θ − cos θ = (1 − cos²θ)/cos θ = sin²θ/cos θ.\ntan θ + cot θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ).\nProduct = (cos²θ/sin θ)(sin²θ/cos θ) × 1/(sin θ cos θ) = (sin θ cos θ)/(sin θ cos θ) = 1.\n\n(c) LHS = cos A(1 + sin A)/[(1 − sin A)(1 + sin A)] = cos A(1 + sin A)/(1 − sin²A)\n= cos A(1 + sin A)/cos²A = (1 + sin A)/cos A = sec A + tan A = RHS. Hence proved.",
+          "note": "Chapter 19.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.7",
+          "type": "open",
+          "q": "(a) A survey of the heights of 60 boys gave: 135–140: 4, 140–145: 8, 145–150: 20, 150–155: 14, 155–160: 7, 160–165: 6, 165–170: 1. Draw an ogive (2 cm = 10 cm of height, 2 cm = 10 boys) and estimate (i) the median, (ii) the lower quartile, (iii) the number of boys taller than 158 cm. [4]\n(b) Draw a histogram for the following distribution of marks of 164 students and hence find the mode: 30–40: 26; 40–50: 54; 50–60: 10; 60–70: 40; 70–80: 34. (2 cm = 10 marks, 2 cm = 10 students.) [3]\n(c) The mean of the following numbers is 68: 45, 52, 60, x, 69, 70, 26, 81, 94. Find x and hence estimate the median. [3]",
+          "answer": "(a) Cumulative frequencies: 4, 12, 32, 46, 53, 59, 60.\n(i) N/2 = 30 lies in 145–150: median ≈ 145 + (30 − 12)/20 × 5 = 149.5 cm.\n(ii) N/4 = 15: Q₁ ≈ 145 + (15 − 12)/20 × 5 = 145.75 cm.\n(iii) At 158 cm the cumulative frequency ≈ 46 + (3/5) × 7 ≈ 50, so the number above 158 cm ≈ 60 − 50 = 10.\n\n(b) The tallest bar is 40–50 (54 students), so that is the modal class.\nBy the formula: mode = 40 + (54 − 26)/(2 × 54 − 26 − 10) × 10 = 40 + 28/72 × 10 = 40 + 3.89 = 43.9 (approx.).\nOn the histogram, the diagonals drawn from the tops of the neighbouring bars meet at a point whose x-coordinate is about 44; this is the mode.\n\n(c) Sum of the 8 known numbers = 45 + 52 + 60 + 69 + 70 + 26 + 81 + 94 = 497.\nTotal = 9 × 68 = 612, so x = 612 − 497 = 115.\nIn order: 26, 45, 52, 60, 69, 70, 81, 94, 115. The median is the 5th value = 69.",
+          "note": "Chapter 21.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2025",
+            "ICSE 2016"
+          ]
+        }
+      ]
+    }
+  ]
+}

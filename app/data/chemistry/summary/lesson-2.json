@@ -1,0 +1,87 @@
+{
+  "subject": "chemistry",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Chemical Bonding — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Why atoms bond"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Atoms combine to attain the stable electronic configuration of the nearest noble gas (an octet, or a duplet for hydrogen and helium)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Electrovalent (ionic) bond"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Formed by the complete transfer of electrons from a metal atom to a non-metal atom, giving oppositely charged ions held by electrostatic attraction (Na⁺Cl⁻, Mg²⁺Cl⁻₂, CaO). Properties: crystalline solids with high melting and boiling points, soluble in water, conduct electricity when molten or in solution (strong electrolytes), not in the solid state. They form between elements of group 1 or 2 and group 16 or 17."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Covalent bond"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Formed by the sharing of electron pairs between non-metal atoms. A single, double and triple bond share 1, 2 and 3 pairs (CH₄, H₂O, NH₃, CCl₄, N₂ — triple bond). Properties: low melting and boiling points (weak forces between molecules), usually insoluble in water but soluble in organic solvents, non-conductors (they exist as molecules). Polar covalent compounds (HCl, H₂O, NH₃) share electrons unequally and conduct when dissolved in water as they ionise; non-polar ones (CH₄, CCl₄) do not. A lone pair is a pair of valence electrons not shared with any other atom (water has 2 on O, ammonia 1 on N, CCl₄ has none on C)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Co-ordinate (dative) bond"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A covalent bond in which both the electrons of the shared pair come from one atom (the donor, having a lone pair) and are shared with an acceptor atom that needs electrons: NH₄⁺ (NH₃ + H⁺), H₃O⁺ (H₂O + H⁺). Once formed, it cannot be distinguished from other covalent bonds. Remember the dot-and-cross diagram for methane, ammonia, water, nitrogen, magnesium chloride, ammonium and hydronium ions."
+        ]
+      ]
+    }
+  ]
+}

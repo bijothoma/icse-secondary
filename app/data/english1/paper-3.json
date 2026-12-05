@@ -1,0 +1,142 @@
+{
+  "subject": "english1",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE English Language (Paper 1) layout: Composition 20, Letter 10, Notice and email 10, Comprehension 20, Grammar 20",
+  "instructions": [
+    "Attempt all questions. Question 1: choose one topic; Question 2: choose one letter.",
+    "You are advised to spend not more than 30 minutes on Question 1 and 20 minutes on Question 2.",
+    "Each paper covers every chapter of the course: essay, letter, notice and email, comprehension and summary, and the grammar topics.",
+    "Model answers for the writing tasks are guides; any well-organised answer in correct English earns marks."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Composition (do not spend more than 30 minutes).",
+      "marks": "20",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "Write a composition (300-350 words) on any one of the following:\n(i) Write an original short story in which a lost wallet and an honest boy are the central characters.\n(ii) Describe a thunderstorm at night as you watched it from your window.\n(iii) 'Zoos should be closed down.' Express your views for or against.\n(iv) Write about a failure that taught you an important lesson.\n(v) Picture-based task: an old man feeding pigeons in a park. Write a story, a description or an account that arises from it.",
+          "answer": "(i) Plan: the boy finds the wallet; temptation; his decision; returning it; the owner's reaction and reward; the moral on honesty.\n(ii) Plan: the still heat before; first wind; lightning and thunder; rain on roof and street; the effect on people and animals; the calm after.\n(iii) State your stand. For: cruelty and captivity. Against: conservation, breeding programmes, education. Counter the other side and conclude.\n(iv) Plan: the situation; how you failed; your feelings; what you learnt; how you changed afterwards.\n(v) A story about loneliness and friendship, or a description of the park, the birds and the old man's face. Link the composition clearly to the picture.",
+          "note": "Essay Writing"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Letter writing (do not spend more than 20 minutes).",
+      "marks": "10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Select any one of the following [10]:\n(i) Write a letter to a friend who has failed an examination, consoling him/her and giving encouragement.\n(ii) Write a letter to the Librarian of your school requesting that new books be added to the library. Suggest the kind of books.",
+          "answer": "(i) Informal: address, date, 'Dear Anil'; sympathy; remind him of his strengths; advice (plan, ask teachers for help, revise); promise to study together; 'Your friend, ...'.\n\n(ii) Formal: address and date; The Librarian, name of school; subject: Request for new books; Respected Sir/Madam; need for books (science, adventure, biography, reference), number of students affected; request; 'Yours obediently, ...'.",
+          "note": "Letter Writing"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Notice and email.",
+      "marks": "5 + 5 = 10",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(i) Your school is organising an Environment Week. Write a notice about a poster-making competition. [5]",
+          "answer": "MODEL PUBLIC SCHOOL\nNOTICE\n28 May 20XX\nENVIRONMENT WEEK - POSTER MAKING COMPETITION\nA poster-making competition on 'Save Our Earth' will be held on 3 June in the art room at 10 a.m. Students of Classes VIII to X may take part. Bring your own colours; chart paper will be provided. Names to be given to Ms. Gupta by 1 June.\nSudha Gupta, Art Teacher",
+          "note": "Notice and Email Writing"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(ii) Write an email to an environmentalist inviting him/her to give a talk during Environment Week. [5]",
+          "answer": "To: green@mail.org\nSubject: Invitation to speak during our Environment Week\nDear Dr. Kapoor,\nOur school is observing Environment Week from 3 to 8 June. We would be honoured if you could deliver a talk on 'Protecting Our Planet' on 5 June at 11 a.m. in our auditorium.\nWe look forward to your reply.\nYours sincerely,\nSudha Gupta, Art Teacher",
+          "note": "Notice and Email Writing"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Read the passage and answer the questions that follow.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "passage": "Neha was fourteen and had never learnt to ride a bicycle. Every time she tried, her hands trembled on the handlebars and she fell. Her younger brother Aman, who could cycle at six, laughed loudly each time. One day her grandfather, a retired postman who had once travelled forty kilometres a day on his cycle, sat her down.\n'Falling is not failing,' he said quietly. 'You fail only when you stop trying.' He did not hold the seat or shout instructions. He simply walked beside her, day after day, while she practised in the empty lane behind the house.\nOn the twelfth morning, Neha pushed off, pedalled and found herself gliding down the lane. She did not dare to turn her head. When she finally stopped at the end, her grandfather was clapping and Aman, for once, was silent. That evening, she rode all the way to the market, with her grandfather's old postman's bell ringing proudly on her handlebar.",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(i) Choose the correct meaning (as used in the passage): 1. trembled (a) shook (b) held tightly (c) rested (d) turned 2. gliding (a) slipping and falling (b) moving smoothly (c) running (d) hopping [2]",
+          "answer": "1. (a) shook  2. (b) moving smoothly",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(ii) Which word in the passage is the opposite of 'loudly'? (a) quietly (b) proudly (c) finally (d) simply [1]",
+          "answer": "(a) quietly",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(iii) Answer the following briefly in your own words:\n(a) Why did Neha fall every time she tried to cycle? [2]\n(b) How did Aman react when she fell? [2]\n(c) What did the grandfather mean by 'Falling is not failing'? [2]\n(d) How did the grandfather help Neha? [2]\n(e) Why was Aman silent at the end? [1]",
+          "answer": "(a) Her hands trembled on the handlebars because she was nervous.\n(b) He laughed loudly at her.\n(c) That falling is a part of learning; one fails only when one gives up trying.\n(d) He did not hold the seat or give orders but walked beside her day after day while she practised in the empty lane.\n(e) He was impressed by her success.",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(iv) In not more than 50 words, tell how Neha learnt to cycle. [8]",
+          "answer": "Neha, nervous and laughed at by her brother, could not cycle. Her grandfather told her that falling is not failing, and walked beside her as she practised for twelve days. On the twelfth morning she rode smoothly, and that evening she cycled to the market proudly.",
+          "note": "Comprehension"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "Grammar.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "5.1",
+          "type": "open",
+          "q": "(i) Fill in each blank with the correct form of the word in brackets [4]:\nWhen I (1) ___ (reach) the shop, the owner (2) ___ (close) the door. I (3) ___ (knock) loudly and he (4) ___ (open) it. 'I (5) ___ (lose) my key,' I (6) ___ (say). He (7) ___ (smile) and (8) ___ (let) me in.",
+          "answer": "(1) reached (2) was closing (3) knocked (4) opened (5) have lost / had lost (6) said (7) smiled (8) let",
+          "note": "Tenses and Verb Forms"
+        },
+        {
+          "id": "5.2",
+          "type": "open",
+          "q": "(ii) Fill in the blanks with suitable words [4]:\n(a) The teacher was pleased ___ his work. (b) She reached the airport ___ time. (c) I prefer tea ___ coffee. (d) He jumped ___ the pond. (e) They are fond ___ music. (f) The meeting is ___ 4 p.m. (g) Rain fell ___ the whole night. (h) He is married ___ my cousin.",
+          "answer": "(a) with (b) in (c) to (d) into (e) of (f) at (g) throughout/through (h) to",
+          "note": "Prepositions and Phrasal Verbs"
+        },
+        {
+          "id": "5.3",
+          "type": "open",
+          "q": "(iii) Join each pair into one sentence without using 'and', 'but' or 'so': (1) She finished her work. She went out to play. (2) The boy is intelligent. He is lazy. (3) I know a girl. Her father is a pilot. (4) He was ill. He did not come to school. [4]",
+          "answer": "(1) Having finished her work, she went out to play. (2) Although the boy is intelligent, he is lazy. (3) I know a girl whose father is a pilot. (4) As he was ill, he did not come to school.",
+          "note": "Transformation and Synthesis of Sentences"
+        },
+        {
+          "id": "5.4",
+          "type": "open",
+          "q": "(iv) Rewrite as directed: (1) The children are painting the wall. (Begin: The wall ...) (2) She said, 'I have lost my pen.' (Begin: She said that ...) (3) Few cities are as large as Mumbai. (Begin: Mumbai ...) (4) He is rich but unhappy. (Use: though) (5) You must work hard, otherwise you will fail. (Begin: Unless ...) (6) 'Where is the post office?' he asked me. (Begin: He asked me ...) (7) It is a very difficult sum; I cannot solve it. (Use: too ... to) (8) Rita can sing well, can't she? (Rewrite as a statement and question tag) [8]",
+          "answer": "(1) The wall is being painted by the children. (2) She said that she had lost her pen. (3) Mumbai is larger than most cities. (4) Though he is rich, he is unhappy. (5) Unless you work hard, you will fail. (6) He asked me where the post office was. (7) The sum is too difficult for me to solve. (8) Rita can sing well, can't she?",
+          "note": "Active and Passive, Reported Speech, Transformation"
+        }
+      ]
+    }
+  ]
+}

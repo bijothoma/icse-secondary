@@ -1,0 +1,177 @@
+{
+  "lesson": 5,
+  "title": "Photosynthesis",
+  "module": 2,
+  "summary": [
+    "## Photosynthesis",
+    "Photosynthesis is the process by which green plants make carbohydrate (glucose) from carbon dioxide and water using light energy absorbed by chlorophyll: 6CO₂ + 12H₂O → (light, chlorophyll) → C₆H₁₂O₆ + 6O₂ + 6H₂O (simplified: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). It is the starting point of all food chains and the source of the oxygen in air. Raw materials: CO₂ (through stomata), water (from the soil through xylem). The chloroplast has grana (stacks of thylakoids, the site of the light reaction) and stroma (the dark reaction).",
+    "## The two stages",
+    "Light reaction (in grana): chlorophyll traps light, water is split (photolysis) giving O₂, and ATP and NADPH (reduced NADP) are formed; the formation of ATP from ADP using light is photophosphorylation. Dark reaction (in stroma): CO₂ is fixed and reduced to glucose using ATP and NADPH (it does not need light directly). NADP stands for nicotinamide adenine dinucleotide phosphate.",
+    "## Factors",
+    "Light intensity, CO₂ concentration, temperature (optimum 25–35°C), water and chlorophyll. Experiments: (1) destarch the plant by keeping it in the dark for 24 to 48 hours; (2) chlorophyll is necessary: variegated leaf (Coleus, croton, Tradescantia) — the green part turns blue-black with iodine, the white part brown; (3) CO₂ is necessary: a leaf kept in a flask of KOH (which absorbs CO₂) remains brown; (4) light is necessary: a leaf partly covered with black paper; (5) O₂ is released: an inverted funnel over a pond plant (Hydrilla) in water, with a test-tube collecting gas that rekindles a glowing splint.",
+    "## Starch test",
+    "Boil the leaf in water (to kill the cells and stop enzyme action), then in methylated spirit (to remove chlorophyll), dip it in warm water to soften it, spread it in a petri dish and add iodine solution: blue-black shows starch; brown shows no starch.",
+    "## Chemosynthesis",
+    "Some bacteria (e.g. nitrifying and sulphur bacteria) make food without sunlight by oxidising inorganic substances such as ammonia, nitrites or hydrogen sulphide, and using the energy released to make carbohydrates; this is chemosynthesis."
+  ],
+  "mcq": [
+    [
+      "The optimum temperature for photosynthesis is —",
+      [
+        "10–15°C",
+        "60–65°C",
+        "40–45°C",
+        "25–35°C"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The enzymes of photosynthesis work best at 25–35°C; at higher temperatures they are denatured."
+      }
+    ],
+    [
+      "The process of conversion of ADP to ATP during photosynthesis is called —",
+      [
+        "photolysis",
+        "phagocytosis",
+        "photophosphorylation",
+        "polymerisation"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Formation of ATP from ADP and inorganic phosphate using light energy is photophosphorylation."
+      }
+    ],
+    [
+      "The site of the light reaction in the cells of a green leaf is —",
+      [
+        "nucleus",
+        "grana of chloroplast",
+        "cytoplasm",
+        "stroma of chloroplast"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Chlorophyll is located in the grana (thylakoid membranes), where light is trapped; the stroma is the site of the dark reaction."
+      }
+    ],
+    [
+      "The individual flattened stacks of membranous structures inside the chloroplast are known as —",
+      [
+        "grana",
+        "stroma",
+        "thylakoids",
+        "cristae"
+      ],
+      "C",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "A granum is a stack of thylakoids (flattened sacs), which hold the chlorophyll."
+      }
+    ],
+    [
+      "In an experiment with a leaf partly inside a flask containing potassium hydroxide solution, the part inside the flask shows no starch because —",
+      [
+        "KOH absorbs carbon dioxide",
+        "KOH absorbs oxygen",
+        "KOH absorbs light",
+        "KOH kills the cells"
+      ],
+      "A",
+      null,
+      {
+        "work": "KOH absorbs CO₂, a raw material, so photosynthesis cannot take place in that part."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Write the overall chemical equation for photosynthesis.",
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in the presence of sunlight and chlorophyll).\n(More precisely, 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O.)",
+      [
+        "ICSE 2025",
+        "ICSE 2023",
+        "ICSE 2018",
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Expand the abbreviation NADP.",
+      "Nicotinamide adenine dinucleotide phosphate (a hydrogen carrier in the light reaction).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "A potted plant with variegated leaves was kept in the dark for 24 hours and then placed in bright sunlight. (a) Which aspect of photosynthesis is being tested? (b) Why was the plant kept in the dark for 24 hours? (c) After the starch test, what will be the colours of the green and the pale yellow (white) parts of the leaf?",
+      "(a) Whether chlorophyll is necessary for photosynthesis.\n(b) To destarch the leaves, using up the starch stored in them, so the starch found later is due to the experiment.\n(c) The green part turns blue-black (starch formed because of chlorophyll); the yellow/white part turns brown (no chlorophyll, no starch).",
+      [
+        "ICSE 2023",
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Give an example of a plant with variegated leaves.",
+      "Coleus (also croton or Tradescantia).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "To test a leaf for starch, the leaf is boiled in water to (i) ___. It is then boiled in methylated spirit to (ii) ___. It is dipped in warm water to soften it. It is placed in a petri dish and (iii) ___ solution is added. The region containing starch turns (iv) ___ and the region without starch turns (v) ___.",
+      "(i) kill the cells (stop enzyme action).\n(ii) remove chlorophyll.\n(iii) iodine.\n(iv) blue-black.\n(v) brown (yellowish-brown).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State the raw materials of photosynthesis and how each enters the leaf.",
+      "Carbon dioxide enters through the stomata; water is absorbed from the soil and carried to the leaf through the xylem; light energy is trapped by chlorophyll.",
+      null
+    ],
+    [
+      "Distinguish the light reaction from the dark reaction of photosynthesis.",
+      "Light reaction: chlorophyll traps light, water is split (photolysis) giving O₂, and ATP and NADPH are formed.\nDark reaction: CO₂ is fixed and reduced to glucose using ATP and NADPH; it does not need light directly.",
+      null
+    ],
+    [
+      "What is chemosynthesis? Name an organism that does it.",
+      "Making food by using the energy from the oxidation of inorganic substances instead of sunlight; nitrifying bacteria or sulphur bacteria do it.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "In an experiment to prove that carbon dioxide is necessary for photosynthesis, a potted plant is placed in the dark for 48 hours to (a) ___ the leaves. A part of a leaf is inserted into a conical flask containing potassium hydroxide solution to absorb (b) ___ from the flask. The plant is placed in sunlight for a few hours and the leaf is tested for starch. The part inside the flask turns (c) ___, and the part outside turns (d) ___. Name the control and write the conclusion.",
+      "(a) destarch (remove the starch from).\n(b) carbon dioxide.\n(c) brown (yellow-brown with iodine: no starch formed).\n(d) blue-black (starch present).\nControl: the part of the same leaf outside the flask (or a flask with water instead of KOH).\nConclusion: CO₂ is necessary for photosynthesis.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Draw a neat, labelled diagram of the experimental set-up to show that oxygen is released during photosynthesis. State the observation.",
+      "Set-up: a glass trough of water with a few Hydrilla (water plant) shoots under an inverted funnel; an inverted test tube full of water placed over the funnel stem; a little sodium bicarbonate in the water; kept in sunlight.\nObservation: bubbles rise from the cut ends and collect at the top of the test tube, pushing the water out. When the gas is tested with a glowing splint, the splint rekindles, showing it is oxygen.",
+      [
+        "ICSE 2025",
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A mouse is placed in each of two bell jars, A (with a green plant) and B (without a plant). The mouse in A stays alive and the mouse in B dies. (a) Name the process in the green plant that kept the mouse alive. (b) Explain it. (c) Why did the mouse die in B? (d) Give the significance of the process for life on earth.",
+      "(a) Photosynthesis.\n(b) Green plants, using sunlight and chlorophyll, convert CO₂ and water into glucose and release oxygen.\n(c) In jar B no oxygen was released, and the mouse used up the oxygen in the jar and accumulated carbon dioxide, so it died.\n(d) It is the source of food for all living things (start of food chains) and of the oxygen of the atmosphere, and it removes CO₂.",
+      [
+        "ICSE 2017"
+      ]
+    ]
+  ]
+}

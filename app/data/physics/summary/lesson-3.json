@@ -1,0 +1,123 @@
+{
+  "subject": "physics",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: Machines — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Levers"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A lever is a rigid bar that turns about a fixed point, the fulcrum (F), with a load (L) and an effort (E). Class I: fulcrum between load and effort (scissors, pliers, see-saw, crowbar); M.A. can be more than, equal to or less than 1. Class II: load between fulcrum and effort (wheelbarrow, nutcracker, bottle opener); M.A. is always > 1. Class III: effort between fulcrum and load (forearm, tongs, fishing rod); M.A. is always < 1."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Terms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Mechanical advantage (M.A.) = load ÷ effort. Velocity ratio (V.R.) = distance moved by effort ÷ distance moved by load; it depends only on the design (it does not change for a given machine). Efficiency η = (M.A./V.R.) × 100% = (work output ÷ work input) × 100%. For an ideal machine M.A. = V.R. and η = 100%. For a lever, M.A. = effort arm ÷ load arm = V.R."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Pulleys"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Single fixed pulley: V.R. = 1; it only changes the direction of the effort. Single movable pulley: V.R. = 2 (M.A. = 2 in the ideal case); effort acts upward. Block and tackle: V.R. = number of strands supporting the movable block (= number of pulleys in the tackle if the effort is pulled upward). Putting more pulleys in the upper fixed block lets the effort be applied downward, which is convenient."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Gears"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A gear train transmits motion; if the driving wheel has more teeth than the driven wheel, the driven wheel turns faster (speed gain) and the torque falls. Gear ratio = teeth on driven ÷ teeth on driving."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hints"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If the load is moved closer to the fulcrum of a lever, the load arm decreases and M.A. increases. A machine whose M.A. < V.R. is not ideal because some work is lost to friction."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Inclined plane"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An inclined plane is a slope used to raise a load by a smaller effort over a longer distance. V.R. = length of the plane ÷ height (l/h); M.A. = load ÷ effort. A longer, gentler slope gives a larger M.A. but needs more distance; friction lowers the efficiency."
+        ]
+      ]
+    }
+  ]
+}

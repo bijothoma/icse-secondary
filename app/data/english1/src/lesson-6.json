@@ -1,0 +1,154 @@
+{
+  "lesson": 6,
+  "title": "Tenses and Verb Forms",
+  "module": 2,
+  "summary": [
+    "## Tenses",
+    "Present: simple (He plays), continuous (He is playing), perfect (He has played), perfect continuous (He has been playing). Past: simple (He played), continuous (He was playing), perfect (He had played). Future: will play, will be playing, will have played.",
+    "## Key uses",
+    "Simple present for habits and facts; present perfect for a past action linked to now (with just, already, yet, since, for); past perfect for the earlier of two past actions; past continuous for an action in progress when another happened; 'since' for a point in time, 'for' for a period.",
+    "## Conditional and time clauses",
+    "If + present, will: If it rains, we will stay home. If + past, would: If I were you, I would apologise. If + past perfect, would have: If he had studied, he would have passed. After 'when', 'before', 'as soon as' a future meaning uses the present tense: I will call you when he arrives.",
+    "## Verb forms",
+    "Base form, past (went), past participle (gone), -ing form, infinitive (to go). Irregular verbs: begin-began-begun, break-broke-broken, write-wrote-written, choose-chose-chosen."
+  ],
+  "mcq": [
+    [
+      "He ___ here since 2015.",
+      [
+        "lives",
+        "is living",
+        "has lived",
+        "lived"
+      ],
+      "C",
+      null,
+      {
+        "work": "'Since' with a continuing state needs the present perfect."
+      }
+    ],
+    [
+      "When I reached the station, the train ___.",
+      [
+        "left",
+        "had left",
+        "has left",
+        "leaves"
+      ],
+      "B",
+      null,
+      {
+        "work": "The earlier action takes the past perfect."
+      }
+    ],
+    [
+      "If I ___ you, I would ask for help.",
+      [
+        "am",
+        "was",
+        "were",
+        "will be"
+      ],
+      "C",
+      null,
+      {
+        "work": "Unreal conditional uses 'were'."
+      }
+    ],
+    [
+      "She has been ill ___ three days.",
+      [
+        "since",
+        "for",
+        "from",
+        "by"
+      ],
+      "B",
+      null,
+      {
+        "work": "'For' + period of time."
+      }
+    ],
+    [
+      "The past participle of 'choose' is —",
+      [
+        "chose",
+        "choosed",
+        "chosen",
+        "choosing"
+      ],
+      "C",
+      null,
+      {
+        "work": "choose-chose-chosen"
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Correct the sentence: I am knowing him since childhood.",
+      "I have known him since childhood.",
+      null
+    ],
+    [
+      "Put the verb in the correct tense: As soon as he (arrive), we will begin.",
+      "arrives",
+      null
+    ],
+    [
+      "Fill in: By the time we reached, the film (begin).",
+      "had begun",
+      null
+    ],
+    [
+      "Fill in the correct form of the verbs: It (1) ___ (glide) slowly over the ruts. It was seven feet long and (2) ___ (hold) its head six inches up. I (3) ___ (stop) the car so as not (4) ___ (run) over it. I was so (5) ___ (frighten), I (6) ___ (go) into reverse and (7) ___ (keep) backing. The thing (8) ___ (disappear).",
+      "(1) glided (2) held (3) stopped (4) to run (5) frightened (6) went (7) kept (8) disappeared",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Fill in the correct form: We (1) ___ (find) a dead mouse (2) ___ (lie) among our treasures. It (3) ___ (be) an exciting discovery. A boy (4) ___ (wave) it. 'What shall we do?' he (5) ___ (cry). Someone (6) ___ (shout). He (7) ___ (hesitate). They all (8) ___ (look) at me.",
+      "(1) found (2) lying (3) was (4) waved (5) cried (6) shouted (7) hesitated (8) looked",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Fill in the correct form: He (1) ___ (select) clothes, my aunt (2) ___ (give) my face a scrub and (3) ___ (groom) me. My uncle (4) ___ (follow) me about (5) ___ (utter) advice before (6) ___ (let) me out. 'Even if the sun (7) ___ (hit) you in the eyes, try (8) ___ (look) pleasant.'",
+      "(1) selected (2) gave (3) groomed (4) followed (5) uttering (6) letting (7) hits (8) to look",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Fill in the correct form: In the morning they (1) ___ (think) of a plan. They (2) ___ (make) themselves look dirty. They (3) ___ (go) to the Dean and (4) ___ (say) they (5) ___ (go) out to a wedding. They (6) ___ (thank) him. They agreed as they (7) ___ (prepare) well. But they (8) ___ (get) a rude shock!",
+      "(1) thought (2) made (3) went (4) said (5) had gone (6) thanked (7) had prepared (8) got",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Name the three simple tenses and the continuous form of the present, with one example each.",
+      "Present simple: He plays. Past simple: He played. Future simple: He will play. Present continuous: He is playing.\nPresent perfect: He has played; present perfect continuous: He has been playing.",
+      null
+    ],
+    [
+      "Use the past continuous and the simple past in one sentence, and the present perfect with 'for'.",
+      "I was reading when the phone rang. He has lived here for ten years.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Rewrite the passage using the correct tense of the verbs in brackets: Rita (live) in Mumbai since 2010. Last year she (shift) to Delhi, but she (not like) it. She (decide) to return when her exams (be) over.",
+      "has lived; shifted; did not like; has decided/decided; are",
+      null
+    ],
+    [
+      "Write three sentences, one each on the present perfect, past perfect and future perfect tense.",
+      "I have finished my homework. She had left before I came. By next year they will have completed the building.",
+      null
+    ]
+  ]
+}

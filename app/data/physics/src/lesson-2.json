@@ -1,0 +1,197 @@
+{
+  "lesson": 2,
+  "title": "Work, Energy and Power",
+  "module": 1,
+  "summary": [
+    "## Work",
+    "Work done by a force = force × displacement in the direction of the force: W = F s cos θ, where θ is the angle between the force and the displacement. Work is zero when θ = 90°, positive for 0° ≤ θ < 90° (maximum at 0°) and negative for 90° < θ ≤ 180°. SI unit: joule (J); 1 J = 10⁷ erg; 1 kgf m = 9.8 J.",
+    "## Energy",
+    "Energy is the capacity to do work (SI unit joule). Kinetic energy: K = ½mv². Gravitational potential energy: U = mgh. Law of conservation of energy: energy can neither be created nor destroyed, only changed from one form to another. In a frictionless motion the total mechanical energy (K + U) is constant. Examples: burning candle: chemical → heat + light; electric iron: electrical → heat; fan or washing machine: electrical → mechanical; photosynthesis: light → chemical; bell: kinetic → sound.",
+    "## Power",
+    "Power is the rate of doing work: P = W/t = F v. SI unit: watt (1 W = 1 J/s); 1 kW = 1000 W; 1 horse power = 746 W; 1 kW h = 3.6 × 10⁶ J (the commercial unit of energy).",
+    "## Hints",
+    "• If speed doubles, K.E. becomes four times (K ∝ v²).\n• Work done by the centripetal force on a body in circular motion is zero.\n• Power while lifting at constant velocity: P = m g v.\n• Convert km/h to m/s by multiplying by 5/18 and kgf to N by multiplying by 10 (or 9.8).",
+    "## Energy transformations and sources",
+    "In a hydroelectric plant potential energy of water → kinetic energy → electrical energy; in a thermal plant chemical energy → heat → electrical; a microphone changes sound to electrical energy; a solar cell changes light to electrical energy. Energy sources are conventional (coal, petroleum, water) and non-conventional (solar, wind)."
+  ],
+  "mcq": [
+    [
+      "The energy transformation taking place during photosynthesis in plants is —",
+      [
+        "heat to chemical",
+        "chemical to light",
+        "light to chemical",
+        "chemical to heat"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Chlorophyll absorbs light energy and stores it as chemical energy in glucose: light → chemical."
+      }
+    ],
+    [
+      "A fast-moving cyclist stops pedalling on reaching a hilly track and continues to move with the acquired energy. Assuming no loss of energy —",
+      [
+        "his kinetic energy remains constant at all times",
+        "his potential energy remains constant at all times",
+        "his total mechanical energy continuously increases",
+        "his total mechanical energy remains constant"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "With no loss of energy, K.E. changes into P.E. as he climbs, but their sum (the total mechanical energy) stays constant."
+      }
+    ],
+    [
+      "What is the correct energy transformation during the burning of a candle?",
+      [
+        "heat → kinetic + potential",
+        "heat → chemical + light",
+        "chemical → heat + light",
+        "mechanical → chemical + heat"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The chemical energy stored in the wax is converted into heat and light."
+      }
+    ],
+    [
+      "When a bell fixed on a cycle rings, the energy conversion that takes place is —",
+      [
+        "kinetic energy to sound energy",
+        "sound energy to electrical energy",
+        "sound energy to mechanical energy",
+        "electrical energy to sound energy"
+      ],
+      "A",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The hammer strikes the gong (kinetic energy), which sets it vibrating and produces sound energy."
+      }
+    ],
+    [
+      "When the speed of a moving object is doubled, its kinetic energy —",
+      [
+        "remains the same",
+        "decreases",
+        "is doubled",
+        "becomes four times"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "K = ½mv²; with 2v the K.E. is ½m(2v)² = 4 × ½mv²."
+      }
+    ],
+    [
+      "The S.I. unit of power is —",
+      [
+        "watt",
+        "joule",
+        "newton",
+        "horse power"
+      ],
+      "A",
+      null,
+      {
+        "work": "Power is measured in watt (joule per second). Horse power is a non-SI unit."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "(i) Derive a relationship between the S.I. and C.G.S. units of work. (ii) A force acts on a body and displaces it by a distance S in a direction at an angle θ with the direction of the force. What should be the value of θ to get the maximum positive work?",
+      "(i) 1 joule = 1 newton × 1 metre = 10⁵ dyne × 10² cm = 10⁷ dyne cm = 10⁷ erg.\n(ii) W = F S cos θ is maximum when cos θ = 1, i.e. θ = 0°.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Two bodies A and B have masses in the ratio 5 : 1 and their kinetic energies are in the ratio 125 : 9. Find the ratio of their velocities.",
+      "K = ½mv², so K_A/K_B = (m_A v_A²)/(m_B v_B²).\n125/9 = 5 × (v_A/v_B)², so (v_A/v_B)² = 25/9.\nv_A : v_B = 5 : 3.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A boy weighing 40 kgf climbs a stair of 30 steps, each 20 cm high, in 4 minutes and a girl weighing 30 kgf does the same in 3 minutes. Compare (i) the work done by them, (ii) the power developed by them.",
+      "Height = 30 × 0.2 = 6 m.\n(i) Work by boy = 40 × 6 = 240 kgf m; by girl = 30 × 6 = 180 kgf m. Ratio = 240 : 180 = 4 : 3.\n(ii) Power of boy = 240/4 = 60 kgf m per minute; girl = 180/3 = 60. Ratio = 1 : 1.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Sumit does 600 J of work in 10 minutes and Amit does 300 J of work in 20 minutes. Calculate the ratio of the powers delivered by them.",
+      "P_Sumit = 600/10 = 60 J per min; P_Amit = 300/20 = 15 J per min.\nRatio = 60 : 15 = 4 : 1.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Calculate the power spent by a crane while lifting a load of mass 2000 kg at a velocity of 1.5 m/s. (g = 10 m/s²)",
+      "Force = weight = mg = 2000 × 10 = 20,000 N.\nP = F v = 20,000 × 1.5 = 30,000 W = 30 kW.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What should be the angle between the direction of force and the direction of displacement for the work to be negative?",
+      "W = F S cos θ is negative when cos θ < 0, i.e. θ is between 90° and 180° (for example 180°, when the force opposes the displacement).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "State the law of conservation of energy. A stone of mass 2 kg is dropped from a height of 10 m. Find its kinetic energy just before hitting the ground (g = 10 m s⁻²).",
+      "Energy can neither be created nor destroyed; it changes from one form to another and the total remains constant.\nPE at the top = mgh = 2 × 10 × 10 = 200 J; this is all converted to KE just before impact, so KE = 200 J (and v = 10√2 m/s).",
+      null
+    ],
+    [
+      "Define power. Why is the work done by the centripetal force on a body in uniform circular motion zero?",
+      "Power is the rate of doing work: P = W/t (unit watt).\nThe centripetal force acts towards the centre, perpendicular to the displacement along the circle, so W = F s cos 90° = 0.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A body of mass 10 kg is kept at a height of 5 m and is allowed to fall to the ground. (g = 10 m/s²; no friction.) (i) What is its total mechanical energy at a height of 2 m? (ii) What is its kinetic energy just before hitting the ground?",
+      "At the start: U = mgh = 10 × 10 × 5 = 500 J and K = 0, so the total energy = 500 J.\n(i) With no friction the total mechanical energy stays constant: 500 J at 2 m as well (at 2 m: U = 200 J, K = 300 J).\n(ii) Just before hitting the ground all the energy is kinetic: K = 500 J.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Richa weighing 40 kgf leaves point P on her skateboard and reaches point Q on the ground with a velocity of 10 m/s. Calculate (a) her kinetic energy at Q, (b) the vertical height of P above the ground, (c) her kinetic energy at R if she loses 500 J of energy against friction while moving from Q to R. (g = 10 m/s²; neglect friction from P to Q)",
+      "Mass = 40 kg (40 kgf = 40 kg × g).\n(a) K at Q = ½ × 40 × 10² = 2,000 J.\n(b) P.E. at P = K.E. at Q: mgh = 2,000, so h = 2,000/(40 × 10) = 5 m.\n(c) K at R = 2,000 − 500 = 1,500 J.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "A car of mass 120 kg is moving at 18 km/h and accelerates to 54 km/h in 5 seconds. Calculate (a) the work done by the engine, (b) the power of the engine.",
+      "u = 18 × 5/18 = 5 m/s; v = 54 × 5/18 = 15 m/s.\n(a) Work = change in K.E. = ½ × 120 × (15² − 5²) = 60 × 200 = 12,000 J.\n(b) Power = 12,000/5 = 2,400 W.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "An electric iron is rated 220 V, 2 kW. (i) If it is used for 2 hours daily, find the cost of running it for one week at ₹4.25 per kW h. (ii) Why is a fuse necessary in a power circuit?",
+      "(i) Energy per day = 2 kW × 2 h = 4 kW h; for 7 days = 28 kW h.\nCost = 28 × 4.25 = ₹119.\n(ii) A fuse melts and breaks the circuit when the current becomes too large (short circuit or overload), protecting the appliance and preventing fire.",
+      [
+        "ICSE 2018"
+      ]
+    ]
+  ]
+}

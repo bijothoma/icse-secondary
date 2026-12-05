@@ -1,0 +1,221 @@
+{
+  "lesson": 9,
+  "title": "Ammonia and Nitric Acid",
+  "module": 6,
+  "summary": [
+    "## Ammonia",
+    "Laboratory preparation: heat ammonium chloride with calcium hydroxide (slaked lime): 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. The gas is dried by passing it over quicklime (CaO); conc. H₂SO₄, P₂O₅ and CaCl₂ cannot be used because they react with ammonia (2NH₃ + H₂SO₄ → (NH₄)₂SO₄). It is collected by downward displacement of air (it is lighter than air), not over water because it is extremely soluble. Other preparations: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃ (seldom used: the nitride is not readily available); AlN + 3H₂O → Al(OH)₃ + NH₃ (warm water).",
+    "## Properties and tests",
+    "Colourless, pungent gas, alkaline (turns moist red litmus blue; phenolphthalein pink), very soluble (the fountain experiment shows solubility and alkaline nature). Test: dense white fumes with HCl. It burns in oxygen with a yellowish-green flame: 4NH₃ + 3O₂ → 2N₂ + 6H₂O. Catalytic oxidation (Ostwald): 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, 800°C). Reducing agent: 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O (black copper oxide changes to reddish-brown copper); with excess chlorine 8NH₃ + 3Cl₂ → N₂ + 6NH₄Cl. With acids it forms ammonium salts: NH₃ + HNO₃ → NH₄NO₃.",
+    "## Industrial manufacture (Haber's process)",
+    "N₂ + 3H₂ ⇌ 2NH₃ (exothermic), catalyst finely divided iron with molybdenum as promoter, about 450–500°C and 200 atm. The ammonia is liquefied by cooling and removed; the unreacted gases are recycled by a compressor.",
+    "## Nitric acid",
+    "Laboratory preparation: NaNO₃ (or KNO₃) + conc. H₂SO₄ → NaHSO₄ + HNO₃ below 200°C (above 200°C Na₂SO₄ forms and HNO₃ decomposes). Concentrated H₂SO₄ is used as a non-volatile acid; the apparatus is all glass because the vapour attacks rubber and cork. Properties: dilute HNO₃ + Cu → 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O; conc. HNO₃ + Cu → Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O; oxidises non-metals: S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O. Thermal decomposition of nitrates: Zn(NO₃)₂ → ZnO (yellow when hot, white when cold) + NO₂ + O₂; Pb(NO₃)₂ → PbO (yellow) + NO₂ + O₂; Cu(NO₃)₂ → CuO (black); KNO₃ → KNO₂ + O₂. Brown ring test for nitrates.",
+    "## Nitric acid as an oxidising agent; fertilisers",
+    "Concentrated nitric acid is a strong oxidising agent: C + 4HNO₃ → CO₂ + 4NO₂ + 2H₂O; S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O. Copper reacts with dilute HNO₃ to give NO and with concentrated HNO₃ to give NO₂. Ammonia is used to make fertilisers such as urea, ammonium sulphate and ammonium nitrate, which supply nitrogen to the soil."
+  ],
+  "mcq": [
+    [
+      "On passing ammonia gas over heated copper oxide for some time, a reddish-brown residue is formed. This shows the —",
+      [
+        "basic property of ammonia",
+        "oxidising property of ammonia",
+        "reducing property of ammonia",
+        "acidic property of ammonia"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "NH₃ reduces black CuO to reddish-brown copper (itself being oxidised to N₂): reducing property."
+      }
+    ],
+    [
+      "Ammonia gas is collected by downward displacement of air since ammonia is —",
+      [
+        "very slightly soluble in water",
+        "heavier than air",
+        "lighter than air",
+        "insoluble in water"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Ammonia (vapour density 8.5) is lighter than air and very soluble in water, so it is collected by downward displacement of air."
+      }
+    ],
+    [
+      "The nitrate which on thermal decomposition leaves a residue which is yellow when hot and white when cold is —",
+      [
+        "lead nitrate",
+        "ammonium nitrate",
+        "copper nitrate",
+        "zinc nitrate"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Zinc oxide is yellow when hot and white when cold. PbO is yellow in both, CuO black, and NH₄NO₃ leaves no residue."
+      }
+    ],
+    [
+      "The salt formed when concentrated sulphuric acid reacts with KNO₃ above 200°C is —",
+      [
+        "K₂SO₄",
+        "K₂SO₃",
+        "KHSO₄",
+        "KHSO₃"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Below 200°C KHSO₄ forms; above 200°C the normal salt K₂SO₄ forms."
+      }
+    ],
+    [
+      "The catalyst used in the manufacture of ammonia by Haber's process is —",
+      [
+        "iron",
+        "platinum",
+        "vanadium pentoxide",
+        "nickel"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Finely divided iron (with molybdenum as a promoter) is the catalyst in Haber's process."
+      }
+    ],
+    [
+      "Ammonia gas can be dried using —",
+      [
+        "quicklime",
+        "conc. sulphuric acid",
+        "phosphorus pentoxide",
+        "anhydrous calcium chloride"
+      ],
+      "A",
+      null,
+      {
+        "work": "Ammonia is basic, so it reacts with acidic drying agents (H₂SO₄, P₂O₅) and forms a compound with CaCl₂. Quicklime is basic and does not react."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Study the process for the manufacture of ammonia: (a) Name the process. (b) Which catalyst is used? (c) How is ammonia separated from the unreacted gases to obtain liquid ammonia? (d) Which two properties of ammonia are demonstrated by the fountain experiment?",
+      "(a) The Haber process.\n(b) Finely divided iron (promoter molybdenum).\n(c) The gas mixture is cooled; ammonia liquefies and is drawn off while the unreacted nitrogen and hydrogen are recycled by the compressor.\n(d) Its high solubility in water and its alkaline (basic) nature.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "NaNO₃ + H₂SO₄ (conc.) → NaHSO₄ + HNO₃ (below 200°C). (a) Give one reason for maintaining the temperature below 200°C. (b) Why is concentrated sulphuric acid used in this reaction?",
+      "(a) Above 200°C the nitric acid would decompose (and the normal salt Na₂SO₄ would form, requiring a higher temperature and giving brown fumes of NO₂).\n(b) It is a non-volatile, high-boiling acid, so it displaces the more volatile HNO₃ from its salt.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Ammonia gas is passed over heated copper(II) oxide in a combustion tube. (a) Name the gas evolved. (b) What will be the colour of the residue left in the tube at the end of the reaction?",
+      "3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O.\n(a) Nitrogen gas (and steam is formed).\n(b) Reddish-brown (copper).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Give balanced equations for (a) the action of dilute hydrochloric acid on ammonium carbonate, (b) the oxidation of sulphur with hot concentrated nitric acid.",
+      "(a) (NH₄)₂CO₃ + 2HCl → 2NH₄Cl + H₂O + CO₂.\n(b) S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Complete and balance: (a) NH₄Cl + Ca(OH)₂ → ; (b) Cu + conc. HNO₃ → .",
+      "(a) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃.\n(b) Cu + 4HNO₃ → Cu(NO₃)₂ + 2H₂O + 2NO₂.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(i) Write the balanced equation to prepare ammonia in the laboratory using an alkali. (ii) Why is concentrated sulphuric acid not used for drying ammonia? (iii) Why is ammonia not collected over water?",
+      "(i) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃.\n(ii) It reacts with ammonia to form ammonium sulphate: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄.\n(iii) Ammonia is extremely soluble in water.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "(i) What type of salt is formed in the preparation of nitric acid when the reactants are heated at a suitable temperature? (ii) Why is the complete apparatus for the preparation of nitric acid made of glass?",
+      "(i) An acid salt, sodium hydrogen sulphate, NaHSO₄ (below 200°C).\n(ii) Nitric acid vapours are corrosive and attack cork and rubber, so a ground-glass all-glass apparatus is used.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Complete: (a) Cold, dilute nitric acid reacts with copper to give ___. (b) Hot, concentrated nitric acid reacts with sulphur to form ___. (Sulphur dioxide, nitrogen dioxide, nitric oxide, sulphuric acid)",
+      "(a) Nitric oxide: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.\n(b) Sulphuric acid: S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "For the laboratory preparation of ammonia from magnesium nitride: (a) write the balanced equation, (b) why is this method seldom used? (c) How do you identify the gas formed?",
+      "(a) Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃.\n(b) Magnesium nitride is not easily available and is costly.\n(c) The gas turns moist red litmus blue and forms dense white fumes with a glass rod dipped in HCl.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Describe the brown ring test for a nitrate.",
+      "Add freshly prepared iron(II) sulphate solution to the nitrate solution, then pour concentrated sulphuric acid slowly down the side of the tube. A brown ring (nitroso iron(II) sulphate) forms at the junction of the two liquids.",
+      null
+    ],
+    [
+      "Describe the laboratory preparation of ammonia, naming the drying agent.",
+      "Heat ammonium chloride with calcium hydroxide: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. The gas is dried over quicklime (CaO) and collected by downward displacement of air.",
+      null
+    ],
+    [
+      "Describe Ostwald's process for the manufacture of nitric acid with the equations.",
+      "Ammonia and air are passed over a heated platinum catalyst (about 800°C): 4NH₃ + 5O₂ → 4NO + 6H₂O. The nitric oxide is cooled and oxidised: 2NO + O₂ → 2NO₂. NO₂ is absorbed in water in the presence of air: 4NO₂ + 2H₂O + O₂ → 4HNO₃. The acid is concentrated by distillation.",
+      null
+    ],
+    [
+      "Name two nitrogenous fertilisers made from ammonia.",
+      "Urea and ammonium sulphate (also ammonium nitrate).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Write balanced chemical equations for (i) the action of cold and dilute nitric acid on copper, (ii) the reaction of ammonia with heated copper oxide, (iii) the laboratory preparation of ammonia from ammonium chloride, (iv) the burning of ammonia in air, with the observation.",
+      "(i) 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.\n(ii) 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O.\n(iii) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃.\n(iv) 4NH₃ + 3O₂ → 2N₂ + 6H₂O; ammonia burns with a yellowish-green flame.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Give a balanced chemical equation for (i) the action of concentrated nitric acid on sulphur, (ii) the catalytic oxidation of ammonia, (iii) the laboratory preparation of nitric acid, (iv) the reaction of ammonia with nitric acid.",
+      "(i) S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O.\n(ii) 4NH₃ + 5O₂ → 4NO + 6H₂O (platinum catalyst, about 800°C).\n(iii) NaNO₃ + H₂SO₄ (conc.) → NaHSO₄ + HNO₃ (below 200°C).\n(iv) NH₃ + HNO₃ → NH₄NO₃.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Write balanced equations for (a) the action of warm water on AlN, (b) the action of hot and concentrated nitric acid on copper.",
+      "(a) AlN + 3H₂O → Al(OH)₃ + NH₃.\n(b) Cu + 4HNO₃ → Cu(NO₃)₂ + 2H₂O + 2NO₂ (reddish-brown fumes of NO₂ and a blue solution).",
+      [
+        "ICSE 2016"
+      ]
+    ]
+  ]
+}

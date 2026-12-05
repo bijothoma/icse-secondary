@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 8,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 8: Mineral and Energy Resources — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Minerals"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Iron ore (hematite and magnetite): the most important mineral; leading state Odisha (Keonjhar, Mayurbhanj, Sundargarh); also Chhattisgarh (Bailadila), Jharkhand, Karnataka. Manganese (hardens steel and makes it resistant to rust): Madhya Pradesh, Maharashtra, Odisha. Bauxite (aluminium ore): Odisha, Jharkhand, Gujarat. Copper: Madhya Pradesh (Balaghat), Rajasthan (Khetri) and Jharkhand; used in electrical wires and utensils. Coal: Gondwana coal fields in Jharkhand, Odisha, Chhattisgarh; varieties: anthracite (best), bituminous (used in iron and steel industry), lignite, peat. Petroleum: Mumbai High (offshore), Assam, Gujarat; Natural gas: cleaner than coal, with no ash and transported through pipelines."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Power resources"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Conventional: coal, petroleum, natural gas, hydel power (Bhakra Nangal on the Sutlej: Punjab, Haryana, Rajasthan and Himachal; Hirakud on the Mahanadi in Odisha: irrigation, power and flood control), nuclear power (uranium and thorium). Non-conventional: solar, wind, tidal and wave energy (coastline), geothermal (not popular in India as sites are few), biogas (from animal dung and farm waste) and biomass."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Advantages"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Non-conventional sources are renewable and pollution-free; fossil fuels are exhaustible and cause pollution. Hydel power is cheap in the long run after the initial investment."
+        ]
+      ]
+    }
+  ]
+}

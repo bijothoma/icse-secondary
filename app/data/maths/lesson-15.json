@@ -1,0 +1,151 @@
+{
+  "subject": "maths",
+  "lesson": 15,
+  "title": "Loci and Constructions",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The circumcentre of a triangle is the point which is —",
+          "options": [
+            "at equal distance from the three sides of the triangle",
+            "at equal distance from the three vertices of the triangle",
+            "the point of intersection of the three medians",
+            "the point of intersection of the three altitudes"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The circumcentre lies on the perpendicular bisectors of the sides, so it is equidistant from the three vertices (it is the centre of the circle through them)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The locus of points equidistant from two intersecting lines is —",
+          "options": [
+            "the bisectors of the angles between them",
+            "a circle",
+            "the perpendicular bisector of the lines",
+            "a parallel line"
+          ],
+          "answer": "A",
+          "work": "Points equidistant from two intersecting lines lie on the angle bisectors."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The locus of a point at a distance of 3 cm from a fixed point O is —",
+          "options": [
+            "a circle of radius 3 cm with centre O",
+            "a straight line",
+            "two parallel lines",
+            "a circle of radius 6 cm"
+          ],
+          "answer": "A",
+          "work": "All points at distance 3 cm from O form a circle with centre O and radius 3 cm."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The point equidistant from the three sides of a triangle is the —",
+          "options": [
+            "incentre",
+            "circumcentre",
+            "centroid",
+            "orthocentre"
+          ],
+          "answer": "A",
+          "work": "The incentre lies on all three angle bisectors, so it is equidistant from the sides."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Construct a △ABC in which AB = 6 cm, AC = 4.5 cm and ∠BAC = 120°. Construct a circle circumscribing △ABC. Measure and write down the length of the radius of the circle.",
+          "answer": "Steps: (1) Draw AB = 6 cm. (2) At A draw ∠BAX = 120° and cut AC = 4.5 cm. (3) Join BC. (4) Draw the perpendicular bisectors of AB and AC; they meet at O. (5) With centre O and radius OA, draw the circle through A, B, C.\nBC² = 6² + 4.5² − 2(6)(4.5) cos 120° = 83.25, so BC ≈ 9.1 cm and the radius R = BC/(2 sin 120°) ≈ 5.3 cm.\nThe measured radius ≈ 5.3 cm.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Using ruler and compass only, construct a triangle ABC in which AB = 6 cm, ∠BAC = 120° and AC = 5 cm. Construct a circle passing through A, B and C. Measure and write down the radius of the circle.",
+          "answer": "Steps: draw AB = 6 cm; at A make ∠BAC = 120° with AC = 5 cm; join BC; draw the perpendicular bisectors of AB and BC (or AC); their intersection O is the centre; draw the circle with radius OA.\nBC² = 36 + 25 + 30 = 91, so BC ≈ 9.54 cm; R = BC/(2 sin 120°) ≈ 5.5 cm.\nThe radius ≈ 5.5 cm.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Draw a circle of radius 4 cm. Mark its centre O. Mark a point P outside the circle at a distance of 7 cm from the centre. Construct two tangents to the circle from P. Measure and write down the length of any one tangent.",
+          "answer": "Steps: (1) Draw the circle with centre O and radius 4 cm and mark P with OP = 7 cm. (2) Draw the perpendicular bisector of OP; it meets OP at M. (3) With centre M and radius MO draw a circle cutting the given circle at A and B. (4) Join PA and PB; these are the tangents.\nSince OA ⟂ PA, PA = √(OP² − OA²) = √(49 − 16) = √33 ≈ 5.7 cm.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Draw a line AB = 5 cm. Mark a point C on AB such that AC = 3 cm. Using ruler and compass only, construct (i) a circle of radius 2.5 cm passing through A and C, (ii) two tangents to the circle from the external point B. Measure the length of the tangents.",
+          "answer": "(i) The centre lies on the perpendicular bisector of AC and 2.5 cm from A: draw the bisector of AC, then with centre A and radius 2.5 cm mark O on it; draw the circle through A and C.\n(ii) Join OB; draw the perpendicular bisector of OB to get M; with centre M and radius MO draw a circle meeting the first circle at P and Q; join BP and BQ.\nOM (from AC mid-point) = √(2.5² − 1.5²) = 2; OB² = 3.5² + 2² = 16.25; tangent = √(16.25 − 6.25) = √10 ≈ 3.2 cm.",
+          "years": [
+            "ICSE 2016"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Use ruler and compass for the following: (a) construct an equilateral triangle ABC of side 5 cm; (b) construct the circumcircle of △ABC; (c) construct the locus of points which are equidistant from AB and BC and mark the point where it meets the circumcircle as D; (d) give the geometrical name of the quadrilateral ABCD.",
+          "answer": "(a) Draw BC = 5 cm; with centres B and C and radius 5 cm draw arcs meeting at A; join AB and AC.\n(b) Draw the perpendicular bisectors of AB and BC; they meet at O; draw the circle with centre O and radius OB.\n(c) Draw the bisector of ∠ABC; it passes through O and meets the circumcircle again at D.\n(d) AB = BC and DA = DC (D is the mid-point of arc AC), so ABCD is a kite (it is also a cyclic quadrilateral).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Construct a semicircle with diameter BC = 7 cm. Locate a point A on the circumference such that A is equidistant from B and C. Complete the cyclic quadrilateral ABCD such that D is equidistant from AB and BC. Measure ∠ADC.",
+          "answer": "Steps: draw BC = 7 cm and a semicircle on it; draw the perpendicular bisector of BC meeting the semicircle at A (so AB = AC); join AB and AC. Draw the bisector of ∠ABC and extend it to meet the semicircle at D; join AD and CD.\nIn △ABC, ∠A = 90° and AB = AC, so ∠ABC = 45°.\nABCD is cyclic, so ∠ADC = 180° − ∠ABC = 135°.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Using ruler and compass only, construct △ABC with BC = 5 cm, AB = 6.5 cm and ∠ABC = 120°. (i) Construct the circumcircle of △ABC. (ii) Construct a cyclic quadrilateral ABCD such that D is equidistant from AB and BC.",
+          "answer": "Steps: draw BC = 5 cm; at B make ∠CBX = 120° and mark A with BA = 6.5 cm; join AC.\n(i) Draw the perpendicular bisectors of AB and BC; their meeting point O is the circumcentre; draw the circle with centre O and radius OB.\n(ii) Draw the bisector of ∠ABC; it meets the circumcircle again at D (D is then equidistant from AB and BC). Join AD and CD to get the cyclic quadrilateral ABCD.",
+          "years": [
+            "ICSE 2018"
+          ]
+        }
+      ]
+    }
+  ]
+}

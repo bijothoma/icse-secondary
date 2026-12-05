@@ -1,0 +1,133 @@
+{
+  "subject": "maths",
+  "lesson": 17,
+  "title": "Tangents and Intersecting Chords",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "In the diagram PS and PT are tangents to the circle and SQ ∥ PT. If ∠SPT = 80°, the value of ∠QST is —",
+          "options": [
+            "140°",
+            "90°",
+            "80°",
+            "50°"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "PS = PT (tangents from P), so ∠PST = ∠PTS = (180° − 80°)/2 = 50°.\nSQ ∥ PT, so ∠QST = ∠STP = 50° (alternate angles)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The length of a tangent from a point 13 cm from the centre of a circle of radius 5 cm is —",
+          "options": [
+            "12 cm",
+            "8 cm",
+            "18 cm",
+            "√194 cm"
+          ],
+          "answer": "A",
+          "work": "Tangent² = 13² − 5² = 169 − 25 = 144, so the tangent = 12 cm."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A tangent is drawn from a point P to a circle at T. A secant from P meets the circle at A and B with PA = 4 and PB = 9. Then PT is —",
+          "options": [
+            "6",
+            "5",
+            "13",
+            "36"
+          ],
+          "answer": "A",
+          "work": "PT² = PA × PB = 4 × 9 = 36, so PT = 6."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The angle between a tangent and the radius at the point of contact is —",
+          "options": [
+            "90°",
+            "60°",
+            "45°",
+            "180°"
+          ],
+          "answer": "A",
+          "work": "A tangent is perpendicular to the radius at the point of contact."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "In the figure, O is the centre of the circle and PQ is a tangent to the circle at T. The chord AB, produced, meets the tangent at P. If AB = 9 cm and BP = 16 cm, find the length of PT.",
+          "answer": "PA = AB + BP = 9 + 16 = 25 cm.\nBy the tangent–secant theorem, PT² = PA × PB = 25 × 16 = 400.\nPT = 20 cm.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Two tangents PA and PB are drawn from an external point P to a circle with centre O. If ∠APB = 70°, find ∠AOB and ∠OAB.",
+          "answer": "OA ⟂ PA and OB ⟂ PB, so in quadrilateral OAPB: ∠AOB = 360° − 90° − 90° − 70° = 110°.\nOA = OB, so ∠OAB = (180° − 110°)/2 = 35°."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A tangent at A touches a circle, and AD is a chord. B is a point on the circle in the alternate segment with ∠ABD = 26°. Find the angle between the tangent and the chord AD.",
+          "answer": "By the alternate segment theorem the angle between a tangent and a chord equals the angle in the alternate segment.\nAngle between the tangent and AD = ∠ABD = 26°."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Two circles with centres A and B and radii 5 cm and 3 cm touch externally. Find AB. If they touch internally, find AB.",
+          "answer": "Touching externally: AB = 5 + 3 = 8 cm.\nTouching internally: AB = 5 − 3 = 2 cm."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "From a point P, 10 cm from the centre O of a circle of radius 6 cm, two tangents PA and PB are drawn. Find (i) the length of each tangent, (ii) the area of the quadrilateral OAPB, (iii) ∠AOB correct to the nearest degree (use trigonometric tables).",
+          "answer": "(i) OA ⟂ PA, so PA² = OP² − OA² = 100 − 36 = 64 and PA = PB = 8 cm.\n(ii) Area of OAPB = 2 × area(△OAP) = 2 × ½ × 6 × 8 = 48 cm².\n(iii) In △OAP, cos ∠AOP = OA/OP = 6/10 = 0.6, so ∠AOP ≈ 53.13° and ∠AOB = 2 × 53.13° ≈ 106°."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Tangents PA and PB are drawn from an external point P to a circle with centre O. Prove that PA = PB and that OP bisects ∠APB.",
+          "answer": "In △OAP and △OBP: OA = OB (radii), OP is common, and ∠OAP = ∠OBP = 90° (radius ⟂ tangent).\nBy RHS congruence △OAP ≅ △OBP.\nTherefore PA = PB and ∠APO = ∠BPO, i.e. OP bisects ∠APB."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Two chords AB and CD of a circle intersect at P inside the circle. If AP = 6, PB = 4 and CP = 3, find PD.",
+          "answer": "By the intersecting chords theorem AP × PB = CP × PD.\n6 × 4 = 3 × PD, so PD = 8."
+        }
+      ]
+    }
+  ]
+}

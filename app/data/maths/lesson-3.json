@@ -1,0 +1,259 @@
+{
+  "subject": "maths",
+  "lesson": 3,
+  "title": "Shares and Dividends",
+  "meta": "Chapter practice set · ICSE Class 10 Mathematics",
+  "instructions": [
+    "Every answer shows the working, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "10 × 1 = 10",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A man invests in a company paying 12% dividend on its share. If the percentage return on his investment is 10%, then the shares are —",
+          "options": [
+            "at par",
+            "below par",
+            "above par",
+            "cannot be determined"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Return % = (dividend % × FV) ÷ MV.\n10 = (12 × FV) ÷ MV, so MV = 1.2 × FV.\nMV is greater than FV, so the shares are bought above par (at a premium of 20%)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Asha buys ₹20 shares of a company which pays 9% dividend at such a price that she gets a return of 12% on her investment. The price at which she bought each share is —",
+          "options": [
+            "₹20",
+            "₹15",
+            "₹25",
+            "₹18"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Dividend on one share = 9% of ₹20 = ₹1.80.\nReturn = dividend ÷ MV × 100 = 12, so MV = 1.80 × 100 ÷ 12 = ₹15."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The sum invested to purchase 15 shares of nominal value ₹75 available at a discount of 20% is —",
+          "options": [
+            "₹900",
+            "₹1,125",
+            "₹1,350",
+            "₹60"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Discount = 20% of ₹75 = ₹15.\nMV of one share = 75 − 15 = ₹60.\nInvestment = 15 × 60 = ₹900."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A share of face value ₹50 is bought at ₹60. The share is bought at a premium of —",
+          "options": [
+            "₹10",
+            "₹50",
+            "₹60",
+            "₹110"
+          ],
+          "answer": "A",
+          "work": "Premium = MV − FV = 60 − 50 = ₹10."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The dividend received on 100 shares of face value ₹10 when the company declares an 8% dividend is —",
+          "options": [
+            "₹80",
+            "₹800",
+            "₹8",
+            "₹100"
+          ],
+          "answer": "A",
+          "work": "Dividend on one share = 8% of 10 = ₹0.80.\nTotal dividend = 100 × 0.80 = ₹80."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The number of ₹100 shares that can be bought for ₹7,500 when the market value is ₹150 is —",
+          "options": [
+            "50",
+            "75",
+            "100",
+            "25"
+          ],
+          "answer": "A",
+          "work": "Number of shares = 7,500 ÷ 150 = 50."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The dividend on a share is calculated on its —",
+          "options": [
+            "face value",
+            "market value",
+            "premium",
+            "purchase price including brokerage"
+          ],
+          "answer": "A",
+          "work": "A company declares its dividend as a percentage of the nominal (face) value of the share."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "A man buys 50 shares of face value ₹100 at par and the company pays 10% dividend. His rate of return is —",
+          "options": [
+            "10%",
+            "5%",
+            "50%",
+            "100%"
+          ],
+          "answer": "A",
+          "work": "At par MV = FV, so return % = dividend % = 10%."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The market value of a ₹100 share available at a discount of 20% is —",
+          "options": [
+            "₹80",
+            "₹120",
+            "₹20",
+            "₹100"
+          ],
+          "answer": "A",
+          "work": "MV = FV − discount = 100 − 20 = ₹80."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "A man invests ₹9,000 in 8%, ₹100 shares at ₹90. His annual income is —",
+          "options": [
+            "₹800",
+            "₹720",
+            "₹900",
+            "₹640"
+          ],
+          "answer": "A",
+          "work": "Number of shares = 9,000 ÷ 90 = 100.\nDividend on one share = 8% of 100 = ₹8.\nIncome = 100 × 8 = ₹800."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "7 × 3 = 21",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Ashok invested ₹26,400 in 12%, ₹25 shares of a company. If he receives a dividend of ₹2,475, find the (i) number of shares he bought, (ii) market value of each share.",
+          "answer": "Dividend on one share = 12% of ₹25 = ₹3.\n(i) Number of shares = total dividend ÷ dividend on one share = 2,475 ÷ 3 = 825.\n(ii) MV of each share = total investment ÷ number of shares = 26,400 ÷ 825 = ₹32.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A man invests ₹22,500 in ₹50 shares available at 10% discount. If the dividend paid by the company is 12%, calculate (i) the number of shares purchased, (ii) the annual dividend received, (iii) the rate of return he gets on his investment, correct to the nearest whole number.",
+          "answer": "MV = 50 − 10% of 50 = 50 − 5 = ₹45.\n(i) Number of shares = 22,500 ÷ 45 = 500.\n(ii) Dividend = 500 × (12% of 50) = 500 × 6 = ₹3,000.\n(iii) Return % = 3,000 ÷ 22,500 × 100 = 13.33% ≈ 13%.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A man invests ₹4,500 in shares of a company which is paying 7.5% dividend. If ₹100 shares are available at a discount of 10%, find (i) the number of shares he purchases, (ii) his annual income.",
+          "answer": "MV = 100 − 10% of 100 = ₹90.\n(i) Number of shares = 4,500 ÷ 90 = 50.\n(ii) Dividend on one share = 7.5% of 100 = ₹7.50.\nAnnual income = 50 × 7.50 = ₹375.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Mr. Gupta invested ₹33,000 in buying ₹100 shares of a company at 10% premium. The dividend declared by the company is 12%. Find (a) the number of shares purchased by him, (b) his annual dividend.",
+          "answer": "MV = 100 + 10% of 100 = ₹110.\n(a) Number of shares = 33,000 ÷ 110 = 300.\n(b) Dividend on one share = 12% of 100 = ₹12.\nAnnual dividend = 300 × 12 = ₹3,600.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Kabir bought 120 shares of a company with nominal value ₹100, available at a premium of ₹25. Find (a) the money invested by Kabir in buying these shares, (b) the rate of dividend, if he received ₹1,080 as dividend from these shares after one year, (c) his rate of return.",
+          "answer": "MV = 100 + 25 = ₹125.\n(a) Money invested = 120 × 125 = ₹15,000.\n(b) Dividend on one share = 1,080 ÷ 120 = ₹9.\nRate of dividend = 9 ÷ 100 × 100 = 9%.\n(c) Rate of return = 1,080 ÷ 15,000 × 100 = 7.2%.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "A man bought ₹200 shares of a company at 25% premium. If he received a return of 5% on his investment, find the (a) market value, (b) dividend percent declared, (c) number of shares purchased, if the annual dividend is ₹1,000.",
+          "answer": "(a) Premium = 25% of 200 = ₹50, so MV = 200 + 50 = ₹250.\n(b) Return of 5% on ₹250 means income per share = 5% of 250 = ₹12.50.\nDividend % = 12.50 ÷ 200 × 100 = 6.25%.\n(c) Number of shares = total dividend ÷ dividend per share = 1,000 ÷ 12.50 = 80.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Define: (a) share, (b) face value, (c) market value, (d) dividend. Give the relation between dividend and face value.",
+          "answer": "(a) A company raises money by dividing its capital into equal parts called shares.\n(b) Face value (nominal value) is the value printed on the share certificate.\n(c) Market value is the price at which the share is bought or sold on the stock exchange.\n(d) Dividend is the part of the profit paid to shareholders, always calculated on the face value: dividend = rate % of face value × number of shares."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (4 to 6 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Sachin invests ₹8,500 in 10%, ₹100 shares at ₹170. He sells the shares when the price of each share rises by ₹30. He invests the proceeds in 12%, ₹100 shares at ₹125. Find (i) the sale proceeds, (ii) the number of ₹125 shares he buys, (iii) the change in his annual income.",
+          "answer": "Number of shares bought first = 8,500 ÷ 170 = 50.\n(i) Selling price = 170 + 30 = ₹200 each.\nSale proceeds = 50 × 200 = ₹10,000.\n(ii) Number of ₹125 shares = 10,000 ÷ 125 = 80.\n(iii) Old income = 50 × 10 = ₹500 (10% of 100 = ₹10 a share).\nNew income = 80 × 12 = ₹960 (12% of 100 = ₹12 a share).\nChange in income = 960 − 500 = ₹460 (an increase).",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "A man invests ₹20,000 in 8%, ₹100 shares at ₹125. When the price rises to ₹140 he sells them and invests the proceeds in 10%, ₹50 shares at ₹35. Find the change in his annual income.",
+          "answer": "Number of shares = 20,000 ÷ 125 = 160.\nSale proceeds = 160 × 140 = ₹22,400.\nNew shares = 22,400 ÷ 35 = 640.\nOld income = 160 × 8 = ₹1,280.\nNew income = 640 × (10% of 50) = 640 × 5 = ₹3,200.\nChange = 3,200 − 1,280 = ₹1,920 (an increase)."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "How much must a man invest in 6%, ₹100 shares at 20% premium to get an annual income of ₹4,500?",
+          "answer": "Dividend on one share = 6% of 100 = ₹6.\nNumber of shares = 4,500 ÷ 6 = 750.\nMV = 100 + 20% of 100 = ₹120.\nInvestment = 750 × 120 = ₹90,000."
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Which is the better investment: 8%, ₹100 shares at ₹120, or 12%, ₹50 shares at ₹60? Give the reason.",
+          "answer": "First: return = (8 × 100 ÷ 120)% = 6.67%.\nSecond: dividend per share = 12% of 50 = ₹6, so return = 6 ÷ 60 × 100 = 10%.\nThe second investment gives the higher return (10% against 6.67%), so it is the better one."
+        }
+      ]
+    }
+  ]
+}

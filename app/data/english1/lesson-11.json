@@ -1,0 +1,265 @@
+{
+  "subject": "english1",
+  "lesson": 11,
+  "title": "Articles, Determiners and Conjunctions",
+  "meta": "Chapter practice set · ICSE Class 10 English 1 (Language)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "13 × 1 = 13",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "She is ___ honest girl.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "B",
+          "work": "Honest begins with a vowel sound."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "___ Himalayas are in the north of India.",
+          "options": [
+            "A",
+            "An",
+            "The",
+            "No article"
+          ],
+          "answer": "C",
+          "work": "Mountain ranges take 'the'."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "I have ___ money left; I cannot buy it.",
+          "options": [
+            "few",
+            "a few",
+            "little",
+            "many"
+          ],
+          "answer": "C",
+          "work": "'Little' = hardly any (uncountable)."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "He tried hard, ___ he failed.",
+          "options": [
+            "so",
+            "yet",
+            "because",
+            "or"
+          ],
+          "answer": "B",
+          "work": "'Yet' expresses contrast."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Work hard ___ you will fail.",
+          "options": [
+            "and",
+            "or",
+            "but",
+            "so"
+          ],
+          "answer": "B",
+          "work": "'Or' expresses the alternative result."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Add a question tag: Arun and Nikhil had climbed the mountain, ___",
+          "options": [
+            "didn't they?",
+            "had they?",
+            "hadn't they?",
+            "did they?"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Positive statement with 'had' takes a negative tag: hadn't they?"
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "Add a question tag: She said she would not be available, ___",
+          "options": [
+            "Didn't she say that she would not be available?",
+            "did she?",
+            "didn't she?",
+            "wouldn't she?"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The tag follows the main clause: she said - didn't she?"
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "I prefer aerobics to yoga. (Use: 'rather')",
+          "options": [
+            "I would rather do aerobics to yoga.",
+            "I would rather do aerobics than yoga.",
+            "I would rather prefer aerobics than yoga.",
+            "I would rather do yoga than aerobics."
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "would rather + verb + than."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "She is ___ European student.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "A",
+          "work": "'European' begins with a consonant sound /j/"
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "He waited for ___ hour.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "B",
+          "work": "'hour' begins with a vowel sound"
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "We shall start ___ the weather improves.",
+          "options": [
+            "unless",
+            "if",
+            "though",
+            "while"
+          ],
+          "answer": "B",
+          "work": "conditional"
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "___ Ganga is a holy river.",
+          "options": [
+            "A",
+            "An",
+            "The",
+            "No article"
+          ],
+          "answer": "C",
+          "work": "rivers take 'the'"
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "He is ___ honest man.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": "B",
+          "work": "'honest' begins with a vowel sound"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "7 × 2 = 14",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Insert a/an/the: ___ university is ___ institution of higher learning.",
+          "answer": "A; an"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Fill with a conjunction: He did not come ___ he was ill.",
+          "answer": "because/as"
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Fill with a determiner: There are ___ books on the shelf but I have read all.",
+          "answer": "a few / some"
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Fill in articles where needed: (a) ___ sun rises in the east. (b) She plays ___ cricket. (c) ___ poor need help. (d) Though he is rich, he is unhappy ('yet' is not needed).",
+          "answer": "(a) The (b) no article (c) The (d) Though he is rich, he is unhappy."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Insert a suitable article or leave a blank: (a) ___ moon goes round ___ earth. (b) She has ___ MA degree. (c) ___ gold is a precious metal.",
+          "answer": "(a) The; the (b) an (c) no article"
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Name the type of conjunction (coordinating, subordinating, correlative) in each: (a) and (b) because (c) either ... or.",
+          "answer": "(a) coordinating (b) subordinating (c) correlative"
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Fill in the blanks with one word each: Rohan, ___ lives next door, is ___ excellent cricketer. He practises daily ___ he wants to play for India.",
+          "answer": "who; an; because / as"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Fill in the blanks with one word each: Mohan, ___ son of a farmer, wanted to become ___ engineer. ___ he was poor, he studied hard ___ won a scholarship.",
+          "answer": "the; an; Although/Though; and"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Join using correlatives: (a) He is clever. He is hardworking. (b) She will not sing. She will not dance.",
+          "answer": "(a) He is both clever and hardworking. (b) She will neither sing nor dance."
+        }
+      ]
+    }
+  ]
+}

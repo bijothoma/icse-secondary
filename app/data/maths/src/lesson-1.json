@@ -1,0 +1,175 @@
+{
+  "lesson": 1,
+  "title": "Goods and Services Tax (GST)",
+  "module": 1,
+  "summary": [
+    "## What is GST?",
+    "GST is a single tax on the supply of goods and services. The price on which tax is charged is the taxable value. For a sale inside one state (intra-state) the tax is split equally: CGST goes to the Central Government and SGST (or UTGST) to the State Government. For a sale between two states (inter-state) the whole tax is collected as IGST by the Centre.",
+    "## Formulae",
+    "Taxable value = marked price − discount\nGST = taxable value × rate ÷ 100\nIntra-state: CGST = SGST = ½ of GST (at a 12% rate: 6% + 6%)\nInter-state: IGST = full rate (12%)\nBill amount = taxable value + GST\nIf the price already includes GST: basic price = price × 100 ÷ (100 + rate)",
+    "## Input Tax Credit (ITC)",
+    "A dealer pays GST on what he buys (input tax) and collects GST on what he sells (output tax). He may subtract the input tax from the output tax; this is the input tax credit.\nTax payable to the government = output tax − input tax\nThe consumer finally bears the whole tax; the dealer only passes it on.",
+    "## Exam tips",
+    "1. Subtract any discount first; GST is charged on the discounted price.\n2. Read whether the sale is intra-state (CGST + SGST) or inter-state (IGST).\n3. In bills with several items, calculate GST item by item at each item's own rate, then add.\n4. Work out the tax at one rate, e.g. 12% = 6% CGST + 6% SGST, and double-check by adding.",
+    "## GST rate slabs",
+    "Goods and services are taxed at slab rates of 5%, 12%, 18% and 28% (some essentials are exempt). The tax payable on a bill = marked price (after discount) × rate of GST; the bill amount = price + GST. For an intra-state sale the rate is split equally between CGST and SGST; for an inter-state sale the full rate is charged as IGST."
+  ],
+  "mcq": [
+    [
+      "The marked price of a refrigerator is ₹12,000 and the GST paid by the customer is ₹2,160. The rate of GST is —",
+      [
+        "5%",
+        "12%",
+        "18%",
+        "28%"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Rate = GST ÷ marked price × 100 = 2,160 ÷ 12,000 × 100 = 18%."
+      }
+    ],
+    [
+      "The marked price of an article is ₹1,375. If CGST is charged at a rate of 4%, the price of the article including GST is —",
+      [
+        "₹1,155",
+        "₹1,210",
+        "₹1,430",
+        "₹1,485"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "CGST 4% means SGST 4% too, so the total GST rate is 8%.\nPrice including GST = 1,375 × 108 ÷ 100 = ₹1,485."
+      }
+    ],
+    [
+      "For an intra-state sale, the CGST paid by a dealer to the Central Government is ₹120. If the marked price of the article is ₹2,000, the rate of GST is —",
+      [
+        "9%",
+        "10%",
+        "12%",
+        "16.67%"
+      ],
+      "C",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Total GST = CGST + SGST = 120 + 120 = ₹240.\nRate = 240 ÷ 2,000 × 100 = 12%."
+      }
+    ],
+    [
+      "The printed price of an article is ₹3,080. If the rate of GST is 10%, the GST charged is —",
+      [
+        "₹154",
+        "₹308",
+        "₹30.80",
+        "₹15.40"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "GST = 10% of 3,080 = ₹308."
+      }
+    ],
+    [
+      "In an inter-state sale, the tax collected on a ₹5,000 article at 18% GST is —",
+      [
+        "IGST of ₹900",
+        "CGST ₹450 and SGST ₹450",
+        "IGST of ₹450",
+        "CGST of ₹900 only"
+      ],
+      "A",
+      null,
+      {
+        "work": "Inter-state sales attract IGST, which is the full rate: 18% of 5,000 = ₹900."
+      }
+    ],
+    [
+      "A dealer collects ₹800 output tax and has paid ₹500 input tax. The tax he pays to the government is —",
+      [
+        "₹300",
+        "₹1,300",
+        "₹500",
+        "₹800"
+      ],
+      "A",
+      null,
+      {
+        "work": "Tax payable = output tax − input tax = 800 − 500 = ₹300."
+      }
+    ],
+    [
+      "An article costs ₹2,360 including 18% GST. Its price before tax is —",
+      [
+        "₹2,000",
+        "₹1,935",
+        "₹2,124",
+        "₹2,400"
+      ],
+      "A",
+      null,
+      {
+        "work": "Price before tax = 2,360 × 100 ÷ 118 = ₹2,000."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "The cost price of a TV set is ₹20,000. The shopkeeper marked it for ₹24,000. He sells it to a customer at a discount of 10% on the marked price. If the sale is intra-state and the rate of GST is 12%, find (a) the discounted price of the TV set, (b) the amount paid by the customer to clear the bill.",
+      "(a) Discount = 10% of 24,000 = ₹2,400.\nDiscounted price = 24,000 − 2,400 = ₹21,600.\n(b) GST = 12% of 21,600 = ₹2,592 (CGST ₹1,296 + SGST ₹1,296).\nAmount paid = 21,600 + 2,592 = ₹24,192.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Rohan bought the following eatables for his friends from Soham Sweet Mart: Laddu ₹500 per kg, 2 kg, GST 5%; Pastries ₹100 per piece, 12 pieces, GST 18%. Calculate (a) the total GST paid, (b) the total bill amount including GST.",
+      "Laddu: price = 500 × 2 = ₹1,000; GST = 5% of 1,000 = ₹50.\nPastries: price = 100 × 12 = ₹1,200; GST = 18% of 1,200 = ₹216.\n(a) Total GST = 50 + 216 = ₹266.\n(b) Total bill = (1,000 + 1,200) + 266 = ₹2,466.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Mrs. Arora bought: hair oil, price ₹1,200, GST 18%, discount ₹100; cashew nuts, price ₹600, GST 12%, no discount. Find (a) the total GST paid, (b) the total bill amount including GST.",
+      "Hair oil: taxable value = 1,200 − 100 = ₹1,100; GST = 18% of 1,100 = ₹198.\nCashew nuts: taxable value = ₹600; GST = 12% of 600 = ₹72.\n(a) Total GST = 198 + 72 = ₹270.\n(b) Total bill = 1,100 + 600 + 270 = ₹1,970.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "A shopkeeper in Mumbai sells a bicycle marked ₹7,500 to a customer in the same state at a discount of 20%. The GST rate is 12%. Find the CGST, the SGST and the bill amount.",
+      "Discount = 20% of 7,500 = ₹1,500; taxable value = ₹6,000.\nGST = 12% of 6,000 = ₹720.\nCGST = SGST = 720 ÷ 2 = ₹360 each.\nBill amount = 6,000 + 720 = ₹6,720."
+    ],
+    [
+      "A wholesaler sells goods worth ₹50,000 to a retailer in the same state at 18% GST. The retailer sells them to a customer for ₹60,000 at the same rate. Find the GST the retailer pays to the government after claiming input tax credit.",
+      "Input tax paid by the retailer = 18% of 50,000 = ₹9,000.\nOutput tax collected = 18% of 60,000 = ₹10,800.\nGST payable = 10,800 − 9,000 = ₹1,800 (CGST ₹900 and SGST ₹900)."
+    ],
+    [
+      "A shopkeeper buys goods for ₹10,000 with GST at 12% and sells them for ₹12,000 with GST at 12%. Find the GST paid to the government (input tax credit set-off).",
+      "Output tax = 12% of 12,000 = ₹1,440. Input tax = 12% of 10,000 = ₹1,200 (input tax credit). GST payable = 1,440 − 1,200 = ₹240.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A dealer in Delhi sells a laptop marked ₹56,000 to a dealer in Kerala at a discount of 10%. The rate of GST is 18%. Find (a) the tax charged and its name, (b) the amount the buyer pays, (c) the tax the Kerala dealer must pay if he sells it at ₹58,000 at the same rate after claiming credit.",
+      "(a) Discounted price = 56,000 − 5,600 = ₹50,400.\nThe sale is inter-state, so the tax is IGST = 18% of 50,400 = ₹9,072.\n(b) Amount paid = 50,400 + 9,072 = ₹59,472.\n(c) Output tax = 18% of 58,000 = ₹10,440. Input tax = ₹9,072.\nTax payable = 10,440 − 9,072 = ₹1,368."
+    ],
+    [
+      "The price of a washing machine inclusive of 18% GST is ₹23,600. A customer bargains and the shopkeeper gives a 10% discount on the basic price. Find the basic price, the discount and the new price the customer pays including GST.",
+      "Basic price = 23,600 × 100 ÷ 118 = ₹20,000.\nDiscount = 10% of 20,000 = ₹2,000; discounted basic price = ₹18,000.\nGST = 18% of 18,000 = ₹3,240.\nNew price paid = 18,000 + 3,240 = ₹21,240."
+    ],
+    [
+      "A bill shows: Item A ₹800 × 3 at 5% GST; Item B ₹250 × 4 at 12% GST; Item C ₹1,500 × 1 at 18% GST. Prepare the bill: find the GST on each item and the total amount payable.",
+      "Item A: 800 × 3 = ₹2,400; GST 5% = ₹120.\nItem B: 250 × 4 = ₹1,000; GST 12% = ₹120.\nItem C: ₹1,500; GST 18% = ₹270.\nTotal before tax = 2,400 + 1,000 + 1,500 = ₹4,900.\nTotal GST = 120 + 120 + 270 = ₹510.\nTotal payable = 4,900 + 510 = ₹5,410."
+    ]
+  ]
+}

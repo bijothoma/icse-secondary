@@ -1,0 +1,142 @@
+{
+  "subject": "english1",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE English Language (Paper 1) layout: Composition 20, Letter 10, Notice and email 10, Comprehension 20, Grammar 20",
+  "instructions": [
+    "Attempt all questions. Question 1: choose one topic; Question 2: choose one letter.",
+    "You are advised to spend not more than 30 minutes on Question 1 and 20 minutes on Question 2.",
+    "Each paper covers every chapter of the course: essay, letter, notice and email, comprehension and summary, and the grammar topics.",
+    "Model answers for the writing tasks are guides; any well-organised answer in correct English earns marks."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Composition (do not spend more than 30 minutes).",
+      "marks": "20",
+      "type": "open",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "open",
+          "q": "Write a composition (300-350 words) on any one of the following:\n(i) Write an original short story entitled 'The Locked Room'.\n(ii) Describe your neighbourhood market on a Sunday morning: its sights, sounds and smells, and why you enjoy going there.\n(iii) 'Online learning can never replace classroom teaching.' Express your views for or against.\n(iv) Narrate a journey in which something unexpected happened. How did you deal with it?\n(v) Picture-based task: a child standing at a shop window full of toys. Write a story, a description or an account that arises from it.",
+          "answer": "(i) Plan: a house with a room nobody enters; curiosity; the discovery (a surprise, not necessarily frightening); the effect on the characters; a satisfying close.\n(ii) Plan: introduction; stalls of fruit and vegetables; calls of sellers and bargaining; smells of flowers, spices, fried snacks; the crowd; closing thought.\n(iii) State your stand. For: personal contact, discipline, social skills. Against: flexibility, access to experts. Counter the opposite view and conclude.\n(iv) Plan: where and why you travelled; the unexpected event (a breakdown, a lost ticket); how you acted; the outcome; the lesson.\n(v) A story about a wish and a kind stranger, or a description of the window display and the child's longing. Show a clear link with the picture.",
+          "note": "Essay Writing"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Letter writing (do not spend more than 20 minutes).",
+      "marks": "10",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Select any one of the following [10]:\n(i) Write a letter to your uncle thanking him for the birthday gift and telling him about your plans for the vacation.\n(ii) Write a letter to the Editor of a newspaper about the increasing number of stray dogs in your locality and suggest remedies.",
+          "answer": "(i) Informal: address, date, 'Dear Uncle'; thanks for the gift and how you use it; your plans (a trek, a course, helping at home); invite him to visit; 'Your loving nephew/niece, ...'.\n\n(ii) Formal: address and date; The Editor, name of newspaper; subject: Menace of stray dogs; Sir; incidents (bites, noise), dangers to children; remedies (vaccination, shelters, municipal action); request to publish; 'Yours faithfully, ...'.",
+          "note": "Letter Writing"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Notice and email.",
+      "marks": "5 + 5 = 10",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(i) Your school is organising a Book Fair. Write a notice informing the students. [5]",
+          "answer": "GREEN VALLEY SCHOOL\nNOTICE\n3 February 20XX\nBOOK FAIR\nA Book Fair will be held in the school hall from 12 to 14 February, from 9 a.m. to 3 p.m. Books on fiction, science and history will be available at 10% discount. Students of Classes VI to X may visit during the break. Bring your library card.\nMeera Nair, Librarian",
+          "note": "Notice and Email Writing"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(ii) Write an email to a publisher inviting him/her to set up a stall at the Book Fair. [5]",
+          "answer": "To: sales@publisher.com\nSubject: Invitation to set up a stall at our Book Fair\nDear Sir/Madam,\nOur school will hold a Book Fair from 12 to 14 February. We would be happy if your company could set up a stall in the school hall. Space and tables will be provided free of charge.\nKindly confirm by 8 February.\nYours faithfully,\nMeera Nair, Librarian",
+          "note": "Notice and Email Writing"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Read the passage and answer the questions that follow.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "passage": "When the borewell in Greenfield School ran dry in April, the Principal called an assembly. 'We cannot wait for the rains to solve our problem,' she said. 'We must learn to catch the water that falls on our own roof.'\nA team of students, led by Rina of Class X, studied how rainwater could be collected. They learnt that pipes from the terrace could carry the water into an underground tank, and that the extra could be sent into pits to refill the soil. With help from the PTA and a local engineer, they dug the pits during their holidays and fixed the pipes themselves.\nWhen the monsoon arrived, the tank filled within a week. The school garden turned green, the taps never ran dry again, and the neighbours came to see the system. Soon three nearby schools had asked the students to help them build similar tanks. 'We did not do anything great,' Rina said. 'We just refused to waste what the sky gave us.'",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "(i) Choose the correct meaning (as used in the passage): 1. assembly (a) a machine (b) a gathering of students (c) a holiday (d) a speech 2. extra (a) additional (b) expensive (c) missing (d) clean [2]",
+          "answer": "1. (b) a gathering of students  2. (a) additional",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "(ii) Which word in the passage means the same as 'gather'? (a) dug (b) collected (c) fixed (d) filled [1]",
+          "answer": "(b) collected",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.3",
+          "type": "open",
+          "q": "(iii) Answer the following briefly in your own words:\n(a) Why did the Principal call an assembly? [2]\n(b) How did the students collect the rainwater? [2]\n(c) Who helped the students with the work? [2]\n(d) How did the school and neighbours benefit? [2]\n(e) What does Rina's last remark show about her? [1]",
+          "answer": "(a) The borewell had run dry, and she wanted the school to catch the rainwater falling on its roof.\n(b) Pipes from the terrace carried the water into an underground tank, and the extra was sent into pits to refill the soil.\n(c) The PTA and a local engineer.\n(d) The tank filled in a week, the garden turned green and taps never ran dry; three nearby schools asked for help to build similar tanks.\n(e) That she was modest and believed in not wasting resources.",
+          "note": "Comprehension"
+        },
+        {
+          "id": "4.4",
+          "type": "open",
+          "q": "(iv) In not more than 50 words, explain how Greenfield School solved its water problem. [8]",
+          "answer": "When the school's borewell dried up, students led by Rina built a rainwater harvesting system with the PTA and an engineer: pipes carried rooftop water into an underground tank and extra water into pits. The tank filled in one monsoon, the garden turned green and neighbouring schools copied the idea.",
+          "note": "Comprehension"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "Grammar.",
+      "marks": "20",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "5.1",
+          "type": "open",
+          "q": "(i) Fill in each blank with the correct form of the word in brackets [4]:\nRahul (1) ___ (reach) the station early. He (2) ___ (buy) a ticket and (3) ___ (sit) on a bench. While he (4) ___ (wait), an old lady (5) ___ (ask) him the time. He (6) ___ (look) at his watch and (7) ___ (tell) her. Just then the train (8) ___ (arrive).",
+          "answer": "(1) reached (2) bought (3) sat (4) was waiting (5) asked (6) looked (7) told (8) arrived",
+          "note": "Tenses and Verb Forms"
+        },
+        {
+          "id": "5.2",
+          "type": "open",
+          "q": "(ii) Fill in the blanks with suitable words [4]:\n(a) He apologised ___ his mistake. (b) We live ___ a small town. (c) She has been ill ___ Monday. (d) The thief ran ___ the street. (e) He was angry ___ me. (f) The book is ___ the table. (g) She insisted ___ paying. (h) The match was put ___ because of rain.",
+          "answer": "(a) for (b) in (c) since (d) down/along (e) with (f) on (g) on (h) off",
+          "note": "Prepositions and Phrasal Verbs"
+        },
+        {
+          "id": "5.3",
+          "type": "open",
+          "q": "(iii) Join each pair into one sentence without using 'and', 'but' or 'so': (1) He worked hard. He did not pass. (2) The man was old. He climbed the hill. (3) Meena opened the box. She found a letter. (4) It was raining. We could not play. [4]",
+          "answer": "(1) Although he worked hard, he did not pass. (2) Though old, the man climbed the hill. (3) Opening the box, Meena found a letter. (4) Because it was raining, we could not play.",
+          "note": "Transformation and Synthesis of Sentences"
+        },
+        {
+          "id": "5.4",
+          "type": "open",
+          "q": "(iv) Rewrite as directed: (1) Someone has stolen my bicycle. (Begin: My bicycle ...) (2) He said to me, 'I will help you.' (Begin: He told me ...) (3) This is the most interesting book I have read. (Begin: I have not read ...) (4) She is so weak that she cannot walk. (Use: too) (5) Both the brothers are doctors. (Use: not only ... but also) (6) 'Don't make a noise,' said the teacher. (Begin: The teacher told ...) (7) Hardly had he reached school when the bell rang. (Begin: As soon as ...) (8) She has never been to Paris. (Add a question tag) [8]",
+          "answer": "(1) My bicycle has been stolen. (2) He told me that he would help me. (3) I have not read a more interesting book than this. (4) She is too weak to walk. (5) Not only is one brother a doctor but the other is too. (6) The teacher told us not to make a noise. (7) As soon as he reached school, the bell rang. (8) She has never been to Paris, has she?",
+          "note": "Active and Passive, Reported Speech, Transformation"
+        }
+      ]
+    }
+  ]
+}

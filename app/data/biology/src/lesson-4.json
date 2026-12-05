@@ -1,0 +1,172 @@
+{
+  "lesson": 4,
+  "title": "Transpiration",
+  "module": 2,
+  "summary": [
+    "## Transpiration",
+    "Transpiration is the loss of water in the form of vapour from the aerial parts of a plant, mostly through the stomata (stomatal transpiration, about 90%), also through the cuticle (cuticular transpiration) and lenticels in bark (lenticular transpiration). Guttation is the loss of liquid water through hydathodes (at leaf margins or tips), seen at night or early morning when transpiration is low, as in grass and strawberry leaves.",
+    "## Stomata and guard cells",
+    "A stoma is a pore surrounded by two kidney-shaped guard cells containing chloroplasts. When the guard cells are turgid (K⁺ ions enter, water follows by osmosis) the stoma opens; when they lose water the stoma closes. Abscisic acid causes stomatal closure in drought.",
+    "## Factors affecting transpiration",
+    "Increased by light, higher temperature, low humidity, wind and a large number of stomata; decreased by high humidity, still air, darkness and less water in the soil. Adaptations to reduce transpiration: thick cuticle, sunken stomata, leaves reduced to spines or rolled up in the sun, few stomata, hairy leaves, shedding of leaves.",
+    "## Significance and experiments",
+    "Advantages: cooling, pulling water and minerals up the plant (transpiration pull), supplying water for photosynthesis. Disadvantage: excess loss causes wilting. Experiments: cobalt chloride paper turns from blue to pink (more water) to demonstrate unequal transpiration in the two surfaces of a dicot leaf (the lower surface has more stomata); Ganong's potometer measures the rate of water uptake (not exactly the rate of transpiration, because water is also used in photosynthesis and the apparatus is leak-prone); a plant covered with a polythene bag shows droplets of water vapour."
+  ],
+  "mcq": [
+    [
+      "Assertion (A): A thick cuticle reduces transpiration by acting as a barrier. Reason (R): Desert plants have large, thin leaves for transpiration.",
+      [
+        "A is true and R is false",
+        "A is false and R is true",
+        "both true and R explains A",
+        "both true but R does not explain A"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "A thick cuticle is waxy and waterproof, so (A) is true. Desert plants have small, thick or spiny leaves to reduce water loss, so (R) is false."
+      }
+    ],
+    [
+      "Assertion (A): Abscisic acid promotes stomatal closure during a drought. Reason (R): Abscisic acid helps the plant to conserve water during stress.",
+      [
+        "A true, R false",
+        "A false, R true",
+        "both true and R explains A",
+        "both true but R does not explain A"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "ABA closes the stomata, reducing transpiration; this is exactly how it helps the plant save water."
+      }
+    ],
+    [
+      "The process in which water is lost from the margins of strawberry leaves is —",
+      [
+        "osmosis",
+        "imbibition",
+        "diffusion",
+        "guttation"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Liquid water is lost through hydathodes at the leaf margins: guttation."
+      }
+    ],
+    [
+      "Which of the following helps in the opening of the stomata?",
+      [
+        "cobalt ions",
+        "potassium ions",
+        "magnesium ions",
+        "aluminium ions"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "K⁺ ions move into the guard cells, water enters by osmosis, the guard cells become turgid and the stomata open."
+      }
+    ],
+    [
+      "The paper used to demonstrate unequal transpiration in a dicot leaf is —",
+      [
+        "filter paper",
+        "litmus paper",
+        "starch paper",
+        "cobalt chloride paper"
+      ],
+      "D",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Blue cobalt chloride paper turns pink on absorbing water vapour; the lower surface (more stomata) turns pink first."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Two well-watered, identical plants were placed in brightly lit rooms, one at 15°C and the other at 38°C. The plant in the warmer room showed wilting by the end of the day. (a) Which phenomenon resulted in the wilting? (b) Mention the factor tested.",
+      "(a) Transpiration (excess loss of water vapour from the leaves).\n(b) Temperature: a higher temperature increases the rate of transpiration.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "A waxy layer on the upper epidermis of leaves reduces transpiration. Name it. Where are hydathodes located?",
+      "The cuticle.\nHydathodes are located at the tips and margins of leaves (at the ends of veins).",
+      [
+        "ICSE 2025",
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Name the openings on the bark of trees through which transpiration occurs. What are the three types of transpiration?",
+      "Lenticels.\nStomatal, cuticular and lenticular transpiration.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Define transpiration. State any two adaptations in plants to reduce it.",
+      "Transpiration is the loss of water in the form of vapour from the aerial parts of the plant.\nAdaptations: a thick waxy cuticle, sunken stomata, reduced or rolled leaves, leaves modified into spines, fewer stomata.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Leaves of certain plants roll up on a hot sunny day. Explain.",
+      "Rolling reduces the exposed surface and shuts the stomata inside the roll, so transpiration (water loss) is reduced during the hot, dry weather.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention two advantages of transpiration.",
+      "(1) It cools the plant (evaporation absorbs heat).\n(2) It creates the transpiration pull that draws water and dissolved minerals from the roots to the leaves (also supplies water for photosynthesis).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Write any two limitations of using Ganong's potometer to demonstrate the uptake of water.",
+      "(1) It measures the water absorbed, not the water transpired, since some water is used in photosynthesis and is retained in the plant.\n(2) Air bubbles or leaks in the apparatus affect the reading (the shoot's cut end can also get blocked).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "What happens to the stoma when the guard cells lose water? Which conditions decrease transpiration?",
+      "When the guard cells lose water they become flaccid and the stoma closes.\nTranspiration decreases with high humidity, still air, darkness and less water in the soil.",
+      null
+    ],
+    [
+      "State two significance of transpiration.",
+      "It cools the plant (as evaporation takes heat) and creates the transpiration pull that draws water and minerals up the xylem to the leaves.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "An apparatus was set up to investigate a physiological process: a potted plant with its pot enclosed in a rubber sheet and the shoot covered with a bell jar, kept in sunlight. (i) Name the process and define it. (ii) Why was the pot enclosed in a rubber sheet? (iii) Mention two external factors which accelerate the process. (iv) List two adaptations in plants to reduce the process. (v) Draw a stomatal apparatus.",
+      "(i) Transpiration: loss of water as vapour from the aerial parts of the plant.\n(ii) To prevent evaporation of water from the soil and pot surface, so that the droplets seen inside the jar are due to the plant only.\n(iii) Increase in temperature, low humidity (also strong light and wind).\n(iv) Thick cuticle, sunken stomata, spines/reduced leaves, rolling of leaves.\n(v) Diagram: two kidney-shaped guard cells with chloroplasts surrounding the stomatal pore, with thick inner and thin outer walls, and neighbouring epidermal cells.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Describe an experiment using cobalt chloride paper to show that transpiration is unequal on the two surfaces of a dicot leaf. State the result and explanation.",
+      "Place dry blue cobalt chloride paper on the upper and lower surfaces of a dicot leaf still on the plant and cover each with a glass slide, clipped tight; note the time.\nThe paper on the lower surface turns pink first. Reason: the lower epidermis has many more stomata, so more water vapour escapes there."
+    ]
+  ]
+}

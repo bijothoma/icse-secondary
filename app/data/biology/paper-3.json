@@ -1,0 +1,376 @@
+{
+  "subject": "biology",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Biology",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A male gorilla has 48 chromosomes in each of its body cells. The number of chromosomes in each of its sperms is —",
+          "options": [
+            "24",
+            "48",
+            "12",
+            "16"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Meiosis halves the chromosome number: 48/2 = 24.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A family has a history of colour blindness. The mother is a carrier (XᶜX) and the father has normal vision (XY). The probability of their sons being colour blind is —",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "0%"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Sons get the father's Y and one of the mother's X chromosomes: half receive Xᶜ and are colour blind: 50%.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Osmosis takes place when there is —",
+          "options": [
+            "a freely permeable membrane",
+            "a cell wall",
+            "a selectively permeable membrane",
+            "an impermeable membrane"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Osmosis is the movement of water across a selectively (semi) permeable membrane.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Assertion (A): Abscisic acid promotes stomatal closure during a drought. Reason (R): Abscisic acid helps the plant to conserve water during stress.",
+          "options": [
+            "A true, R false",
+            "A false, R true",
+            "both true and R explains A",
+            "both true but R does not explain A"
+          ],
+          "answer": "C",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "ABA closes the stomata, reducing transpiration; this is exactly how it helps the plant save water.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The ear ossicle that transports sound vibrations to the inner ear is —",
+          "options": [
+            "stapes",
+            "malleus",
+            "incus",
+            "cochlea"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The stapes, the innermost ossicle, rests against the oval window and passes the vibrations to the cochlea.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The pituitary hormone which stimulates contraction of the uterus during childbirth is —",
+          "options": [
+            "oxytocin",
+            "prolactin",
+            "FSH",
+            "ADH"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2017"
+          ],
+          "work": "Oxytocin from the posterior lobe causes strong contractions of the uterine muscles.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The hormone that induces vigorous contractions of the uterus in a pregnant mother is —",
+          "options": [
+            "oestrogen",
+            "prolactin",
+            "oxytocin",
+            "progesterone"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Oxytocin from the posterior pituitary causes the uterine contractions of labour.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Birth rate is the number of live births per thousand persons in —",
+          "options": [
+            "1 year",
+            "2 years",
+            "10 years",
+            "20 years"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Birth rate is expressed per thousand persons per year.",
+          "note": "Chapter 12."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The forelimbs of a human, a whale and a bat are examples of —",
+          "options": [
+            "homologous organs",
+            "analogous organs",
+            "vestigial organs",
+            "connecting links"
+          ],
+          "answer": "A",
+          "work": "They have the same basic structure (common ancestry) but are adapted to different functions: homologous organs.",
+          "note": "Chapter 13."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "Many nuclear power plants are built near water sources and release water used for cooling back into the stream. This causes —",
+          "options": [
+            "radiation pollution",
+            "water pollution",
+            "industrial pollution",
+            "thermal pollution"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The warm water raises the temperature of the stream and lowers its dissolved oxygen: thermal pollution.",
+          "note": "Chapter 14."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "State Mendel's law of dominance. What does the 3 : 1 ratio in the F₂ generation represent?",
+          "answer": "When two contrasting alleles of a trait are present in an individual, only one (the dominant allele) expresses itself in the F₁, and the other (recessive) remains hidden.\nThe 3 : 1 ratio is the phenotypic ratio: 3 showing the dominant character to 1 showing the recessive character.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Excessive use of fertilisers in agricultural fields reduces the yield of crops. Justify the statement.",
+          "answer": "Excess fertiliser makes the soil solution more concentrated than the cell sap of the root hairs. Water then leaves the roots by exosmosis, the cells become plasmolysed and the plant wilts, so the crop yield falls.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Define transpiration. State any two adaptations in plants to reduce it.",
+          "answer": "Transpiration is the loss of water in the form of vapour from the aerial parts of the plant.\nAdaptations: a thick waxy cuticle, sunken stomata, reduced or rolled leaves, leaves modified into spines, fewer stomata.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Name the tropic movement of plant parts in response to chemicals.",
+          "answer": "Chemotropism (example: the growth of the pollen tube towards the ovule).",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Differentiate between the renal cortex and renal medulla on the basis of the parts of the nephrons present.",
+          "answer": "Renal cortex: Malpighian capsules (Bowman's capsule + glomerulus), proximal and distal convoluted tubules.\nRenal medulla: loops of Henle and collecting ducts.",
+          "years": [
+            "ICSE 2017"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "What is a reflex action? Differentiate between a natural reflex and a conditioned reflex.",
+          "answer": "A reflex action is a quick, automatic, involuntary response to a stimulus controlled by the spinal cord.\nNatural reflexes (sneezing, knee jerk) are inborn; conditioned reflexes (salivation on seeing food, riding a cycle) are acquired by training.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018",
+            "ICSE 2019"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Complete: The urine output is regulated by (i) ___ secreted by the (ii) ___ lobe of the pituitary. If its secretion is reduced it causes (iii) ___. Excess glucose in urine due to hyposecretion of (iv) ___ causes (v) ___.",
+          "answer": "(i) Antidiuretic hormone (ADH).\n(ii) Posterior.\n(iii) Diabetes insipidus.\n(iv) Insulin.\n(v) Diabetes mellitus.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Name the permanent stoppage of menstruation in human females around the age of 45 years. Arrange: testis, urethra, sperm duct, epididymis.",
+          "answer": "Menopause.\nTestis → epididymis → sperm duct → urethra.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 11."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Explain the term population density. Name the two surgical methods of population control.",
+          "answer": "Population density is the number of persons per unit area (per sq. km).\nVasectomy (males) and tubectomy (females).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 12."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Arrange in the correct order of evolution: Australopithecus, Cro-Magnon man, Homo erectus, Neanderthal man.",
+          "answer": "Australopithecus → Homo erectus → Neanderthal man → Cro-Magnon man.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 13."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Describe the stages of mitosis in an animal cell. State two differences between mitosis and meiosis. [4]\n(b) (i) What is the technical term for the division of the nucleus? (ii) Which cell division results in half the number of chromosomes in the daughter cells? [3]\n(c) Name the exchange of chromatid parts between the maternal and paternal chromatids of a pair of homologous chromosomes during meiosis. State its significance. [3]",
+          "answer": "(a) Prophase: chromosomes condense, nuclear membrane and nucleolus vanish, the centrioles move to the poles and the spindle forms.\nMetaphase: the chromosomes line up at the equator.\nAnaphase: centromeres divide and the chromatids are pulled to opposite poles.\nTelophase: chromatids uncoil, nuclear membranes re-form, the cell cleaves (cytokinesis) into two identical cells.\nDifferences: mitosis gives two diploid identical cells in one division in body cells, with no crossing over; meiosis gives four haploid cells in two divisions in reproductive organs, with crossing over.\n\n(b) (i) Karyokinesis.\n(ii) Meiosis.\n\n(c) Crossing over (it occurs in prophase I).\nIt produces new combinations of genes, so the offspring show genetic variation.",
+          "note": "Chapter 1.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) In an experiment to prove that carbon dioxide is necessary for photosynthesis, a potted plant is placed in the dark for 48 hours to (a) ___ the leaves. A part of a leaf is inserted into a conical flask containing potassium hydroxide solution to absorb (b) ___ from the flask. The plant is placed in sunlight for a few hours and the leaf is tested for starch. The part inside the flask turns (c) ___, and the part outside turns (d) ___. Name the control and write the conclusion. [4]\n(b) A potted plant with variegated leaves was kept in the dark for 24 hours and then placed in bright sunlight. (a) Which aspect of photosynthesis is being tested? (b) Why was the plant kept in the dark for 24 hours? (c) After the starch test, what will be the colours of the green and the pale yellow (white) parts of the leaf? [3]\n(c) Give an example of a plant with variegated leaves. [3]",
+          "answer": "(a) (a) destarch (remove the starch from).\n(b) carbon dioxide.\n(c) brown (yellow-brown with iodine: no starch formed).\n(d) blue-black (starch present).\nControl: the part of the same leaf outside the flask (or a flask with water instead of KOH).\nConclusion: CO₂ is necessary for photosynthesis.\n\n(b) (a) Whether chlorophyll is necessary for photosynthesis.\n(b) To destarch the leaves, using up the starch stored in them, so the starch found later is due to the experiment.\n(c) The green part turns blue-black (starch formed because of chlorophyll); the yellow/white part turns brown (no chlorophyll, no starch).\n\n(c) Coleus (also croton or Tradescantia).",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Draw a labelled diagram of a human heart in vertical section and name the four chambers, the valves and the blood vessels connected to each chamber. [4]\n(b) Define the term diapedesis. [3]\n(c) Mention two structural differences between an artery and a vein. [3]",
+          "answer": "(a) Diagram labels: right atrium (receives deoxygenated blood from the superior and inferior venae cavae); right ventricle (sends blood to the lungs through the pulmonary artery); left atrium (receives oxygenated blood through four pulmonary veins); left ventricle (the thickest wall, pumps blood through the aorta); tricuspid valve (right), bicuspid valve (left), semilunar valves (at the pulmonary artery and the aorta); septum; chordae tendinae; papillary muscles.\n\n(b) Diapedesis is the squeezing out of white blood cells (leucocytes) through the walls of the capillaries into the tissue spaces to attack microbes.\n\n(c) (1) An artery has a thick, elastic, muscular wall and a narrow lumen; a vein has a thin wall and a wide lumen.\n(2) Veins have valves to prevent backflow; arteries (except at the heart) have no valves.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) Describe a reflex arc with an example and a diagram description. State what the sympathetic and parasympathetic systems do on the heart and pupil. [4]\n(b) Which parts of the ear are responsible for (a) static equilibrium, (b) dynamic equilibrium? [3]\n(c) Distinguish between the semicircular canals and the utriculus on the basis of their function. What are the two functions of the cerebellum? [3]",
+          "answer": "(a) Example: touching a hot object. Receptor in the skin → sensory (afferent) neuron → dorsal root → spinal cord (grey matter; the relay neuron) → ventral root → motor (efferent) neuron → effector (muscle), so the hand is withdrawn before the brain feels the pain.\nSympathetic: increases heart rate and dilates the pupil (emergency). Parasympathetic: slows the heart and constricts the pupil (calm state).\n\n(b) (a) Utriculus and sacculus.\n(b) The semicircular canals.\n\n(c) The semicircular canals sense rotational movements of the head (dynamic equilibrium); the utriculus senses the position of the head at rest (static equilibrium).\nThe cerebellum maintains posture and body balance, and coordinates voluntary muscular movements.",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Explain how the blood sugar level is regulated in the body. Name the disease caused by the failure of this control. [4]\n(b) Match: (i) cretinism, (ii) diabetes insipidus, (iii) exophthalmic goitre, (iv) adrenal virilism, (v) dwarfism with (a) hypersecretion of adrenal cortex, (b) hyposecretion of thyroxine, (c) hyposecretion of growth hormone, (d) hyposecretion of vasopressin, (e) hyposecretion of adrenal cortex, (f) hypersecretion of growth hormone, (g) hypersecretion of thyroxine. [3]\n(c) In each set pick the odd one out and name the category: (i) ACTH, TSH, ADH, FSH; (ii) cortisone, somatotropin, adrenocorticotropic hormone, vasopressin. [3]",
+          "answer": "(a) When the blood sugar rises after a meal, the beta cells of the pancreas release insulin. Insulin makes the liver and muscles convert glucose into glycogen and the cells take up glucose, so the blood sugar falls. When the blood sugar falls, the alpha cells secrete glucagon, which makes the liver convert glycogen back into glucose. This negative feedback keeps the level steady (80–120 mg/100 ml).\nFailure (insulin deficiency) causes diabetes mellitus.\n\n(b) (i) – (b); (ii) – (d); (iii) – (g); (iv) – (a); (v) – (c).\n\n(c) (i) ADH: the others are tropic (anterior pituitary) hormones.\n(ii) Cortisone: the others are pituitary hormones (cortisone is secreted by the adrenal cortex).",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2017",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) The diagram depicts the climate change on Earth. (a) Name the climatic phenomenon for the increase in the Earth's temperature. (b) Mention one reason for this warming. (c) What measure can be taken to prevent this climate change? [4]\n(b) State any two harmful effects of acid rain. [3]\n(c) Write any two objectives of the Swachh Bharat Abhiyan. Give two examples of water pollutants. [3]",
+          "answer": "(a) (a) Global warming (the greenhouse effect).\n(b) The increased amount of greenhouse gases (CO₂, methane) from burning fossil fuels and deforestation traps the heat in the atmosphere.\n(c) Plant more trees, reduce the burning of fossil fuels, use renewable energy such as solar, and save energy.\n\n(b) (1) It damages plants, crops and forests and makes the soil acidic.\n(2) It corrodes buildings, statues and metals and kills the life in lakes (any two).\n\n(c) Objectives: eliminate open defecation by building toilets; improve cleanliness and solid waste management in villages and towns.\nWater pollutants: sewage and industrial effluents (also pesticides and detergents).",
+          "note": "Chapter 14.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2025",
+            "ICSE 2024"
+          ]
+        }
+      ]
+    }
+  ]
+}

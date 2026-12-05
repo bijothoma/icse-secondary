@@ -1,0 +1,197 @@
+{
+ "items": [
+  {
+   "lesson": 3,
+   "q": "pH of a neutral solution",
+   "a": "pH = 7;  acids pH < 7;  alkalis pH > 7"
+  },
+  {
+   "lesson": 3,
+   "q": "Neutralisation",
+   "a": "Acid + Base → Salt + Water"
+  },
+  {
+   "lesson": 5,
+   "q": "Number of moles from mass",
+   "a": "n = Mass ÷ Molar mass"
+  },
+  {
+   "lesson": 5,
+   "q": "Number of moles from volume of a gas at S.T.P.",
+   "a": "n = Volume (litres) ÷ 22.4"
+  },
+  {
+   "lesson": 5,
+   "q": "Number of particles",
+   "a": "N = n × 6.022 × 10²³",
+   "n": "Avogadro's number"
+  },
+  {
+   "lesson": 5,
+   "q": "Vapour density",
+   "a": "V.D. = Molecular mass ÷ 2"
+  },
+  {
+   "lesson": 5,
+   "q": "Molecular mass from vapour density",
+   "a": "Molecular mass = 2 × V.D."
+  },
+  {
+   "lesson": 5,
+   "q": "Molecular formula from the empirical formula",
+   "a": "Molecular formula = (Empirical formula)ₙ, n = Molecular mass ÷ Empirical formula mass"
+  },
+  {
+   "lesson": 5,
+   "q": "Molar volume of any gas at S.T.P.",
+   "a": "22.4 litres"
+  },
+  {
+   "lesson": 5,
+   "q": "Avogadro's law",
+   "a": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules"
+  },
+  {
+   "lesson": 6,
+   "q": "Reaction at the cathode",
+   "a": "Cathode: reduction (gain of electrons), e.g. Cu²⁺ + 2e⁻ → Cu"
+  },
+  {
+   "lesson": 6,
+   "q": "Reaction at the anode",
+   "a": "Anode: oxidation (loss of electrons), e.g. 2Cl⁻ → Cl₂ + 2e⁻"
+  },
+  {
+   "lesson": 7,
+   "q": "Electrolytic reduction of alumina",
+   "a": "Cathode: Al³⁺ + 3e⁻ → Al;  Anode: 2O²⁻ → O₂ + 4e⁻"
+  },
+  {
+   "lesson": 7,
+   "q": "Roasting of zinc blende",
+   "a": "2ZnS + 3O₂ → 2ZnO + 2SO₂"
+  },
+  {
+   "lesson": 7,
+   "q": "Calcination of zinc carbonate",
+   "a": "ZnCO₃ → ZnO + CO₂"
+  },
+  {
+   "lesson": 7,
+   "q": "Reduction of zinc oxide",
+   "a": "ZnO + C → Zn + CO"
+  },
+  {
+   "lesson": 8,
+   "q": "Laboratory preparation of hydrogen chloride",
+   "a": "NaCl + H₂SO₄ → NaHSO₄ + HCl",
+   "n": "Below 200°C"
+  },
+  {
+   "lesson": 8,
+   "q": "Hydrochloric acid with manganese dioxide",
+   "a": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂"
+  },
+  {
+   "lesson": 8,
+   "q": "Test for chloride ions",
+   "a": "Cl⁻ + AgNO₃ → AgCl↓ (white curdy precipitate)"
+  },
+  {
+   "lesson": 9,
+   "q": "Haber's process",
+   "a": "N₂ + 3H₂ ⇌ 2NH₃",
+   "n": "Iron catalyst, 450–500°C, 200 atm"
+  },
+  {
+   "lesson": 9,
+   "q": "Laboratory preparation of ammonia",
+   "a": "2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃"
+  },
+  {
+   "lesson": 9,
+   "q": "Ostwald's process: step 1",
+   "a": "4NH₃ + 5O₂ → 4NO + 6H₂O",
+   "n": "Platinum catalyst"
+  },
+  {
+   "lesson": 9,
+   "q": "Ostwald's process: steps 2 and 3",
+   "a": "2NO + O₂ → 2NO₂;  4NO₂ + 2H₂O + O₂ → 4HNO₃"
+  },
+  {
+   "lesson": 9,
+   "q": "Laboratory preparation of nitric acid",
+   "a": "NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃"
+  },
+  {
+   "lesson": 9,
+   "q": "Copper with concentrated nitric acid",
+   "a": "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O"
+  },
+  {
+   "lesson": 9,
+   "q": "Copper with dilute nitric acid",
+   "a": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O"
+  },
+  {
+   "lesson": 10,
+   "q": "Contact process: oxidation of sulphur dioxide",
+   "a": "2SO₂ + O₂ ⇌ 2SO₃",
+   "n": "V₂O₅ catalyst, 450°C"
+  },
+  {
+   "lesson": 10,
+   "q": "Contact process: oleum",
+   "a": "SO₃ + H₂SO₄ → H₂S₂O₇;  H₂S₂O₇ + H₂O → 2H₂SO₄"
+  },
+  {
+   "lesson": 10,
+   "q": "Dilute sulphuric acid with zinc",
+   "a": "Zn + H₂SO₄ → ZnSO₄ + H₂"
+  },
+  {
+   "lesson": 10,
+   "q": "Hot concentrated sulphuric acid with copper",
+   "a": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O"
+  },
+  {
+   "lesson": 11,
+   "q": "General formula of the alkanes",
+   "a": "CₙH₂ₙ₊₂"
+  },
+  {
+   "lesson": 11,
+   "q": "General formula of the alkenes",
+   "a": "CₙH₂ₙ"
+  },
+  {
+   "lesson": 11,
+   "q": "General formula of the alkynes",
+   "a": "CₙH₂ₙ₋₂"
+  },
+  {
+   "lesson": 11,
+   "q": "Complete combustion of methane",
+   "a": "CH₄ + 2O₂ → CO₂ + 2H₂O"
+  },
+  {
+   "lesson": 11,
+   "q": "Esterification",
+   "a": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+   "n": "Conc. H₂SO₄ catalyst"
+  },
+  {
+   "lesson": 11,
+   "q": "Addition of hydrogen to ethene",
+   "a": "C₂H₄ + H₂ → C₂H₆",
+   "n": "Nickel catalyst"
+  },
+  {
+   "lesson": 11,
+   "q": "Substitution of chlorine in methane",
+   "a": "CH₄ + Cl₂ → CH₃Cl + HCl",
+   "n": "In sunlight"
+  }
+ ]
+}

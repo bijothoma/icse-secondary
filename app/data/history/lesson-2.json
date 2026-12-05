@@ -1,0 +1,162 @@
+{
+  "subject": "history",
+  "lesson": 2,
+  "title": "Powers of Parliament and Control over the Executive",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "An ordinance has to be approved by Parliament within —",
+          "options": [
+            "two weeks",
+            "four weeks",
+            "six weeks of its reassembly",
+            "ten weeks"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "An ordinance lapses six weeks after Parliament reassembles unless approved."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The Council of Ministers is collectively responsible to the —",
+          "options": [
+            "Lok Sabha",
+            "President",
+            "Rajya Sabha",
+            "Prime Minister"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "It remains in office only so long as it enjoys the confidence of the Lok Sabha."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which of these is NOT a way in which Parliament controls the Executive?",
+          "options": [
+            "Question Hour",
+            "Adjournment motion",
+            "No-confidence motion",
+            "Appointment of the Chief Justice"
+          ],
+          "answer": "D",
+          "work": "The President appoints the Chief Justice; the other three are parliamentary controls."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Amendments to the Constitution are made under —",
+          "options": [
+            "Article 356",
+            "Article 368",
+            "Article 143",
+            "Article 123"
+          ],
+          "answer": "B",
+          "work": "Article 368 lays down the procedure for amending the Constitution."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two ways in which Parliament controls the Executive.",
+          "answer": "Through Question Hour and supplementary questions, adjournment and no-confidence motions, cut motions on the budget and debates (any two).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Name any two electoral powers of Parliament.",
+          "answer": "Its elected members take part in electing the President; both Houses elect the Vice-President; each House elects its presiding officers (Speaker, Deputy Speaker, Deputy Chairman)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "5 × 3 = 15",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Mention any three powers which are common to both Houses of Parliament.",
+          "answer": "(1) Both pass ordinary bills. (2) Both take part in amending the Constitution. (3) Both take part in the election of the President (Rajya Sabha elected members) and Vice-President, and in the impeachment of the President and removal of judges (any three).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three circumstances in which Parliament can make laws on subjects in the State List.",
+          "answer": "(1) When the Rajya Sabha passes a resolution by a two-thirds majority that it is in the national interest. (2) During a National Emergency. (3) When two or more states request Parliament to legislate (also: to implement international treaties; during President's Rule).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Mention any three legislative powers of the Union Parliament.",
+          "answer": "(1) It makes laws on the Union List and the Concurrent List. (2) It can make laws on State List subjects in certain circumstances. (3) It makes laws on residuary subjects not mentioned in any list, and amends the Constitution.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Explain the judicial powers of Parliament.",
+          "answer": "Parliament can impeach the President for violating the Constitution; it can remove the judges of the Supreme Court and High Courts by an address passed by both Houses (two-thirds majority) for proven misbehaviour or incapacity; and each House can punish a person for breach of its privileges or contempt."
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "Explain the financial powers of Parliament.",
+          "answer": "Parliament passes the annual Budget and controls taxation and expenditure; money bills originate only in the Lok Sabha, and the Rajya Sabha can only recommend changes within 14 days; no tax can be levied or money spent without its approval; the Public Accounts Committee audits the spending."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "The Parliament controls the functioning of the Executive. Mention any four ways in which it exercises control.",
+          "answer": "(1) Question Hour: members ask ministers questions and supplementaries, making them accountable. (2) Adjournment and calling-attention motions draw attention to urgent matters. (3) A no-confidence motion can force the Council of Ministers to resign. (4) Budget: Parliament approves the demands for grants and can pass cut motions; committees (e.g. Public Accounts Committee) examine the spending. (5) Debates and resolutions on policy.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

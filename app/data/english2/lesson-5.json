@@ -1,0 +1,155 @@
+{
+  "subject": "english2",
+  "lesson": 5,
+  "title": "The Power of Music (Sukumar Ray)",
+  "meta": "Chapter practice set · ICSE Class 10 English 2 (Literature)",
+  "instructions": [
+    "Model answers are given as a guide; in writing tasks any well-organised answer in correct English earns marks.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper. English 2 is tagged only for 2025 and 2026, the years that used the current texts (Treasure Chest, Julius Caesar)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Who is the singer in the poem?",
+          "options": [
+            "Bhisma Lochan Sharma",
+            "Hari Sharma",
+            "Gobardhan",
+            "King Francis"
+          ],
+          "answer": "A",
+          "work": "Sukumar Ray's poem names the singer Bhisma Lochan Sharma."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The poem is mainly —",
+          "options": [
+            "tragic",
+            "humorous and satirical",
+            "religious",
+            "a love poem"
+          ],
+          "answer": "B",
+          "work": "It is a nonsense poem full of exaggeration."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Who finally stops the song?",
+          "options": [
+            "the king",
+            "the police",
+            "a billy goat",
+            "the villagers"
+          ],
+          "answer": "C",
+          "work": "The goat charges and bellows at the singer."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The central device used for humour is —",
+          "options": [
+            "hyperbole",
+            "rhyme royal",
+            "free verse",
+            "allegory only"
+          ],
+          "answer": "A",
+          "work": "Exaggeration of the effects of the singing."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Sukumar Ray's poem 'The Power of Music' can be classified as ____.",
+          "options": [
+            "nonsense verse",
+            "a sonnet",
+            "a lyrical poem",
+            "an ode"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "It is a humorous nonsense poem with absurd exaggeration."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "4 × 2 = 8",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Why is the title ironic?",
+          "answer": "The title suggests a pleasant, beautiful power, but the poem describes the destructive effect of a terrible voice."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention two effects of the singer's voice on the listeners.",
+          "answer": "People turn pale and flee in panic; animals are disturbed, fish dive deep and birds tumble down; trees and buildings collapse (any two)."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "What does the goat's action show?",
+          "answer": "That action, not mere complaint, solves a problem; it also adds comic surprise since the wise hero is an animal."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What does the poem say about good intentions and poor performance?",
+          "answer": "Bhisma Lochan Sharma means well, but his terrible singing does harm; good intentions do not excuse poor performance. The goat is the only one who acts."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer / composition questions (4 to 8 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Comment on the use of exaggeration in the poem.",
+          "answer": "Ray uses hyperbole to create absurd humour: the voice travels across the country, trees fall and buildings collapse. The unreality makes the satire gentle and entertaining while showing how much harm the noise can do."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "What is the message of the poem?",
+          "answer": "Real music is a gift, but noise without skill hurts; those who suffer must act rather than only plead; silence is precious."
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "What is Bhisma Lochan Sharma known for? When can one hear him? Explain 'You catch his strain'. Mention three ridiculous images that exaggerate the effect of his voice.",
+          "answer": "He is known for his loud, terrible singing; he is heard in summer; 'you catch his strain' means you hear his song. Images: birds turn turtle in mid-air, fish dive deep, trees and houses collapse (any three).",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "How is the billy goat described at the end of the poem? What does it do to bring relief? Bring out the significance of the title.",
+          "answer": "The goat is a wise and brave animal. It lowers its horns, charges and bellows, which silences the singer. The title is ironic: it promises the power of music but shows the power of bad noise.",
+          "years": [
+            "ICSE 2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

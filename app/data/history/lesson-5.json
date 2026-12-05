@@ -1,0 +1,172 @@
+{
+  "subject": "history",
+  "lesson": 5,
+  "title": "The Supreme Court",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "When the Supreme Court reviews a judgement made by it to remove an error, it falls under —",
+          "options": [
+            "original jurisdiction",
+            "advisory jurisdiction",
+            "revisory jurisdiction",
+            "appellate jurisdiction"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Revisory jurisdiction: review of its own judgement."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Advisory Jurisdiction : Advice to the President :: Judicial Review : —",
+          "options": [
+            "Review its own judgements",
+            "Review the judgements of the High Court",
+            "Review the laws passed by the Parliament",
+            "Review the administration of the Government"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Judicial review tests the validity of laws and executive orders."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Mr. Anand is illegally detained by the police. The writ the court will issue is —",
+          "options": [
+            "Habeas Corpus",
+            "Quo Warranto",
+            "Mandamus",
+            "Certiorari"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Habeas corpus orders the detaining authority to produce the person in court."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The Supreme Court judges retire at the age of —",
+          "options": [
+            "60",
+            "62",
+            "65",
+            "70"
+          ],
+          "answer": "C",
+          "work": "Judges of the Supreme Court retire at 65 (High Court judges at 62)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "2 × 2 = 4",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two ways in which the Constitution ensures the independence of the Judiciary.",
+          "answer": "Security of tenure (judges can be removed only by impeachment), and salaries charged on the Consolidated Fund and not reducible; the Executive cannot interfere with them.",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Why is the Supreme Court called a Court of Record?",
+          "answer": "Its judgements and proceedings are kept as permanent records, are accepted as evidence and precedents in all courts, and it can punish for its own contempt.",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "What is the term of a Supreme Court judge? Mention any two qualifications required to be a judge.",
+          "answer": "A judge holds office until the age of 65. He/she must be a citizen of India and must have been a High Court judge for five years, or an advocate for ten years, or a distinguished jurist.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three ways in which the Constitution ensures the independence of the Judiciary.",
+          "answer": "(1) Judges are appointed by the President on the collegium's recommendation. (2) Security of tenure: removal only by impeachment. (3) Salaries and allowances are charged on the Consolidated Fund and cannot be reduced; a retired judge cannot practise before any court.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Explain: (a) Advisory Jurisdiction (b) Judicial Review.",
+          "answer": "(a) The Supreme Court gives its opinion to the President on a question of law or fact of public importance referred to it (Article 143); the opinion is not binding. (b) The Court can examine the laws passed by Parliament and the orders of the Executive and declare them void if they violate the Constitution.",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "What is meant by the Original Jurisdiction of the Supreme Court? Mention any three cases which come under it.",
+          "answer": "Cases that are heard by the Supreme Court in the first instance. (1) Disputes between the Centre and a state. (2) Disputes between two or more states. (3) Enforcement of Fundamental Rights (by writs) (also disputes between the Centre and states against another).",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "What is the composition of the Supreme Court? Who appoints its judges? Explain its appellate jurisdiction.",
+          "answer": "It consists of the Chief Justice of India and 33 other judges. The President appoints them, on the recommendation of the collegium. Appellate jurisdiction: it hears appeals from the High Courts in constitutional matters (when a substantial question of law about the Constitution arises), civil cases (above a certain value or involving a point of law) and criminal cases (when a death sentence is given or the High Court certifies it), and appeals by special leave.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Explain the original, appellate, advisory and revisory jurisdiction of the Supreme Court.",
+          "answer": "Original: disputes between the Centre and states, between states, and enforcement of Fundamental Rights through writs. Appellate: appeals from the High Courts in constitutional, civil and criminal cases. Advisory: the President may seek its opinion on a question of law or fact of public importance (Article 143). Revisory: it can review its own judgement to correct a mistake."
+        }
+      ]
+    }
+  ]
+}

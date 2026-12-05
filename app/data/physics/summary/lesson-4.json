@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 4,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 4: Refraction of Light at Plane Surfaces — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Refraction and refractive index"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Refraction is the bending of light when it passes from one medium to another because its speed changes. Snell's law: sin i / sin r = constant = ₁μ₂ (refractive index of medium 2 with respect to medium 1) = v₁/v₂. Absolute refractive index μ = c/v. Also ₁μ₂ × ₂μ₁ = 1. Frequency does not change on refraction; speed and wavelength change. Refractive index depends on the wavelength (greater for violet than for red) and temperature, not on the angle of incidence. A ray incident normally goes straight (angle of refraction = 0°)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Real and apparent depth"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "An object in a denser medium seen from air appears raised: μ = real depth ÷ apparent depth. Shift = real depth − apparent depth. Blue light has higher μ than yellow/red, so its apparent depth is smaller. A glass slab shifts a ray laterally without changing its direction (lateral displacement is greater for larger incidence angle, larger thickness and larger μ)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Total internal reflection (T.I.R.)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Light going from a denser to a rarer medium bends away from the normal. At the critical angle c the angle of refraction is 90°: sin c = 1/μ. If i > c the ray is totally reflected. Conditions: light travels from a denser to a rarer medium and i > c. The critical angle is smaller for a higher refractive index and is smaller for violet than for red. Applications: sparkle of diamond, silvery look of air bubbles, mirage, optical fibres, totally reflecting prisms."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Prism"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A prism deviates the ray towards its base; deviation δ = i + e − A. The deviation first decreases to a minimum (when the ray passes symmetrically) and then increases with the angle of incidence. A right-angled isosceles prism (critical angle of glass 42°) can turn a ray through 90° or 180°, or invert an image (periscope, binoculars)."
+        ]
+      ]
+    }
+  ]
+}

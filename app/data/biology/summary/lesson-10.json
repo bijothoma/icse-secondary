@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 10,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 10: The Endocrine System — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hormones and glands"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A hormone is a chemical messenger secreted by an endocrine (ductless) gland directly into the blood, acting on a target organ. Pituitary (the master gland, below the hypothalamus in the skull): anterior lobe — growth hormone (GH), TSH, ACTH, FSH, LH, prolactin (tropic hormones stimulate other endocrine glands); posterior lobe — ADH (vasopressin) and oxytocin (contraction of the uterus during childbirth). Thyroid (in the neck, front of the trachea): thyroxine (basal metabolism; needs iodine). Parathyroid: parathormone (calcium). Adrenal (above the kidneys): adrenaline (emergency hormone) from the medulla, cortisone and other cortical hormones. Pancreas (islets of Langerhans): insulin (beta cells; lowers blood sugar) and glucagon (alpha cells; raises blood sugar). Gonads: testosterone (Leydig cells of the testes), oestrogen and progesterone (ovaries)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Disorders"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Growth hormone: hyposecretion → dwarfism; hypersecretion → gigantism (children), acromegaly (adults). Thyroxine: hyposecretion → cretinism (children), myxoedema (adults), simple goitre (iodine deficiency); hypersecretion → exophthalmic goitre (Graves' disease). ADH: hyposecretion → diabetes insipidus. Insulin: hyposecretion → diabetes mellitus (high blood sugar, sugar in urine, thirst, frequent urination; controlled by diet, exercise and insulin). Adrenal cortex: hypersecretion → adrenal virilism, Cushing's syndrome; hyposecretion → Addison's disease."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Feedback"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The level of the hormone is controlled by negative feedback: high blood sugar → pancreas releases insulin → glucose goes into cells and glycogen forms in the liver → blood sugar falls → insulin release stops."
+        ]
+      ]
+    }
+  ]
+}

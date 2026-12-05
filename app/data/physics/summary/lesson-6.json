@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: Spectrum and Electromagnetic Waves — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Dispersion"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "White light splits into its seven colours (VIBGYOR) on passing through a prism: this is dispersion. It happens because the refractive index is different for different colours: violet is deviated the most, red the least; in glass red travels fastest and violet slowest. The band of colours is the spectrum. In vacuum all colours travel at the same speed, 3 × 10⁸ m/s."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Scattering of light"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Scattering is the redirection of light by particles in its path. Short wavelengths scatter more than long wavelengths (scattering ∝ 1/λ⁴ for very small particles), so blue is scattered more than red. Hence the sky is blue, the sun looks red at sunrise and sunset, and red is used for danger signals (least scattered). When the particles are larger than the wavelength (smoke, clouds, fog droplets) all colours are scattered equally and the smoke looks white."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Electromagnetic spectrum"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In order of increasing wavelength: gamma rays, X-rays, ultraviolet, visible, infrared, microwaves, radio waves. Common properties: transverse waves; travel at 3 × 10⁸ m/s in vacuum; need no medium; carry energy; are not deflected by electric or magnetic fields. Uses: gamma — sterilisation, cancer treatment; X-rays — bone fractures, security checks; UV — detecting fake currency, sterilising, vitamin D; visible — vision; infrared — night vision, remote controls, warfare, photography in fog, physiotherapy (heat); microwaves — ovens, radar, communication; radio waves — broadcasting. Higher frequency means more energy. A quartz prism is used for UV because glass absorbs it."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Why infrared photography in fog?"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Infrared has a longer wavelength than visible light, so it is scattered much less by the fog particles and penetrates them. A blackened-bulb thermometer placed just beyond the red end of the spectrum shows the greatest rise in temperature because of infrared radiation."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "lesson": 3,
+  "title": "The President and the Vice-President",
+  "module": 1,
+  "summary": [
+    "## The President",
+    "The head of the State. Eligibility: citizen, at least 35 years, qualified for election to the Lok Sabha, and not holding an office of profit. Election: indirect, by the Electoral College (elected members of both Houses of Parliament and of the state legislative assemblies including Delhi and Puducherry) by the system of proportional representation by single transferable vote, by secret ballot. Reasons for indirect election: direct election would be costly and time-consuming; the President is only a nominal head, and a directly elected President might claim real powers and clash with the Prime Minister. Term: 5 years; may be re-elected.",
+    "## Impeachment",
+    "The only way to remove the President is for violation of the Constitution. A resolution signed by one-fourth of the members of either House is moved after 14 days' notice; it must be passed by two-thirds of the total membership of that House; the other House investigates the charge, and if two-thirds of its total membership also pass it, the President is removed.",
+    "## Powers",
+    "Executive: appoints the Prime Minister, Council of Ministers, Governors, judges, Attorney-General and other high officers. Legislative: summons, prorogues and addresses Parliament; dissolves the Lok Sabha; nominates 12 members to the Rajya Sabha; assents to bills; issues ordinances (Article 123) when Parliament is not in session. Financial: bills for expenditure are introduced with his recommendation; presents the budget and controls the Contingency Fund. Judicial: grants pardon, reprieve and remission. Discretionary: appoints the Prime Minister when no party has a majority (hung Parliament), returns a bill once for reconsideration (suspensive veto). Emergency: National (Article 352), State (President's Rule, Article 356) and Financial (Article 360).",
+    "## The Vice-President",
+    "Eligibility: citizen, at least 35 years, qualified for the Rajya Sabha, not holding an office of profit. Elected by the members of both Houses (elected and nominated) by single transferable vote; term 5 years. Powers: ex-officio Chairman of the Rajya Sabha (presides, maintains order, casting vote only in a tie); acts as President for up to six months when the office is vacant."
+  ],
+  "mcq": [
+    [
+      "During a hung assembly the President appoints the Prime Minister. Which power is exercised?",
+      [
+        "Executive power",
+        "Discretionary power",
+        "Judicial power",
+        "Financial power"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "The President acts on his own judgement when no party has a majority."
+      }
+    ],
+    [
+      "President's Rule in a state is proclaimed on the recommendation of —",
+      [
+        "the Chief Justice",
+        "the Governor",
+        "the Vice-President",
+        "the Speaker"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The Governor reports to the President about the breakdown of the constitutional machinery."
+      }
+    ],
+    [
+      "Which emergency is declared when the security of the nation is threatened?",
+      [
+        "Financial",
+        "Constitutional",
+        "General (National) Emergency",
+        "President's Rule"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Article 352."
+      }
+    ],
+    [
+      "The salaries and allowances of the ministers are decided by —",
+      [
+        "the President",
+        "Parliament",
+        "the Prime Minister",
+        "the Supreme Court"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Parliament fixes them by law."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Mention any two reasons for the indirect election of the President.",
+      "(1) A direct election would involve huge cost and time. (2) The President is only a nominal head; a directly elected President might claim real powers and clash with the Prime Minister.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "What are the three types of emergencies that can be proclaimed by the President?",
+      "A National Emergency (Article 352), a State Emergency or President's Rule (Article 356) and a Financial Emergency (Article 360).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "State the qualifications of the President and the Vice-President.",
+      "Both must be citizens of India, at least 35 years old, and must not hold an office of profit. The President must be qualified to be elected to the Lok Sabha; the Vice-President must be qualified to be a member of the Rajya Sabha.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Give any two reasons to justify the need for indirect election of the President. What is the composition of the Electoral College?",
+      "Reasons: the cost and delay of a nationwide election; to keep the President a constitutional head so that real power remains with the Prime Minister.\nElectoral College: elected members of both Houses of Parliament and the elected members of the state legislative assemblies (including Delhi and Puducherry).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention any three legislative powers of the President.",
+      "(1) He summons and prorogues the Houses and dissolves the Lok Sabha. (2) He addresses Parliament and nominates 12 members to the Rajya Sabha. (3) He gives assent to bills and can issue ordinances when Parliament is not in session.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention any three powers of the Vice-President in his/her role as Chairman of the Rajya Sabha.",
+      "(1) He presides over its sittings. (2) He maintains order and decides points of order. (3) He has a casting vote in a tie; he allows questions and motions and can adjourn the House or suspend members.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Explain the impeachment process through which the Parliament can remove the President from power.",
+      "The President can be removed only for violating the Constitution. A resolution signed by one-fourth of the members of either House is moved after 14 days' notice. It must be passed by two-thirds of the total membership of that House. The other House investigates the charge, and if it is passed by two-thirds of its total membership, the President is removed.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "State the judicial powers of the President. When does the Vice-President act as the President?",
+      "The President can grant pardons, reprieves, respites and remissions or commute sentences (Article 72) and can suspend, remit or commute the death sentence. The Vice-President acts as the President when the office falls vacant (by death, resignation or removal) until a new President is elected, for up to six months.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "With reference to the powers of the President, mention: (a) any two financial powers (b) any two executive powers.",
+      "(a) Financial: no money bill can be introduced without his prior recommendation; he causes the annual budget to be laid before Parliament; he controls the Contingency Fund.\n(b) Executive: he appoints the Prime Minister and, on his advice, the Council of Ministers; he appoints the Governors, judges and the Attorney-General.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mention any four discretionary and emergency powers of the President.",
+      "(1) He appoints the Prime Minister when no party gets a majority. (2) He can return a bill (other than a money bill) once for reconsideration. (3) He can proclaim a National Emergency on the written advice of the Cabinet. (4) He can impose President's Rule in a state on the Governor's report and a Financial Emergency under Article 360.",
+      null
+    ],
+    [
+      "Explain the powers of the President in an emergency.",
+      "National Emergency (Article 352): when the security of India is threatened by war, external aggression or armed rebellion; the Union gets control over states and Fundamental Rights can be suspended. State Emergency (President's Rule, Article 356): when the constitutional machinery fails in a state, the President on the Governor's report takes over the state's administration. Financial Emergency (Article 360): when the financial stability of India is threatened; the President can direct states to follow financial principles and reduce salaries.",
+      null
+    ]
+  ]
+}

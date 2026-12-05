@@ -1,0 +1,143 @@
+{
+  "lesson": 19,
+  "title": "The United Nations: Aims and Organs",
+  "module": 3,
+  "summary": [
+    "## Foundation and objectives",
+    "The United Nations Organisation was founded on 24 October 1945 after the Second World War, with its headquarters at New York. Objectives: to maintain international peace and security; to develop friendly relations among nations; to promote cooperation in solving economic, social, cultural and humanitarian problems; to protect human rights; to be a centre for harmonising the actions of nations (disarm, decolonise, develop).",
+    "## The General Assembly",
+    "All member states are represented; each has one vote. It meets once a year. Functions: discusses and makes recommendations on any matter of international importance; approves the budget; elects the non-permanent members of the Security Council and with the Council elects the judges of the International Court of Justice; admits new members on the Security Council's recommendation; it is the deliberative organ.",
+    "## The Security Council",
+    "Fifteen members: five permanent (USA, UK, France, Russia and China) with the veto power, and ten non-permanent elected by the General Assembly for two years. Functions: maintains international peace and security, investigates disputes, orders sanctions or military action, recommends admission of members and the appointment of the Secretary-General.",
+    "## International Court of Justice",
+    "Seat: The Hague (Netherlands). Fifteen judges elected for nine years. Functions: settles legal disputes between states; gives advisory opinions to the UN organs; interprets treaties.",
+    "## Other organs",
+    "The Economic and Social Council (ECOSOC) coordinates economic and social work and the specialised agencies; the Trusteeship Council supervised trust territories (suspended since 1994); the Secretariat headed by the Secretary-General is the administrative organ of the UN."
+  ],
+  "mcq": [
+    [
+      "The International Court of Justice has ______ judges.",
+      [
+        "15",
+        "10",
+        "9",
+        "5"
+      ],
+      "A",
+      [
+        "ICSE 2026",
+        "ICSE 2023"
+      ],
+      {
+        "work": "Fifteen judges are elected for nine years."
+      }
+    ],
+    [
+      "Which organ gives special power (veto) to its permanent members?",
+      [
+        "The General Assembly",
+        "The International Court of Justice",
+        "The Security Council",
+        "The Trusteeship Council"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Five permanent members have veto power."
+      }
+    ],
+    [
+      "Which of the following is NOT an objective of the UN?",
+      [
+        "Disarm",
+        "Disengage",
+        "Decolonise",
+        "Develop"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Disengage is not an aim of the UN."
+      }
+    ],
+    [
+      "The non-permanent members of the Security Council are elected for —",
+      [
+        "1 year",
+        "2 years",
+        "5 years",
+        "9 years"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Ten members, elected for two years each by the General Assembly."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "When and where was the United Nations founded? Where is its headquarters?",
+      "On 24 October 1945, after the Second World War, at San Francisco; its headquarters is at New York.",
+      null
+    ]
+  ],
+  "sa": [
+    [
+      "Mention any three objectives of the United Nations Organisation.",
+      "(1) To maintain international peace and security. (2) To develop friendly relations among nations. (3) To promote cooperation in solving economic, social and cultural problems and to protect human rights.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "The General Assembly is the deliberative organ. Mention any three functions of the General Assembly.",
+      "(1) It discusses and makes recommendations on international questions. (2) It approves the UN budget. (3) It elects the non-permanent members of the Security Council and, with it, the judges of the ICJ; it admits new members.",
+      [
+        "ICSE 2026",
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is the composition of the Security Council? What is the term of the non-permanent members?",
+      "Fifteen members: five permanent (USA, UK, France, Russia, China) and ten non-permanent. The non-permanent members are elected by the General Assembly for two years.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention any three functions of the International Court of Justice.",
+      "(1) It settles legal disputes between member states. (2) It gives advisory opinions to the UN organs and agencies. (3) It interprets treaties and the principles of international law.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "What is the composition of the General Assembly?",
+      "It includes all the member states of the UN. Each member state has up to five representatives but only one vote.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Mention any three functions of the Security Council.",
+      "(1) It maintains peace and security in the world. (2) It investigates disputes and recommends settlement; it orders sanctions or military action against an aggressor. (3) It recommends the admission of new members and the appointment of the Secretary-General.",
+      [
+        "ICSE 2024"
+      ]
+    ]
+  ],
+  "la": [
+    [
+      "Describe the organs of the United Nations.",
+      "The six principal organs: the General Assembly (all members; deliberative), the Security Council (15 members; peace and security), the Economic and Social Council, the Trusteeship Council, the International Court of Justice (15 judges at The Hague) and the Secretariat headed by the Secretary-General. They work to maintain world peace and promote cooperation.",
+      null
+    ]
+  ]
+}

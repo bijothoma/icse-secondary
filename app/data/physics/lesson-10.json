@@ -1,0 +1,198 @@
+{
+  "subject": "physics",
+  "lesson": 10,
+  "title": "Electromagnetism",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The energy conversion in a washing machine is from —",
+          "options": [
+            "magnetic to electrical",
+            "electrical to mechanical",
+            "electrical to magnetic",
+            "mechanical to electrical"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A washing machine uses an electric motor, which converts electrical energy into mechanical energy."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "If the strength of the current flowing through a wire is increased, the strength of the magnetic field produced by it —",
+          "options": [
+            "decreases",
+            "increases",
+            "remains the same",
+            "first increases then decreases"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "The magnetic field produced by a current is directly proportional to the current."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A small bar magnet falls freely through a copper ring. For the observer at A (above the ring), the direction of the induced current will be —",
+          "options": [
+            "clockwise when the magnet is above and below the ring",
+            "anticlockwise when the magnet is above and below the ring",
+            "anticlockwise when the magnet is above and clockwise when below",
+            "clockwise when above and anticlockwise when below"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "While the magnet approaches from above, the ring opposes the increase of flux (Lenz's law) and the current is anticlockwise as seen from above.\nOnce the magnet is below the ring and moving away, the flux through the ring decreases and the induced current reverses: clockwise."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "In a step-up transformer the turns ratio N_s/N_p is —",
+          "options": [
+            "more than 1",
+            "less than 1",
+            "equal to 1",
+            "zero"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "A step-up transformer raises the voltage, so the secondary has more turns than the primary."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Transformers work on —",
+          "options": [
+            "a.c. only",
+            "d.c. only",
+            "both a.c. and d.c.",
+            "neither"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "A changing flux is needed to induce an e.m.f. in the secondary; steady d.c. does not supply it."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Which of the two, alternating current or direct current, produces a varying magnetic field when it flows through a conductor? State the frequency of the a.c. supply in India.",
+          "answer": "Alternating current: its magnitude and direction keep changing, so the magnetic field it produces also varies.\nThe frequency of the a.c. supply in India is 50 Hz.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "In an a.c. generator, name the part which (a) intensifies the magnetic field, (b) maintains electrical contact between the rotating parts and the external circuit.",
+          "answer": "(a) The soft iron core on which the armature coil is wound (together with the strong field magnet).\n(b) The brushes pressing on the slip rings.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "State two ways to increase the speed of rotation of a d.c. motor.",
+          "answer": "(1) Increase the current in the coil.\n(2) Increase the number of turns of the coil (or use a stronger magnetic field).",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "(i) How are the e.m.f.s across the primary and secondary coils of a transformer related to the number of turns? (ii) On which type of current do transformers work?",
+          "answer": "(i) E_s/E_p = N_s/N_p.\n(ii) Alternating current (a.c.) only.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "State any two advantages of electromagnets over permanent magnets.",
+          "answer": "(1) The strength of an electromagnet can be varied (by changing the current or the number of turns) and made much greater.\n(2) It can be switched on and off and its polarity can be reversed by reversing the current.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Which coil of a step-up transformer is made thicker, and why?",
+          "answer": "The primary coil is made thicker. In a step-up transformer the voltage rises in the secondary, so the current is smaller there; the primary carries a larger current and needs thicker wire to reduce heating.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Name the rule used to find the direction of the force on a current-carrying conductor placed in a magnetic field, and state it.",
+          "answer": "Fleming's left-hand rule: stretch the forefinger, the middle finger and the thumb of the left hand mutually perpendicular. If the forefinger points along the magnetic field and the middle finger along the current, the thumb points in the direction of the force (motion)."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "How does a solenoid behave when it carries current? Give the rule for finding its polarity.",
+          "answer": "A current-carrying solenoid behaves like a bar magnet with a north and a south pole. Clockwise current at an end makes it the south pole; anticlockwise makes it the north pole (clock rule)."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "State the two laws of electromagnetic induction and give one use.",
+          "answer": "(1) Whenever the magnetic flux linked with a coil changes, an emf is induced in it. (2) The induced emf lasts as long as the flux is changing and is greater when the change is faster (more turns, stronger magnet). Use: generators and transformers."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A step-down transformer has 2000 turns in the primary and 100 turns in the secondary. The primary is connected to a 220 V a.c. supply. Find (i) the secondary voltage, (ii) the secondary current if the primary current is 0.5 A (ideal transformer), (iii) the turns ratio.",
+          "answer": "(i) E_s = E_p × N_s/N_p = 220 × 100/2000 = 11 V.\n(ii) For an ideal transformer E_p I_p = E_s I_s, so I_s = 220 × 0.5/11 = 10 A.\n(iii) Turns ratio N_s/N_p = 100/2000 = 1/20 (a step-down transformer)."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe, with a labelled sketch description, the working of a simple d.c. motor. State the energy conversion and the role of the split-ring commutator.",
+          "answer": "A rectangular armature coil is placed between the poles of a strong magnet and connected through brushes to a battery by a split-ring commutator.\nThe current in the two arms is in opposite directions, so by Fleming's left-hand rule the forces on them are opposite and form a couple, which turns the coil.\nAfter half a turn the split ring reverses the current in the coil so that the couple keeps turning it in the same direction.\nElectrical energy → mechanical energy."
+        }
+      ]
+    }
+  ]
+}

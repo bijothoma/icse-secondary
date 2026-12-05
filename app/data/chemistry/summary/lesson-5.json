@@ -1,0 +1,87 @@
+{
+  "subject": "chemistry",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Mole Concept and Stoichiometry — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Gas laws"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Gay-Lussac's law of combining volumes: gases react in simple whole-number ratios by volume, and with the volume of the gaseous products, at the same temperature and pressure. Avogadro's law: equal volumes of all gases under the same conditions of temperature and pressure contain the same number of molecules. Vapour density = mass of a volume of gas ÷ mass of the same volume of hydrogen; relative molecular mass = 2 × vapour density."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "The mole"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1 mole = 6.022 × 10²³ particles (Avogadro's number). Gram molecular mass (molar mass) is the relative molecular mass expressed in grams; it occupies 22.4 litres (molar volume) at S.T.P. (0°C, 760 mm Hg). Number of moles = mass/molar mass = volume at STP/22.4 = number of molecules/6.022 × 10²³. 1 mole of any gas has the same volume at STP: 32 g O₂, 2 g H₂ and 17 g NH₃ all occupy 22.4 L only if 1 mole each."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae and equations"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Empirical formula (simplest ratio): divide the percentage by the atomic mass, then by the smallest result. Molecular formula = (empirical formula)ₙ, where n = molecular mass ÷ empirical formula mass. Balanced equations give mole and volume ratios: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O means 2 volumes of ethane need 7 volumes of oxygen and give 4 volumes of CO₂ (water is a liquid at room temperature). Solve with limiting reagent: find which reactant is in short supply; the other is left over. Percentage composition = (mass of element ÷ molecular mass) × 100."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Always write the balanced equation first; use mass, mole and volume lines under the equation. Use atomic masses given in the question (H = 1, C = 12, N = 14, O = 16, Mg = 24, S = 32, Cl = 35.5, Ca = 40). In volume problems at the same T and P, volume ratio = mole ratio."
+        ]
+      ]
+    }
+  ]
+}

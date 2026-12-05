@@ -1,0 +1,152 @@
+{
+  "lesson": 6,
+  "title": "Ratio and Proportion",
+  "module": 2,
+  "summary": [
+    "## Proportion",
+    "Four quantities a, b, c, d are in proportion if a : b = c : d, i.e. a/b = c/d, or ad = bc (product of extremes = product of means). Then a, b, c, d are in proportion and d is the fourth proportional. If a : b = b : c, then b is the mean proportional between a and c, and b² = ac, so b = √(ac). In that case c is the third proportional to a and b.",
+    "## Properties of proportion",
+    "If a/b = c/d, then:\n• Invertendo: b/a = d/c\n• Alternendo: a/c = b/d\n• Componendo: (a + b)/b = (c + d)/d\n• Dividendo: (a − b)/b = (c − d)/d\n• Componendo and dividendo: (a + b)/(a − b) = (c + d)/(c − d)\nThese are used to simplify equations with square roots and cubes, e.g. if (√(2x+2) + √(2x−1)) / (√(2x+2) − √(2x−1)) = k, apply componendo–dividendo to get √(2x+2)/√(2x−1) = (k + 1)/(k − 1).",
+    "## Hints",
+    "1. To test a proportion, show the product of extremes = product of means.\n2. To find the number to be added to all four numbers to make them proportional, put x in each and solve ad = bc; the x² terms cancel, leaving a linear equation.\n3. In a : b = c : d, put a = ck, b = dk (the 'k method') when the ratio is given as a single equation."
+  ],
+  "mcq": [
+    [
+      "If (x + 3), 1, (3x − 7) and −5 are in proportion, the value of x is —",
+      [
+        "−1",
+        "1",
+        "−5",
+        "5"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "In a proportion the product of the extremes equals the product of the means:\n(x + 3) × (−5) = 1 × (3x − 7).\n−5x − 15 = 3x − 7, so −8x = 8 and x = −1."
+      }
+    ],
+    [
+      "The mean proportional between 4 and 9 is —",
+      [
+        "36",
+        "6",
+        "13",
+        "6.5"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Mean proportional = √(4 × 9) = √36 = 6."
+      }
+    ],
+    [
+      "If a : b = 3 : 4, then (a + b) : (a − b) is —",
+      [
+        "7 : 1",
+        "7 : −1",
+        "−7 : 1",
+        "1 : 7"
+      ],
+      "B",
+      null,
+      {
+        "work": "Take a = 3k, b = 4k: (3k + 4k) : (3k − 4k) = 7k : (−k) = 7 : −1."
+      }
+    ],
+    [
+      "The third proportional to 4 and 6 is —",
+      [
+        "9",
+        "8",
+        "12",
+        "36"
+      ],
+      "A",
+      null,
+      {
+        "work": "4 : 6 = 6 : c, so c = 36 ÷ 4 = 9."
+      }
+    ],
+    [
+      "If a/b = c/d, then by componendo (a + b)/b equals —",
+      [
+        "(c + d)/d",
+        "(c − d)/d",
+        "(c + d)/c",
+        "c/(c + d)"
+      ],
+      "A",
+      null,
+      {
+        "work": "Add 1 to both sides of a/b = c/d: a/b + 1 = c/d + 1.\nSo (a + b)/b = (c + d)/d."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Given (a + b)³/(a − b)³ = 64/27, use the properties of proportion to find a : b.",
+      "Taking the cube root: (a + b)/(a − b) = 4/3.\nApply componendo and dividendo: [(a + b) + (a − b)] / [(a + b) − (a − b)] = (4 + 3)/(4 − 3).\n2a / 2b = 7/1, so a : b = 7 : 1.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "What number must be added to each of the numbers 4, 6, 8, 11 in order to get four numbers in proportion?",
+      "Let x be added: (4 + x) : (6 + x) = (8 + x) : (11 + x).\n(4 + x)(11 + x) = (6 + x)(8 + x).\n44 + 15x + x² = 48 + 14x + x², so x = 4.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "The numbers K + 3, K + 2, 3K − 7 and 2K − 3 are in proportion. Find K.",
+      "(K + 3)(2K − 3) = (K + 2)(3K − 7).\n2K² + 3K − 9 = 3K² − K − 14, so K² − 4K − 5 = 0.\n(K − 5)(K + 1) = 0, so K = 5 or K = −1.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "If (3a + 2b) : (5a + 3b) = 18 : 29, find a : b.",
+      "29(3a + 2b) = 18(5a + 3b).\n87a + 58b = 90a + 54b, so 4b = 3a.\na : b = 4 : 3.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "If x = 4ab/(a + b), find (x + 2a)/(x − 2a) + (x + 2b)/(x − 2b) using properties of proportion.",
+      "x/2a = 2b/(a + b). Componendo–dividendo: (x + 2a)/(x − 2a) = (2b + a + b)/(2b − a − b) = (a + 3b)/(b − a).\nSimilarly x/2b = 2a/(a + b), so (x + 2b)/(x − 2b) = (2a + a + b)/(2a − a − b) = (3a + b)/(a − b).\nSum = (a + 3b)/(b − a) + (3a + b)/(a − b) = [−(a + 3b) + 3a + b]/(a − b) = (2a − 2b)/(a − b) = 2."
+    ],
+    [
+      "Using componendo and dividendo, solve (√(x + 5) + √(x − 16)) / (√(x + 5) − √(x − 16)) = 7/3.",
+      "By componendo and dividendo: √(x+5)/√(x−16) = (7 + 3)/(7 − 3) = 10/4 = 5/2.\nSquaring: (x + 5)/(x − 16) = 25/4 ⇒ 4x + 20 = 25x − 400 ⇒ 21x = 420 ⇒ x = 20.\nCheck: √25 = 5, √4 = 2; (5 + 2)/(5 − 2) = 7/3. ✓",
+      null
+    ],
+    [
+      "If a : b = c : d, prove that (3a + 5b) : (3a − 5b) = (3c + 5d) : (3c − 5d) (use the k method).",
+      "Let a/b = c/d = k, so a = bk, c = dk.\nLHS = (3bk + 5b)/(3bk − 5b) = (3k + 5)/(3k − 5).\nRHS = (3dk + 5d)/(3dk − 5d) = (3k + 5)/(3k − 5).\nLHS = RHS. Hence proved.",
+      null
+    ],
+    [
+      "If a : b = c : d, prove that (a + c) : (b + d) = (a − c) : (b − d) using alternendo. Also state invertendo.",
+      "From a/b = c/d, alternendo gives a/c = b/d. Hence (a + c)/c = (b + d)/d and (a − c)/c = (b − d)/d, so (a + c)/(a − c) = (b + d)/(b − d), i.e. (a + c) : (b + d) = (a − c) : (b − d). Invertendo: if a/b = c/d then b/a = d/c.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Using properties of proportion, solve for x: (√(x + 5) + √(x − 16)) / (√(x + 5) − √(x − 16)) = 7/3.",
+      "Componendo and dividendo: [2√(x + 5)] / [2√(x − 16)] = (7 + 3)/(7 − 3) = 10/4 = 5/2.\n√(x + 5)/√(x − 16) = 5/2. Squaring: (x + 5)/(x − 16) = 25/4.\n4x + 20 = 25x − 400, so 21x = 420 and x = 20."
+    ],
+    [
+      "If a/b = c/d, prove that (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd).",
+      "Let a/b = c/d = k, so a = bk and c = dk.\nLHS = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1).\nRHS = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1).\nLHS = RHS. Hence proved."
+    ],
+    [
+      "Find the mean proportional between (x − y) and (x³ − x²y), and the third proportional to a² and ab.",
+      "Mean proportional = √[(x − y) × x²(x − y)] = x(x − y).\nThird proportional to a² and ab: a² : ab = ab : c, so c = (ab)²/a² = b²."
+    ]
+  ]
+}

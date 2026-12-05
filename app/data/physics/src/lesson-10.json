@@ -1,0 +1,166 @@
+{
+  "lesson": 10,
+  "title": "Electromagnetism",
+  "module": 4,
+  "summary": [
+    "## Magnetic effect of current",
+    "A current-carrying conductor produces a magnetic field around it (Oersted). The field strength increases with the current and with the number of turns of a coil. A solenoid behaves like a bar magnet; wound on soft iron it becomes an electromagnet, which is strong, temporary and its strength and polarity can be controlled (increase current, turns, or use a soft iron core; reversing the current reverses the poles). Permanent magnets (steel) keep their magnetism.",
+    "## Force on a conductor and the d.c. motor",
+    "A current-carrying conductor in a magnetic field experiences a force; its direction is given by Fleming's left-hand rule (forefinger = field, middle finger = current, thumb = force). A d.c. motor changes electrical energy into mechanical energy: parts are the armature coil, field magnets and the split-ring commutator with brushes. Its speed can be increased by increasing the current, the number of turns of the coil, or the strength of the magnet.",
+    "## Electromagnetic induction",
+    "A changing magnetic flux through a coil induces an e.m.f. (Faraday). The direction of the induced current opposes the change causing it (Lenz's law); Fleming's right-hand rule gives the direction for a moving conductor. Greater speed, stronger magnet and more turns give a larger induced e.m.f. A magnet falling through a ring induces a current in one direction while approaching and in the opposite direction while leaving.",
+    "## a.c. generator and transformer",
+    "An a.c. generator (dynamo) turns mechanical energy into electrical energy; parts: armature coil, strong field magnet, slip rings and brushes (brushes keep electrical contact with the rotating coil). India's a.c. frequency is 50 Hz. A transformer changes the voltage of a.c. using mutual induction: E_s/E_p = N_s/N_p; step-up if N_s > N_p (turns ratio > 1). It does not work on d.c. In a step-up transformer the primary coil (carrying more current) is made of thicker wire."
+  ],
+  "mcq": [
+    [
+      "The energy conversion in a washing machine is from —",
+      [
+        "magnetic to electrical",
+        "electrical to mechanical",
+        "electrical to magnetic",
+        "mechanical to electrical"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "A washing machine uses an electric motor, which converts electrical energy into mechanical energy."
+      }
+    ],
+    [
+      "If the strength of the current flowing through a wire is increased, the strength of the magnetic field produced by it —",
+      [
+        "decreases",
+        "increases",
+        "remains the same",
+        "first increases then decreases"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "The magnetic field produced by a current is directly proportional to the current."
+      }
+    ],
+    [
+      "A small bar magnet falls freely through a copper ring. For the observer at A (above the ring), the direction of the induced current will be —",
+      [
+        "clockwise when the magnet is above and below the ring",
+        "anticlockwise when the magnet is above and below the ring",
+        "anticlockwise when the magnet is above and clockwise when below",
+        "clockwise when above and anticlockwise when below"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "While the magnet approaches from above, the ring opposes the increase of flux (Lenz's law) and the current is anticlockwise as seen from above.\nOnce the magnet is below the ring and moving away, the flux through the ring decreases and the induced current reverses: clockwise."
+      }
+    ],
+    [
+      "In a step-up transformer the turns ratio N_s/N_p is —",
+      [
+        "more than 1",
+        "less than 1",
+        "equal to 1",
+        "zero"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "A step-up transformer raises the voltage, so the secondary has more turns than the primary."
+      }
+    ],
+    [
+      "Transformers work on —",
+      [
+        "a.c. only",
+        "d.c. only",
+        "both a.c. and d.c.",
+        "neither"
+      ],
+      "A",
+      [
+        "ICSE 2018"
+      ],
+      {
+        "work": "A changing flux is needed to induce an e.m.f. in the secondary; steady d.c. does not supply it."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Which of the two, alternating current or direct current, produces a varying magnetic field when it flows through a conductor? State the frequency of the a.c. supply in India.",
+      "Alternating current: its magnitude and direction keep changing, so the magnetic field it produces also varies.\nThe frequency of the a.c. supply in India is 50 Hz.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "In an a.c. generator, name the part which (a) intensifies the magnetic field, (b) maintains electrical contact between the rotating parts and the external circuit.",
+      "(a) The soft iron core on which the armature coil is wound (together with the strong field magnet).\n(b) The brushes pressing on the slip rings.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "State two ways to increase the speed of rotation of a d.c. motor.",
+      "(1) Increase the current in the coil.\n(2) Increase the number of turns of the coil (or use a stronger magnetic field).",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "(i) How are the e.m.f.s across the primary and secondary coils of a transformer related to the number of turns? (ii) On which type of current do transformers work?",
+      "(i) E_s/E_p = N_s/N_p.\n(ii) Alternating current (a.c.) only.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State any two advantages of electromagnets over permanent magnets.",
+      "(1) The strength of an electromagnet can be varied (by changing the current or the number of turns) and made much greater.\n(2) It can be switched on and off and its polarity can be reversed by reversing the current.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Which coil of a step-up transformer is made thicker, and why?",
+      "The primary coil is made thicker. In a step-up transformer the voltage rises in the secondary, so the current is smaller there; the primary carries a larger current and needs thicker wire to reduce heating.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Name the rule used to find the direction of the force on a current-carrying conductor placed in a magnetic field, and state it.",
+      "Fleming's left-hand rule: stretch the forefinger, the middle finger and the thumb of the left hand mutually perpendicular. If the forefinger points along the magnetic field and the middle finger along the current, the thumb points in the direction of the force (motion).",
+      null
+    ],
+    [
+      "How does a solenoid behave when it carries current? Give the rule for finding its polarity.",
+      "A current-carrying solenoid behaves like a bar magnet with a north and a south pole. Clockwise current at an end makes it the south pole; anticlockwise makes it the north pole (clock rule).",
+      null
+    ],
+    [
+      "State the two laws of electromagnetic induction and give one use.",
+      "(1) Whenever the magnetic flux linked with a coil changes, an emf is induced in it. (2) The induced emf lasts as long as the flux is changing and is greater when the change is faster (more turns, stronger magnet). Use: generators and transformers.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "A step-down transformer has 2000 turns in the primary and 100 turns in the secondary. The primary is connected to a 220 V a.c. supply. Find (i) the secondary voltage, (ii) the secondary current if the primary current is 0.5 A (ideal transformer), (iii) the turns ratio.",
+      "(i) E_s = E_p × N_s/N_p = 220 × 100/2000 = 11 V.\n(ii) For an ideal transformer E_p I_p = E_s I_s, so I_s = 220 × 0.5/11 = 10 A.\n(iii) Turns ratio N_s/N_p = 100/2000 = 1/20 (a step-down transformer)."
+    ],
+    [
+      "Describe, with a labelled sketch description, the working of a simple d.c. motor. State the energy conversion and the role of the split-ring commutator.",
+      "A rectangular armature coil is placed between the poles of a strong magnet and connected through brushes to a battery by a split-ring commutator.\nThe current in the two arms is in opposite directions, so by Fleming's left-hand rule the forces on them are opposite and form a couple, which turns the coil.\nAfter half a turn the split ring reverses the current in the coil so that the couple keeps turning it in the same direction.\nElectrical energy → mechanical energy."
+    ]
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "lesson": 11,
+  "title": "Calorimetry",
+  "module": 5,
+  "summary": [
+    "## Heat capacity and specific heat capacity",
+    "Heat Q absorbed by a body: Q = m c Δt. Heat capacity (thermal capacity) C = Q/Δt = m c, unit J K⁻¹. Specific heat capacity c = Q/(m Δt), unit J kg⁻¹ K⁻¹ (or J g⁻¹ °C⁻¹); it is a property of the material and depends on the state (water 4200, ice 2100, steam about 2000 J kg⁻¹ K⁻¹). Two bodies of equal heat capacity: the one with more mass has the lower specific heat capacity. Water has a high specific heat capacity, so it is used as a coolant and for hot-water bottles.",
+    "## Change of state",
+    "During melting or boiling the temperature stays constant; the heat absorbed is latent heat. Specific latent heat of fusion L = Q/m (ice: 336 J/g = 3.36 × 10⁵ J/kg); of vaporisation (water: 2260 J/g). Q = m L. The temperature–time graph of heating ice at a constant rate has two flat parts: melting at 0°C and boiling at 100°C. During freezing the substance liberates heat at constant temperature. The average kinetic energy of the molecules does not change during a change of state; only the potential energy changes.",
+    "## Principle of calorimetry",
+    "If no heat is lost to the surroundings, heat lost by the hot body = heat gained by the cold body (principle of the method of mixtures, based on the law of conservation of energy). A calorimeter is a thin copper vessel (good conductor, low specific heat capacity, so it quickly takes the temperature of its contents) with a lid (reduces loss of heat by convection and evaporation) kept in an insulating jacket.",
+    "## Hints",
+    "Convert °C to kelvin by adding 273 (ΔT is the same in both). Always include the calorimeter in the heat balance if its mass is given. Unit check: c in J g⁻¹ °C⁻¹ goes with m in g."
+  ],
+  "mcq": [
+    [
+      "Three substances A, B and C of the same mass are present at their respective melting points. On heating, they melt completely in 5, 7 and 3 minutes respectively. Assuming heat is absorbed at the same rate, which substance has the highest specific latent heat?",
+      [
+        "substance A",
+        "substance B",
+        "substance C",
+        "all have the same specific latent heat"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Heat absorbed = rate × time = m L. For the same mass and rate, L ∝ time taken. B takes the longest (7 min), so it has the highest latent heat."
+      }
+    ],
+    [
+      "A metal piece of mass 5 g has thermal capacity 2.5 J K⁻¹. If the mass of the metal is tripled, its specific heat capacity will be —",
+      [
+        "7.5 J K⁻¹",
+        "2.5 J K⁻¹",
+        "1.5 J g⁻¹ K⁻¹",
+        "0.5 J g⁻¹ K⁻¹"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "c = C/m = 2.5/5 = 0.5 J g⁻¹ K⁻¹. The specific heat capacity depends on the material, not the mass, so it stays 0.5 J g⁻¹ K⁻¹ after tripling the mass."
+      }
+    ],
+    [
+      "Each substance is supplied with the same amount of heat. Which will attain the highest temperature? (c in cal/g°C: aluminium 0.21, copper 0.092, iron 0.115, lead 0.031; equal masses)",
+      [
+        "aluminium",
+        "copper",
+        "iron",
+        "lead"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Δt = Q/(mc): for equal masses and heat, the substance with the lowest specific heat capacity rises the most. Lead has the lowest c (0.031)."
+      }
+    ],
+    [
+      "During the melting of ice at 0°C, —",
+      [
+        "energy is released and the temperature remains constant",
+        "energy is absorbed and the temperature remains constant",
+        "energy is released and the temperature decreases",
+        "energy is absorbed and the temperature increases"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Latent heat is absorbed to break the bonds between molecules and the temperature stays at 0°C until all the ice has melted."
+      }
+    ],
+    [
+      "Specific heat capacity of a substance X is 1900 J kg⁻¹ °C⁻¹. This means —",
+      [
+        "X absorbs 1900 J for a 1°C rise in temperature",
+        "1 kg of X absorbs 1900 J of heat for a 1°C rise in temperature",
+        "1 kg of X absorbs 1900 J to increase its temperature",
+        "1 kg of X absorbs 1900 J to cool down by 1°C"
+      ],
+      "B",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Specific heat capacity is the heat needed to raise the temperature of 1 kg of the substance by 1°C."
+      }
+    ],
+    [
+      "A metallic wire is stretched so that its length becomes twice. Its specific heat capacity —",
+      [
+        "becomes double",
+        "becomes 4 times",
+        "becomes ¼",
+        "remains the same"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Specific heat capacity is a property of the material, so it does not change with the shape or length."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "A metal piece of thermal capacity 40 J K⁻¹ absorbs 800 J of heat. Calculate the rise in the temperature of this metal piece.",
+      "Δt = Q/C = 800/40 = 20 K (20 °C).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Calculate the amount of heat absorbed by 200 g of paraffin wax to melt completely at its melting point. (Specific latent heat of fusion = 146 J g⁻¹)",
+      "Q = m L = 200 × 146 = 29,200 J.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "How much heat is required to convert 500 g of ice at 0°C to water at 0°C? (Latent heat of fusion of ice = 330 J g⁻¹)",
+      "Q = m L = 500 × 330 = 1,65,000 J = 165 kJ.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Thermal capacities of substances A and B are the same. If the mass of A is more than the mass of B, (a) which substance has the greater specific heat capacity? (b) Which will show the greater rise in temperature if the same heat is supplied to both?",
+      "(a) C = m c is the same, so the substance with the smaller mass has the greater specific heat capacity: B.\n(b) Δt = Q/C. Q and C are the same for both, so the rise in temperature is the same.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(i) Does the specific heat capacity of a substance remain the same when its state changes from solid to liquid? (ii) Give an example.",
+      "(i) No, it is different in different states.\n(ii) For water the specific heat capacity is 4200 J kg⁻¹ K⁻¹ and for ice about 2100 J kg⁻¹ K⁻¹.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "A solid metal weighing 150 g melts at its melting point of 800°C when heat is supplied at the rate of 100 W. The time taken to melt it completely is 4 minutes. What is the specific latent heat of fusion of the metal?",
+      "Heat supplied = P t = 100 × (4 × 60) = 24,000 J.\nL = Q/m = 24,000/150 = 160 J g⁻¹ (= 1.6 × 10⁵ J kg⁻¹).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Calculate the mass of ice required to lower the temperature of 300 g of water at 40°C to water at 0°C. (Specific latent heat of ice = 336 J g⁻¹; specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹)",
+      "Heat given by water = 300 × 4.2 × 40 = 50,400 J.\nHeat taken by ice to melt = m × 336.\nm = 50,400/336 = 150 g.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "What do you understand by the following statements? (i) The heat capacity of a body is 60 J K⁻¹. (ii) The specific heat capacity of lead is 130 J kg⁻¹ K⁻¹.",
+      "(i) 60 J of heat is needed to raise the temperature of the body by 1 K.\n(ii) 130 J of heat is needed to raise the temperature of 1 kg of lead by 1 K.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "(i) What is the principle of the method of mixtures? (ii) What is the other name given to it? (iii) Name the law on which the principle is based.",
+      "(i) If no heat is lost to the surroundings, the heat lost by the hot body equals the heat gained by the cold body.\n(ii) The principle of calorimetry.\n(iii) The law of conservation of energy.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Why is a calorimeter made of copper and kept with a lid?",
+      "Copper is a good conductor of heat and has a low specific heat capacity, so it quickly takes the temperature of its contents and absorbs little heat. The lid reduces heat loss by evaporation and convection.",
+      null
+    ],
+    [
+      "Why is water used as a coolant and in hot-water bottles? Why must the calorimeter be included in a heat balance?",
+      "Water has a high specific heat capacity, so it absorbs or gives out a large quantity of heat for a small change in temperature.\nThe calorimeter also takes in heat, so its heat capacity must be included if its mass is given.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "104 g of water at 30°C is taken in a calorimeter made of copper of mass 42 g. When a certain mass of ice at 0°C is added to it, the final temperature of the mixture after the ice has melted is 10°C. Find the mass of ice added. (c of water = 4.2 J g⁻¹ °C⁻¹, L of ice = 336 J g⁻¹, c of copper = 0.4 J g⁻¹ °C⁻¹)",
+      "Heat lost by water = 104 × 4.2 × (30 − 10) = 8,736 J.\nHeat lost by the calorimeter = 42 × 0.4 × 20 = 336 J.\nTotal heat lost = 9,072 J.\nHeat gained by ice = m × 336 + m × 4.2 × (10 − 0) = 378 m.\n378 m = 9,072, so m = 24 g.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "The temperature of 170 g of water at 50°C is lowered to 5°C by adding a certain amount of ice to it. Find the mass of ice added. (L = 336 J g⁻¹, c of water = 4.2 J g⁻¹ °C⁻¹)",
+      "Heat lost by water = 170 × 4.2 × 45 = 32,130 J.\nHeat gained by ice = m × 336 + m × 4.2 × 5 = 357 m.\n357 m = 32,130, so m = 90 g.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "A copper vessel of mass 100 g contains 150 g of water at 50°C. How much ice is needed to cool it to 5°C? (c of copper = 0.4 J g⁻¹ °C⁻¹, c of water = 4.2 J g⁻¹ °C⁻¹, L of ice = 336 J g⁻¹)",
+      "Heat given by water = 150 × 4.2 × 45 = 28,350 J; by the vessel = 100 × 0.4 × 45 = 1,800 J. Total = 30,150 J.\nHeat taken by ice = m × 336 + m × 4.2 × 5 = 357 m.\nm = 30,150/357 = 84.5 g (approximately).",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Some ice is heated at a constant rate and its temperature is recorded until steam is formed at 100°C. Draw the temperature–time graph and label the two phase changes.",
+      "The graph has five parts: (1) a rising line from below 0°C to 0°C (ice warming); (2) a horizontal line at 0°C (melting, ice → water, latent heat of fusion absorbed); (3) a rising line from 0°C to 100°C (water warming; its slope is less than for ice because c is larger); (4) a horizontal line at 100°C (boiling, water → steam; latent heat of vaporisation absorbed; it is longer than the melting line); (5) a rising line for steam.\nThe two flat parts are the two phase changes.",
+      [
+        "ICSE 2016"
+      ]
+    ]
+  ]
+}

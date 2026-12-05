@@ -1,0 +1,228 @@
+{
+  "subject": "physics",
+  "lesson": 2,
+  "title": "Work, Energy and Power",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "The energy transformation taking place during photosynthesis in plants is —",
+          "options": [
+            "heat to chemical",
+            "chemical to light",
+            "light to chemical",
+            "chemical to heat"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Chlorophyll absorbs light energy and stores it as chemical energy in glucose: light → chemical."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A fast-moving cyclist stops pedalling on reaching a hilly track and continues to move with the acquired energy. Assuming no loss of energy —",
+          "options": [
+            "his kinetic energy remains constant at all times",
+            "his potential energy remains constant at all times",
+            "his total mechanical energy continuously increases",
+            "his total mechanical energy remains constant"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "With no loss of energy, K.E. changes into P.E. as he climbs, but their sum (the total mechanical energy) stays constant."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "What is the correct energy transformation during the burning of a candle?",
+          "options": [
+            "heat → kinetic + potential",
+            "heat → chemical + light",
+            "chemical → heat + light",
+            "mechanical → chemical + heat"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The chemical energy stored in the wax is converted into heat and light."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "When a bell fixed on a cycle rings, the energy conversion that takes place is —",
+          "options": [
+            "kinetic energy to sound energy",
+            "sound energy to electrical energy",
+            "sound energy to mechanical energy",
+            "electrical energy to sound energy"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The hammer strikes the gong (kinetic energy), which sets it vibrating and produces sound energy."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "When the speed of a moving object is doubled, its kinetic energy —",
+          "options": [
+            "remains the same",
+            "decreases",
+            "is doubled",
+            "becomes four times"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "K = ½mv²; with 2v the K.E. is ½m(2v)² = 4 × ½mv²."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The S.I. unit of power is —",
+          "options": [
+            "watt",
+            "joule",
+            "newton",
+            "horse power"
+          ],
+          "answer": "A",
+          "work": "Power is measured in watt (joule per second). Horse power is a non-SI unit."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "(i) Derive a relationship between the S.I. and C.G.S. units of work. (ii) A force acts on a body and displaces it by a distance S in a direction at an angle θ with the direction of the force. What should be the value of θ to get the maximum positive work?",
+          "answer": "(i) 1 joule = 1 newton × 1 metre = 10⁵ dyne × 10² cm = 10⁷ dyne cm = 10⁷ erg.\n(ii) W = F S cos θ is maximum when cos θ = 1, i.e. θ = 0°.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Two bodies A and B have masses in the ratio 5 : 1 and their kinetic energies are in the ratio 125 : 9. Find the ratio of their velocities.",
+          "answer": "K = ½mv², so K_A/K_B = (m_A v_A²)/(m_B v_B²).\n125/9 = 5 × (v_A/v_B)², so (v_A/v_B)² = 25/9.\nv_A : v_B = 5 : 3.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A boy weighing 40 kgf climbs a stair of 30 steps, each 20 cm high, in 4 minutes and a girl weighing 30 kgf does the same in 3 minutes. Compare (i) the work done by them, (ii) the power developed by them.",
+          "answer": "Height = 30 × 0.2 = 6 m.\n(i) Work by boy = 40 × 6 = 240 kgf m; by girl = 30 × 6 = 180 kgf m. Ratio = 240 : 180 = 4 : 3.\n(ii) Power of boy = 240/4 = 60 kgf m per minute; girl = 180/3 = 60. Ratio = 1 : 1.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Sumit does 600 J of work in 10 minutes and Amit does 300 J of work in 20 minutes. Calculate the ratio of the powers delivered by them.",
+          "answer": "P_Sumit = 600/10 = 60 J per min; P_Amit = 300/20 = 15 J per min.\nRatio = 60 : 15 = 4 : 1.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Calculate the power spent by a crane while lifting a load of mass 2000 kg at a velocity of 1.5 m/s. (g = 10 m/s²)",
+          "answer": "Force = weight = mg = 2000 × 10 = 20,000 N.\nP = F v = 20,000 × 1.5 = 30,000 W = 30 kW.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "What should be the angle between the direction of force and the direction of displacement for the work to be negative?",
+          "answer": "W = F S cos θ is negative when cos θ < 0, i.e. θ is between 90° and 180° (for example 180°, when the force opposes the displacement).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "State the law of conservation of energy. A stone of mass 2 kg is dropped from a height of 10 m. Find its kinetic energy just before hitting the ground (g = 10 m s⁻²).",
+          "answer": "Energy can neither be created nor destroyed; it changes from one form to another and the total remains constant.\nPE at the top = mgh = 2 × 10 × 10 = 200 J; this is all converted to KE just before impact, so KE = 200 J (and v = 10√2 m/s)."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Define power. Why is the work done by the centripetal force on a body in uniform circular motion zero?",
+          "answer": "Power is the rate of doing work: P = W/t (unit watt).\nThe centripetal force acts towards the centre, perpendicular to the displacement along the circle, so W = F s cos 90° = 0."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "4 × 4 = 16",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A body of mass 10 kg is kept at a height of 5 m and is allowed to fall to the ground. (g = 10 m/s²; no friction.) (i) What is its total mechanical energy at a height of 2 m? (ii) What is its kinetic energy just before hitting the ground?",
+          "answer": "At the start: U = mgh = 10 × 10 × 5 = 500 J and K = 0, so the total energy = 500 J.\n(i) With no friction the total mechanical energy stays constant: 500 J at 2 m as well (at 2 m: U = 200 J, K = 300 J).\n(ii) Just before hitting the ground all the energy is kinetic: K = 500 J.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Richa weighing 40 kgf leaves point P on her skateboard and reaches point Q on the ground with a velocity of 10 m/s. Calculate (a) her kinetic energy at Q, (b) the vertical height of P above the ground, (c) her kinetic energy at R if she loses 500 J of energy against friction while moving from Q to R. (g = 10 m/s²; neglect friction from P to Q)",
+          "answer": "Mass = 40 kg (40 kgf = 40 kg × g).\n(a) K at Q = ½ × 40 × 10² = 2,000 J.\n(b) P.E. at P = K.E. at Q: mgh = 2,000, so h = 2,000/(40 × 10) = 5 m.\n(c) K at R = 2,000 − 500 = 1,500 J.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A car of mass 120 kg is moving at 18 km/h and accelerates to 54 km/h in 5 seconds. Calculate (a) the work done by the engine, (b) the power of the engine.",
+          "answer": "u = 18 × 5/18 = 5 m/s; v = 54 × 5/18 = 15 m/s.\n(a) Work = change in K.E. = ½ × 120 × (15² − 5²) = 60 × 200 = 12,000 J.\n(b) Power = 12,000/5 = 2,400 W.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "An electric iron is rated 220 V, 2 kW. (i) If it is used for 2 hours daily, find the cost of running it for one week at ₹4.25 per kW h. (ii) Why is a fuse necessary in a power circuit?",
+          "answer": "(i) Energy per day = 2 kW × 2 h = 4 kW h; for 7 days = 28 kW h.\nCost = 28 × 4.25 = ₹119.\n(ii) A fuse melts and breaks the circuit when the current becomes too large (short circuit or overload), protecting the appliance and preventing fire.",
+          "years": [
+            "ICSE 2018"
+          ]
+        }
+      ]
+    }
+  ]
+}

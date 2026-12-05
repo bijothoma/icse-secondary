@@ -1,0 +1,168 @@
+{
+  "lesson": 11,
+  "title": "The Reproductive System",
+  "module": 6,
+  "summary": [
+    "## Male reproductive system",
+    "Testes (in the scrotal sacs, outside the abdomen, where the temperature is 2–3°C lower than the body temperature, which is needed for sperm formation); inside are seminiferous tubules (sperm production by meiosis) and Leydig (interstitial) cells that secrete testosterone. Path of sperms: seminiferous tubules → efferent ducts → epididymis (storage and maturation) → sperm duct (vas deferens) → ejaculatory duct → urethra. Accessory glands: seminal vesicles, prostate gland and Cowper's glands add fluid (alkaline) to form semen. Sperm: head (nucleus, with acrosome that releases hyaluronidase to dissolve the egg membrane), middle piece (mitochondria for energy), tail (movement). The testes descend through the inguinal canal into the scrotum just before birth.",
+    "## Female reproductive system",
+    "Ovaries (produce ova and oestrogen and progesterone), fallopian tubes (oviducts; fertilisation takes place in the upper part, the ampulla), uterus (womb; the endometrium receives the embryo), cervix and vagina. Graafian follicle: the developed part of the ovary containing a mature ovum; after ovulation it becomes the corpus luteum, which secretes progesterone. Menstrual cycle (about 28 days): menstrual phase (days 1–5, shedding of the endometrium), follicular phase (follicle matures; FSH, oestrogen), ovulation (about day 14; LH), luteal phase (corpus luteum, progesterone). Menarche (start at puberty) and menopause (permanent stopping at about 45–50 years).",
+    "## Fertilisation, pregnancy, birth",
+    "Fertilisation: fusion of the haploid sperm (n = 23) with the ovum (n = 23) forming the diploid zygote (2n = 46) in the fallopian tube. Zygote → morula → blastocyst → implantation in the uterine wall. Placenta: exchange of food, oxygen and wastes between mother and foetus (it also secretes hormones, protects the foetus and acts as a barrier to some germs); the foetus is surrounded by amniotic fluid (a shock absorber). Gestation lasts about 9 months (280 days). Oxytocin causes labour contractions; prolactin stimulates milk. Contraception: tubectomy (female sterilisation), vasectomy (male), condoms, copper-T, pills."
+  ],
+  "mcq": [
+    [
+      "During which phase of the menstrual cycle does the endometrium shed?",
+      [
+        "follicular phase",
+        "ovulatory phase",
+        "menstrual phase",
+        "luteal phase"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "In the menstrual phase (days 1–5), when no fertilisation has occurred, the thickened endometrium breaks down and is shed with blood."
+      }
+    ],
+    [
+      "The hormone that induces vigorous contractions of the uterus in a pregnant mother is —",
+      [
+        "oestrogen",
+        "prolactin",
+        "oxytocin",
+        "progesterone"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Oxytocin from the posterior pituitary causes the uterine contractions of labour."
+      }
+    ],
+    [
+      "The Graafian follicle after ovulation turns into a hormone-producing tissue called —",
+      [
+        "corpus luteum",
+        "corpus callosum",
+        "placenta",
+        "corpus striatum"
+      ],
+      "A",
+      [
+        "ICSE 2017"
+      ],
+      {
+        "work": "The empty follicle becomes the corpus luteum, which secretes progesterone (corpus callosum is a part of the brain)."
+      }
+    ],
+    [
+      "The cells of the testes that secrete testosterone are the —",
+      [
+        "Leydig cells",
+        "Sertoli cells",
+        "Graafian follicles",
+        "alpha cells"
+      ],
+      "A",
+      [
+        "ICSE 2016",
+        "ICSE 2019"
+      ],
+      {
+        "work": "Leydig (interstitial) cells between the seminiferous tubules secrete the male hormone testosterone."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Complete the paragraph on the human sperm: the head has a cap-like organelle called (a) ___ (lysosome/acrosome) which produces the enzyme (b) ___ (hyaluronidase/amylase) that dissolves the outer layer of the ovum. The nucleus has (c) ___ (23/46) chromosomes. The middle piece has (d) ___ (chloroplast/mitochondria). (e) ___ (semen/hymen) is a mixture of sperms and fluids from the accessory glands.",
+      "(a) Acrosome.\n(b) Hyaluronidase.\n(c) 23.\n(d) Mitochondria.\n(e) Semen.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Name the surgical technique for females that can be used to prevent pregnancy.",
+      "Tubectomy: the fallopian tubes are cut and tied so that the ova cannot reach the uterus.",
+      [
+        "ICSE 2026",
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Name (a) the fully developed part of the ovary containing a mature ovum, (b) the canal through which the testes descend into the scrotum.",
+      "(a) The Graafian follicle.\n(b) The inguinal canal.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Arrange in order, starting with the underlined term: sperm duct, seminiferous tubule, epididymis, efferent ducts.",
+      "Seminiferous tubule → efferent ducts → epididymis → sperm duct.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the permanent stoppage of menstruation in human females around the age of 45 years. Arrange: testis, urethra, sperm duct, epididymis.",
+      "Menopause.\nTestis → epididymis → sperm duct → urethra.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Mention any two functions of the human foetal placenta. What is the significance of the human testes being located in scrotal sacs outside the abdomen?",
+      "Placenta: (1) the foetus gets oxygen and nutrients from the mother's blood and excretes CO₂ and wastes through it; (2) it secretes hormones (progesterone, oestrogen) and acts as a barrier against many harmful germs.\nThe scrotal sacs keep the testes about 2–3°C below body temperature, which is needed for the production of healthy sperms.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "(i) Where does fertilisation normally take place? What is implantation? (ii) Give the chromosome number of the egg and the zygote in humans. (iii) Explain gestation and its length in humans.",
+      "(i) In the fallopian tube (oviduct). Implantation is the embedding of the blastocyst (early embryo) in the uterine wall.\n(ii) Egg: 23 (haploid); zygote: 46 (diploid).\n(iii) Gestation is the period from fertilisation to birth during which the foetus develops in the uterus: about 9 months (280 days).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "State the main function of (i) Leydig cells, (ii) the corpus luteum.",
+      "(i) Leydig cells secrete testosterone.\n(ii) The corpus luteum secretes progesterone, which maintains the uterine lining during pregnancy.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Name three accessory glands of the male reproductive system and state their function. What is the function of amniotic fluid?",
+      "Seminal vesicles, prostate gland and Cowper's glands add an alkaline fluid to the sperms to form semen.\nAmniotic fluid acts as a shock absorber for the foetus.",
+      null
+    ],
+    [
+      "Name two female and two male contraceptive methods.",
+      "Female: tubectomy, copper-T, pills. Male: vasectomy, condoms (any two of each).",
+      null
+    ],
+    [
+      "Trace the path of sperms. Where does fertilisation take place? Define menarche and menopause.",
+      "Seminiferous tubules → efferent ducts → epididymis → sperm duct (vas deferens) → ejaculatory duct → urethra.\nFertilisation takes place in the upper part of the fallopian tube (ampulla); the endometrium of the uterus receives the embryo.\nMenarche is the start of menstruation at puberty; menopause is its permanent stopping at about 45–50 years.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Draw a neat, labelled diagram of a mature human sperm and state the function of each part.",
+      "Diagram: head (with nucleus and a cap-like acrosome), neck, middle piece (with spirally arranged mitochondria), tail (flagellum).\nHead: carries the haploid nucleus (23 chromosomes); the acrosome contains hyaluronidase to penetrate the ovum. Middle piece: mitochondria supply energy. Tail: lashing movement that moves the sperm.",
+      [
+        "ICSE 2023",
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Describe the phases of the menstrual cycle, naming the hormones involved in each phase.",
+      "Menstrual phase (days 1–5): the endometrium is shed because oestrogen and progesterone levels fall.\nFollicular phase (days 6–13): FSH makes a follicle mature; the follicle secretes oestrogen, which rebuilds the endometrium.\nOvulation (about day 14): a surge of LH releases the ovum from the Graafian follicle.\nLuteal phase (days 15–28): the corpus luteum secretes progesterone, which prepares the uterus for implantation; if fertilisation does not occur, the corpus luteum degenerates and the cycle begins again."
+    ]
+  ]
+}

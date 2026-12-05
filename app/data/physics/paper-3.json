@@ -1,0 +1,370 @@
+{
+  "subject": "physics",
+  "lesson": 903,
+  "title": "Model Question Paper 3",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Physics",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Which among the following is a vector quantity?",
+          "options": [
+            "work",
+            "power",
+            "energy",
+            "moment of couple"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Work, power and energy are scalars. The moment of a couple has a magnitude and a sense of rotation (direction), so it is a vector.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "What is the correct energy transformation during the burning of a candle?",
+          "options": [
+            "heat → kinetic + potential",
+            "heat → chemical + light",
+            "chemical → heat + light",
+            "mechanical → chemical + heat"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The chemical energy stored in the wax is converted into heat and light.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The velocity ratio of a machine of a given design —",
+          "options": [
+            "does not change",
+            "depends on the load",
+            "depends on friction",
+            "decreases with use"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "V.R. depends only on the design of the machine (e.g. number of supporting strands, arm lengths). M.A. and efficiency change with load and friction.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "When a ray of light travels normal to a surface, the angle of refraction is —",
+          "options": [
+            "180°",
+            "60°",
+            "0°",
+            "45°"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A ray along the normal is not deviated: i = 0° so r = 0°.",
+          "note": "Chapter 4."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The linear magnification produced by a concave lens is —",
+          "options": [
+            "m < 1",
+            "m > 1",
+            "m = 1",
+            "m = 2"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A concave lens always forms a virtual, erect, diminished image, so the magnification (in magnitude) is less than 1.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Which is the correct ascending order of wavelength of electromagnetic waves?",
+          "options": [
+            "gamma rays, visible light, microwaves",
+            "microwaves, visible light, gamma rays",
+            "gamma rays, microwaves, visible light",
+            "microwaves, gamma rays, visible light"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Gamma rays have the shortest wavelength, then visible light, then microwaves.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The wire in a household circuit which is also called the phase wire is the —",
+          "options": [
+            "live wire",
+            "neutral wire",
+            "earth wire",
+            "none"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2018"
+          ],
+          "work": "The live wire is also called the phase wire.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "A small bar magnet falls freely through a copper ring. For the observer at A (above the ring), the direction of the induced current will be —",
+          "options": [
+            "clockwise when the magnet is above and below the ring",
+            "anticlockwise when the magnet is above and below the ring",
+            "anticlockwise when the magnet is above and clockwise when below",
+            "clockwise when above and anticlockwise when below"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "While the magnet approaches from above, the ring opposes the increase of flux (Lenz's law) and the current is anticlockwise as seen from above.\nOnce the magnet is below the ring and moving away, the flux through the ring decreases and the induced current reverses: clockwise.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "A metal piece of mass 5 g has thermal capacity 2.5 J K⁻¹. If the mass of the metal is tripled, its specific heat capacity will be —",
+          "options": [
+            "7.5 J K⁻¹",
+            "2.5 J K⁻¹",
+            "1.5 J g⁻¹ K⁻¹",
+            "0.5 J g⁻¹ K⁻¹"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "c = C/m = 2.5/5 = 0.5 J g⁻¹ K⁻¹. The specific heat capacity depends on the material, not the mass, so it stays 0.5 J g⁻¹ K⁻¹ after tripling the mass.",
+          "note": "Chapter 11."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "A radioactive element P emits one α-particle and transforms into a new element Q. The position of Q in the periodic table will be —",
+          "options": [
+            "one group to the left of P",
+            "one group to the right of P",
+            "two groups to the right of P",
+            "two groups to the left of P"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "α-emission reduces the atomic number by 2, so the new element is two places (groups) to the left of P.",
+          "note": "Chapter 12."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Give two examples of a couple in daily life and state the formula for its moment.",
+          "answer": "Turning a steering wheel with both hands, opening a tap, turning a key in a lock.\nMoment of a couple = one of the forces × perpendicular distance between them.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Sumit does 600 J of work in 10 minutes and Amit does 300 J of work in 20 minutes. Calculate the ratio of the powers delivered by them.",
+          "answer": "P_Sumit = 600/10 = 60 J per min; P_Amit = 300/20 = 15 J per min.\nRatio = 60 : 15 = 4 : 1.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Name a single pulley in which the displacement of the load and of the effort are not the same. State one advantage of this pulley.",
+          "answer": "The single movable pulley (V.R. = 2): the effort moves twice as far as the load.\nAdvantage: a load can be lifted with an effort of about half its weight (M.A. = 2 for an ideal pulley).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Light travels a distance of 10x units in time t₁ in vacuum and a distance of x units in time t₂ in a denser medium. Calculate the refractive index of the medium in terms of t₁ and t₂.",
+          "answer": "Speed in vacuum c = 10x/t₁; speed in the medium v = x/t₂.\nμ = c/v = (10x/t₁) × (t₂/x) = 10 t₂/t₁.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 4."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "An object is placed at a distance of 24 cm from a convex lens of focal length 8 cm. (i) What is the nature of the image? (ii) Calculate the distance of the image from the lens. (iii) Calculate the magnification.",
+          "answer": "u = −24 cm, f = +8 cm. 1/v = 1/f + 1/u = 1/8 − 1/24 = 2/24, so v = +12 cm.\n(ii) The image is 12 cm from the lens on the other side.\n(i) Real, inverted and diminished.\n(iii) m = v/u = 12/(−24) = −1/2.",
+          "years": [
+            "ICSE 2019"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Five bulbs are connected in series in a room. One bulb is fused. It is removed and the remaining four bulbs are connected in series to the same supply. What will be the effect on (a) the resistance, (b) the intensity of light? (increases, decreases or remains the same)",
+          "answer": "(a) Total resistance decreases (one resistor less in series).\n(b) The current increases, so each bulb glows brighter: the intensity of light increases.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Why is the switch always connected to the live wire and not to the neutral wire?",
+          "answer": "If the switch were in the neutral wire, the appliance would stay connected to the live wire when 'off' and touching it could cause a shock. With the switch in the live wire, the appliance is completely cut off from the live supply when it is off.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "State any two advantages of electromagnets over permanent magnets.",
+          "answer": "(1) The strength of an electromagnet can be varied (by changing the current or the number of turns) and made much greater.\n(2) It can be switched on and off and its polarity can be reversed by reversing the current.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "What do you understand by the following statements? (i) The heat capacity of a body is 60 J K⁻¹. (ii) The specific heat capacity of lead is 130 J kg⁻¹ K⁻¹.",
+          "answer": "(i) 60 J of heat is needed to raise the temperature of the body by 1 K.\n(ii) 130 J of heat is needed to raise the temperature of 1 kg of lead by 1 K.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 11."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "An element ZSᴬ decays to ₈₅R²²² after emitting 2 α particles and 1 β particle. Find the atomic number and the mass number of S.",
+          "answer": "Going backwards: after β, Z = 85 − 1 = 84 (β emission raised Z by 1) and A is unchanged at 222.\nBefore the 2 α particles: Z = 84 + 4 = 88, A = 222 + 8 = 230.\nS has atomic number 88 and mass number 230.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 12."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Two pulleys are given. Draw a block and tackle arrangement with velocity ratio 2 and mark the load, effort and tension. If the load is 48 kgf and the efficiency is 80%, calculate (a) the mechanical advantage, (b) the effort needed to lift the load. [4]\n(b) A pulley system has three pulleys. A load of 120 N is overcome by an effort of 50 N. Calculate the mechanical advantage and the efficiency of the system. [3]\n(c) Meera chose a block and tackle system of 'n' pulleys instead of a single movable pulley to lift a heavy load. (a) What is the advantage of a block and tackle system over a single movable pulley? (b) Why should she connect more pulleys in the upper fixed block? [3]",
+          "answer": "(a) Diagram: one fixed pulley at the top and one movable pulley carrying the load; the string is fixed to the hook of the fixed pulley, goes round the movable pulley, then over the fixed pulley; the effort E acts downward on the free end; the tension T is the same in every strand; two strands support the load, so V.R. = 2.\n(a) η = M.A./V.R., so M.A. = 0.80 × 2 = 1.6.\n(b) Effort = load/M.A. = 48/1.6 = 30 kgf.\n\n(b) M.A. = 120/50 = 2.4.\nV.R. = number of pulleys supporting the load = 3.\nEfficiency = M.A./V.R. × 100 = 2.4/3 × 100 = 80%.\n\n(c) (a) The block and tackle gives a much larger mechanical advantage (equal to the number of supporting strands), so a heavy load is lifted with a smaller effort.\n(b) With the extra pulleys in the upper fixed block the effort is applied downward, which is a convenient direction (and the number of strands increases).",
+          "note": "Chapter 3.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) A ray of light is incident at 45° on an equilateral prism; a violet and a red ray emerge from it. (a) Name the phenomenon shown as the ray enters and emerges. (b) State its cause. (c) Which colour is deviated more? (d) Which travels faster in glass? [4]\n(b) (i) Define scattering. (ii) The smoke from a fire looks white. Which statement is true: (1) the particles are bigger than the wavelength of light; (2) the particles are smaller than the wavelength of light? [3]\n(c) State the dependence of the angle of deviation of a prism on (i) the refractive index of the material of the prism, (ii) the wavelength of light. [3]",
+          "answer": "(a) (a) Dispersion of light.\n(b) The refractive index of glass is different for different colours (it is greater for violet than for red), so each colour is deviated by a different angle.\n(c) Violet is deviated more.\n(d) Red travels faster in glass (lower refractive index).\n\n(b) (i) Scattering is the process in which light is absorbed by particles of a medium and re-emitted in different directions.\n(ii) Statement 1. When the particles are larger than the wavelength, all colours are scattered about equally, so the smoke looks white.\n\n(c) (i) The greater the refractive index, the greater the deviation (flint glass deviates more than crown glass).\n(ii) The angle of deviation decreases as the wavelength increases (violet deviates most, red least).",
+          "note": "Chapter 6.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2018",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Two pendulums C and D are suspended from a stretched string. C is displaced and released, and D also starts oscillating. (i) Name the type of oscillation C executes. (ii) Name the type of oscillation D executes. (iii) What difference will you notice in D if its length is made equal to that of C? (iv) Name this phenomenon. [4]\n(b) Calculate the distance covered by an ultrasonic wave of velocity 1.5 km/s in 14 s when it is received after reflection by the receiver of the SONAR. How far is the reflector? [3]\n(c) Rohan finds that a minimum distance of x metres is required for an echo to be heard in oxygen and y metres in benzene. Compare x and y. (Speed of sound in oxygen = 340 m/s, in benzene = 200 m/s) [3]",
+          "answer": "(a) (i) C executes free (natural) oscillations.\n(ii) D executes forced oscillations (driven through the string).\n(iii) D then oscillates with a large amplitude, finally equal to that of C initially, as energy passes from C to D.\n(iv) Resonance.\n\n(b) Total distance travelled by the wave = 1,500 × 14 = 21,000 m.\nThe reflector is at half of that: 10,500 m (the wave goes and comes back).\n\n(c) The minimum time gap for an echo is 0.1 s, so the minimum distance = v × 0.1/2.\nx = 340 × 0.05 = 17 m; y = 200 × 0.05 = 10 m.\nSo x > y (x is 1.7 times y).",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2023",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) A house has 5 bulbs of 60 W, 2 fans of 80 W and a TV of 120 W, each used for 6 hours a day. Find the total energy consumed in 30 days and the bill at ₹6 per unit. [4]\n(b) A geyser is rated 240 W–220 V. Explain the meaning of this statement. [3]\n(c) State the characteristics required in a material to be used as an effective fuse wire. [3]",
+          "answer": "(a) Total power = 5 × 60 + 2 × 80 + 120 = 300 + 160 + 120 = 580 W = 0.58 kW.\nEnergy per day = 0.58 × 6 = 3.48 kW h; for 30 days = 104.4 kW h.\nBill = 104.4 × 6 = ₹626.40.\n\n(b) When the geyser is connected to a 220 V supply it consumes electrical energy at the rate of 240 joules per second (it uses 240 W of power).\n\n(c) The material should have a high resistivity (so that it heats quickly) and a low melting point (so that it melts when the current exceeds the safe limit).",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) A step-down transformer has 2000 turns in the primary and 100 turns in the secondary. The primary is connected to a 220 V a.c. supply. Find (i) the secondary voltage, (ii) the secondary current if the primary current is 0.5 A (ideal transformer), (iii) the turns ratio. [4]\n(b) State two ways to increase the speed of rotation of a d.c. motor. [3]\n(c) (i) How are the e.m.f.s across the primary and secondary coils of a transformer related to the number of turns? (ii) On which type of current do transformers work? [3]",
+          "answer": "(a) (i) E_s = E_p × N_s/N_p = 220 × 100/2000 = 11 V.\n(ii) For an ideal transformer E_p I_p = E_s I_s, so I_s = 220 × 0.5/11 = 10 A.\n(iii) Turns ratio N_s/N_p = 100/2000 = 1/20 (a step-down transformer).\n\n(b) (1) Increase the current in the coil.\n(2) Increase the number of turns of the coil (or use a stronger magnetic field).\n\n(c) (i) E_s/E_p = N_s/N_p.\n(ii) Alternating current (a.c.) only.",
+          "note": "Chapter 10.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) A copper vessel of mass 100 g contains 150 g of water at 50°C. How much ice is needed to cool it to 5°C? (c of copper = 0.4 J g⁻¹ °C⁻¹, c of water = 4.2 J g⁻¹ °C⁻¹, L of ice = 336 J g⁻¹) [4]\n(b) A solid metal weighing 150 g melts at its melting point of 800°C when heat is supplied at the rate of 100 W. The time taken to melt it completely is 4 minutes. What is the specific latent heat of fusion of the metal? [3]\n(c) Calculate the mass of ice required to lower the temperature of 300 g of water at 40°C to water at 0°C. (Specific latent heat of ice = 336 J g⁻¹; specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹) [3]",
+          "answer": "(a) Heat given by water = 150 × 4.2 × 45 = 28,350 J; by the vessel = 100 × 0.4 × 45 = 1,800 J. Total = 30,150 J.\nHeat taken by ice = m × 336 + m × 4.2 × 5 = 357 m.\nm = 30,150/357 = 84.5 g (approximately).\n\n(b) Heat supplied = P t = 100 × (4 × 60) = 24,000 J.\nL = Q/m = 24,000/150 = 160 J g⁻¹ (= 1.6 × 10⁵ J kg⁻¹).\n\n(c) Heat given by water = 300 × 4.2 × 40 = 50,400 J.\nHeat taken by ice to melt = m × 336.\nm = 50,400/336 = 150 g.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2018"
+          ]
+        }
+      ]
+    }
+  ]
+}

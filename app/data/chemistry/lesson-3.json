@@ -1,0 +1,213 @@
+{
+  "subject": "chemistry",
+  "lesson": 3,
+  "title": "Acids, Bases and Salts",
+  "meta": "Chapter practice set · ICSE Class 10 Chemistry",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "6 × 1 = 6",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Rita added dilute hydrochloric acid to four metals and recorded: 1. copper — a gas was given off; 2. iron — a gas was given off; 3. magnesium — no gas was given off; 4. zinc — a gas was given off. Which observations are correct?",
+          "options": [
+            "1 only",
+            "3 only",
+            "both 1 and 4",
+            "both 2 and 4"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Iron and zinc are above hydrogen in the reactivity series and release hydrogen. Copper is below hydrogen (no gas). Magnesium reacts vigorously (so '3 — no gas' is wrong). Correct observations: 2 and 4."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Which pair of reactants can be best used to produce lead(II) sulphate?",
+          "options": [
+            "sulphuric acid + lead",
+            "sulphuric acid + lead hydroxide",
+            "sodium sulphate + lead nitrate",
+            "potassium sulphate + lead oxide"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Lead sulphate is insoluble. It is best prepared by precipitation (double decomposition) from two soluble salts: Pb(NO₃)₂ + Na₂SO₄ → PbSO₄↓ + 2NaNO₃. The others give a coating of insoluble PbSO₄ that stops the reaction."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The metal hydroxide which reacts with both acids and alkalis to form salt and water is —",
+          "options": [
+            "calcium hydroxide",
+            "magnesium hydroxide",
+            "aluminium hydroxide",
+            "ferric hydroxide"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Al(OH)₃ is amphoteric: Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O; Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The acid which does not form an acid salt with a basic radical is —",
+          "options": [
+            "H₂CO₃",
+            "H₃PO₄",
+            "H₂SO₄",
+            "CH₃COOH"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Acid salts need a polybasic acid. CH₃COOH is monobasic (one replaceable H), so it forms only a normal salt."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The indicator that changes to pink in an alkaline solution is —",
+          "options": [
+            "blue litmus",
+            "methyl orange",
+            "red litmus",
+            "phenolphthalein"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Phenolphthalein is colourless in acids and pink in alkalis. Methyl orange turns yellow in alkalis."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Salts can be prepared by the action of dilute acids on 1. bases, 2. carbonates, 3. metals, 4. sulphites. The method that cannot be used for the preparation of copper salts is —",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Copper is below hydrogen in the reactivity series, so it does not react with dilute acids: metals (3) cannot be used. Copper salts are made from CuO, Cu(OH)₂ or CuCO₃ with the acid."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Higher the pH value of a solution, the more [acidic / alkaline] it is. Which has the higher concentration of H⁺ ions, a solution of pH 2 or pH 5?",
+          "answer": "Alkaline.\nThe solution of pH 2: the lower the pH, the higher the H⁺ concentration (pH 2 has 1000 times more H⁺ than pH 5).",
+          "years": [
+            "ICSE 2016",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mohan has three solutions P, Q and R having pH 13, 5 and 2 respectively. Which of these (a) will react with magnesium to liberate hydrogen? (b) will liberate ammonia when it reacts with ammonium chloride? (c) will contain molecules as well as ions?",
+          "answer": "(a) Q and R (pH 5 and 2 are acidic).\n(b) P (pH 13 is a strong alkali; NH₄Cl + NaOH → NaCl + H₂O + NH₃).\n(c) Q: a weak acid (pH 5) is only partially ionised, so it contains molecules as well as ions.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Three solutions P, Q and R have pH values 3.5, 5.2 and 12.2 respectively. Which one of these is a (i) weak acid? (ii) strong alkali?",
+          "answer": "(i) Q (pH 5.2): of the two acidic solutions, P (pH 3.5) is the stronger acid and Q the weaker one (nearer to 7).\n(ii) R (pH 12.2): a high pH shows a strongly alkaline solution.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "Write a balanced equation for the preparation of (i) copper sulphate from copper carbonate, (ii) zinc carbonate from zinc sulphate.",
+          "answer": "(i) CuCO₃ + H₂SO₄ → CuSO₄ + H₂O + CO₂.\n(ii) ZnSO₄ + Na₂CO₃ → ZnCO₃↓ + Na₂SO₄ (precipitation).",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Write balanced equations for the preparation of (i) copper carbonate, (ii) ammonium sulphate crystals.",
+          "answer": "(i) CuSO₄ + Na₂CO₃ → CuCO₃↓ + Na₂SO₄ (precipitation).\n(ii) 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O (neutralisation, then crystallise).",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Define a normal salt. Arrange sulphuric acid, phosphoric acid and acetic acid in increasing order of the number of replaceable H atoms per molecule.",
+          "answer": "A normal salt is formed by the complete replacement of the ionisable hydrogen of an acid by a metal or ammonium ion (e.g. Na₂SO₄).\nAcetic acid (1) < sulphuric acid (2) < phosphoric acid (3).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "What is a basic salt? Give one example. What type of salt is formed when a polybasic acid is only partly neutralised?",
+          "answer": "A basic salt is formed by the partial replacement of the hydroxyl groups of a polyacidic base by an acid radical, e.g. Zn(OH)Cl or Pb(OH)Cl.\nPartial neutralisation of a polybasic acid gives an acid salt, e.g. NaHSO₄ from H₂SO₄ and NaOH.",
+          "years": [
+            "ICSE 2023",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "What are amphoteric oxides? Give two examples with an equation for one.",
+          "answer": "Oxides (and hydroxides) that react with both acids and alkalis, e.g. ZnO and Al₂O₃.\nZnO + 2HCl → ZnCl₂ + H₂O; ZnO + 2NaOH → Na₂ZnO₂ + H₂O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Define a salt. Name the methods for the preparation of (a) a soluble salt from a metal, (b) a soluble salt from an insoluble base, (c) an insoluble salt. Give one equation for each.",
+          "answer": "A salt is a compound formed when the replaceable hydrogen of an acid is wholly or partly replaced by a metal or ammonium ion.\n(a) Displacement (action of dilute acid on a metal): Zn + H₂SO₄ → ZnSO₄ + H₂.\n(b) Neutralisation of an insoluble base with a dilute acid (then filter and crystallise): CuO + H₂SO₄ → CuSO₄ + H₂O.\n(c) Precipitation (double decomposition): AgNO₃ + NaCl → AgCl↓ + NaNO₃."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Describe, with equations, how you will prepare in the laboratory (a) iron(III) chloride by direct combination, (b) sodium sulphate by neutralisation, (c) lead chloride by precipitation.",
+          "answer": "(a) Pass dry chlorine over heated iron: 2Fe + 3Cl₂ → 2FeCl₃ (the chloride sublimes and is collected).\n(b) Add dilute sulphuric acid to sodium hydroxide solution (using an indicator) and crystallise: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O.\n(c) Mix lead nitrate solution with dilute hydrochloric acid (or sodium chloride) and filter: Pb(NO₃)₂ + 2HCl → PbCl₂↓ + 2HNO₃."
+        }
+      ]
+    }
+  ]
+}

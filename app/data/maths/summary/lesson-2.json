@@ -1,0 +1,69 @@
+{
+  "subject": "maths",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Banking (Recurring Deposit) — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Recurring Deposit (RD)"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "In a recurring deposit account a person deposits a fixed sum of money every month for a fixed number of months (n). The bank pays simple interest on each instalment for the time it stays in the bank, and the maturity value is paid at the end."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Total deposit = P × n (P = monthly instalment, n = number of months)\nInterest I = P × n(n + 1)/(2 × 12) × r/100  (r = rate % per annum)\nMaturity value = P × n + I\nIf the time is given in years, change to months first: 2½ years = 30 months, 3 years = 36 months."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Useful points"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. The factor n(n + 1)/24 is the equivalent time in years of 1 rupee: the first instalment stays n months, the last stays 1 month, and the average is (n + 1)/2 months.\n2. To find the rate, time or instalment, put the given interest in the formula and solve. For the time, you usually get n(n + 1) = a number — find two consecutive numbers with that product.\n3. Interest is on the instalments only, never on the interest earned.\n4. Banks usually give the answer as an exact rupee amount; keep the working in fractions to avoid errors."
+        ]
+      ]
+    }
+  ]
+}

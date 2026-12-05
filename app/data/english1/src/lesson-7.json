@@ -1,0 +1,126 @@
+{
+  "lesson": 7,
+  "title": "Modals, Auxiliaries and Subject-Verb Agreement",
+  "module": 2,
+  "summary": [
+    "## Modals",
+    "Can/could (ability, permission), may/might (possibility, permission), must (necessity, strong probability), should/ought to (advice), will/would (future, polite request), shall (offer: Shall I help?), need not (absence of necessity), used to (past habit), had better (strong advice).",
+    "## Primary auxiliaries",
+    "be, do, have help to form tenses, questions and negatives: She does not know. Have they finished?",
+    "## Subject-verb agreement",
+    "A verb agrees with its subject in number and person. Two subjects joined by 'and' take a plural verb (except when they form one idea: Bread and butter is...). 'Either...or', 'neither...nor': the verb agrees with the nearer subject. Words like each, every, everyone, none (usually singular), news, mathematics, physics take a singular verb. A collective noun (team, committee) takes singular when taken as one unit. 'One of the + plural noun' takes a singular verb: One of my friends is ill.",
+    "## Common errors",
+    "Do not use 'can' for 'may' in formal permission; avoid 'He don't'; 'The police are' (plural)."
+  ],
+  "mcq": [
+    [
+      "Neither of the boys ___ present.",
+      [
+        "were",
+        "was",
+        "are",
+        "have been"
+      ],
+      "B",
+      null,
+      {
+        "work": "'Neither of' takes a singular verb."
+      }
+    ],
+    [
+      "You ___ smoke here; it is prohibited.",
+      [
+        "must not",
+        "need not",
+        "may",
+        "can"
+      ],
+      "A",
+      null,
+      {
+        "work": "'Must not' expresses prohibition."
+      }
+    ],
+    [
+      "Mathematics ___ my favourite subject.",
+      [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "C",
+      null,
+      {
+        "work": "Names of subjects ending in -s are singular."
+      }
+    ],
+    [
+      "Either Ram or his brothers ___ responsible.",
+      [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "B",
+      null,
+      {
+        "work": "The verb agrees with the nearer subject (brothers)."
+      }
+    ],
+    [
+      "'He used to play chess' shows —",
+      [
+        "future plan",
+        "past habit",
+        "present habit",
+        "obligation"
+      ],
+      "B",
+      null,
+      {
+        "work": "'Used to' means a discontinued past habit."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Correct: One of my friends are coming tomorrow.",
+      "One of my friends is coming tomorrow.",
+      null
+    ],
+    [
+      "Choose the right modal: (a) ___ I come in? (b) You ___ see a doctor.",
+      "(a) May (b) should",
+      null
+    ],
+    [
+      "Correct: The news were shocking.",
+      "The news was shocking.",
+      null
+    ],
+    [
+      "Choose the correct form: (a) The committee ___ (is/are) meeting today. (b) None of the boys ___ (is/are) absent. (c) Bread and butter ___ (is/are) my breakfast. (d) Do not use 'can' for 'may'; correct: Can I come in, madam?",
+      "(a) is (collective noun as one unit) (b) is (c) is (they form one idea) (d) May I come in, madam?",
+      null
+    ],
+    [
+      "Name the primary auxiliaries and show one use of each.",
+      "be, do, have. She is singing (continuous). She does not know (negative). Have they finished? (perfect/question).",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Rewrite correcting the errors: Each of the students have completed their work, but the committee have not met. Bread and butter are my breakfast.",
+      "Each of the students has completed his/her work, but the committee has not met. Bread and butter is my breakfast.",
+      null
+    ],
+    [
+      "Write any three modal verbs with a sentence for each to show different meanings.",
+      "can - He can swim (ability). may - You may go (permission). must - We must obey the law (necessity). should - You should rest (advice).",
+      null
+    ]
+  ]
+}

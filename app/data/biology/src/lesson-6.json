@@ -1,0 +1,136 @@
+{
+  "lesson": 6,
+  "title": "Chemical Coordination in Plants",
+  "module": 3,
+  "summary": [
+    "## Plant hormones (phytohormones)",
+    "Auxins (promote cell elongation, apical dominance, root formation, prevent fruit drop; cause phototropic and geotropic bending), gibberellins (stem elongation, seed germination, seedless and elongated fruits such as grapes), cytokinins (cell division, delay ageing, promote bud growth), abscisic acid (stress hormone: closes stomata, causes dormancy, leaf fall) and ethylene (a gaseous hormone: ripening of fruits, leaf fall). Parthenocarpy is the formation of seedless fruit without fertilisation (use of auxin or gibberellin).",
+    "## Tropic movements",
+    "A tropism is a directional growth movement of a plant part in response to a stimulus: positive if towards the stimulus, negative if away from it. Phototropism (light): shoots positively, roots negatively phototropic. Geotropism (gravity): roots positively, shoots negatively geotropic. Hydrotropism (water): roots are positively hydrotropic. Chemotropism (chemicals): pollen tube growing towards the ovule. Thigmotropism (touch): tendrils of pea and cucumber twine round a support. In a germinating seed kept horizontally, the root bends down (geotropism) and the shoot upwards. When both light and gravity act, the response to gravity is usually stronger in the root. Auxin accumulates on the shaded side of a shoot, making that side grow faster so that the shoot bends toward light.",
+    "## Nastic movements",
+    "Non-directional responses such as the folding of leaves of Mimosa on touch (seismonasty) are not tropisms, because the direction of the response is not decided by the direction of the stimulus."
+  ],
+  "mcq": [
+    [
+      "Sunil matched tropic movements with the stimulus: P. thigmotropism – touch; Q. geotropism – water; R. chemotropism – chemicals; S. phototropism – gravity. The correct pairs are —",
+      [
+        "P and R",
+        "Q and S",
+        "R and S",
+        "P and S"
+      ],
+      "A",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Thigmotropism is a response to touch and chemotropism a response to chemicals. Geotropism is to gravity and phototropism to light."
+      }
+    ],
+    [
+      "A gaseous plant hormone which promotes the ripening of fruits is —",
+      [
+        "ethylene",
+        "auxin",
+        "gibberellin",
+        "cytokinin"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Ethylene is the gaseous hormone that triggers ripening."
+      }
+    ],
+    [
+      "The hormone which closes the stomata under water stress is —",
+      [
+        "abscisic acid",
+        "auxin",
+        "cytokinin",
+        "gibberellin"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "ABA, the stress hormone, closes the stomata to prevent water loss."
+      }
+    ],
+    [
+      "Roots show —",
+      [
+        "positive geotropism",
+        "negative geotropism",
+        "positive phototropism",
+        "negative hydrotropism"
+      ],
+      "A",
+      null,
+      {
+        "work": "Roots grow downwards, towards gravity (positive geotropism), and towards water (positive hydrotropism)."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Name the tropic movement wherein the tendrils of a pea plant twine around a support.",
+      "Thigmotropism (haptotropism): response to touch (contact).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Ramesh sprays a phytohormone on grapes at the time of fruiting to make them elongated. (a) Name the phytohormone. (b) These grapes are seedless; what is the technical term for the formation of such fruits?",
+      "(a) Gibberellin.\n(b) Parthenocarpy.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Name the tropic movement of plant parts in response to chemicals.",
+      "Chemotropism (example: the growth of the pollen tube towards the ovule).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Ali has pea plants in his garden which need a support to grow. (a) Name the phenomenon depicted by the shoot (tendril) in the given figure. (b) Define it. (c) Name the part marked X.",
+      "(a) Thigmotropism.\n(b) Growth movement of a plant part in response to the stimulus of touch (contact).\n(c) X is the tendril, a modified part (stem or leaf) which coils round the support.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Shoots show positive ___, whereas roots show positive ___. Complete the statement.",
+      "Shoots show positive phototropism (and negative geotropism), whereas roots show positive geotropism (and negative phototropism).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is thigmotropism? Give one example. What is meant by 'positive' and 'negative' tropic movement?",
+      "Thigmotropism is the directional growth response of a plant part to touch, e.g. the tendrils of a pea plant coiling around a support.\nPositive tropism: movement or growth towards the stimulus. Negative tropism: movement or growth away from the stimulus.",
+      [
+        "ICSE 2019"
+      ]
+    ],
+    [
+      "Why is the folding of Mimosa leaves on touch not a tropism? Which response is stronger in a root when both light and gravity act?",
+      "Because the direction of the response does not depend on the direction of the stimulus (seismonasty, a nastic movement).\nThe response to gravity (geotropism) is usually stronger in the root.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Describe an experiment to demonstrate geotropism in a germinating seed.",
+      "Place a few germinating bean seeds in a glass jar on moist blotting paper, with their radicles pointing in different directions (clamped with pins), and keep the jar in the dark. After a few days the roots curve downward (towards gravity: positive geotropism) and the shoots curve upward (negative geotropism), whatever the original direction. Turning the jar through 90° makes the new growth bend again. Result: roots are positively geotropic; shoots are negatively geotropic."
+    ],
+    [
+      "Name five plant hormones and give one function of each.",
+      "Auxin: cell elongation and apical dominance.\nGibberellin: stem elongation and seedless fruits.\nCytokinin: promotes cell division and delays ageing.\nAbscisic acid: closes stomata and causes dormancy and leaf fall.\nEthylene: ripening of fruits."
+    ]
+  ]
+}

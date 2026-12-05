@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "lesson": 5,
+   "q": "Equation of photosynthesis",
+   "a": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "n": "In the presence of light and chlorophyll"
+  },
+  {
+   "lesson": 2,
+   "q": "Phenotypic ratio of a monohybrid F₂",
+   "a": "3 : 1"
+  },
+  {
+   "lesson": 2,
+   "q": "Genotypic ratio of a monohybrid F₂",
+   "a": "1 : 2 : 1"
+  },
+  {
+   "lesson": 2,
+   "q": "Phenotypic ratio of a dihybrid F₂",
+   "a": "9 : 3 : 3 : 1"
+  },
+  {
+   "lesson": 2,
+   "q": "Sex chromosomes of a woman and of a man",
+   "a": "Woman: XX;  Man: XY"
+  },
+  {
+   "lesson": 2,
+   "q": "Chromosome number in humans",
+   "a": "Body cell 2n = 46;  gamete n = 23"
+  },
+  {
+   "lesson": 1,
+   "q": "Result of mitosis and of meiosis",
+   "a": "Mitosis: 1 cell → 2 identical diploid cells;  Meiosis: 1 cell → 4 haploid cells"
+  },
+  {
+   "lesson": 11,
+   "q": "Length of the menstrual cycle and day of ovulation",
+   "a": "About 28 days;  ovulation on about day 14"
+  },
+  {
+   "lesson": 11,
+   "q": "Length of gestation in humans",
+   "a": "About 280 days (9 months)"
+  },
+  {
+   "lesson": 7,
+   "q": "Normal human blood pressure",
+   "a": "120/80 mm Hg"
+  },
+  {
+   "lesson": 3,
+   "q": "Direction of movement of water in osmosis",
+   "a": "From a region of lower solute concentration to a region of higher solute concentration, through a semi-permeable membrane"
+  }
+ ]
+}

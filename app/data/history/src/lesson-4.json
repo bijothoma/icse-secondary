@@ -1,0 +1,153 @@
+{
+  "lesson": 4,
+  "title": "The Prime Minister and the Council of Ministers",
+  "module": 1,
+  "summary": [
+    "## Appointment and structure",
+    "The President appoints the leader of the party (or alliance) with a majority in the Lok Sabha as Prime Minister, and on the PM's advice the other ministers. The Council of Ministers has three categories: Cabinet Ministers (heads of important ministries), Ministers of State and Deputy Ministers. The Prime Minister allocates portfolios. The ministers must be members of Parliament, or become one within six months.",
+    "## Cabinet and Council of Ministers",
+    "The Cabinet is the small inner group of senior ministers who take the major policy decisions and meet regularly; the Council of Ministers is the larger body that also includes the junior ministers and meets rarely as a whole. The Cabinet decides policy; the Council implements it. The salaries and allowances of ministers are decided by Parliament.",
+    "## Responsibility",
+    "Collective responsibility: the Council of Ministers is jointly responsible to the Lok Sabha for all its actions; if it loses a vote of confidence the whole ministry resigns; all ministers must support Cabinet decisions publicly. Individual responsibility: each minister is responsible for his/her own department and holds office at the pleasure of the President (i.e. of the Prime Minister).",
+    "## Powers of the Prime Minister",
+    "Forms the Cabinet and distributes the portfolios; presides over Cabinet meetings; can ask a minister to resign or advise the President to dismiss one; is the link between the President and the Cabinet and informs the President of all decisions; leads the Lok Sabha and recommends its dissolution; recommends the appointments of Governors, judges, ambassadors and other officials; the national leader and spokesperson in foreign affairs. The PM is 'the keystone of the Cabinet arch'.",
+    "## Functions of the Council of Ministers",
+    "Policy: frames the policy of the government and plans the nation's development. Administrative: supervises the working of all departments. Legislative: introduces bills and guides legislation. Financial: prepares the Budget. Emergency: advises the President in proclaiming emergencies."
+  ],
+  "mcq": [
+    [
+      "The junior category of ministers who assist senior ministers is —",
+      [
+        "Ministers of State",
+        "Cabinet Ministers",
+        "Deputy Ministers",
+        "Attorney-General"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Deputy Ministers are the lowest rank and assist senior ministers."
+      }
+    ],
+    [
+      "The Cabinet Ministers are appointed by the President on the advice of —",
+      [
+        "the Chief Justice",
+        "the Prime Minister",
+        "the Speaker",
+        "the Vice-President"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The President appoints ministers on the PM's advice."
+      }
+    ],
+    [
+      "Collective responsibility means that the Council of Ministers is answerable to —",
+      [
+        "the Rajya Sabha",
+        "the Supreme Court",
+        "the Lok Sabha",
+        "the Governor"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The ministry stays in office only so long as it has the support of the Lok Sabha."
+      }
+    ],
+    [
+      "A minister in charge of an important department who attends Cabinet meetings is a —",
+      [
+        "Deputy Minister",
+        "Cabinet Minister",
+        "Minister of State",
+        "Speaker"
+      ],
+      "B",
+      null,
+      {
+        "work": "Only Cabinet Ministers are members of the Cabinet."
+      }
+    ]
+  ],
+  "vsa": [
+    [
+      "Mention any two powers of the Prime Minister with reference to the Cabinet.",
+      "He/she forms the Cabinet and allocates portfolios; presides over its meetings and can ask a minister to resign.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "State any two legislative powers of the Cabinet.",
+      "It frames the policy of the government and decides the bills to be introduced in Parliament; it advises the President in issuing ordinances.",
+      [
+        "ICSE 2023"
+      ]
+    ]
+  ],
+  "sa": [
+    [
+      "On whose advice are Cabinet Ministers appointed? Name the other two categories of the Council of Ministers.",
+      "On the advice of the Prime Minister. The other two categories are Ministers of State and Deputy Ministers.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "What is meant by collective responsibility of the Council of Ministers?",
+      "The Council of Ministers is jointly responsible to the Lok Sabha for the policies and acts of the government. If the Lok Sabha passes a vote of no confidence against the ministry or defeats an important bill, all the ministers must resign together; all ministers must defend a Cabinet decision.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "Mention any three points of difference between the Council of Ministers and the Cabinet.",
+      "(1) The Council of Ministers includes all three ranks; the Cabinet has only Cabinet Ministers. (2) The Council is larger and rarely meets as a whole; the Cabinet is small and meets often. (3) The Cabinet decides policy; the Council implements it.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Who appoints the Cabinet Ministers? Mention any two administrative powers of the Cabinet.",
+      "The President on the Prime Minister's advice. Administrative powers: it directs and supervises the administration of all departments; it advises on appointments of senior officials and Governors; it implements laws (any two).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "The Prime Minister is the national leader and the leader of the Lok Sabha. Explain.",
+      "The Prime Minister is the leader of the majority party in the Lok Sabha and the leader of the House: he/she presents the government's policy, replies to debates, advises the President to summon or dissolve the Lok Sabha, and represents the country in foreign affairs and at international conferences. Ministers must be members of Parliament, or must become members within six months.",
+      null
+    ],
+    [
+      "What is individual responsibility of ministers?",
+      "Each minister is individually responsible to the Prime Minister and the President for the working of his own department. A minister who fails or is found guilty must resign or may be dismissed by the Prime Minister, without the whole ministry having to resign.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "The Prime Minister is central to the life of the Cabinet. Justify the statement by mentioning any four powers of the Prime Minister with reference to the Cabinet.",
+      "(1) The Cabinet comes into being with the PM's appointment; he/she selects the ministers. (2) He/she distributes and changes the portfolios. (3) He/she presides over its meetings and sets the agenda. (4) He/she can ask a minister to resign or have him dismissed; if the PM resigns, the whole Cabinet ceases to exist. (5) He/she coordinates the work of all departments.",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "The President is the nominal head of the Indian Union. Mention any four functions of the Prime Minister with reference to the President.",
+      "(1) The PM is the link between the President and the Cabinet and keeps the President informed of its decisions. (2) He/she advises on the appointment of ministers. (3) He/she advises on the appointment of Governors, judges, ambassadors and the Attorney-General. (4) He/she advises the President to summon, prorogue or dissolve the Lok Sabha and to proclaim emergencies.",
+      [
+        "ICSE 2024"
+      ]
+    ]
+  ]
+}

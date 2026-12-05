@@ -1,0 +1,183 @@
+{
+  "subject": "history",
+  "lesson": 6,
+  "title": "The High Courts and Subordinate Courts",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Civil Cases : Court of District Judge :: Criminal Cases : —",
+          "options": [
+            "Sessions Court",
+            "High Court",
+            "Lok Adalat",
+            "Supreme Court"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "The Sessions Court tries criminal cases."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The collection of State Revenue falls under the ______ jurisdiction of the High Court.",
+          "options": [
+            "Advisory",
+            "Revisory",
+            "Original",
+            "Appellate"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Revenue matters are original jurisdiction of the High Court."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Court of District Judge : Civil Cases :: Sessions Court : —",
+          "options": [
+            "Civil",
+            "Criminal",
+            "Revenue",
+            "Constitutional"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Sessions Court is the highest criminal court in the district."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Select the candidate eligible to be appointed a High Court Judge: Q – High Court advocate for 10 years; R – advocate for 5 years.",
+          "options": [
+            "Only Q",
+            "Only R",
+            "Both Q and R",
+            "Neither"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Ten years as an advocate (or in a judicial office) is required."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "3 × 2 = 6",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention any two writs issued by the High Court.",
+          "answer": "Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto (any two).",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention any two advantages of the Lok Adalat.",
+          "answer": "It gives speedy and cheap justice (no court fee), and the decision is final and binding with no appeal; it reduces the burden on courts.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Give one difference between the Sessions Court and the Court of the District Judge.",
+          "answer": "The District Judge's Court tries civil cases; the Sessions Court tries criminal cases (the same person presides over both).",
+          "years": [
+            "ICSE 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "4 × 3 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Who appoints the judges of the High Court? Mention any two qualifications required for a High Court judge.",
+          "answer": "The President, after consulting the Chief Justice of India, the Governor and the Chief Justice of the High Court. The person must be a citizen of India and must have held a judicial office for ten years, or been an advocate of a High Court for ten years.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three cases that come under the Original Jurisdiction of the High Court.",
+          "answer": "Cases of marriage and divorce, wills and probate, admiralty, company law, contempt of court, revenue matters and election petitions; enforcement of Fundamental Rights (any three).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "What is meant by the Original Jurisdiction of the High Court? Mention any two cases which fall under it.",
+          "answer": "Cases heard directly by the High Court in the first instance. E.g. disputes relating to elections to Parliament and the state legislature, matrimonial cases, and enforcement of Fundamental Rights.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "Explain with reference to the High Court: (a) Revisory Jurisdiction (b) Court of Record.",
+          "answer": "(a) The High Court can call for the records of a case from a subordinate court and revise its decision if it finds an error of law or jurisdiction. (b) Its judgements and proceedings are recorded for permanent evidence and are quoted as precedents; it can punish for contempt of itself.",
+          "years": [
+            "ICSE 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "What are Lok Adalats? Mention any three advantages of Lok Adalats.",
+          "answer": "Lok Adalats are people's courts set up to settle disputes through conciliation and compromise outside the regular courts.\nAdvantages: (1) justice is quick and the dispute is settled in one sitting; (2) there is no court fee and the expense is low; (3) the decision is final and binding with no appeal; (4) it reduces the burden of pending cases in courts.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Describe the jurisdiction of the High Court: original, appellate, revisory, and as a Court of Record.",
+          "answer": "Original: marriage, divorce, wills, admiralty, contempt, revenue and election petitions, and writs for Fundamental Rights. Appellate: civil appeals from the District Courts and criminal appeals from the Sessions Courts. Revisory: it can examine records of subordinate courts and revise their decisions. Court of Record: its judgements are kept as records and it can punish for contempt."
+        }
+      ]
+    }
+  ]
+}

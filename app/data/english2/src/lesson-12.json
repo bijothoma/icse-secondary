@@ -1,0 +1,169 @@
+{
+  "lesson": 12,
+  "title": "Julius Caesar, Act IV",
+  "module": 3,
+  "summary": [
+    "## Scene 1",
+    "Antony, Octavius and Lepidus sit in Rome as the Triumvirate and draw up a list of those to be killed (the proscription), including their own relatives. Antony sends Lepidus to fetch Caesar's will and, in his absence, calls him 'a slight, unmeritable man' unfit to share power. They plan to meet Brutus and Cassius's growing army.",
+    "## Scene 2-3: Brutus's tent near Sardis",
+    "Brutus and Cassius quarrel. Brutus accuses Cassius of having an 'itching palm' (taking bribes) and refusing him money for his army; Cassius is hurt: 'Do not presume too much upon my love.' Brutus says he can raise no money by 'vile trash' and had rather 'coin his heart'. The quarrel ends in reconciliation. Brutus reveals that Portia, his wife, is dead (she swallowed fire). They decide to march to Philippi: Cassius wants to wait, Brutus insists on meeting the enemy at once, and the tide in men's affairs 'taken at the flood' leads to fortune.",
+    "## The ghost",
+    "That night, in his tent, Brutus sees the ghost of Caesar, who says, 'Thou shalt see me at Philippi.' Brutus calls his servants, who have seen nothing."
+  ],
+  "mcq": [
+    [
+      "The three men who formed the Triumvirate were —",
+      [
+        "Brutus, Cassius, Casca",
+        "Antony, Octavius, Lepidus",
+        "Caesar, Pompey, Crassus",
+        "Antony, Cassius, Octavius"
+      ],
+      "B",
+      null,
+      {
+        "work": "Antony, Octavius and Lepidus."
+      }
+    ],
+    [
+      "Brutus accuses Cassius of having —",
+      [
+        "an itching palm",
+        "a cunning mind",
+        "a weak heart",
+        "a poor army"
+      ],
+      "A",
+      null,
+      {
+        "work": "He accuses him of accepting bribes."
+      }
+    ],
+    [
+      "Portia, Brutus's wife, died by —",
+      [
+        "poison",
+        "stabbing herself",
+        "swallowing fire",
+        "drowning"
+      ],
+      "C",
+      null,
+      {
+        "work": "She swallowed hot coals."
+      }
+    ],
+    [
+      "Caesar's ghost says he will meet Brutus at —",
+      [
+        "Rome",
+        "Sardis",
+        "Philippi",
+        "Capitol"
+      ],
+      "C",
+      null,
+      {
+        "work": "'Thou shalt see me at Philippi.'"
+      }
+    ],
+    [
+      "When Antony says 'He must be taught, and train'd, and bid go forth: a barren-spirited fellow;' he refers to ____.",
+      [
+        "Octavius",
+        "Lucilius",
+        "Lucius",
+        "Lepidus"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "Antony thinks Lepidus fit only to be used as an errand-runner."
+      }
+    ],
+    [
+      "Antony says, 'These many then shall die; their names are prick'd.' These words reveal that he is ____.",
+      [
+        "ruthless",
+        "anxious",
+        "frustrated",
+        "angry"
+      ],
+      "A",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "He coolly marks men for death."
+      }
+    ],
+    [
+      "Brutus says to Cassius, 'Away, slight man!' His tone is best described as ____.",
+      [
+        "disappointed",
+        "argumentative",
+        "vengeful",
+        "dismissive"
+      ],
+      "D",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "He scornfully dismisses Cassius."
+      }
+    ],
+    [
+      "What mood does Cassius show when he says: 'Come, Antony, and young Octavius, come, / Revenge yourselves alone on Cassius'?",
+      [
+        "anxious",
+        "regretful",
+        "fearful",
+        "frustrated"
+      ],
+      "D",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "He is hurt and exasperated after the quarrel with Brutus."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "What is the proscription list?",
+      "A list of persons marked for death by the Triumvirate to remove enemies; it included relatives of the three men.",
+      null
+    ],
+    [
+      "Why does Antony want to get rid of Lepidus's share of power?",
+      "He thinks Lepidus is of little worth, 'a barren-spirited fellow', and only useful as an errand-runner.",
+      null
+    ],
+    [
+      "What does the quarrel between Brutus and Cassius reveal about each?",
+      "Brutus is stern and idealistic about honesty; Cassius is emotional, practical and loves Brutus; the quarrel ends in reconciliation.",
+      null
+    ],
+    [
+      "In the quarrel scene, what does Brutus say about money, and why do the two generals disagree about going to Philippi?",
+      "Brutus says he can raise no money by 'vile trash' and would rather 'coin his heart'. Cassius wants to wait for the enemy; Brutus insists on meeting them at once because the tide in men's affairs, 'taken at the flood', leads to fortune.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Discuss the quarrel scene between Brutus and Cassius.",
+      "Brutus accuses Cassius of corruption and of refusing gold for his legions. Cassius is stung and says he is older and a better soldier. They shout, but Brutus's grief at Portia's death and Cassius's love for him end it in reconciliation. The scene shows the strain of the conspiracy.",
+      null
+    ],
+    [
+      "What is the significance of Caesar's ghost?",
+      "It shows that Caesar's spirit is stronger than his body, reminds Brutus of guilt and predicts his defeat at Philippi. It also deepens the theme of fate.",
+      null
+    ]
+  ]
+}

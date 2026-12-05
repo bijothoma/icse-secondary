@@ -1,0 +1,212 @@
+{
+  "subject": "physics",
+  "lesson": 4,
+  "title": "Refraction of Light at Plane Surfaces",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "When a ray of light passes from one optical medium to another, which of the following quantities does NOT change?",
+          "options": [
+            "amplitude of the wave",
+            "frequency of the wave",
+            "wavelength of the wave",
+            "speed of the wave"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "The frequency is fixed by the source. The speed and wavelength change with the medium (and the amplitude changes slightly on reflection and refraction)."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "When a ray of light travels normal to a surface, the angle of refraction is —",
+          "options": [
+            "180°",
+            "60°",
+            "0°",
+            "45°"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A ray along the normal is not deviated: i = 0° so r = 0°."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Small air bubbles rising in a fish tank appear silvery when viewed from some particular angle. This is due to —",
+          "options": [
+            "reflection",
+            "refraction",
+            "dispersion",
+            "total internal reflection"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Light inside water meets the water–air surface of the bubble at an angle greater than the critical angle and is totally reflected."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The speed of blue light in water is —",
+          "options": [
+            "more than that of green light",
+            "more than that of orange light",
+            "more than that of violet light",
+            "more than that of red light"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "In a medium red light travels fastest and violet slowest. Blue is slower than green, orange and red but faster than violet."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The critical angle for a medium of refractive index 2 is —",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "answer": "A",
+          "work": "sin c = 1/μ = 1/2, so c = 30°."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "A type of glass has a refractive index of 1.8. (a) Calculate the speed of light in this glass (speed of light in air = 3 × 10⁸ m/s). (b) If the width of the block is doubled, what will be the speed of light in the block?",
+          "answer": "(a) v = c/μ = 3 × 10⁸/1.8 = 1.67 × 10⁸ m/s.\n(b) The speed depends only on the material, not on the thickness, so it remains 1.67 × 10⁸ m/s.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "A ray of light enters a rectangular glass slab submerged in water at an angle of incidence of 55°. Does this ray undergo total internal reflection when it moves from water to glass? Justify. (The critical angle for the glass–water interface is 54°.)",
+          "answer": "No. Total internal reflection requires light to travel from a denser to a rarer medium. Going from water to glass, the light enters an optically denser medium (the critical angle of 54° applies to light going from glass to water), so it bends towards the normal and is refracted.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "A rectangular glass block of refractive index 1.5 has an air bubble trapped in it. Seen from the surface AB, it appears to be 4 cm deep. (a) Calculate the actual depth of the bubble from AB. (b) For which colour of light, blue or yellow, will the apparent depth be greater?",
+          "answer": "(a) μ = real depth/apparent depth, so real depth = 1.5 × 4 = 6 cm.\n(b) μ is greater for blue than for yellow, so the apparent depth (= real depth/μ) is smaller for blue. The apparent depth is greater for yellow light.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "A coin kept inside water [μ = 4/3] when viewed from air in a vertical direction appears to be raised by 3.0 mm. Find the depth of the coin in water.",
+          "answer": "Let the real depth be d. Apparent depth = d/μ = 3d/4.\nRaise = d − 3d/4 = d/4 = 3.0 mm, so d = 12 mm.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Light travels a distance of 10x units in time t₁ in vacuum and a distance of x units in time t₂ in a denser medium. Calculate the refractive index of the medium in terms of t₁ and t₂.",
+          "answer": "Speed in vacuum c = 10x/t₁; speed in the medium v = x/t₂.\nμ = c/v = (10x/t₁) × (t₂/x) = 10 t₂/t₁.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "(i) What is the relation between the refractive index of water with respect to air (ₐμw) and the refractive index of air with respect to water (wμa)? (ii) If ₐμw = 5/3, calculate wμa.",
+          "answer": "(i) ₐμw × wμa = 1, i.e. wμa = 1/ₐμw.\n(ii) wμa = 1/(5/3) = 3/5 = 0.6.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "(i) State the relation between the critical angle and the absolute refractive index of a medium. (ii) Which colour of light has a higher critical angle, red or green?",
+          "answer": "(i) sin c = 1/μ.\n(ii) Red: μ is smaller for red than for green, so sin c = 1/μ is larger and the critical angle of red light is greater.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "A boy uses blue light to find the refractive index of glass and then repeats the experiment with red light. Will the refractive index be the same or different? Give a reason.",
+          "answer": "It will be different: μ for blue is greater than for red. In glass, red light travels faster than blue light, and μ = c/v, so μ is larger for blue.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Give four natural or practical examples of total internal reflection.",
+          "answer": "The sparkle of a diamond, the silvery look of an air bubble in water, a mirage, optical fibres and totally reflecting prisms (any four)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A ray of light is incident normally on one of the two equal faces of a right-angled isosceles glass prism (critical angle of glass 42°). Trace the path of the ray and state the angle through which it is deviated.",
+          "answer": "At the first face the ray is incident along the normal, so it goes in undeviated.\nIt reaches the hypotenuse at an angle of incidence of 45°. Since 45° > 42° (the critical angle), it is totally internally reflected.\nThe reflected ray travels to the other equal face and meets it along the normal (i = 0°), so it leaves undeviated.\nThe ray is turned through 90°."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(i) Write the relationship between the angle of incidence and the angle of refraction for a given pair of media. (ii) Why does a ray bend when it enters a medium of different optical density? (iii) Write one condition in which it does not bend.",
+          "answer": "(i) sin i/sin r = constant = ₁μ₂ (Snell's law).\n(ii) The speed of light changes when it enters a medium of different optical density, so the wavefront turns and the ray bends.\n(iii) It does not bend when it is incident along the normal (i = 0°).",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "A ray of light is incident at 45° on an equilateral prism placed at the position of minimum deviation. (a) Complete the path of the ray. (b) State two factors on which the angle of deviation depends.",
+          "answer": "(a) At minimum deviation the ray passes symmetrically: i = e = 45° and the ray inside the prism is parallel to the base; r₁ = r₂ = 30° (A = 60°). Deviation δ = 2i − A = 90° − 60° = 30°.\n(b) The angle of deviation depends on (1) the angle of incidence, (2) the refractive index of the material of the prism (and so on the colour/wavelength of light), (3) the angle of the prism.",
+          "years": [
+            "ICSE 2024"
+          ]
+        }
+      ]
+    }
+  ]
+}

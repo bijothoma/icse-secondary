@@ -1,0 +1,183 @@
+{
+  "lesson": 7,
+  "title": "Remainder and Factor Theorems",
+  "module": 2,
+  "summary": [
+    "## Remainder theorem",
+    "If a polynomial f(x) is divided by (x − a), the remainder is f(a). If it is divided by (ax − b), the remainder is f(b/a). The remainder is a constant, so f(x) = (x − a) q(x) + f(a).",
+    "## Factor theorem",
+    "(x − a) is a factor of f(x) if and only if f(a) = 0. To factorise a cubic completely: (1) try x = ±1, ±2, ±3, … (factors of the constant term) until f(a) = 0; (2) divide f(x) by (x − a) by long division or synthetic division to get a quadratic; (3) factorise the quadratic.",
+    "## Typical problems",
+    "• Find k when (x − a) is a factor: put x = a and set f(a) = 0.\n• Find k when the remainder is given: put x = a and set f(a) = the remainder.\n• Two conditions (two factors, or two remainders) give two equations in the unknown constants.\n• 'What must be added/subtracted so that f(x) is divisible by (x − a)?': the number to subtract is f(a), so the number to add is −f(a).",
+    "## Exam tips",
+    "Show the substitution step clearly, and after division write f(x) = (x − a)(quadratic) before factorising completely. Always verify one root by substitution."
+  ],
+  "mcq": [
+    [
+      "What must be added to x³ + 7x² + 3x + 2 so that the result is completely divisible by (x + 2)?",
+      [
+        "−40",
+        "−16",
+        "16",
+        "40"
+      ],
+      "B",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "f(−2) = −8 + 28 − 6 + 2 = 16.\nWe need f(−2) + c = 0, so c = −16."
+      }
+    ],
+    [
+      "What must be subtracted from the polynomial x³ + x² − 2x + 1 so that the result is exactly divisible by (x − 3)?",
+      [
+        "−31",
+        "−30",
+        "30",
+        "31"
+      ],
+      "D",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "f(3) = 27 + 9 − 6 + 1 = 31.\nSubtract 31 so that the new polynomial has f(3) = 0."
+      }
+    ],
+    [
+      "The factor common to the polynomials x² − 4 and x³ − x² − 4x + 4 is —",
+      [
+        "(x + 1)",
+        "(x − 1)",
+        "(x − 2)",
+        "(x − 4)"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "x² − 4 = (x − 2)(x + 2).\nx³ − x² − 4x + 4 = x²(x − 1) − 4(x − 1) = (x − 1)(x − 2)(x + 2).\nThe common factors are (x − 2) and (x + 2); (x − 2) is in the options."
+      }
+    ],
+    [
+      "If (x − 2) is a factor of x³ − kx − 12, then k is —",
+      [
+        "−2",
+        "2",
+        "−3",
+        "3"
+      ],
+      "A",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "f(2) = 8 − 2k − 12 = 0, so −2k = 4 and k = −2."
+      }
+    ],
+    [
+      "The remainder when x³ − 2x² + 5 is divided by (x + 1) is —",
+      [
+        "2",
+        "−2",
+        "8",
+        "5"
+      ],
+      "A",
+      null,
+      {
+        "work": "f(−1) = −1 − 2 + 5 = 2."
+      }
+    ],
+    [
+      "If (x + 1) is a factor of x² + kx + 2, then k equals —",
+      [
+        "3",
+        "−3",
+        "2",
+        "−2"
+      ],
+      "A",
+      null,
+      {
+        "work": "f(−1) = 1 − k + 2 = 0, so k = 3."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "The polynomial kx³ + 3x² − 11x − 6, when divided by (x + 1), leaves a remainder of 6. (a) Find the value of k. (b) Using this value of k, factorise the polynomial completely.",
+      "(a) f(−1) = −k + 3 + 11 − 6 = 6, so 8 − k = 6 and k = 2.\n(b) f(x) = 2x³ + 3x² − 11x − 6. f(2) = 16 + 12 − 22 − 6 = 0, so (x − 2) is a factor.\nDividing: 2x³ + 3x² − 11x − 6 = (x − 2)(2x² + 7x + 3).\n2x² + 7x + 3 = (2x + 1)(x + 3).\nSo f(x) = (x − 2)(2x + 1)(x + 3).",
+      [
+        "ICSE 2026"
+      ]
+    ],
+    [
+      "It is given that (x − 2) is a factor of the polynomial 2x³ − 7x² + kx − 2. (a) Find the value of k. (b) Hence factorise the resulting polynomial completely.",
+      "(a) f(2) = 16 − 28 + 2k − 2 = 0, so 2k = 14 and k = 7.\n(b) f(x) = 2x³ − 7x² + 7x − 2 = (x − 2)(2x² − 3x + 1).\n2x² − 3x + 1 = (2x − 1)(x − 1).\nSo f(x) = (x − 2)(2x − 1)(x − 1).",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "The polynomial 3x³ + 8x² − 15x + k has (x − 1) as a factor. Find the value of k. Hence factorise the resulting polynomial completely.",
+      "f(1) = 3 + 8 − 15 + k = 0, so k = 4.\nf(x) = 3x³ + 8x² − 15x + 4 = (x − 1)(3x² + 11x − 4).\n3x² + 11x − 4 = 3x² + 12x − x − 4 = (x + 4)(3x − 1).\nSo f(x) = (x − 1)(x + 4)(3x − 1).",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "Find the value of a if (x − a) is a factor of the polynomial 3x³ + x² − ax − 81.",
+      "f(a) = 3a³ + a² − a·a − 81 = 3a³ − 81 = 0.\nSo a³ = 27 and a = 3.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "Using the remainder theorem, find k if on dividing 2x³ + 3x² − kx + 5 by (x − 2) the remainder is 7.",
+      "f(2) = 2(8) + 3(4) − 2k + 5 = 33 − 2k.\n33 − 2k = 7, so k = 13.",
+      [
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Using the Factor Theorem, factorise completely x³ − 3x² − 10x + 24. Show how the quadratic factor is obtained.",
+      "f(2) = 8 − 12 − 20 + 24 = 0, so (x − 2) is a factor.\nDivide: x³ − 3x² − 10x + 24 = (x − 2)(x² − x − 12).\nx² − x − 12 = (x − 4)(x + 3).\nHence f(x) = (x − 2)(x − 4)(x + 3). Verify one root: f(4) = 64 − 48 − 40 + 24 = 0. ✓",
+      null
+    ],
+    [
+      "If x³ + ax² + bx − 6 has (x − 2) and (x + 3) as factors, find a and b.",
+      "f(2) = 0: 8 + 4a + 2b − 6 = 0 ⇒ 2a + b = −1.\nf(−3) = 0: −27 + 9a − 3b − 6 = 0 ⇒ 3a − b = 11.\nAdding: 5a = 10 ⇒ a = 2; b = −1 − 4 = −5.\nCheck: f(x) = x³ + 2x² − 5x − 6; f(2) = 0 and f(−3) = 0. ✓",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Factorise completely using the factor theorem: 2x³ − x² − 13x − 6.",
+      "Try x = −2: f(−2) = −16 − 4 + 26 − 6 = 0, so (x + 2) is a factor.\nDivide: 2x³ − x² − 13x − 6 = (x + 2)(2x² − 5x − 3).\n2x² − 5x − 3 = 2x² − 6x + x − 3 = (x − 3)(2x + 1).\nSo f(x) = (x + 2)(x − 3)(2x + 1).",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "If (x + 2) and (x + 3) are factors of x³ + ax + b, find the values of a and b.",
+      "f(−2) = −8 − 2a + b = 0 …(i)\nf(−3) = −27 − 3a + b = 0 …(ii)\nSubtract (ii) from (i): 19 + a = 0, so a = −19.\nPut in (i): −8 + 38 + b = 0, so b = −30.",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "Use the remainder theorem to factorise 2x³ + 3x² − 9x − 10.",
+      "f(−1) = −2 + 3 + 9 − 10 = 0, so (x + 1) is a factor.\nDivide: 2x³ + 3x² − 9x − 10 = (x + 1)(2x² + x − 10).\n2x² + x − 10 = 2x² + 5x − 4x − 10 = (2x + 5)(x − 2).\nSo f(x) = (x + 1)(x − 2)(2x + 5).",
+      [
+        "ICSE 2018"
+      ]
+    ],
+    [
+      "When x³ + 3x² + kx + 6 is divided by (x − 3) and by (x + 1), the remainders are equal. Find k.",
+      "f(3) = 27 + 27 + 3k + 6 = 60 + 3k.\nf(−1) = −1 + 3 − k + 6 = 8 − k.\nEqual remainders: 60 + 3k = 8 − k, so 4k = −52 and k = −13."
+    ]
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "lesson": 7,
+  "title": "The Elevator (William Sleator)",
+  "module": 2,
+  "summary": [
+    "## Plot",
+    "Twelve-year-old Martin has moved with his father to an apartment on the seventeenth floor. He fears the old, dim, shuddering elevator, but the dark stairwell is even more frightening. His father scolds him as a coward and orders him to use the lift. One morning a big woman in a shabby green coat gets in at the fourteenth floor and stares at him throughout. That evening she boards again and presses the eighteenth floor, so she knows where he lives. His father dismisses his fears. Next morning she waits in the lift and smiles; Martin panics, runs down the stairs and breaks his leg. At the hospital he is put in a cast. On the way home his father gets off at the ninth floor to see a neighbour and tells Martin to 'grow up'. The lift stops at the tenth floor, the woman enters, presses STOP and says 'Hello, Martin.' The story ends there.",
+    "## Theme and style",
+    "Fear and its growth; parental indifference; helplessness; a suspense story with a cliffhanger. Short, tense sentences create fear; the setting of a confined elevator heightens the suspense.",
+    "## Characters",
+    "Martin: frail, sensitive and anxious. His father: harsh and dismissive. The fat lady: silent, threatening and mysterious.",
+    "## The author",
+    "William Sleator (1945–2011) was an American writer of young-adult science fiction and horror."
+  ],
+  "mcq": [
+    [
+      "Martin lives on the —",
+      [
+        "ninth floor",
+        "tenth floor",
+        "seventeenth floor",
+        "eighteenth floor"
+      ],
+      "C",
+      null,
+      {
+        "work": "The apartment is on the seventeenth floor."
+      }
+    ],
+    [
+      "Martin breaks his leg because —",
+      [
+        "he falls from a bicycle",
+        "he runs down the stairs in panic",
+        "his father pushes him",
+        "the elevator crashes"
+      ],
+      "B",
+      null,
+      {
+        "work": "He fled from the woman by the stairs and tripped."
+      }
+    ],
+    [
+      "The story ends with —",
+      [
+        "the woman's arrest",
+        "Martin escaping",
+        "the woman saying 'Hello, Martin'",
+        "the father's return"
+      ],
+      "C",
+      null,
+      {
+        "work": "The cliffhanger ending leaves Martin trapped."
+      }
+    ],
+    [
+      "The father's attitude to Martin is —",
+      [
+        "caring",
+        "dismissive and harsh",
+        "playful",
+        "protective"
+      ],
+      "B",
+      null,
+      {
+        "work": "He calls him a coward and ignores his fears."
+      }
+    ],
+    [
+      "What did Martin dislike about the elevator in his apartment building?",
+      [
+        "The unpleasant smell",
+        "Its dirty floor",
+        "Its small size",
+        "The poor ventilation"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "The old elevator was small, dim and shuddering."
+      }
+    ],
+    [
+      "In 'The Elevator', which of the following does Martin's father NOT do when Martin expresses his fear?",
+      [
+        "He dismisses Martin's concerns",
+        "He encourages Martin to use the stairs",
+        "He tells Martin to grow up and be brave",
+        "He watches TV and ignores Martin's fear"
+      ],
+      "B",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "The father insists that Martin use the elevator, not the stairs."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Why does Martin dislike the elevator?",
+      "It is old, dim and noisy, slams and shudders between floors, and he is afraid of elevators.",
+      null
+    ],
+    [
+      "Why is the fat lady's second ride important?",
+      "She presses the eighteenth-floor button and stares at him; he realises she knows where he lives, increasing his fear.",
+      null
+    ],
+    [
+      "How does the author create suspense?",
+      "By a small setting, unexplained staring, the father's disbelief and an open ending with the lift stopped between floors.",
+      null
+    ],
+    [
+      "Who wrote 'The Elevator'? What kind of story is it?",
+      "William Sleator. It is a short horror/suspense story with a cliffhanger ending.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Comment on the ending of the story.",
+      "The ending is abrupt: the woman presses STOP and speaks the boy's name. This leaves the reader with fear and uncertainty and shows that Martin has been truly alone. It is effective because it suggests terror without explaining it.",
+      null
+    ],
+    [
+      "Discuss the role of Martin's father.",
+      "He fails to understand Martin's fears, calls him a coward, refuses to ride with him and leaves him alone in the elevator. His dismissiveness leaves Martin helpless and adds to the horror.",
+      null
+    ],
+    [
+      "Who entered the elevator when the door slid open? Describe the person. Why was Martin afraid of using this elevator?",
+      "A large woman, heavy with a pig-like face, a shabby green coat and sharp blue eyes, who stared at him. Martin feared the old, dim elevator that shuddered between floors, and the woman who seemed to follow him.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "What led to Martin's fall down the stairs and what did it result in? What was his father's opinion of him? What does this reveal about the father?",
+      "Panicking when the woman smiled at him in the elevator, he ran down the stairs, fell and broke his leg. His father thought him a coward who needed to grow up, which shows he was insensitive, harsh and unsympathetic.",
+      [
+        "ICSE 2025"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "subject": "biology",
+  "lesson": 14,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 14: Pollution — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Pollution and pollutants"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A pollutant is any substance (or form of energy) added to the environment in a quantity that harms living things. Biodegradable pollutants (sewage, paper, vegetable waste, dung, flowers, hay) are broken down by microbes; non-biodegradable pollutants (plastic, styrofoam, DDT, metal cans, e-waste, glass) persist and accumulate in food chains (biomagnification)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Types"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Air pollution: CO (binds with haemoglobin, a deadly gas), SO₂ and NOₓ (acid rain: damages plants, buildings, kills aquatic life, makes the soil acidic), CFCs from refrigerators and aerosols (ozone depletion), CO₂ and methane (greenhouse effect, global warming and climate change). Water pollution: sewage, industrial effluents, pesticides, oil spills, thermal pollution (hot water released by power plants decreases oxygen); effects: cholera, typhoid, eutrophication. Soil pollution: fertilisers, pesticides, plastics. Noise pollution: unwanted sound above 80 dB from aircraft (airports), traffic and loudspeakers; causes hearing loss, stress, hypertension and sleep disturbance. Radioactive and thermal pollution from nuclear plants."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Waste management"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Biomedical waste (hospital and pathological lab waste: used bandages, syringes, face masks) must be segregated and incinerated or autoclaved. The three Rs: reduce, reuse, recycle; segregation of wastes into biodegradable (green bin) and non-biodegradable (blue bin); composting; sewage treatment. Swachh Bharat Abhiyan (launched on 2 October 2014) aims at improved sanitation, eliminating open defecation and better solid waste management."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "lesson": 8,
+  "title": "The Excretory System",
+  "module": 4,
+  "summary": [
+    "## Excretion",
+    "Excretion is the removal of metabolic wastes (urea, uric acid, CO₂, bile pigments, excess salts) from the body. Organs: kidneys (urea, salts, water), lungs (CO₂), skin (sweat), liver (bile pigments, urea formed from amino acids). Urea, the main nitrogenous waste, is formed in the liver from ammonia.",
+    "## The urinary system",
+    "A pair of bean-shaped kidneys in the abdomen, two ureters, the urinary bladder (stores urine) and the urethra (passes urine to the outside). Kidney: outer renal cortex (dotted appearance: Malpighian capsules and convoluted tubules), inner renal medulla (striped appearance: loops of Henle and collecting ducts), pyramids and the renal pelvis (urine collects here, then flows into the ureter). Renal artery brings blood with urea; renal vein carries purified blood. The nephron is the structural and functional unit: Bowman's capsule with the glomerulus (a knot of capillaries; afferent arteriole is wider than the efferent arteriole to maintain high filtration pressure), proximal convoluted tubule (reabsorption of glucose, amino acids, much water), loop of Henle, distal convoluted tubule (selective reabsorption, tubular secretion) and collecting duct.",
+    "## Urine formation and its regulation",
+    "Ultrafiltration in Bowman's capsule, selective reabsorption, tubular secretion and concentration. Normal urine: pale yellow due to urochrome; about 1–1.5 litres per day; contains water, urea, salts. ADH (vasopressin) from the posterior pituitary controls water reabsorption in the tubules; lack of ADH causes diabetes insipidus. Abnormal constituents: glucose (glycosuria, diabetes mellitus), albumin (albuminuria, kidney damage), blood (haematuria). Micturition is the act of passing urine. Dialysis (an artificial kidney) is used in kidney failure; kidney transplant is a permanent solution."
+  ],
+  "mcq": [
+    [
+      "A person suffering from kidney failure has proteins in the urine. This condition is called —",
+      [
+        "haematuria",
+        "glycosuria",
+        "albuminuria",
+        "anaemia"
+      ],
+      "C",
+      [
+        "ICSE 2026"
+      ],
+      {
+        "work": "Presence of albumin (protein) in urine is albuminuria (damage of the glomerular filter). Blood: haematuria; sugar: glycosuria."
+      }
+    ],
+    [
+      "Assertion (A): Deficiency of antidiuretic hormone causes an increase in urination. Reason (R): Antidiuretic hormone acts on the kidney to reabsorb water from the kidney tubules.",
+      [
+        "A true, R false",
+        "A false, R true",
+        "both true",
+        "both false"
+      ],
+      "C",
+      [
+        "ICSE 2025"
+      ],
+      {
+        "work": "ADH makes the tubules reabsorb water; without it less water is reabsorbed and the urine volume increases (diabetes insipidus). R explains A."
+      }
+    ],
+    [
+      "The hormone that affects urination is —",
+      [
+        "adrenaline",
+        "vasopressin",
+        "oestrogen",
+        "thyroxine"
+      ],
+      "B",
+      [
+        "ICSE 2024"
+      ],
+      {
+        "work": "Vasopressin (ADH) regulates the reabsorption of water in the kidney tubules."
+      }
+    ],
+    [
+      "The pale yellow colour of normal human urine is due to the pigment —",
+      [
+        "melanin",
+        "anthocyanin",
+        "urochrome",
+        "haemoglobin"
+      ],
+      "C",
+      [
+        "ICSE 2023"
+      ],
+      {
+        "work": "Urochrome, a bile pigment derivative (from the breakdown of haemoglobin), colours urine pale yellow."
+      }
+    ],
+    [
+      "The nephrons discharge their urine at the —",
+      [
+        "urinary bladder",
+        "urethra",
+        "renal pelvis",
+        "renal pyramid"
+      ],
+      "C",
+      [
+        "ICSE 2016"
+      ],
+      {
+        "work": "The collecting ducts open into the renal pelvis, which leads to the ureter."
+      }
+    ]
+  ],
+  "sa": [
+    [
+      "Name the main nitrogenous waste formed in the body. Which organ produces urea?",
+      "Urea.\nThe liver (by deamination of amino acids).",
+      [
+        "ICSE 2024",
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Differentiate between the afferent arteriole and the efferent arteriole (diameter).",
+      "The afferent arteriole (bringing blood to the glomerulus) is wider; the efferent arteriole (carrying blood away) is narrower. This difference creates the high pressure needed for filtration.",
+      [
+        "ICSE 2024"
+      ]
+    ],
+    [
+      "The renal cortex has a dotted appearance and the renal medulla a striped appearance. Explain.",
+      "The cortex contains the Malpighian capsules (glomeruli) and the convoluted tubules, which look like dots in section. The medulla contains the loops of Henle and the collecting ducts running parallel, which look like stripes.",
+      [
+        "ICSE 2023"
+      ]
+    ],
+    [
+      "What is micturition? What is the difference between the functions of the urethra and the uterus?",
+      "Micturition is the voiding of urine from the urinary bladder to the outside.\nThe urethra carries urine (and semen in males) out of the body; the uterus is the organ in which the embryo develops during pregnancy.",
+      [
+        "ICSE 2025"
+      ]
+    ],
+    [
+      "Differentiate between the renal cortex and renal medulla on the basis of the parts of the nephrons present.",
+      "Renal cortex: Malpighian capsules (Bowman's capsule + glomerulus), proximal and distal convoluted tubules.\nRenal medulla: loops of Henle and collecting ducts.",
+      [
+        "ICSE 2017"
+      ]
+    ],
+    [
+      "Name the structural and functional unit of the kidney. Where is the proximal convoluted tubule located?",
+      "The nephron.\nIn the renal cortex of the kidney, after the Bowman's capsule.",
+      [
+        "ICSE 2019",
+        "ICSE 2016"
+      ]
+    ],
+    [
+      "Why is kidney transplant a better solution than dialysis for kidney failure?",
+      "A transplanted kidney does the work permanently, whereas dialysis only cleans the blood temporarily and must be repeated regularly.",
+      null
+    ],
+    [
+      "Define excretion and name four excretory wastes.",
+      "Excretion is the removal of metabolic wastes from the body: urea, uric acid, CO₂, bile pigments and excess salts.",
+      null
+    ]
+  ],
+  "la": [
+    [
+      "Draw a labelled diagram of a nephron and describe in brief the process of urine formation.",
+      "Diagram labels: Bowman's capsule, glomerulus, afferent and efferent arterioles, proximal convoluted tubule, loop of Henle (descending and ascending limb), distal convoluted tubule, collecting duct, peritubular capillaries.\nUrine formation: (1) ultrafiltration in the Bowman's capsule: water, glucose, urea, salts pass out of the glomerulus under pressure; (2) selective reabsorption in the PCT and loop of Henle: all glucose, amino acids, most water and needed salts return to the blood; (3) tubular secretion in the DCT: excess K⁺, H⁺, drugs are added to the filtrate; (4) the urine flows through the collecting duct into the renal pelvis, ureter and bladder."
+    ],
+    [
+      "Distinguish between diabetes insipidus and diabetes mellitus, and between glycosuria and albuminuria.",
+      "Diabetes insipidus: hyposecretion of ADH from the posterior pituitary; large volumes of dilute urine, great thirst. Diabetes mellitus: hyposecretion of insulin from the pancreas; high blood and urine sugar.\nGlycosuria: sugar in urine (diabetes mellitus). Albuminuria: protein (albumin) in urine (kidney damage)."
+    ]
+  ]
+}

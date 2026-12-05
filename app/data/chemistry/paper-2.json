@@ -1,0 +1,377 @@
+{
+  "subject": "chemistry",
+  "lesson": 902,
+  "title": "Model Question Paper 2",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE layout: Section A compulsory (40), Section B any four of six (40) · Chemistry",
+  "instructions": [
+    "Section A is compulsory: Question 1 has ten MCQs (1 mark each) and Question 2 has ten short answers (3 marks each).",
+    "Section B: attempt any four of the six questions; each carries 10 marks, split as (a) 4, (b) 3 and (c) 3.",
+    "Questions are taken from the chapter practice sets; the chapter is shown for revision. Year tags show papers the question appeared in.",
+    "Marks are an approximation of the CISCE pattern; the official marking scheme gives mark-wise credit."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answer.",
+      "marks": "10 × 1 = 10",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Among the elements carbon, nitrogen, lithium and beryllium, the one with the largest atomic radius is —",
+          "options": [
+            "carbon",
+            "nitrogen",
+            "lithium",
+            "beryllium"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "These are in period 2, and atomic size decreases from left to right. Lithium is the leftmost, so it is the largest.",
+          "note": "Chapter 1."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "The compound with the highest melting point among methane, sodium chloride, ammonia and ethanol is —",
+          "options": [
+            "methane",
+            "sodium chloride",
+            "ammonia",
+            "ethanol"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Sodium chloride is an ionic solid with strong electrostatic forces; the others are covalent molecules with weak intermolecular forces.",
+          "note": "Chapter 2."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which pair of reactants can be best used to produce lead(II) sulphate?",
+          "options": [
+            "sulphuric acid + lead",
+            "sulphuric acid + lead hydroxide",
+            "sodium sulphate + lead nitrate",
+            "potassium sulphate + lead oxide"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Lead sulphate is insoluble. It is best prepared by precipitation (double decomposition) from two soluble salts: Pb(NO₃)₂ + Na₂SO₄ → PbSO₄↓ + 2NaNO₃. The others give a coating of insoluble PbSO₄ that stops the reaction.",
+          "note": "Chapter 3."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "40 cm³ of methane is reacted with 60 cm³ of oxygen: CH₄ + 2O₂ → CO₂ + 2H₂O. All volumes are measured at room temperature. The total volume of the gases remaining at the end is —",
+          "options": [
+            "60 cm³",
+            "40 cm³",
+            "45 cm³",
+            "50 cm³"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Oxygen is the limiting reactant: 60 cm³ O₂ reacts with 30 cm³ CH₄ to give 30 cm³ CO₂. Left over: 10 cm³ CH₄. Water is liquid at room temperature.\nTotal gas = 10 + 30 = 40 cm³.",
+          "note": "Chapter 5."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Assertion (A): Dilute sulphuric acid is a stronger electrolyte than concentrated sulphuric acid. Reason (R): Dilute sulphuric acid has a higher concentration of mobile ions.",
+          "options": [
+            "A true, R false",
+            "A false, R true",
+            "both true and R explains A",
+            "both true but R does not explain A"
+          ],
+          "answer": "C",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Water is needed for ionisation, so dilute acid is more ionised and contains more mobile ions; this is exactly why it is the better electrolyte.",
+          "note": "Chapter 6."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "The ore that can be concentrated by magnetic separation is —",
+          "options": [
+            "corundum",
+            "haematite",
+            "calamine",
+            "bauxite"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Haematite (Fe₂O₃) is magnetic; bauxite and corundum are aluminium ores and calamine is zinc carbonate.",
+          "note": "Chapter 7."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The property exhibited by concentrated sulphuric acid when it is used to prepare hydrogen chloride from potassium chloride is —",
+          "options": [
+            "dehydrating property",
+            "drying property",
+            "oxidising property",
+            "non-volatile acid property"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Being non-volatile (high boiling), conc. H₂SO₄ displaces the volatile acid HCl from its salt.",
+          "note": "Chapter 8."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Ammonia gas is collected by downward displacement of air since ammonia is —",
+          "options": [
+            "very slightly soluble in water",
+            "heavier than air",
+            "lighter than air",
+            "insoluble in water"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Ammonia (vapour density 8.5) is lighter than air and very soluble in water, so it is collected by downward displacement of air.",
+          "note": "Chapter 9."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "In the reaction S + 2H₂SO₄ → 3SO₂ + 2H₂O, the oxidising agent is —",
+          "options": [
+            "sulphur",
+            "sulphuric acid",
+            "sulphur dioxide",
+            "water"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Sulphur is oxidised (0 → +4) by sulphuric acid, which is itself reduced (S: +6 → +4). So H₂SO₄ is the oxidising agent.",
+          "note": "Chapter 10."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "Identify the equation that shows the reaction of ethane with chlorine in the presence of ultraviolet light.",
+          "options": [
+            "C₂H₆ + Cl₂ → C₂H₄Cl₂",
+            "C₂H₆ + Cl₂ → CH₄Cl₂ + H₂",
+            "C₂H₆ + Cl₂ → C₂H₅Cl + HCl",
+            "C₂H₆ + Cl₂ → 2CH₃Cl"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Ethane undergoes substitution: one H atom is replaced by Cl and HCl is also formed.",
+          "note": "Chapter 11."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section A (compulsory): short answer questions (3 marks each).",
+      "marks": "10 × 3 = 30",
+      "type": "open",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "In Period 3 of the periodic table, element B is placed to the left of element A. Choose the correct word: (i) B would have (lower/higher) metallic character than A. (ii) A would probably have (lesser/higher) electron affinity than B. (iii) A would have (greater/smaller) atomic size than B.",
+          "answer": "(i) Higher.\n(ii) Higher.\n(iii) Smaller.\nReason: moving from left to right in a period, metallic character and atomic size decrease and electron affinity increases.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 1."
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Draw the electron dot structure of (a) a molecule of methane, (b) a molecule of nitrogen. [Atomic number: N = 7, C = 6, H = 1]",
+          "answer": "(a) Methane: carbon (2, 4) shares its 4 valence electrons with 4 hydrogen atoms, forming four single bonds: each H has a shared pair (duplet) and carbon has 8 electrons.\n(b) Nitrogen N₂: each N (2, 5) shares three electrons with the other, forming a triple bond :N ≡ N:, with one lone pair on each atom.",
+          "years": [
+            "ICSE 2024"
+          ],
+          "note": "Chapter 2."
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Write a balanced equation for the preparation of (i) copper sulphate from copper carbonate, (ii) zinc carbonate from zinc sulphate.",
+          "answer": "(i) CuCO₃ + H₂SO₄ → CuSO₄ + H₂O + CO₂.\n(ii) ZnSO₄ + Na₂CO₃ → ZnCO₃↓ + Na₂SO₄ (precipitation).",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 3."
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "The percentage composition of a gas is nitrogen 82.35% and hydrogen 17.64%. Find the empirical formula. [N = 14, H = 1]",
+          "answer": "N: 82.35/14 = 5.88; H: 17.64/1 = 17.64.\nDividing by 5.88: N = 1, H = 3.\nEmpirical formula = NH₃.",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 5."
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "For the electro-refining of copper: (i) what is the cathode made up of? (ii) Write the reaction that takes place at the anode.",
+          "answer": "(i) The cathode is a thin sheet of pure copper.\n(ii) Cu → Cu²⁺ + 2e⁻ (the impure copper anode dissolves).",
+          "years": [
+            "ICSE 2018"
+          ],
+          "note": "Chapter 6."
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Write one use of the following alloys: (a) bronze, (b) fuse metal.",
+          "answer": "(a) Bronze: making statues, coins, medals and ship propellers.\n(b) Fuse metal: used as fuse wire in electrical circuits (it melts when the current is too high).",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 7."
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "State a relevant reason: (a) Hydrogen chloride gas cannot be dried over quicklime. (b) Ammonia gas is not collected over water.",
+          "answer": "(a) Quicklime (CaO) is a basic oxide and reacts with the acid gas: CaO + 2HCl → CaCl₂ + H₂O.\n(b) Ammonia is extremely soluble in water.",
+          "years": [
+            "ICSE 2023"
+          ],
+          "note": "Chapter 8."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Give balanced equations for (a) the action of dilute hydrochloric acid on ammonium carbonate, (b) the oxidation of sulphur with hot concentrated nitric acid.",
+          "answer": "(a) (NH₄)₂CO₃ + 2HCl → 2NH₄Cl + H₂O + CO₂.\n(b) S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O.",
+          "years": [
+            "ICSE 2025"
+          ],
+          "note": "Chapter 9."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "Write balanced equations for (i) the oxidising action of concentrated sulphuric acid on carbon, (ii) the behaviour of H₂SO₄ as an acid when it reacts with magnesium, (iii) the dehydrating property of conc. H₂SO₄ with sugar.",
+          "answer": "(i) C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O.\n(ii) Mg + H₂SO₄ (dilute) → MgSO₄ + H₂.\n(iii) C₁₂H₂₂O₁₁ → 12C + 11H₂O.",
+          "years": [
+            "ICSE 2017"
+          ],
+          "note": "Chapter 10."
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Give the structural formulae of (1) 2-methylpropane, (2) ethanoic acid, (3) butan-2-ol.",
+          "answer": "(1) CH₃–CH(CH₃)–CH₃.\n(2) CH₃–COOH.\n(3) CH₃–CH(OH)–CH₂–CH₃.",
+          "years": [
+            "ICSE 2016"
+          ],
+          "note": "Chapter 11."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section B: attempt any four questions (10 marks each).",
+      "marks": "4 × 10 = 40",
+      "type": "open",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "(a) Draw an electron dot diagram to show the formation of (i) methane, (ii) magnesium chloride. [H = 1, C = 6, Mg = 12, Cl = 17] [4]\n(b) State the type of bonding in (i) water, (ii) calcium oxide. [3]\n(c) Give reasons: (a) Inert gases do not form ions. (b) Covalent compounds have a low melting and boiling point. [3]",
+          "answer": "(a) (i) Carbon (2, 4) has 4 outer electrons; each of four hydrogen atoms contributes 1 electron; four shared pairs are formed, so C has an octet and each H has a duplet: H–C–H with two more H.\n(ii) Magnesium (2, 8, 2) loses 2 electrons to form Mg²⁺ (2, 8). Each chlorine (2, 8, 7) gains one electron to form Cl⁻ (2, 8, 8). One Mg²⁺ ion pairs with two Cl⁻ ions: [Cl]⁻ [Mg]²⁺ [Cl]⁻, an ionic compound.\n\n(b) (i) Water has covalent (polar covalent) bonds, formed by sharing electrons between oxygen and hydrogen.\n(ii) Calcium oxide has an electrovalent (ionic) bond: Ca²⁺ and O²⁻.\n\n(c) (a) Their outermost shell is already complete (octet or duplet), so they neither lose nor gain electrons.\n(b) Covalent compounds consist of molecules held together by weak intermolecular forces, which need little energy to overcome.",
+          "note": "Chapter 2.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Identify the salts P and Q: (i) On performing the flame test, P produces a lilac flame and its solution gives a white precipitate with silver nitrate solution, soluble in ammonium hydroxide solution. (ii) When dilute HCl is added to a salt Q, a brisk effervescence is produced and the gas turns lime water milky. When NH₄OH solution is added to the above mixture (after adding dilute HCl), it produces a white precipitate which is soluble in excess NH₄OH. [4]\n(b) Complete: (a) A ___ solution forms a coloured precipitate with ammonium hydroxide which is soluble in excess of it. [ferrous chloride / copper nitrate] [3]\n(c) Give one significant observation when (a) a solution of barium chloride is added to zinc sulphate solution, (b) lead nitrate is heated in a test tube, (c) chlorine gas is passed over moist starch iodide paper. [3]",
+          "answer": "(a) (i) Lilac flame: K⁺. White precipitate with AgNO₃ soluble in NH₄OH: Cl⁻. P is potassium chloride, KCl.\n(ii) Effervescence with CO₂: carbonate. A white precipitate with NH₄OH that dissolves in excess: Zn²⁺. Q is zinc carbonate, ZnCO₃.\n\n(b) Copper nitrate: Cu(OH)₂ is pale blue and dissolves in excess NH₄OH to give a deep blue solution. Ferrous chloride gives a dirty green precipitate that does not dissolve.\n\n(c) (a) A white precipitate of barium sulphate forms.\n(b) Reddish-brown fumes of nitrogen dioxide are given off and a yellow residue of lead monoxide is left.\n(c) The paper turns blue-black (chlorine liberates iodine).",
+          "note": "Chapter 4.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "(a) Aluminium carbide reacts with water: Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄. (i) What mass of aluminium hydroxide is formed from 12 g of aluminium carbide? (ii) What volume of methane at STP is obtained from 12 g of aluminium carbide? [Al₄C₃ = 144; Al(OH)₃ = 78] [4]\n(b) Calcium carbonate reacts with dilute hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. (a) What is the mass of 5 moles of calcium carbonate? (Relative molecular mass = 100) (b) How many moles of HCl will react with 5 moles of calcium carbonate? (c) What is the volume of carbon dioxide liberated at STP at the same time? [3]\n(c) The empirical formula of an organic compound is CHCl₂. If its relative molecular mass is 168, what is its molecular formula? [C = 12, H = 1, Cl = 35.5] [3]",
+          "answer": "(a) Moles of Al₄C₃ = 12/144 = 1/12.\n(i) 1 mole Al₄C₃ gives 4 moles Al(OH)₃, so 4/12 = 1/3 mole = 78/3 = 26 g.\n(ii) 1 mole gives 3 moles CH₄, so 3/12 = 0.25 mole = 0.25 × 22.4 = 5.6 litres.\n\n(b) (a) Mass = 5 × 100 = 500 g.\n(b) 1 mole CaCO₃ needs 2 mole HCl, so 5 moles need 10 moles of HCl.\n(c) 1 mole of CaCO₃ gives 1 mole CO₂, so 5 moles give 5 × 22.4 = 112 litres.\n\n(c) Empirical formula mass = 12 + 1 + 2(35.5) = 84.\nn = 168/84 = 2.\nMolecular formula = (CHCl₂)₂ = C₂H₂Cl₄.",
+          "note": "Chapter 5.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.4",
+          "type": "open",
+          "q": "(a) (i) Name the most common ore of aluminium and write its formula. (ii) Name the process by which the impure ore is purified using a concentrated solution of an alkali. (iii) Write the equation for the formation of aluminium at the cathode during the electrolysis of alumina. [4]\n(b) Name the main component of the following alloys: (i) brass, (ii) duralumin. [3]\n(c) Identify the alloy in each case from the given composition: (a) aluminium, magnesium, manganese, copper; (b) iron, nickel, chromium, carbon. [3]",
+          "answer": "(a) (i) Bauxite, Al₂O₃·2H₂O.\n(ii) Baeyer's process: the ore is heated with concentrated NaOH, the aluminate formed dissolves leaving the iron oxide impurities behind; Al(OH)₃ is then precipitated and heated to give pure alumina.\n(iii) Al³⁺ + 3e⁻ → Al.\n\n(b) (i) Copper (with zinc).\n(ii) Aluminium (with magnesium, manganese and copper).\n\n(c) (a) Duralumin.\n(b) Stainless steel.",
+          "note": "Chapter 7.",
+          "years": [
+            "ICSE 2018",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.5",
+          "type": "open",
+          "q": "(a) Write balanced chemical equations for (i) the action of cold and dilute nitric acid on copper, (ii) the reaction of ammonia with heated copper oxide, (iii) the laboratory preparation of ammonia from ammonium chloride, (iv) the burning of ammonia in air, with the observation. [4]\n(b) NaNO₃ + H₂SO₄ (conc.) → NaHSO₄ + HNO₃ (below 200°C). (a) Give one reason for maintaining the temperature below 200°C. (b) Why is concentrated sulphuric acid used in this reaction? [3]\n(c) Ammonia gas is passed over heated copper(II) oxide in a combustion tube. (a) Name the gas evolved. (b) What will be the colour of the residue left in the tube at the end of the reaction? [3]",
+          "answer": "(a) (i) 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.\n(ii) 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O.\n(iii) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃.\n(iv) 4NH₃ + 3O₂ → 2N₂ + 6H₂O; ammonia burns with a yellowish-green flame.\n\n(b) (a) Above 200°C the nitric acid would decompose (and the normal salt Na₂SO₄ would form, requiring a higher temperature and giving brown fumes of NO₂).\n(b) It is a non-volatile, high-boiling acid, so it displaces the more volatile HNO₃ from its salt.\n\n(c) 3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O.\n(a) Nitrogen gas (and steam is formed).\n(b) Reddish-brown (copper).",
+          "note": "Chapter 9.",
+          "years": [
+            "ICSE 2017",
+            "ICSE 2026",
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.6",
+          "type": "open",
+          "q": "(a) Describe the preparation of ethene from ethanol in the laboratory with the equation and the conditions. Describe a test to distinguish ethene from ethane. [4]\n(b) Draw the structural diagram for (a) 3-methylpentane, (b) propyne, (c) methanal. [3]\n(c) Give the structural formula of (1) 2-chlorobutane, (2) methanal, (3) but-2-yne. [3]",
+          "answer": "(a) Ethanol is heated with excess concentrated sulphuric acid at 170°C: C₂H₅OH → C₂H₄ + H₂O (dehydration); the gas is collected over water. (Heating at 140°C gives diethyl ether instead.)\nTest: pass the gas through bromine in CCl₄ (or bromine water): ethene decolourises the reddish-brown solution (C₂H₄ + Br₂ → C₂H₄Br₂), ethane does not. Ethane is also unreactive with alkaline KMnO₄, which ethene decolourises.\n\n(b) (a) CH₃–CH₂–CH(CH₃)–CH₂–CH₃.\n(b) CH₃–C≡CH.\n(c) H–CHO (H₂C=O).\n\n(c) (1) CH₃–CHCl–CH₂–CH₃.\n(2) H–CHO.\n(3) CH₃–C≡C–CH₃.",
+          "note": "Chapter 11.",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2023"
+          ]
+        }
+      ]
+    }
+  ]
+}

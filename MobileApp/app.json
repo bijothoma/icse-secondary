@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "ICSE Refresher",
+    "slug": "icse-refresher",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bijothoma.icserefresher"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b7a5c",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bijothoma.icserefresher",
+      "versionCode": 2
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-sharing",
+      "./plugins/withShortCmakePath",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "buildArchs": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "useLegacyPackaging": true,
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "backgroundColor": "#0b7a5c",
+          "resizeMode": "contain",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0b3d30"
+          }
+        }
+      ]
+    ],
+    "scheme": "icserefresher",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

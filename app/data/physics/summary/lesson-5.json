@@ -1,0 +1,87 @@
+{
+  "subject": "physics",
+  "lesson": 5,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 5: Refraction through Lenses — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Lenses"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A convex (converging) lens is thicker at the centre; a concave (diverging) lens is thinner at the centre. Terms: optical centre O, principal axis, principal focus F, focal length f (distance OF). The focal length of a convex lens is positive and of a concave lens negative (new Cartesian sign convention; distances measured from O in the direction of the incident light are positive)."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Image formation by a convex lens"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Object at infinity: image at F, real, inverted, highly diminished. Beyond 2F: between F and 2F, real, inverted, diminished. At 2F: at 2F, real, inverted, same size. Between F and 2F: beyond 2F, real, inverted, magnified. At F: at infinity, real, inverted, highly magnified. Between F and O: same side, virtual, erect, magnified (magnifying glass, reading glass). A concave lens always forms a virtual, erect, diminished image between O and F."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Lens formula: 1/v − 1/u = 1/f. Magnification m = v/u = image height/object height (negative for a real, inverted image; for a concave lens |m| < 1). Power P = 1/f (f in metres), unit dioptre (D); convex lens P positive, concave lens negative. A thin lens has a larger focal length than a thick lens of the same material. A lens in water (a denser medium than air) has a longer focal length. The focal length does not change if part of the lens is covered; only the brightness of the image falls."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Exam tips"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Write the data with signs (u is always negative for a real object): u = −24 cm, f = +8 cm, etc. Draw rays: one parallel to the axis (through F), one through the optical centre (undeviated), one through F (emerges parallel). Describe the image by position, nature (real/virtual), orientation and size."
+        ]
+      ]
+    }
+  ]
+}

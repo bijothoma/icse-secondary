@@ -1,0 +1,158 @@
+{
+  "subject": "history",
+  "lesson": 14,
+  "title": "The Forward Bloc and the Indian National Army",
+  "meta": "Chapter practice set · ICSE Class 10 History and Civics",
+  "instructions": [
+    "Answers are written the way the CISCE marking scheme expects: points for each mark.",
+    "A tag such as \"ICSE 2025\" means the question was asked in that year's CISCE paper (2023 to 2026 papers have been read)."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (1 mark each).",
+      "marks": "4 × 1 = 4",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Identify the contributions of Subhash Chandra Bose: P. Supreme Commander of the INA; Q. Signed the Lucknow Pact; R. Led the Quit India Movement; S. Founded the Forward Bloc",
+          "options": [
+            "P and Q",
+            "Q and R",
+            "P and S",
+            "R and S"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Bose led the INA and founded the Forward Bloc."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Forward Bloc aimed to abolish the —",
+          "options": [
+            "Subsidiary Alliance",
+            "Zamindari system",
+            "Doctrine of Lapse",
+            "Dyarchy"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Bose wanted a socialist state."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The INA was founded by —",
+          "options": [
+            "Rash Behari Bose",
+            "Gandhi",
+            "Nehru",
+            "Jinnah"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Rash Behari Bose founded it in 1942; Subhash Bose took over in 1943."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The slogan 'Chalo Delhi' was given by —",
+          "options": [
+            "Tilak",
+            "Subhash Chandra Bose",
+            "Nehru",
+            "Lajpat Rai"
+          ],
+          "answer": "B",
+          "work": "Bose led the INA's march towards Delhi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answers (2 marks each).",
+      "marks": "3 × 2 = 6",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Imagine you were part of the Indian National Army. Mention any two objectives of the army.",
+          "answer": "To liberate India from British rule through armed struggle; to unite Indians of all religions and regions in the freedom struggle.",
+          "years": [
+            "ICSE 2026"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Mention any two objectives of the Forward Bloc.",
+          "answer": "To unite all radical elements in India and win complete independence; to establish a socialist state and abolish the zamindari system.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "Mention two objectives of the INA and what happened to the INA prisoners after the war.",
+          "answer": "To free India from British rule through an armed struggle and to unite all Indians irrespective of religion. After the war the INA officers were tried at the Red Fort (1945-46), which aroused strong nationalist feeling all over India."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Short answer questions (3 marks each).",
+      "marks": "3 × 3 = 9",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Mention any three objectives of the Forward Bloc.",
+          "answer": "(1) To unite all radical and anti-imperialist forces of the Congress. (2) To achieve complete independence for India by all means including force. (3) To abolish the zamindari system and set up a socialist state.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Mention any three contributions of Subhash Chandra Bose.",
+          "answer": "(1) He founded the Forward Bloc in 1939. (2) He reorganised the INA as Supreme Commander and set up the Azad Hind Government. (3) He inspired Indians with slogans such as 'Delhi Chalo' and 'Give me blood, I will give you freedom'; he formed the Rani Jhansi Regiment.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Who was the founder of the Indian National Army? Mention three of its objectives.",
+          "answer": "Rash Behari Bose (with Captain Mohan Singh), and Subhash Chandra Bose later led it. Objectives: (1) to free India from British rule by armed struggle; (2) to bring all Indians together irrespective of religion; (3) to set up a free Indian government.",
+          "years": [
+            "ICSE 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Long answer questions (4 marks each).",
+      "marks": "1 × 4 = 4",
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Discuss the role of Subhash Chandra Bose and the Indian National Army in the freedom struggle.",
+          "answer": "Bose differed from Gandhi on methods and formed the Forward Bloc. He escaped to Germany and then Japan, took over the INA in 1943 and formed the Provisional Government of Free India. The INA reached the borders of India (Imphal) but was defeated. Though defeated, the INA inspired Indians in the armed forces; the INA trials of 1945-46 and the Royal Indian Navy mutiny shook British confidence in the loyalty of the Indian army."
+        }
+      ]
+    }
+  ]
+}

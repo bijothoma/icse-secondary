@@ -1,0 +1,233 @@
+{
+  "subject": "biology",
+  "lesson": 2,
+  "title": "Genetics",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Four friends P, Q, R and S gave examples of genetic disorders. P: colour blindness and malaria. Q: albinism and cholera. R: haemophilia and colour blindness. S: haemophilia and albinism. Who gave the correct examples?",
+          "options": [
+            "P and Q",
+            "R and S",
+            "P and R",
+            "Q and S"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026",
+            "ICSE 2024"
+          ],
+          "work": "Haemophilia, colour blindness and albinism are genetic disorders; malaria and cholera are infectious diseases. Only R and S named two genetic disorders."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "A family has a history of colour blindness. The mother is a carrier (XᶜX) and the father has normal vision (XY). The probability of their sons being colour blind is —",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "0%"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Sons get the father's Y and one of the mother's X chromosomes: half receive Xᶜ and are colour blind: 50%."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "A scientist cut the tails of all the mice and made them reproduce. The phenotype of the offspring will be —",
+          "options": [
+            "all offspring will be tailless",
+            "a mix of tailed and tailless offspring",
+            "all offspring will have tails",
+            "the tails cannot be predicted"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Acquired characters (like a cut tail) are not inherited, since the genes are unchanged."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "A zygote which has the Y chromosome inherited from the father will develop into a —",
+          "options": [
+            "boy or girl depending on the mother's chromosome",
+            "girl",
+            "either a boy or a girl",
+            "boy"
+          ],
+          "answer": "D",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "A Y-bearing sperm (XY zygote) always produces a boy."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The sex chromosome in a human ovum is —",
+          "options": [
+            "X chromosome",
+            "Y chromosome",
+            "both X and Y",
+            "either X or Y"
+          ],
+          "answer": "A",
+          "fixed": true,
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "A woman is XX, so every ovum carries one X chromosome."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "13 × 2 = 26",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Mention the two pairs of nitrogenous bases that pair with each other by hydrogen bonds in a DNA strand.",
+          "answer": "Adenine pairs with thymine (A=T, two hydrogen bonds) and guanine pairs with cytosine (G≡C, three hydrogen bonds).",
+          "years": [
+            "ICSE 2025",
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "What is the structure of DNA as proposed by Watson and Crick?",
+          "answer": "DNA is a double helix: two polynucleotide strands wound round each other like a twisted ladder, with a sugar–phosphate backbone and base pairs (A–T, G–C) held by hydrogen bonds forming the rungs.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "State Mendel's law of segregation.",
+          "answer": "The two alleles of a gene pair separate (segregate) during gamete formation, so each gamete receives only one allele of each pair, and the alleles come together again randomly at fertilisation.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State Mendel's law of dominance. What does the 3 : 1 ratio in the F₂ generation represent?",
+          "answer": "When two contrasting alleles of a trait are present in an individual, only one (the dominant allele) expresses itself in the F₁, and the other (recessive) remains hidden.\nThe 3 : 1 ratio is the phenotypic ratio: 3 showing the dominant character to 1 showing the recessive character.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "A pure-breeding red flower variety of pea (RR) is crossed with a pure-breeding white flower variety (rr). Draw a Punnett square to find the phenotypic and genotypic ratios in the F₂ generation.",
+          "answer": "F₁: all Rr (red). F₁ × F₁: Rr × Rr, gametes R, r and R, r.\nPunnett square: R/R → RR; R/r → Rr; r/R → Rr; r/r → rr.\nPhenotypic ratio: 3 red : 1 white. Genotypic ratio: 1 RR : 2 Rr : 1 rr.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Define mutation.",
+          "answer": "A mutation is a sudden, heritable change in the genetic material (a gene or chromosome) of an organism.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "The theory of inheritance of acquired characters was proposed by Watson and Crick. Correct the statement.",
+          "answer": "It was proposed by Lamarck (Watson and Crick described the structure of DNA).",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Name the number of chromosomes in a human nerve cell. Which bonds hold the complementary nitrogenous bases of DNA together?",
+          "answer": "46 chromosomes (23 pairs).\nHydrogen bonds.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "In each set pick the odd term and name the category: (i) thymine, cytosine, adenine, pepsin; (ii) typhoid, haemophilia, albinism, colour blindness.",
+          "answer": "(i) Odd term: pepsin; the others are nitrogenous bases of DNA.\n(ii) Odd term: typhoid (an infectious disease); the others are genetic disorders.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.10",
+          "type": "open",
+          "q": "Define a gene. Why are haemophilia and colour blindness more common in males? What is the chance of affected sons from a carrier mother and a normal father?",
+          "answer": "A gene is a segment of DNA that controls a trait.\nThe genes are on the X chromosome; a male has one X, so a single recessive gene is expressed. Carrier mother × normal father: 50% of sons are affected, none of the daughters (half are carriers)."
+        },
+        {
+          "id": "2.11",
+          "type": "open",
+          "q": "Name two autosomal recessive disorders.",
+          "answer": "Albinism and sickle-cell anaemia."
+        },
+        {
+          "id": "2.12",
+          "type": "open",
+          "q": "Define genotype and phenotype and state the ratio of the F₂ generation of a monohybrid cross.",
+          "answer": "The genotype is the genetic constitution of an organism (e.g. Tt); the phenotype is its observable character (tall). The F₂ phenotypic ratio is 3 : 1 and the genotypic ratio 1 : 2 : 1."
+        },
+        {
+          "id": "2.13",
+          "type": "open",
+          "q": "What is the phenotypic ratio in a dihybrid cross and which law does it show? What is Down syndrome?",
+          "answer": "9 : 3 : 3 : 1; the law of independent assortment. Down syndrome is a disorder caused by an extra chromosome 21 (trisomy), so the person has 47 chromosomes."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A tall pea plant (TT) is crossed with a dwarf plant (tt). Show the cross up to the F₂ generation with a Punnett square, and give the phenotypic and genotypic ratios.",
+          "answer": "Parents: TT × tt; gametes T and t. F₁: all Tt (tall).\nF₁ × F₁: Tt × Tt, gametes T, t and T, t.\nF₂ (Punnett square): TT, Tt, Tt, tt.\nPhenotypic ratio: 3 tall : 1 dwarf. Genotypic ratio: 1 TT : 2 Tt : 1 tt."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Explain how the sex of a child is determined in humans. Why is the father, and not the mother, responsible for the sex of the child?",
+          "answer": "A woman has XX chromosomes, so all her ova carry X. A man has XY, so half of his sperms carry X and half carry Y.\nIf an X-bearing sperm fertilises the ovum the zygote is XX (girl); if a Y-bearing sperm fertilises it, the zygote is XY (boy). The probability of each is 50%.\nSince only the father produces two types of gametes, the sex is determined by the type of sperm."
+        }
+      ]
+    }
+  ]
+}

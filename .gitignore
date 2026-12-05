@@ -1,0 +1,18 @@
+# Downloaded past papers (third-party copies of CISCE papers) and working files
+/papers/
+/scratch/
+/.claude/
+*.docx
+Trust_Deed_*
+
+# Python
+__pycache__/
+
+# Mobile app: dependencies, generated native code, bundled content and built APKs
+MobileApp/node_modules/
+MobileApp/android/
+MobileApp/.expo/
+MobileApp/dist-apk/
+MobileApp/content/
+MobileApp/src/lib/registry.ts
+MobileApp/build-apk.log

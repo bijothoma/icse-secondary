@@ -1,0 +1,194 @@
+{
+  "subject": "biology",
+  "lesson": 8,
+  "title": "The Excretory System",
+  "meta": "Chapter practice set · ICSE Class 10 Biology",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "A person suffering from kidney failure has proteins in the urine. This condition is called —",
+          "options": [
+            "haematuria",
+            "glycosuria",
+            "albuminuria",
+            "anaemia"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Presence of albumin (protein) in urine is albuminuria (damage of the glomerular filter). Blood: haematuria; sugar: glycosuria."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Assertion (A): Deficiency of antidiuretic hormone causes an increase in urination. Reason (R): Antidiuretic hormone acts on the kidney to reabsorb water from the kidney tubules.",
+          "options": [
+            "A true, R false",
+            "A false, R true",
+            "both true",
+            "both false"
+          ],
+          "answer": "C",
+          "fixed": true,
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "ADH makes the tubules reabsorb water; without it less water is reabsorbed and the urine volume increases (diabetes insipidus). R explains A."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The hormone that affects urination is —",
+          "options": [
+            "adrenaline",
+            "vasopressin",
+            "oestrogen",
+            "thyroxine"
+          ],
+          "answer": "B",
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "Vasopressin (ADH) regulates the reabsorption of water in the kidney tubules."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "The pale yellow colour of normal human urine is due to the pigment —",
+          "options": [
+            "melanin",
+            "anthocyanin",
+            "urochrome",
+            "haemoglobin"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2023"
+          ],
+          "work": "Urochrome, a bile pigment derivative (from the breakdown of haemoglobin), colours urine pale yellow."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "The nephrons discharge their urine at the —",
+          "options": [
+            "urinary bladder",
+            "urethra",
+            "renal pelvis",
+            "renal pyramid"
+          ],
+          "answer": "C",
+          "years": [
+            "ICSE 2016"
+          ],
+          "work": "The collecting ducts open into the renal pelvis, which leads to the ureter."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "8 × 2 = 16",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Name the main nitrogenous waste formed in the body. Which organ produces urea?",
+          "answer": "Urea.\nThe liver (by deamination of amino acids).",
+          "years": [
+            "ICSE 2024",
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Differentiate between the afferent arteriole and the efferent arteriole (diameter).",
+          "answer": "The afferent arteriole (bringing blood to the glomerulus) is wider; the efferent arteriole (carrying blood away) is narrower. This difference creates the high pressure needed for filtration.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "The renal cortex has a dotted appearance and the renal medulla a striped appearance. Explain.",
+          "answer": "The cortex contains the Malpighian capsules (glomeruli) and the convoluted tubules, which look like dots in section. The medulla contains the loops of Henle and the collecting ducts running parallel, which look like stripes.",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "What is micturition? What is the difference between the functions of the urethra and the uterus?",
+          "answer": "Micturition is the voiding of urine from the urinary bladder to the outside.\nThe urethra carries urine (and semen in males) out of the body; the uterus is the organ in which the embryo develops during pregnancy.",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "Differentiate between the renal cortex and renal medulla on the basis of the parts of the nephrons present.",
+          "answer": "Renal cortex: Malpighian capsules (Bowman's capsule + glomerulus), proximal and distal convoluted tubules.\nRenal medulla: loops of Henle and collecting ducts.",
+          "years": [
+            "ICSE 2017"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Name the structural and functional unit of the kidney. Where is the proximal convoluted tubule located?",
+          "answer": "The nephron.\nIn the renal cortex of the kidney, after the Bowman's capsule.",
+          "years": [
+            "ICSE 2019",
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Why is kidney transplant a better solution than dialysis for kidney failure?",
+          "answer": "A transplanted kidney does the work permanently, whereas dialysis only cleans the blood temporarily and must be repeated regularly."
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Define excretion and name four excretory wastes.",
+          "answer": "Excretion is the removal of metabolic wastes from the body: urea, uric acid, CO₂, bile pigments and excess salts."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "2 × 4 = 8",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Draw a labelled diagram of a nephron and describe in brief the process of urine formation.",
+          "answer": "Diagram labels: Bowman's capsule, glomerulus, afferent and efferent arterioles, proximal convoluted tubule, loop of Henle (descending and ascending limb), distal convoluted tubule, collecting duct, peritubular capillaries.\nUrine formation: (1) ultrafiltration in the Bowman's capsule: water, glucose, urea, salts pass out of the glomerulus under pressure; (2) selective reabsorption in the PCT and loop of Henle: all glucose, amino acids, most water and needed salts return to the blood; (3) tubular secretion in the DCT: excess K⁺, H⁺, drugs are added to the filtrate; (4) the urine flows through the collecting duct into the renal pelvis, ureter and bladder."
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Distinguish between diabetes insipidus and diabetes mellitus, and between glycosuria and albuminuria.",
+          "answer": "Diabetes insipidus: hyposecretion of ADH from the posterior pituitary; large volumes of dilute urine, great thirst. Diabetes mellitus: hyposecretion of insulin from the pancreas; high blood and urine sugar.\nGlycosuria: sugar in urine (diabetes mellitus). Albuminuria: protein (albumin) in urine (kidney damage)."
+        }
+      ]
+    }
+  ]
+}

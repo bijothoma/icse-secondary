@@ -1,0 +1,315 @@
+{
+  "subject": "english2",
+  "lesson": 901,
+  "title": "Model Question Paper 1",
+  "meta": "Time: 2 hours · Maximum marks: 80 · ICSE Literature in English (Paper 2) layout: Section A 16, Sections B, C and D 16 each + one more question",
+  "instructions": [
+    "Section A is compulsory. Attempt one question from each of Sections B, C and D, and one other question from any Section of your choice.",
+    "Each question in Sections B-D carries 16 marks: parts (i) to (iv) 3 marks each and part (v) 4 marks. Marks: Section A 16 + one question each from B, C and D (3 × 16) + one other question of your choice (16) = 80.",
+    "Section A covers all three sections (6 drama, 5 prose and 5 poetry questions, spread over every text) and the six questions in B-D cover all three Acts, four stories and the poems.",
+    "Short extracts of Shakespeare and the poems in the public domain are quoted; for other texts questions are asked on the story or poem."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Section A (compulsory): choose the correct answers.",
+      "marks": "16 × 1 = 16",
+      "type": "mcq",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "Caesar's last words were —",
+          "options": [
+            "'Et tu, Brute?'",
+            "'Long live Rome'",
+            "'Beware the ides'",
+            "'Save me, Antony'"
+          ],
+          "answer": "A",
+          "work": "He says 'Et tu, Brute? Then fall, Caesar.'",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Who struck the first blow at Caesar?",
+          "options": [
+            "Brutus",
+            "Cassius",
+            "Casca",
+            "Cinna"
+          ],
+          "answer": "C",
+          "work": "Casca stabbed him first.",
+          "note": "Julius Caesar, Act III."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "The three men who formed the Triumvirate were —",
+          "options": [
+            "Brutus, Cassius, Casca",
+            "Antony, Octavius, Lepidus",
+            "Caesar, Pompey, Crassus",
+            "Antony, Cassius, Octavius"
+          ],
+          "answer": "B",
+          "work": "Antony, Octavius and Lepidus.",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Brutus accuses Cassius of having —",
+          "options": [
+            "an itching palm",
+            "a cunning mind",
+            "a weak heart",
+            "a poor army"
+          ],
+          "answer": "A",
+          "work": "He accuses him of accepting bribes.",
+          "note": "Julius Caesar, Act IV."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Cassius dies by —",
+          "options": [
+            "falling in battle",
+            "being killed by Pindarus with the sword that killed Caesar",
+            "poison",
+            "drowning"
+          ],
+          "answer": "B",
+          "work": "He orders Pindarus to stab him.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.6",
+          "type": "mcq",
+          "q": "Brutus dies by —",
+          "options": [
+            "Antony's sword",
+            "falling on his sword held by Strato",
+            "poison",
+            "execution"
+          ],
+          "answer": "B",
+          "work": "Strato holds the sword and Brutus runs on it.",
+          "note": "Julius Caesar, Act V."
+        },
+        {
+          "id": "1.7",
+          "type": "mcq",
+          "q": "The narrator went to the photographer to have —",
+          "options": [
+            "a passport photo",
+            "a portrait to leave behind",
+            "a wedding photo",
+            "a group photograph"
+          ],
+          "answer": "B",
+          "work": "He wanted his friends and family to remember him.",
+          "note": "With the Photographer (Stephen Leacock)."
+        },
+        {
+          "id": "1.8",
+          "type": "mcq",
+          "q": "Martin lives on the —",
+          "options": [
+            "ninth floor",
+            "tenth floor",
+            "seventeenth floor",
+            "eighteenth floor"
+          ],
+          "answer": "C",
+          "work": "The apartment is on the seventeenth floor.",
+          "note": "The Elevator (William Sleator)."
+        },
+        {
+          "id": "1.9",
+          "type": "mcq",
+          "q": "The story is set in —",
+          "options": [
+            "India",
+            "Ghana",
+            "England",
+            "America"
+          ],
+          "answer": "B",
+          "work": "Ama Ata Aidoo is a Ghanaian writer and the story is set in Ghana.",
+          "note": "The Girl Who Can (Ama Ata Aidoo)."
+        },
+        {
+          "id": "1.10",
+          "type": "mcq",
+          "q": "Leonard Mead is a —",
+          "options": [
+            "policeman",
+            "writer",
+            "doctor",
+            "teacher"
+          ],
+          "answer": "B",
+          "work": "He tells the car he is a writer.",
+          "note": "The Pedestrian (Ray Bradbury)."
+        },
+        {
+          "id": "1.11",
+          "type": "mcq",
+          "q": "The last lesson was in —",
+          "options": [
+            "German",
+            "French",
+            "English",
+            "Latin"
+          ],
+          "answer": "B",
+          "work": "The order from Berlin ended French teaching.",
+          "note": "The Last Lesson (Alphonse Daudet)."
+        },
+        {
+          "id": "1.12",
+          "type": "mcq",
+          "q": "In the poem, the ghosts that haunt the houses are —",
+          "options": [
+            "cruel and violent",
+            "silent and harmless",
+            "angry spirits seeking revenge",
+            "visible to everyone"
+          ],
+          "answer": "B",
+          "work": "They move 'with no harm' and without noise.",
+          "note": "Haunted Houses (H.W. Longfellow)."
+        },
+        {
+          "id": "1.13",
+          "type": "mcq",
+          "q": "Who threw the glove into the lion's den?",
+          "options": [
+            "King Francis",
+            "De Lorge",
+            "the lady",
+            "a courtier"
+          ],
+          "answer": "C",
+          "work": "The lady dropped her glove.",
+          "note": "The Glove and the Lions (Leigh Hunt)."
+        },
+        {
+          "id": "1.14",
+          "type": "mcq",
+          "q": "'Great trees' in the poem stand for —",
+          "options": [
+            "forests",
+            "great and noble people",
+            "tall buildings",
+            "ancient gods"
+          ],
+          "answer": "B",
+          "work": "They are a metaphor for great souls.",
+          "note": "When Great Trees Fall (Maya Angelou)."
+        },
+        {
+          "id": "1.15",
+          "type": "mcq",
+          "q": "The speck on the paper was actually —",
+          "options": [
+            "a drop of ink",
+            "a tiny insect (mite)",
+            "a dust particle",
+            "a hair"
+          ],
+          "answer": "B",
+          "work": "It was a tiny mite.",
+          "note": "A Considerable Speck (Robert Frost)."
+        },
+        {
+          "id": "1.16",
+          "type": "mcq",
+          "q": "Who is the singer in the poem?",
+          "options": [
+            "Bhisma Lochan Sharma",
+            "Hari Sharma",
+            "Gobardhan",
+            "King Francis"
+          ],
+          "answer": "A",
+          "work": "Sukumar Ray's poem names the singer Bhisma Lochan Sharma.",
+          "note": "The Power of Music (Sukumar Ray)."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Section B - Drama: Julius Caesar (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "Question 2 - Julius Caesar, Act 3, Scene 1\nRead the extract and answer the questions that follow:\nCaesar: I could be well moved, if I were as you:\nIf I could pray to move, prayers would move me:\nBut I am constant as the northern star,\nOf whose true-fix'd and resting quality\nThere is no fellow in the firmament.\n\n(i) To whom is Caesar speaking? What request has just been made to him? [3]\n(ii) Explain: 'I could be well moved, if I were as you.' [3]\n(iii) What does 'constant as the northern star' mean? What does it reveal of Caesar's character? [3]\n(iv) What happens immediately after Caesar says these words? [3]\n(v) Which warnings did Caesar ignore before this? Do you think he was foolish? Give a reason. [4]",
+          "answer": "(i) He speaks to Metellus Cimber and the other conspirators (Brutus and Cassius have also knelt). They ask him to repeal the banishment of Publius Cimber, Metellus's brother.\n(ii) Caesar says that if he were like them he too would be moved by a petition; but he is not a man who changes his mind.\n(iii) He is fixed and unchanging like the pole star. It shows his pride, arrogance and stubbornness: he believes he is beyond all persuasion.\n(iv) Casca stabs him first ('Speak, hands, for me!'), the other conspirators follow, and Brutus strikes last. Caesar says, 'Et tu, Brute? Then fall, Caesar.'\n(v) He ignored the soothsayer's 'Beware the ides of March', Artemidorus's letter (saying 'What touches us ourself shall be last served') and Calpurnia's dream. His overconfidence and pride, shown in this very speech, made him ignore danger, so his fall seems the result of his own foolishness.",
+          "note": "Julius Caesar, Act III"
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "Question 3 - Julius Caesar, Act 5, Scene 5\nRead the extract and answer the questions that follow:\nAntony: This was the noblest Roman of them all:\nAll the conspirators save only he\nDid that they did in envy of great Caesar;\nHe only, in a general honest thought\nAnd common good to all, made one of them.\n\n(i) Where is Antony speaking and over whose body? [3]\n(ii) What does Antony mean by 'in envy of great Caesar'? [3]\n(iii) Explain 'in a general honest thought and common good to all'. [3]\n(iv) How does Brutus die? Why did he choose to die in this way? [3]\n(v) What does Octavius say about Brutus? What does this show of him and of Antony? [4]",
+          "answer": "(i) In Brutus's tent on the battlefield of Philippi, over the dead body of Brutus.\n(ii) The other conspirators killed Caesar out of jealousy of his greatness and power.\n(iii) Brutus joined the conspiracy only with an honest belief that it was good for all the Romans, not for any selfish gain.\n(iv) He runs on his sword held by Strato. He did not want to be captured and led in triumph through Rome, and he believed Caesar's ghost had marked him for death.\n(v) Octavius says they should treat Brutus 'according to his virtue' with respect and the rites of burial in his own tent. It shows the generosity and fairness of both victors.",
+          "note": "Julius Caesar, Act V"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Section C - Prose: Short Stories (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "Question 4 - 'The Elevator' by William Sleator\n(i) Describe Martin's apartment building and the elevator that he disliked. [3]\n(ii) Why does Martin not want to use the stairs? [3]\n(iii) What does the large woman do on the second occasion that frightens Martin? [3]\n(iv) How does Martin's father treat him in the hospital and afterwards? [3]\n(v) How does the author create horror at the end of the story? [4]",
+          "answer": "(i) The building is old; Martin lives on the seventeenth floor. The elevator is small, dim and shuddering, and it slams shut and stops between floors.\n(ii) The stairwell is dark and echoing, and he arrives exhausted and frightened.\n(iii) She boards at the third floor and presses the eighteenth-floor button; she stares at him and watches him leave at seventeen, so he realises she knows where he lives.\n(iv) He is indifferent and harsh: he leaves Martin alone in the elevator on the way home and tells him to 'grow up'.\n(v) By leaving Martin alone and injured, with the woman pressing STOP and saying 'Hello, Martin'; the story stops without explaining her intention, which leaves the reader with terror.",
+          "note": "The Elevator"
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "Question 5 - 'The Last Lesson' by Alphonse Daudet\n(i) Why was Franz tempted to skip school that morning and what stopped him? [3]\n(ii) What was unusual about the classroom that morning? [3]\n(iii) What does M. Hamel say about the French language? [3]\n(iv) Why had the old villagers come to the class? [3]\n(v) What is the significance of 'Vive la France!' on the blackboard? What theme does the story bring out? [4]",
+          "answer": "(i) The weather was warm and bright, with birds and Prussian soldiers drilling; but he resisted and ran to school.\n(ii) It was as quiet as a Sunday morning; M. Hamel wore his best clothes and the villagers sat on the back benches.\n(iii) That it is the most beautiful, clearest and most logical language, which they must guard among themselves and never forget.\n(iv) To thank M. Hamel for forty years of faithful service and to show their respect for their country, as it was the last lesson.\n(v) M. Hamel is too overcome to speak; his words show love for his country and its language. The story shows patriotism and the importance of the mother tongue.",
+          "note": "The Last Lesson"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Section D - Poetry (answer one question).",
+      "marks": "16",
+      "type": "open",
+      "fixed": true,
+      "questions": [
+        {
+          "id": "4.1",
+          "type": "open",
+          "q": "Question 6 - 'Haunted Houses' by H.W. Longfellow\nRead the extract and answer the questions that follow:\nAll houses wherein men have lived and died\nAre haunted houses. Through the open doors\nThe harmless phantoms on their errands glide,\nWith feet that make no sound upon the floors.\n\n(i) What does the poet say about all houses in which men have lived and died? [3]\n(ii) What does 'The harmless phantoms on their errands glide' tell us about the ghosts? [3]\n(iii) Explain 'With feet that make no sound upon the floors.' [3]\n(iv) What other places in the house do the ghosts visit? What does the poet say about the guests at table? [3]\n(v) What is the central idea of the poem? What is the tone? [4]",
+          "answer": "(i) That they are haunted by spirits of the dead.\n(ii) They are gentle and harmless, move about on their business and are not to be feared.\n(iii) They move silently, so that they are felt but not heard.\n(iv) They are met at the doorway, on the stair and along the passages, and there are more guests at table than the hosts invited.\n(v) The past is still present around us; the spirit world surrounds the world of the senses. The tone is quiet, reflective and calm.",
+          "note": "Haunted Houses"
+        },
+        {
+          "id": "4.2",
+          "type": "open",
+          "q": "Question 7 - 'The Glove and the Lions' by Leigh Hunt\nRead the extract and answer the questions that follow:\nHe bowed, and in a moment leaped among the lions wild:\nThe leap was quick, return was quick, he has regained his place,\nThen threw the glove, but not with love, right in the lady's face.\n\n(i) Who is 'he'? Why did he leap among the lions? [3]\n(ii) What does 'The leap was quick, return was quick' tell us about him? [3]\n(iii) Why did he throw the glove 'but not with love'? [3]\n(iv) What did King Francis say after this? [3]\n(v) What is the moral of the poem? Do you admire the lady or the Count? Give a reason. [4]",
+          "answer": "(i) Count de Lorge, who loved the lady. She had dropped her glove among the lions to test his love.\n(ii) He acted quickly and fearlessly and returned unharmed.\n(iii) He threw it in anger and contempt; he realised she had risked his life for her vanity.\n(iv) He said 'rightly done!' and added that it was not love but vanity that sets love such a task.\n(v) Love must not be tested by foolish or cruel acts; courage with self-respect is admirable. We admire the Count, who showed courage and dignity.",
+          "note": "The Glove and the Lions"
+        }
+      ]
+    }
+  ]
+}

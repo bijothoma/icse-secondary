@@ -1,0 +1,214 @@
+{
+  "subject": "physics",
+  "lesson": 6,
+  "title": "Spectrum and Electromagnetic Waves",
+  "meta": "Chapter practice set · ICSE Class 10 Physics",
+  "instructions": [
+    "Every answer shows the working or reasoning, as the CISCE marking scheme expects.",
+    "A tag such as \"ICSE 2019\" means the question (or one very close to it) was asked in that year's paper."
+  ],
+  "sections": [
+    {
+      "no": 1,
+      "title": "Choose the correct answer (Section A, 1 mark each).",
+      "marks": "5 × 1 = 5",
+      "questions": [
+        {
+          "id": "1.1",
+          "type": "mcq",
+          "q": "When a blackened bulb thermometer is moved beyond the red region of the visible spectrum, there is a rapid rise in the temperature. This is due to the presence of —",
+          "options": [
+            "infrared radiations",
+            "ultraviolet radiations",
+            "X-rays",
+            "radio waves"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "The region beyond the red end of the visible spectrum contains infrared (heat) radiation, which is absorbed by the blackened bulb and heats it."
+        },
+        {
+          "id": "1.2",
+          "type": "mcq",
+          "q": "Assertion (A): Tiny air molecules scatter blue light more than red light. Reason (R): The refractive index of a medium is greater for blue light than for red light.",
+          "options": [
+            "(A) is true but (R) is false",
+            "(A) is false but (R) is true",
+            "Both are true and (R) is the correct explanation of (A)",
+            "Both are true but (R) is not the correct explanation of (A)"
+          ],
+          "answer": "D",
+          "fixed": true,
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "(A) is true: blue has a shorter wavelength and scatters more. (R) is also true, but scattering depends on the wavelength relative to the size of the particles, not on the refractive index, so (R) does not explain (A)."
+        },
+        {
+          "id": "1.3",
+          "type": "mcq",
+          "q": "Which is the correct ascending order of wavelength of electromagnetic waves?",
+          "options": [
+            "gamma rays, visible light, microwaves",
+            "microwaves, visible light, gamma rays",
+            "gamma rays, microwaves, visible light",
+            "microwaves, gamma rays, visible light"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2025"
+          ],
+          "work": "Gamma rays have the shortest wavelength, then visible light, then microwaves."
+        },
+        {
+          "id": "1.4",
+          "type": "mcq",
+          "q": "Assertion (A): Ultraviolet radiations are scattered more than microwave radiations. Reason (R): The wavelength of ultraviolet radiation is more than the wavelength of microwave radiation.",
+          "options": [
+            "Both A and R are true",
+            "A is true but R is false",
+            "A is false but R is true",
+            "Both A and R are false"
+          ],
+          "answer": "B",
+          "fixed": true,
+          "years": [
+            "ICSE 2024"
+          ],
+          "work": "UV has a shorter wavelength than microwaves, so it is scattered more (A true). R says the opposite, so R is false."
+        },
+        {
+          "id": "1.5",
+          "type": "mcq",
+          "q": "Which radiation is used to detect fake currency notes?",
+          "options": [
+            "ultraviolet",
+            "infrared",
+            "microwaves",
+            "radio waves"
+          ],
+          "answer": "A",
+          "years": [
+            "ICSE 2026"
+          ],
+          "work": "Genuine notes carry markings that fluoresce under ultraviolet light, which is used to detect fakes."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "Short answer questions (2 to 3 marks each).",
+      "marks": "9 × 2 = 18",
+      "questions": [
+        {
+          "id": "2.1",
+          "type": "open",
+          "q": "An electromagnetic radiation is used for photography in fog. (i) Identify the radiation. (ii) Why is it ideal for this purpose?",
+          "answer": "(i) Infrared radiation.\n(ii) It has a longer wavelength than visible light, so it is scattered very little by the fog droplets and passes through them.",
+          "years": [
+            "ICSE 2019"
+          ]
+        },
+        {
+          "id": "2.2",
+          "type": "open",
+          "q": "(i) Why is the ratio of the velocities of light of wavelengths 4000 Å and 8000 Å in vacuum 1 : 1? (ii) Which of the two wavelengths has the higher frequency?",
+          "answer": "(i) In vacuum all electromagnetic waves travel with the same speed, 3 × 10⁸ m/s, whatever their wavelength.\n(ii) From v = fλ the frequency is inversely proportional to the wavelength, so 4000 Å has the higher frequency.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.3",
+          "type": "open",
+          "q": "(i) Define scattering. (ii) The smoke from a fire looks white. Which statement is true: (1) the particles are bigger than the wavelength of light; (2) the particles are smaller than the wavelength of light?",
+          "answer": "(i) Scattering is the process in which light is absorbed by particles of a medium and re-emitted in different directions.\n(ii) Statement 1. When the particles are larger than the wavelength, all colours are scattered about equally, so the smoke looks white.",
+          "years": [
+            "ICSE 2018"
+          ]
+        },
+        {
+          "id": "2.4",
+          "type": "open",
+          "q": "State the dependence of the angle of deviation of a prism on (i) the refractive index of the material of the prism, (ii) the wavelength of light.",
+          "answer": "(i) The greater the refractive index, the greater the deviation (flint glass deviates more than crown glass).\n(ii) The angle of deviation decreases as the wavelength increases (violet deviates most, red least).",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.5",
+          "type": "open",
+          "q": "What is meant by scattering of light? Which colour of white light is scattered the least, and why?",
+          "answer": "Scattering is the absorption and re-emission of light in different directions by particles in its path.\nRed light is scattered the least because it has the longest wavelength (scattering ∝ 1/λ⁴); violet is scattered the most.",
+          "years": [
+            "ICSE 2016"
+          ]
+        },
+        {
+          "id": "2.6",
+          "type": "open",
+          "q": "Infrared radiations are used in warfare. Explain why.",
+          "answer": "Infrared passes through fog, haze and smoke and is emitted by warm bodies, so infrared cameras and sensors can detect soldiers and vehicles at night and through haze (night-vision and heat-seeking equipment).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "2.7",
+          "type": "open",
+          "q": "Why do we use red colour as a danger signal on top of a skyscraper?",
+          "answer": "Red has the longest wavelength among the visible colours, so it is scattered the least by the atmosphere and can be seen from a long distance.",
+          "years": [
+            "ICSE 2024"
+          ]
+        },
+        {
+          "id": "2.8",
+          "type": "open",
+          "q": "Why are electromagnetic waves not deflected by electric or magnetic fields? State two uses of microwaves.",
+          "answer": "They carry no charge.\nMicrowaves are used in microwave ovens, radar and communication."
+        },
+        {
+          "id": "2.9",
+          "type": "open",
+          "q": "State one use each of X-rays and gamma rays. What is the relation between the frequency and the energy of an electromagnetic wave?",
+          "answer": "X-rays: detecting bone fractures and security checks. Gamma rays: sterilisation and cancer treatment.\nHigher frequency means more energy (E = hf)."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Long answer questions (3 to 5 marks each).",
+      "marks": "3 × 4 = 12",
+      "questions": [
+        {
+          "id": "3.1",
+          "type": "open",
+          "q": "A ray of light is incident at 45° on an equilateral prism; a violet and a red ray emerge from it. (a) Name the phenomenon shown as the ray enters and emerges. (b) State its cause. (c) Which colour is deviated more? (d) Which travels faster in glass?",
+          "answer": "(a) Dispersion of light.\n(b) The refractive index of glass is different for different colours (it is greater for violet than for red), so each colour is deviated by a different angle.\n(c) Violet is deviated more.\n(d) Red travels faster in glass (lower refractive index).",
+          "years": [
+            "ICSE 2023"
+          ]
+        },
+        {
+          "id": "3.2",
+          "type": "open",
+          "q": "(a) Name the radiation for which a quartz prism is used to study the spectrum. (b) Name the radiations used in remote sensing devices. (c) Name one property common to all electromagnetic radiations.",
+          "answer": "(a) Ultraviolet radiation (glass absorbs UV, quartz transmits it).\n(b) Infrared radiation.\n(c) All electromagnetic waves travel at the same speed, 3 × 10⁸ m/s, in vacuum (they are also transverse and need no medium).",
+          "years": [
+            "ICSE 2025"
+          ]
+        },
+        {
+          "id": "3.3",
+          "type": "open",
+          "q": "Name the electromagnetic radiation (a) used to detect fractures in bones, (b) which has the highest frequency, (c) which has the lowest frequency. Give one use of each of (b) and (c).",
+          "answer": "(a) X-rays.\n(b) Gamma rays; used to kill cancer cells and to sterilise surgical instruments.\n(c) Radio waves; used for radio and TV broadcasting."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "subject": "geography",
+  "lesson": 2,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 2: Interpretation of Relief, Drainage and Settlements on a Toposheet — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Contours and landforms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A contour is an imaginary line joining places of equal height above sea level; the vertical difference between two contours is the contour interval. Contours close together show a steep slope; far apart, a gentle slope; evenly spaced, a uniform slope. A hill: closed contours with the highest value inside. A valley: V-shaped contours pointing to higher ground. A ridge or water divide: U- or V-shaped contours pointing to lower ground. A spur: contours pointing downward from a hill. An escarpment: contours very close together on one side and wide apart on the other."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Drainage patterns"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Dendritic (tree-like, on uniform rocks), trellis (right-angled, on folded hills), radial (flow outward from a hill), parallel (on steep, uniform slopes). A perennial stream flows through the year and is a continuous blue line; seasonal streams are broken lines. A causeway is a road crossing a dry stream bed. Wells, tanks and canals are other sources of water."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Settlements and communication"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Nucleated (compact), linear (along a road or river), dispersed (scattered) settlements. Factors: water supply, level land, fertile soil, route. Roads: metalled, unmetalled, cart tracks, footpaths; railway lines (single, double, narrow gauge); airports. Land use and land cover: cultivated land, orchards, scrub, forest, built-up area."
+        ]
+      ]
+    }
+  ]
+}

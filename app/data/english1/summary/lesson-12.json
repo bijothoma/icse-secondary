@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 12,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 12: Vocabulary, Idioms and Punctuation — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Idioms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Common idioms: a blessing in disguise (a good thing that seemed bad), once in a blue moon (rarely), break the ice (start a conversation), beat about the bush (avoid the point), let the cat out of the bag (reveal a secret), piece of cake (very easy), spill the beans, under the weather (unwell), the last straw, a red-letter day, cry over spilt milk, hit the nail on the head."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Word formation"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Prefixes: un-, dis-, im-, in-, mis-, re-. Suffixes: -ness, -ment, -ion, -ity, -ful, -less, -able. Noun/adjective/verb forms: beauty - beautiful - beautify; success - successful - succeed."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Punctuation and sentence correction"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Capital letters for the start of sentences and proper nouns; full stop, question mark, exclamation mark; comma to separate items and clauses; apostrophe for possession (the boy's book) and contractions; inverted commas for direct speech. In error-spotting look for agreement, tense, preposition, article and word-order mistakes."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Synonyms and antonyms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Learn pairs such as brave/courageous, ancient/modern, generous/stingy, vacant/occupied, scarce/abundant."
+        ]
+      ]
+    }
+  ]
+}

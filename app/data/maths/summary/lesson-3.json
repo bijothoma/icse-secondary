@@ -1,0 +1,105 @@
+{
+  "subject": "maths",
+  "lesson": 3,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 3: Shares and Dividends — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Key terms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "A company raises money by dividing its capital into equal parts called shares. Nominal value (face value, FV) is the value printed on the share, e.g. ₹100. Market value (MV) is the price at which the share is bought or sold on the stock market. A share is sold at par if MV = FV, at a premium if MV > FV (premium = MV − FV) and at a discount if MV < FV (discount = FV − MV). Brokerage, if given, is added to the purchase price and subtracted from the selling price."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Dividend and return"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "The dividend is the company's yearly profit share paid to a shareholder. It is always calculated on the face value, never on the market value:\nDividend on one share = (rate of dividend % × FV) ÷ 100\nTotal dividend = number of shares × dividend on one share\nReturn (yield) % = (annual income ÷ amount invested) × 100 = (rate of dividend × FV) ÷ MV"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Formulae to remember"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Number of shares = Total investment ÷ MV of one share = Total nominal value ÷ FV\nInvestment = number of shares × MV\nIncome from shares = number of shares × FV × rate ÷ 100\nA '12%, ₹25 share' means FV = ₹25 and the dividend rate is 12% of ₹25 = ₹3 a share."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Typical exam steps"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "1. Write FV, MV and the dividend rate from the question (MV = FV + premium, or FV − discount).\n2. Find the number of shares from the investment, or the investment from the number of shares.\n3. Find the income with the dividend formula (on FV).\n4. Find the return % = income ÷ investment × 100.\n5. For 'sells and reinvests' problems: sale proceeds = shares × selling price; use the proceeds as the new investment; compare the old and new annual incomes."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Hint for MCQs"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Return % = dividend % × FV ÷ MV. If the return is less than the dividend rate, MV > FV (above par); if it is more, MV < FV (below par). In ICSE papers this chapter usually carries one 3- or 4-mark question in Section B and sometimes an MCQ in Section A."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "subject": "english1",
+  "lesson": 6,
+  "blocks": [
+    {
+      "type": "title",
+      "parts": [
+        [
+          "tx",
+          "Lesson 6: Tenses and Verb Forms — Summary"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Tenses"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Present: simple (He plays), continuous (He is playing), perfect (He has played), perfect continuous (He has been playing). Past: simple (He played), continuous (He was playing), perfect (He had played). Future: will play, will be playing, will have played."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Key uses"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Simple present for habits and facts; present perfect for a past action linked to now (with just, already, yet, since, for); past perfect for the earlier of two past actions; past continuous for an action in progress when another happened; 'since' for a point in time, 'for' for a period."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Conditional and time clauses"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "If + present, will: If it rains, we will stay home. If + past, would: If I were you, I would apologise. If + past perfect, would have: If he had studied, he would have passed. After 'when', 'before', 'as soon as' a future meaning uses the present tense: I will call you when he arrives."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "parts": [
+        [
+          "tx",
+          "Verb forms"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "parts": [
+        [
+          "tx",
+          "Base form, past (went), past participle (gone), -ing form, infinitive (to go). Irregular verbs: begin-began-begun, break-broke-broken, write-wrote-written, choose-chose-chosen."
+        ]
+      ]
+    }
+  ]
+}

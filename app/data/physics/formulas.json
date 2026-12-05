@@ -1,0 +1,274 @@
+{
+ "items": [
+  {
+   "lesson": 1,
+   "q": "Moment of a force",
+   "a": "Moment = Force × perpendicular distance from the pivot",
+   "n": "Unit: N m"
+  },
+  {
+   "lesson": 1,
+   "q": "Moment of a couple",
+   "a": "Moment of a couple = One force × perpendicular distance between the forces"
+  },
+  {
+   "lesson": 1,
+   "q": "Principle of moments",
+   "a": "Sum of clockwise moments = Sum of anticlockwise moments (in equilibrium)"
+  },
+  {
+   "lesson": 1,
+   "q": "Centripetal force",
+   "a": "F = mv² ÷ r"
+  },
+  {
+   "lesson": 2,
+   "q": "Work done by a force",
+   "a": "W = F × s × cos θ",
+   "n": "W = F s if the displacement is along the force"
+  },
+  {
+   "lesson": 2,
+   "q": "Kinetic energy",
+   "a": "K.E. = ½mv²"
+  },
+  {
+   "lesson": 2,
+   "q": "Gravitational potential energy",
+   "a": "P.E. = mgh"
+  },
+  {
+   "lesson": 2,
+   "q": "Power",
+   "a": "P = W ÷ t",
+   "n": "Unit: watt (W)"
+  },
+  {
+   "lesson": 2,
+   "q": "Horse power and kilowatt-hour",
+   "a": "1 H.P. = 746 W;  1 kWh = 3.6 × 10⁶ J"
+  },
+  {
+   "lesson": 2,
+   "q": "Law of conservation of energy for a falling body",
+   "a": "P.E. + K.E. = constant"
+  },
+  {
+   "lesson": 3,
+   "q": "Mechanical advantage",
+   "a": "M.A. = Load ÷ Effort"
+  },
+  {
+   "lesson": 3,
+   "q": "Velocity ratio",
+   "a": "V.R. = Distance moved by the effort ÷ Distance moved by the load"
+  },
+  {
+   "lesson": 3,
+   "q": "Efficiency of a machine",
+   "a": "η = (M.A. ÷ V.R.) × 100% = (Work output ÷ Work input) × 100%"
+  },
+  {
+   "lesson": 3,
+   "q": "Principle of the lever",
+   "a": "Effort × Effort arm = Load × Load arm"
+  },
+  {
+   "lesson": 3,
+   "q": "Velocity ratio of an inclined plane",
+   "a": "V.R. = Length of the plane ÷ Height = l ÷ h"
+  },
+  {
+   "lesson": 3,
+   "q": "Velocity ratio of a block and tackle",
+   "a": "V.R. = Number of strands of the rope supporting the load"
+  },
+  {
+   "lesson": 4,
+   "q": "Snell's law / refractive index",
+   "a": "n = sin i ÷ sin r"
+  },
+  {
+   "lesson": 4,
+   "q": "Refractive index and speed of light",
+   "a": "n = c ÷ v",
+   "n": "c = speed in vacuum, v = speed in the medium"
+  },
+  {
+   "lesson": 4,
+   "q": "Refractive index from real and apparent depth",
+   "a": "n = Real depth ÷ Apparent depth"
+  },
+  {
+   "lesson": 4,
+   "q": "Critical angle",
+   "a": "sin C = 1 ÷ n"
+  },
+  {
+   "lesson": 5,
+   "q": "Lens formula",
+   "a": "1/v − 1/u = 1/f"
+  },
+  {
+   "lesson": 5,
+   "q": "Magnification of a lens",
+   "a": "m = v ÷ u = Height of image ÷ Height of object"
+  },
+  {
+   "lesson": 5,
+   "q": "Power of a lens",
+   "a": "P = 1 ÷ f (f in metres)",
+   "n": "Unit: dioptre (D); convex +, concave −"
+  },
+  {
+   "lesson": 5,
+   "q": "Power of lenses in contact",
+   "a": "P = P₁ + P₂"
+  },
+  {
+   "lesson": 6,
+   "q": "Speed of a wave",
+   "a": "c = f × λ"
+  },
+  {
+   "lesson": 6,
+   "q": "Speed of electromagnetic waves in vacuum",
+   "a": "c = 3 × 10⁸ m/s"
+  },
+  {
+   "lesson": 7,
+   "q": "Speed of a wave",
+   "a": "v = f × λ"
+  },
+  {
+   "lesson": 7,
+   "q": "Time period and frequency",
+   "a": "T = 1 ÷ f"
+  },
+  {
+   "lesson": 7,
+   "q": "Distance of a reflecting surface from an echo",
+   "a": "d = v × t ÷ 2",
+   "n": "The sound travels there and back"
+  },
+  {
+   "lesson": 8,
+   "q": "Ohm's law",
+   "a": "V = I R"
+  },
+  {
+   "lesson": 8,
+   "q": "Resistance of a wire",
+   "a": "R = ρ l ÷ A",
+   "n": "ρ = specific resistance, l = length, A = area of cross-section"
+  },
+  {
+   "lesson": 8,
+   "q": "Resistors in series",
+   "a": "R = R₁ + R₂ + R₃"
+  },
+  {
+   "lesson": 8,
+   "q": "Resistors in parallel",
+   "a": "1/R = 1/R₁ + 1/R₂ + 1/R₃"
+  },
+  {
+   "lesson": 8,
+   "q": "Electric charge",
+   "a": "Q = I × t"
+  },
+  {
+   "lesson": 8,
+   "q": "Electric power",
+   "a": "P = V I = I²R = V² ÷ R"
+  },
+  {
+   "lesson": 8,
+   "q": "Electrical energy",
+   "a": "E = P t = V I t"
+  },
+  {
+   "lesson": 8,
+   "q": "Heat produced in a resistor (Joule)",
+   "a": "H = I² R t"
+  },
+  {
+   "lesson": 8,
+   "q": "Terminal voltage of a cell",
+   "a": "V = ε − I r",
+   "n": "ε = e.m.f., r = internal resistance"
+  },
+  {
+   "lesson": 8,
+   "q": "Units of electrical energy (kWh)",
+   "a": "Units = (Power in W × Time in h) ÷ 1000"
+  },
+  {
+   "lesson": 9,
+   "q": "Current drawn by an appliance",
+   "a": "I = P ÷ V",
+   "n": "Use it to choose the fuse rating"
+  },
+  {
+   "lesson": 10,
+   "q": "Transformer equation",
+   "a": "Vₛ ÷ Vₚ = Nₛ ÷ Nₚ"
+  },
+  {
+   "lesson": 10,
+   "q": "Ideal transformer",
+   "a": "Vₚ Iₚ = Vₛ Iₛ"
+  },
+  {
+   "lesson": 11,
+   "q": "Heat gained or lost",
+   "a": "Q = m c ΔT"
+  },
+  {
+   "lesson": 11,
+   "q": "Heat capacity",
+   "a": "C = m c"
+  },
+  {
+   "lesson": 11,
+   "q": "Heat needed for a change of state",
+   "a": "Q = m L"
+  },
+  {
+   "lesson": 11,
+   "q": "Principle of calorimetry",
+   "a": "Heat lost by the hot body = Heat gained by the cold body"
+  },
+  {
+   "lesson": 11,
+   "q": "Specific heat capacity of water",
+   "a": "c = 4200 J kg⁻¹ K⁻¹"
+  },
+  {
+   "lesson": 11,
+   "q": "Specific latent heats of ice and steam",
+   "a": "Ice: 336 J/g (3.36 × 10⁵ J/kg);  Steam: 2260 J/g"
+  },
+  {
+   "lesson": 12,
+   "q": "Alpha decay",
+   "a": "Z decreases by 2 and A decreases by 4",
+   "n": "An α-particle is a helium nucleus ⁴₂He"
+  },
+  {
+   "lesson": 12,
+   "q": "Beta decay",
+   "a": "Z increases by 1 and A is unchanged"
+  },
+  {
+   "lesson": 12,
+   "q": "Half-life: fraction left",
+   "a": "N = N₀ × (½)^(t ÷ T½)"
+  },
+  {
+   "lesson": 12,
+   "q": "Einstein's mass–energy equation",
+   "a": "E = m c²"
+  }
+ ]
+}
